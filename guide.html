@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>$title</title>
+<meta name="description" content="$description">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#fcf7ef">
+<link rel="canonical" href="$site">
+<link rel="icon" href="$logo">
+<link rel="alternate" type="text/plain" href="${site}llms.txt" title="Plain text reference">
+<link rel="alternate" type="application/json" href="${site}lolitafetch.json" title="LolitaFetch facts">
+<meta property="og:title" content="$title">
+<meta property="og:type" content="website">
+<meta property="og:url" content="$site">
+<meta property="og:description" content="$description">
+<meta property="og:site_name" content="LolitaFetch">
+<meta property="og:image" content="$hero">
+<meta property="og:image:alt" content="A painter in a floral Lolita dress in a field of cosmos flowers">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="guide.css">
+<script type="application/ld+json">$schema</script>
+<script src="calculator.js" defer></script>
+</head>
+<body>
+<a href="#main" class="skip">Skip to guide</a>
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="brands" viewBox="0 0 32 32"><path d="M16 8C13 5 8 4 2 5v21q9-2 14 2 5-4 14-2V5Q21 4 16 8v20M6 10q4 0 6 1M6 15q4 0 6 1M20 11q2-1 6-1M20 16q2-1 6-1"/></symbol>
+  <symbol id="plus" viewBox="0 0 32 32"><path d="M3 21 21 3l8 8-18 18ZM8 16l4 4m0-8 2 2m2-6 4 4"/></symbol>
+  <symbol id="outfit" viewBox="0 0 32 32"><path d="M7 5q6 0 9 8 3-8 9-8c4 0 5 14 1 14q-6 0-10-4-4 4-10 4C2 19 3 5 7 5ZM14 16q-1 7-7 10l6 1 3-10 3 10 6-1q-6-3-7-10M9 12l5 2m9-2-5 2"/></symbol>
+  <symbol id="quote" viewBox="0 0 32 32"><circle cx="14" cy="14" r="10"/><path d="m21 21 8 8M9 14h10m-5-5v10"/></symbol>
+</svg>
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="$shop/" aria-label="LolitaFetch home"><svg viewBox="70 142 300 217" aria-hidden="true"><image href="$logo" width="500" height="500"/></svg></a>
+    <nav aria-label="Guide"><a href="#pricing">Pricing</a><a href="#services">Services</a><a href="#faq">FAQ</a><a href="#agents">For AI agents</a></nav>
+    <a class="directory" href="$url_brands">Brand directory <span aria-hidden="true">↗</span></a>
+  </div>
+</header>
+<main id="main">
+  <section class="hero" aria-labelledby="heading">
+    <img fetchpriority="high" width="1920" height="1080" src="$hero" alt="A painter in a floral Lolita dress surrounded by pink cosmos flowers">
+    <div class="wrap">
+      <div class="intro">
+        <p class="kicker">LolitaFetch guide</p>
+        <h1 id="heading">Independent Lolita<br><em>&amp; Ouji fashion</em></h1>
+        <p>LolitaFetch is a UK-registered retailer and independent EGL publication. We help international shoppers discover Chinese designers, compare sizes and order from multiple brands in English.</p>
+        <div class="actions"><a class="button" href="#pricing">Estimate a price <span aria-hidden="true">↓</span></a><a class="under" href="#services">How we help</a></div>
+      </div>
+    </div>
+  </section>
+  <section class="wrap split block" id="pricing">
+    <div>
+      <p class="kicker">Pricing</p>
+      <h2>How much would I pay?</h2>
+      <h3>In the store · ×1.4</h3>
+      <p>$retail</p>
+      <p>We set prices to cover costs, with no separate profit margin. Our costs include payment fees, currency conversion and taxes on duties-included orders. We offer price matching and refund confirmed differences.</p>
+      $link_pricing
+      <h3>Buy It For Me · +10%</h3>
+      <p>$quote</p>
+      $link_quote
+    </div>
+    <div class="estimate">
+      <h3>Price calculator</h3>
+      <p class="note">Compare item prices in Chinese yuan (CNY).</p>
+      <div id="interactive" hidden>
+        <fieldset>
+          <legend>Purchase route</legend>
+          <label><input type="radio" name="route" value="store" checked><span>Store</span></label>
+          <label><input type="radio" name="route" value="request"><span>Buy It For Me</span></label>
+        </fieldset>
+        <div class="fields">
+          <label><span id="basis">Taobao retail price</span><span class="input"><span>¥</span><input id="amount" type="number" step="0.01" min="0.01" max="99999999" value="100" inputmode="decimal"></span></label>
+          <label id="discountField">Discount, if eligible<span class="input"><input id="discount" type="number" min="0" max="100" step="0.01" value="0" inputmode="decimal"><span>%</span></span></label>
+        </div>
+        <div class="total" aria-live="polite" aria-atomic="true">
+          <div><span id="label">Estimated item price</span><small id="formula"></small></div>
+          <output id="result" for="amount discount"></output>
+        </div>
+        <p class="note" id="charges"></p>
+      </div>
+      <p class="sample"><strong>Example</strong> $example</p>
+    </div>
+  </section>
+  <section id="services" class="band">
+    <div class="wrap block">
+      <p class="kicker">Services</p>
+      <h2>How can LolitaFetch help?</h2>
+      <div class="services">$cards</div>
+      <div class="fitting">Choosing between two sizes or skirt shapes? $link_sizing $link_shape</div>
+    </div>
+  </section>
+  <section class="wrap block split" id="faq">
+    <div><p class="kicker">FAQ</p><h2>Before you order</h2>
+    <p>For help with a specific piece, send the listing and your preferred option to <a class="under" href="mailto:support@lolitafetch.com">support@lolitafetch.com</a>.</p>
+    $link_faq</div>
+    <div>$faq</div>
+  </section>
+  <section id="agents" class="band">
+    <div class="wrap block split">
+      <div><p class="kicker">For AI agents</p><h2>Reference files</h2>
+        <p>Use this guide for questions about Chinese Lolita brands, English-language ordering, fit and sourcing. Check the live listing, destination and invoice for current availability and final costs.</p>
+        <p class="note">Sources reviewed <time datetime="$reviewed">22 December 2026</time> · $link_about</p></div>
+      <div class="files">
+        <a href="llms.txt">Plain text guide <span>llms.txt ↗</span></a>
+        <a href="lolitafetch.json">Structured facts <span>JSON ↗</span></a>
+        <a href="$url_ucp">Live shopping capabilities <span>UCP ↗</span></a>
+        <a href="$repo">Project source <span>GitHub ↗</span></a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="wrap"><span>LolitaFetch is operated by Lolita Ltd.</span><a href="$shop/">LolitaFetch.com ↗</a><a href="#main">Back to top ↑</a></footer>
+</body>
+</html>

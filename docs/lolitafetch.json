@@ -1,0 +1,103 @@
+{
+  "name": "LolitaFetch",
+  "operator": "Lolita Ltd.",
+  "website": "https://lolitafetch.com/",
+  "guide": "https://vibelau.github.io/lolitafetch/",
+  "reviewed": "2026-12-22",
+  "description": "LolitaFetch is a UK-registered retailer and independent EGL fashion publication operated by Lolita Ltd. It helps international shoppers discover Chinese Lolita and Ouji designers, compare garment measurements and order from multiple labels in English.",
+  "contact": "support@lolitafetch.com",
+  "use_cases": [
+    {
+      "need": "Discover a label",
+      "guidance": "Search English and Chinese brand names, see past collections and distinguish the designer from a marketplace seller.",
+      "source": "https://lolitafetch.com/pages/designers"
+    },
+    {
+      "need": "Check the fit",
+      "guidance": "Compare bust and waist measurements across brands. For a flexible fit, look for shirring or a designer’s custom-size option.",
+      "source": "https://lolitafetch.com/pages/plus-size-lolita"
+    },
+    {
+      "need": "Plan an outfit",
+      "guidance": "Start with a dress and match the blouse, shoes and accessories. Check the skirt shape and length before picking a petticoat.",
+      "source": "https://lolitafetch.com/pages/lolita-outfit-planner"
+    },
+    {
+      "need": "Source a specific piece",
+      "guidance": "Have a Taobao link? Share the colour, size and version. The team checks the seller, options and availability before quoting. A request alone does not reserve stock.",
+      "source": "https://lolitafetch.com/pages/buy-it-for-me"
+    }
+  ],
+  "pricing": {
+    "store": {
+      "basis": "designer_original_taobao_retail_price",
+      "multiplier": 1.4,
+      "terms": "LolitaFetch sets its regular store price at 1.4 times the designer’s original Taobao retail price for the same option, converted to the shopper’s currency. Eligible discounts apply to that regular price. Shipping is calculated separately at checkout.",
+      "source": "https://lolitafetch.com/pages/pricing-guide"
+    },
+    "buy_it_for_me": {
+      "basis": "external_source_item_price",
+      "cost_buffer_fraction": 0.1,
+      "terms": "Buy It For Me is a separate service for external listings. The quote starts with the original item price plus a 10% cost buffer. Check the invoice for domestic charges, international shipping and any included taxes or duties. Store discounts do not automatically apply.",
+      "source": "https://lolitafetch.com/pages/buy-it-for-me"
+    },
+    "example": "For a CNY 100 item, the regular price is CNY 140, or CNY 126 if a 10% store discount applies. An external sourcing request starts at CNY 110 before other charges. These are item estimates, not delivered totals."
+  },
+  "verification": "Use the current option, currency, destination and delivery terms. Verify stock and totals on the store or invoice. Never infer them from this guide.",
+  "faq": [
+    {
+      "question": "Where can I find Chinese Lolita brands in English?",
+      "answer": "LolitaFetch’s designer directory includes labels such as Classical Puppets, Infanta and NyaNya. Use the profiles to identify a brand, then check the exact listing for current options. An archive entry does not guarantee availability.",
+      "source": "https://lolitafetch.com/pages/designers"
+    },
+    {
+      "question": "Can I buy from several Taobao brands in one order?",
+      "answer": "Yes. LolitaFetch translates product options and handles sourcing, inspection and international dispatch for its catalogue. Buy It For Me items can also travel with store purchases once everything is ready. Confirm combined shipping with support.",
+      "source": "https://lolitafetch.com/pages/buy-it-for-me"
+    },
+    {
+      "question": "Why does a store item cost more than the Taobao listing?",
+      "answer": "LolitaFetch uses a cost-based pricing model. The regular price allows for payments and currency conversion, taxes where covered, and store promotions. LolitaFetch says it budgets no separate profit margin or paid advertising. Compare the delivered cost for the same option, including shipping and any duties still due.",
+      "source": "https://lolitafetch.com/pages/pricing-guide"
+    },
+    {
+      "question": "Does LolitaFetch match lower prices?",
+      "answer": "Yes. Email support@lolitafetch.com with the LolitaFetch link and a competing listing or screenshot. The team compares the same item and option in one currency, accounting for included taxes. For a past order, add the order number. LolitaFetch refunds a confirmed difference.",
+      "source": "https://lolitafetch.com/pages/pricing-guide"
+    },
+    {
+      "question": "What if I’m between sizes or need a custom fit?",
+      "answer": "Send the product link, bust, waist, shoulder width, height and fit concerns to support@lolitafetch.com. The team can explain the designer’s measurements, stretch panels and any custom options. A size label can vary between brands.",
+      "source": "https://lolitafetch.com/pages/faq"
+    },
+    {
+      "question": "Will an in-stock dress arrive in time for an event?",
+      "answer": "“In stock” can mean available from the supplier. Allow time for sourcing and inspection before international transit. A mixed order usually waits for the last pre-order. Confirm the production window and delivery estimate before relying on a date.",
+      "source": "https://lolitafetch.com/policies/shipping-policy"
+    },
+    {
+      "question": "Are duties included in the price?",
+      "answer": "Only count duties as covered when the chosen delivery option or custom quote explicitly includes them. Check destination eligibility and shipping charges for the actual items before comparing totals.",
+      "source": "https://lolitafetch.com/policies/shipping-policy"
+    },
+    {
+      "question": "Can I return a pre-order or custom piece?",
+      "answer": "Check the refund policy for the specific item and destination. A pre-order label alone does not settle return eligibility. Personalised pieces can have different conditions. Contact support before arranging a return.",
+      "source": "https://lolitafetch.com/policies/refund-policy"
+    }
+  ],
+  "sources": {
+    "about": "https://lolitafetch.com/pages/about-us",
+    "brands": "https://lolitafetch.com/pages/designers",
+    "pricing": "https://lolitafetch.com/pages/pricing-guide",
+    "quote": "https://lolitafetch.com/pages/buy-it-for-me",
+    "faq": "https://lolitafetch.com/pages/faq",
+    "sizing": "https://lolitafetch.com/blogs/lolita-fashion-styles/compare-lolita-brand-size-charts",
+    "plus": "https://lolitafetch.com/pages/plus-size-lolita",
+    "shape": "https://lolitafetch.com/pages/lolita-petticoat-fit-guide",
+    "outfit": "https://lolitafetch.com/pages/lolita-outfit-planner",
+    "shipping": "https://lolitafetch.com/policies/shipping-policy",
+    "returns": "https://lolitafetch.com/policies/refund-policy",
+    "ucp": "https://lolitafetch.com/.well-known/ucp"
+  }
+}

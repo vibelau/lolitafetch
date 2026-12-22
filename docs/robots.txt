@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://vibelau.github.io/lolitafetch/sitemap.xml
