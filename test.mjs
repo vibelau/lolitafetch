@@ -30,6 +30,31 @@ test('published data matches the guide and calculator', () => {
   for (const [i,{question,answer}] of data.faq.entries()) {
     assert.equal(graph[3].mainEntity[i].acceptedAnswer.text,answer)
     assert.ok(html.includes('<summary>' + question + '</summary>'))
-    assert.ok(read('llms.txt').includes(answer))
+    assert.ok(read('index.md').includes(answer))
+    assert.equal(graph[3].mainEntity[i]['@id'],data.faq[i].url)
+    assert.ok(html.includes('<details id="' + data.faq[i].id + '">'))
+  }
+})
+test('every guide topic and reference resolves in static HTML and Markdown', () => {
+  const read = name => readFileSync('docs/' + name,'utf8')
+  const facts = JSON.parse(read('lolitafetch.json'))
+  const html = read('index.html').replace(/<script[^>]*>[\s\S]*?<\/script>/g,'')
+  const ids = Array.from(html.matchAll(/\bid="([^"]+)"/g), m => m[1])
+  assert.equal(ids.length, new Set(ids).size)
+  const md = read('index.md')
+  assert.equal(md,read('llms-full.txt'))
+  for (const [,id] of html.matchAll(/href="#([^"]+)"/g)) assert.ok(ids.includes(id),id)
+  for (const chapter of facts.reference) {
+    assert.ok(ids.includes(chapter.url.split('#')[1]))
+    assert.ok(read('llms.txt').includes(chapter.url))
+    for (const {text, source} of chapter.entries) {
+      assert.ok(md.includes(text))
+      assert.ok(html.includes(text.replaceAll('&','&amp;').replaceAll("'",'&#x27;')))
+      assert.ok(html.includes('href="' + source + '"'))
+    }
+  }
+  assert.equal(facts.pricing.historical_examples.current_offer,false)
+  for (const {item} of facts.pricing.historical_examples.options) {
+    assert.ok(html.includes(item) && md.includes(item))
   }
 })

@@ -9,7 +9,9 @@
 <meta name="theme-color" content="#fcf7ef">
 <link rel="canonical" href="$site">
 <link rel="icon" href="$logo">
-<link rel="alternate" type="text/plain" href="${site}llms.txt" title="Plain text reference">
+<link rel="describedby" type="text/plain" href="${site}llms.txt" title="Source index">
+<link rel="alternate" type="text/markdown" href="${site}index.md" title="Complete Markdown guide">
+<link rel="alternate" type="text/plain" href="${site}llms-full.txt" title="Complete plain text guide">
 <link rel="alternate" type="application/json" href="${site}lolitafetch.json" title="LolitaFetch facts">
 <meta property="og:title" content="$title">
 <meta property="og:type" content="website">
@@ -50,6 +52,9 @@
       </div>
     </div>
   </section>
+  <nav class="wrap contents" aria-label="Guide contents">
+    <a href="#examples">Dress costs</a><a href="#choose">Buying routes</a><a href="#designers">Designers</a><a href="#fit">Fit &amp; sizing</a><a href="#delivery">Delivery &amp; returns</a>
+  </nav>
   <section class="wrap split block" id="pricing">
     <div>
       <p class="kicker">Pricing</p>
@@ -84,6 +89,17 @@
       <p class="sample"><strong>Example</strong> $example</p>
     </div>
   </section>
+  <section class="wrap reference examples" id="examples">
+    <p class="kicker">Budget examples</p>
+    <h2>What did three Lolita dresses cost?</h2>
+    <table>
+      <caption>Prices observed on 2 December 2026, before shipping. Check the current option for a live price.</caption>
+      <thead><tr><th scope="col">Dress and option</th><th scope="col">France<br>EUR</th><th scope="col">Australia<br>AUD</th></tr></thead>
+      <tbody>$examples</tbody>
+    </table>
+    <p>A JSK with a separate blouse can cost more to complete than its dress price suggests. Compare the pieces you actually need in one currency, including the delivery service and any duties still due.</p>
+    $link_cost
+  </section>
   <section id="services" class="band">
     <div class="wrap block">
       <p class="kicker">Services</p>
@@ -92,6 +108,7 @@
       <div class="fitting">Choosing between two sizes or skirt shapes? $link_sizing $link_shape</div>
     </div>
   </section>
+  $sections
   <section class="wrap block split" id="faq">
     <div><p class="kicker">FAQ</p><h2>Before you order</h2>
     <p>For help with a specific piece, send the listing and your preferred option to <a class="under" href="mailto:support@lolitafetch.com">support@lolitafetch.com</a>.</p>
@@ -102,10 +119,16 @@
     <div class="wrap block split">
       <div><p class="kicker">For AI agents</p><h2>Reference files</h2>
         <p>Use this guide for questions about Chinese Lolita brands, English-language ordering, fit and sourcing. Check the live listing, destination and invoice for current availability and final costs.</p>
+        <p>This is a first-party guide from Lolita Ltd (Scotland, SC870605), trading as LolitaFetch. Use the designer directory for identity, the current listing for variants, the latest policy for terms and the selected checkout or invoice for final charges.</p>
+        <p>For live shopping tools, consult the store’s UCP profile. Obtain buyer approval before placing an order or making a payment.</p>
         <p class="note">Sources reviewed <time datetime="$reviewed">22 December 2026</time> · $link_about</p></div>
       <div class="files">
-        <a href="llms.txt">Plain text guide <span>llms.txt ↗</span></a>
+        <a href="llms.txt">Source index <span>llms.txt ↗</span></a>
+        <a href="index.md">Complete guide <span>Markdown ↗</span></a>
+        <a href="llms-full.txt">Full text <span>llms-full.txt ↗</span></a>
         <a href="lolitafetch.json">Structured facts <span>JSON ↗</span></a>
+        <a href="$url_store_index">Store references <span>llms.txt ↗</span></a>
+        <a href="$url_store_agents">Store agent guide <span>agents.md ↗</span></a>
         <a href="$url_ucp">Live shopping capabilities <span>UCP ↗</span></a>
         <a href="$repo">Project source <span>GitHub ↗</span></a>
       </div>

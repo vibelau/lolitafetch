@@ -30,3 +30,16 @@ if (typeof document !== 'undefined') {
   calculate()
   el('interactive').hidden = false
 }
+
+// Open a cited answer on first load and when following a link on this page.
+if (typeof window !== 'undefined') {
+  const showAnswer = () => {
+    const target = document.getElementById(location.hash.slice(1))
+    if (target?.tagName === 'DETAILS') {
+      target.open = true
+      target.scrollIntoView({block: 'start'})
+    }
+  }
+  window.addEventListener('hashchange', showAnswer)
+  showAnswer()
+}

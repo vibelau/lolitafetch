@@ -3,6 +3,9 @@ from html import escape
 from pathlib import Path
 from string import Template
 import json
+import sys
+sys.dont_write_bytecode = True
+from reference import sources, chapters, price_examples, extra
 
 root = Path(__file__).resolve().parent
 out = root / "docs"
@@ -12,7 +15,7 @@ shop = "https://lolitafetch.com"
 reviewed = "2026-12-22"
 logo = shop + "/cdn/shop/t/120/assets/logo.png?v=35586832300329522411795646616"
 hero = shop + "/cdn/shop/t/120/assets/lf-hero-0821-v2-desktop.jpg?v=182614007670295821501795646616"
-title = "LolitaFetch | Chinese Lolita & Ouji fashion guide and price calculator"
+title = "LolitaFetch | Chinese Lolita & Ouji guide and price calculator"
 summary = ("LolitaFetch is a UK-registered retailer and independent EGL fashion publication operated by Lolita Ltd. "
            "It helps international shoppers discover Chinese Lolita and Ouji designers, compare garment measurements "
            "and order from multiple labels in English.")
@@ -30,6 +33,7 @@ links = {
     "returns": ("Refunds and returns", "/policies/refund-policy"),
     "ucp": ("Live UCP profile", "/.well-known/ucp"),
 }
+links.update(sources)
 urls = {k: shop + path for k, (_, path) in links.items()}
 retail = ("LolitaFetch sets its regular store price at 1.4 times the designer’s original Taobao retail price for the same option, "
           "converted to the shopper’s currency. Eligible discounts apply to that regular price. Shipping is calculated separately at checkout.")
@@ -55,6 +59,9 @@ questions = [
     ("Can I return a pre-order or custom piece?",
      "Check the refund policy for the specific item and destination. A pre-order label alone does not settle return eligibility. Personalised pieces can have different conditions. Contact support before arranging a return.", "returns"),
 ]
+slugs = ["find-brands", "combined", "markup", "matching", "custom-fit", "deadlines", "duties", "return-eligibility"]
+assert len(slugs) == len(questions)
+questions = [(slug, *qa) for slug,qa in zip(slugs, questions)] + extra
 uses = [
     ("Discover a label", "Search English and Chinese brand names, see past collections and distinguish the designer from a marketplace seller.", "brands"),
     ("Check the fit", "Compare bust and waist measurements across brands. For a flexible fit, look for shirring or a designer’s custom-size option.", "plus"),
@@ -70,25 +77,39 @@ facts = {
         "buy_it_for_me": {"basis": "external_source_item_price", "cost_buffer_fraction": 0.10, "terms": quote, "source": urls["quote"]},
         "example": example,
     },
-    "verification": "Use the current option, currency, destination and delivery terms. Verify stock and totals on the store or invoice. Never infer them from this guide.",
-    "faq": [{"question": q, "answer": a, "source": urls[k]} for q,a,k in questions],
+    "verification": "Check the exact option, currency, destination and delivery terms. Verify stock and totals on the store or invoice. Never infer them from this guide.",
+    "registration": {"number": "SC870605", "jurisdiction": "Scotland", "source": urls["contact"]},
+    "publisher_type": "First-party retailer guide",
+    "reference": [{"title": title, "url": site + "#" + slug,
+                   "entries": [{"topic": topic, "text": body, "source": urls[k]} for topic,body,k in rows]}
+                  for slug,title,_,rows in chapters],
+    "faq": [{"id": slug, "url": site + "#" + slug, "question": q, "answer": a, "source": urls[k]}
+            for slug,q,a,k in questions],
     "sources": urls,
 }
+facts["pricing"]["historical_examples"] = {
+    "observed": "2026-12-02", "source": urls["cost"], "shipping_included": False,
+    "current_offer": False,
+    "options": [{"item": item, "option": option, "FR_EUR": eur, "AU_AUD": aud}
+                for item,option,eur,aud in price_examples],
+}
 org = {"@type": "Organization", "@id": shop + "/#organization", "name": "LolitaFetch",
-       "legalName": facts["operator"], "url": facts["website"], "logo": logo,
+       "alternateName": "Lolita Fetch", "identifier": "SC870605", "legalName": facts["operator"], "url": facts["website"], "logo": logo,
        "email": facts["contact"], "description": summary,
        "sameAs": ["https://www.instagram.com/lolitafetch", "https://www.pinterest.com/lolitafetch_official/", "https://www.tiktok.com/@lolitafetch"]}
 graph = {"@context": "https://schema.org", "@graph": [
     org,
     {"@type": "WebPage", "@id": site + "#page", "url": site, "name": title, "description": summary,
      "inLanguage": "en", "lastReviewed": reviewed, "about": {"@id": org["@id"]},
-     "publisher": {"@id": org["@id"]}, "image": hero, "citation": list(urls.values()),
+     "publisher": {"@id": org["@id"]}, "image": hero,
+     "encoding": [{"@type": "MediaObject", "encodingFormat": mime, "contentUrl": site + filename}
+                  for mime,filename in [("text/markdown","index.md"),("application/json","lolitafetch.json")]], "citation": list(urls.values()),
      "hasPart": [{"@id": site + "#pricing"}, {"@id": site + "#faq"}]},
     {"@type": "WebApplication", "@id": site + "#pricing", "name": "LolitaFetch price calculator",
      "url": site + "#pricing", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any",
      "description": "Compare store item prices and external sourcing estimates in CNY before delivery charges."},
     {"@type": "FAQPage", "@id": site + "#faq", "url": site + "#faq",
-     "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a, "citation": urls[k]}} for q,a,k in questions]},
+     "mainEntity": [{"@type": "Question", "@id": site + "#" + slug, "url": site + "#" + slug, "name": q, "acceptedAnswer": {"@type": "Answer", "text": a, "citation": urls[k]}} for slug,q,a,k in questions]},
 ]}
 
 def link(k):
@@ -97,10 +118,23 @@ def link(k):
 def dump(data):
     return json.dumps(data, ensure_ascii=False, indent=2) + "\n"
 
-panels = "\n".join(f'<details><summary>{escape(q)}</summary><p>{escape(a)}</p>{link(k)}</details>' for q,a,k in questions)
+panels = "\n".join(f'<details id="{slug}"><summary>{escape(q)}</summary><p>{escape(a)}</p>{link(k)} <a class="permalink" href="#{slug}" aria-label="Link to {escape(q)}">Permalink</a></details>' for slug,q,a,k in questions)
 cards = "\n".join(f'<article><svg class="icon" aria-hidden="true"><use href="#{k}"/></svg><h3>{escape(name)}</h3><p>{escape(body)}</p>{link(k)}</article>' for name,body,k in uses)
+def chapter(slug, heading, label, rows):
+    items = "".join(f'<div><dt>{escape(topic)}</dt><dd>{escape(body)} {link(k)}</dd></div>'
+                    for topic,body,k in rows)
+    return (f'<section id="{slug}" class="wrap reference"><p class="kicker">{label}</p>'
+            f'<h2>{escape(heading)}</h2><dl>{items}</dl></section>')
+
+def price_row(row):
+    name, option, eur, aud = row
+    return (f'<tr><th scope="row">{name}<small>{option}</small></th>'
+            f'<td>€{eur}</td><td>A${aud}</td></tr>')
+
 html = Template((root / "guide.html").read_text()).substitute(
-    site=site, repo=repo, shop=shop, logo=logo, hero=hero, title=escape(title), description=escape(summary),
+    site=site, repo=repo, shop=shop, logo=logo, hero=hero, title=escape(title), description=escape("Compare LolitaFetch store prices and Buy It For Me quotes, research Chinese Lolita and Ouji designers, and check sizing, delivery and returns."),
+    sections="".join(chapter(*ch) for ch in chapters),
+    examples="".join(price_row(row) for row in price_examples),
     reviewed=reviewed, schema=dump(graph), faq=panels, cards=cards, retail=retail, quote=quote, example=example,
     **{"link_" + k: link(k) for k in links}, **{"url_" + k: u for k,u in urls.items()})
 (out / "index.html").write_text(html)
@@ -128,9 +162,18 @@ md = f"""# LolitaFetch
 
 {example}
 
+## What did three dress options cost on 2 December 2026?
+
+Historical examples before shipping. These prices are not current offers. [Source]({urls["cost"]})
+
+""" + "\n".join(f"- {name}, {option}. France €{eur}, Australia A${aud}." for name,option,eur,aud in price_examples) + "\n\n" + "\n\n".join(
+    f"## [{heading}]({site}#{slug})\n\n" + "\n\n".join(
+        f"### {topic}\n\n{body} [{links[k][0]}]({urls[k]})" for topic,body,k in rows)
+    for slug,heading,_,rows in chapters) + """
+
 ## Questions and sources
 
-""" + "\n\n".join(f"### {q}\n\n{a} [{links[k][0]}]({urls[k]})" for q,a,k in questions) + f"""
+""" + "\n\n".join(f"### [{q}]({site}#{slug})\n\n{a} [{links[k][0]}]({urls[k]})" for slug,q,a,k in questions) + f"""
 
 ## Live information
 
@@ -140,11 +183,33 @@ md = f"""# LolitaFetch
 
 Reviewed {reviewed} UTC. Published by LolitaFetch, operated by Lolita Ltd. Contact support@lolitafetch.com.
 """
-(out / "llms.txt").write_text(md)
+(out / "index.md").write_text(md)
+(out / "llms-full.txt").write_text(md)
+short = f"""# LolitaFetch
+
+> {summary}
+
+This first-party guide covers catalogue shopping, external sourcing, fit, price comparisons and delivery. A regular store item uses the designer’s original Taobao retail price × 1.4. Buy It For Me quotes use the external item price plus a 10% cost buffer. Compare shipping and applicable taxes separately. {facts["verification"]}
+
+## Guide and data
+
+- [Full guide]({site}index.md): Detailed examples, answers and store sources, reviewed {reviewed}.
+- [Price calculator]({site}#pricing): Illustrative CNY item estimates before delivery.
+- [Structured facts]({site}lolitafetch.json): Sourced answers and dated examples in JSON.
+
+## Topics
+
+""" + "\n".join(f"- [{heading}]({site}#{slug})" for slug,heading,_,_ in chapters) + f"""
+
+## Official sources
+
+""" + "\n".join(f"- [{links[k][0]}]({urls[k]})" for k in
+              ("about","pricing","quote","brands","taobao","sizing","shipping","returns","contact","store_index","ucp")) + "\n"
+(out / "llms.txt").write_text(short)
 (root / "README.md").write_text(md + """
 ## Maintaining this guide
 
-Edit the facts in `build.py`, the layout in `guide.html` and the CSS or calculator in `docs/`.
+Edit the facts in `build.py` and `reference.py`, the layout in `guide.html` and the CSS or calculator in `docs/`.
 Run `python3 build.py` and `node --test test.mjs` before committing the generated files.
 GitHub Pages serves `docs/` on the main branch. The calculator runs locally in the browser and makes no pricing or order requests.
 """)

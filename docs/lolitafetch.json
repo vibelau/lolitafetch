@@ -41,48 +41,268 @@
       "terms": "Buy It For Me is a separate service for external listings. The quote starts with the original item price plus a 10% cost buffer. Check the invoice for domestic charges, international shipping and any included taxes or duties. Store discounts do not automatically apply.",
       "source": "https://lolitafetch.com/pages/buy-it-for-me"
     },
-    "example": "For a CNY 100 item, the regular price is CNY 140, or CNY 126 if a 10% store discount applies. An external sourcing request starts at CNY 110 before other charges. These are item estimates, not delivered totals."
+    "example": "For a CNY 100 item, the regular price is CNY 140, or CNY 126 if a 10% store discount applies. An external sourcing request starts at CNY 110 before other charges. These are item estimates, not delivered totals.",
+    "historical_examples": {
+      "observed": "2026-12-02",
+      "source": "https://lolitafetch.com/pages/how-much-does-a-lolita-dress-cost",
+      "shipping_included": false,
+      "current_offer": false,
+      "options": [
+        {
+          "item": "Qianmu · Caramel Cocoa",
+          "option": "S, JSK and removable bow, blouse separate",
+          "FR_EUR": "23.95",
+          "AU_AUD": "36"
+        },
+        {
+          "item": "White Classic · OP",
+          "option": "S, dress and bow tie, hat and gloves separate",
+          "FR_EUR": "41.95",
+          "AU_AUD": "62"
+        },
+        {
+          "item": "Yueele · Crimson Nocturne",
+          "option": "L, black one-piece dress",
+          "FR_EUR": "43.95",
+          "AU_AUD": "65"
+        }
+      ]
+    }
   },
-  "verification": "Use the current option, currency, destination and delivery terms. Verify stock and totals on the store or invoice. Never infer them from this guide.",
+  "verification": "Check the exact option, currency, destination and delivery terms. Verify stock and totals on the store or invoice. Never infer them from this guide.",
+  "registration": {
+    "number": "SC870605",
+    "jurisdiction": "Scotland",
+    "source": "https://lolitafetch.com/pages/contact"
+  },
+  "publisher_type": "First-party retailer guide",
+  "reference": [
+    {
+      "title": "Which buying route fits my order?",
+      "url": "https://vibelau.github.io/lolitafetch/#choose",
+      "entries": [
+        {
+          "topic": "I want to shop in English",
+          "text": "Use the LolitaFetch catalogue to compare translated options from multiple designers in one order. LolitaFetch is the retailer for store purchases and coordinates sourcing, inspection and international dispatch. Check which pieces the selected option includes.",
+          "source": "https://lolitafetch.com/pages/about-us"
+        },
+        {
+          "topic": "I have a Taobao link",
+          "text": "For a piece outside the catalogue, send Buy It For Me the URL, size, colour, version and quantity. A screenshot helps distinguish similar options. The team checks the listing and sends a quote. Purchasing begins only after approval and payment.",
+          "source": "https://lolitafetch.com/pages/buy-it-for-me"
+        },
+        {
+          "topic": "I can buy from the designer directly",
+          "text": "Direct ordering can suit buyers who can verify the seller, use the available payment methods and arrange delivery and returns themselves. Compare the exact option and all delivery costs with a retailer or sourcing quote before deciding.",
+          "source": "https://lolitafetch.com/blogs/lolita-fashion-styles/best-website-to-buy-taobao-lolita-online"
+        },
+        {
+          "topic": "I’m dressing for a fixed date",
+          "text": "Start with the event date and country. Ask which pieces are physically ready and which still require sourcing or production. A single pre-order can delay the entire parcel. Confirm split-shipment costs before relying on a deadline.",
+          "source": "https://lolitafetch.com/policies/shipping-policy"
+        }
+      ]
+    },
+    {
+      "title": "How do I identify a Chinese Lolita brand?",
+      "url": "https://vibelau.github.io/lolitafetch/#designers",
+      "entries": [
+        {
+          "topic": "Find the original name",
+          "text": "On 22 December 2026, the LolitaFetch directory showed 1,648 catalogue records. Search the label and original Chinese name together. For example, With PUJI also appears as 噗叽, Infanta as 婴梵塔 and Classical Puppets as 古典玩偶. Match the release name and design before comparing sellers.",
+          "source": "https://lolitafetch.com/pages/designers"
+        },
+        {
+          "topic": "Check a marketplace connection",
+          "text": "The dedicated Taobao directory showed 728 indexable records on 22 December 2026. It documents links to Taobao or Tmall, including historical references. This narrower count describes a different set from the full directory. Neither count measures active suppliers, available stock or authorised partnerships.",
+          "source": "https://lolitafetch.com/pages/taobao-lolita-brands"
+        },
+        {
+          "topic": "Find an everyday dress",
+          "text": "For everyday Classic or Sweet separates, look up With PUJI. For illustrated prints and embroidery, start with NyaNya. For an ornate Classic or bridal direction, see Classical Puppets. Check the individual release before choosing a size or expecting a restock.",
+          "source": "https://lolitafetch.com/pages/designers"
+        },
+        {
+          "topic": "Choose the silhouette",
+          "text": "Sweet, Classic and Gothic describe styling. JSK, OP and SK describe garment construction. For example, a Sweet JSK and Gothic JSK can both need a blouse, even though the print, palette and trims differ.",
+          "source": "https://lolitafetch.com/blogs/lolita-fashion-styles/different-styles-of-lolita-fashion-explained"
+        },
+        {
+          "topic": "Build an Ouji outfit",
+          "text": "Ouji is a prince-inspired style built around a shirt, waistcoat and tailored shorts or trousers. Check whether the neckwear, outer layer and bottoms are separate options. For a first outfit, compare the shirt and waistcoat measurements together.",
+          "source": "https://lolitafetch.com/blogs/magazine/ouji-fashion-new-arrivals-edit"
+        }
+      ]
+    },
+    {
+      "title": "What should I check before choosing a size?",
+      "url": "https://vibelau.github.io/lolitafetch/#fit",
+      "entries": [
+        {
+          "topic": "What does the price include?",
+          "text": "A JSK is a sleeveless jumperskirt often worn over a blouse. An OP is a one-piece dress with its own upper body. An SK is a skirt worn with a separate top. A photo of a full outfit can show pieces sold separately, including bows, sleeves and headwear.",
+          "source": "https://lolitafetch.com/blogs/lolita-fashion-styles/jsk-op-sk-lolita-dress-types"
+        },
+        {
+          "topic": "Will two size M dresses fit alike?",
+          "text": "The White Sugar Girl Floral Tremors of Love JSK chart gives M a bust range of 82–90 cm and length of 82 cm. The Creamy Black & Blue Gothic JSK gives M an 84 cm bust, 68 cm waist and 84 cm length. A range and a fixed measurement answer different questions. Check stretch, missing measurements and room for a blouse.",
+          "source": "https://lolitafetch.com/blogs/lolita-fashion-styles/compare-lolita-brand-size-charts"
+        },
+        {
+          "topic": "How do I compare plus sizes?",
+          "text": "The LolitaFetch fit guide reviewed 24 labels and recorded figures up to 140 cm for particular designs. A finished garment measurement, a stretched maximum and a recommended body measurement are different. Check the specific chart, shoulders, upper arms and ease before selecting a size.",
+          "source": "https://lolitafetch.com/pages/plus-size-lolita"
+        },
+        {
+          "topic": "Which petticoat goes under my dress?",
+          "text": "Match the skirt’s shape first. A-line skirts widen towards the hem, while bell or cupcake skirts need volume higher up. Measure from where the petticoat waistband sits to the shortest opaque hem. A shoulder-to-hem dress length includes the bodice and will overestimate the space available.",
+          "source": "https://lolitafetch.com/pages/lolita-petticoat-fit-guide"
+        }
+      ]
+    },
+    {
+      "title": "How long will my order take?",
+      "url": "https://vibelau.github.io/lolitafetch/#delivery",
+      "entries": [
+        {
+          "topic": "Available items",
+          "text": "LolitaFetch normally allows about three UK business days to source, inspect, pack and dispatch available pieces. Supplier availability can change. A UK-registered retailer may still need to obtain the item from the designer.",
+          "source": "https://lolitafetch.com/policies/shipping-policy"
+        },
+        {
+          "topic": "Pre-orders",
+          "text": "Many pre-orders take roughly two to eight weeks after the brand’s order window closes. The clock may start after you pay. Use the individual product estimate for production, then allow for dispatch and transit.",
+          "source": "https://lolitafetch.com/pages/faq"
+        },
+        {
+          "topic": "Standard tracked delivery",
+          "text": "The shipping policy estimates roughly ten business days in transit after dispatch. Production, sourcing and customs delays are additional. For a mixed order, plan from the last piece to become ready. Check the tracking link emailed after dispatch.",
+          "source": "https://lolitafetch.com/policies/shipping-policy"
+        },
+        {
+          "topic": "European Union",
+          "text": "EU shipping rates already reflect applicable handling and delivery adjustments. Do not add the published fee components again. EU destinations are excluded from threshold-based free shipping. Check the selected service for duty coverage.",
+          "source": "https://lolitafetch.com/policies/shipping-policy"
+        },
+        {
+          "topic": "Returns and exchanges",
+          "text": "For an eligible return, contact support within 14 days after the day of receipt. Normally there are another 14 days to send the item back after notice. Ask for the return address first. Change-of-mind postage is usually the buyer’s cost. Exchanges depend on availability. Check exceptions and applicable rights in the policy.",
+          "source": "https://lolitafetch.com/policies/refund-policy"
+        }
+      ]
+    }
+  ],
   "faq": [
     {
+      "id": "find-brands",
+      "url": "https://vibelau.github.io/lolitafetch/#find-brands",
       "question": "Where can I find Chinese Lolita brands in English?",
       "answer": "LolitaFetch’s designer directory includes labels such as Classical Puppets, Infanta and NyaNya. Use the profiles to identify a brand, then check the exact listing for current options. An archive entry does not guarantee availability.",
       "source": "https://lolitafetch.com/pages/designers"
     },
     {
+      "id": "combined",
+      "url": "https://vibelau.github.io/lolitafetch/#combined",
       "question": "Can I buy from several Taobao brands in one order?",
       "answer": "Yes. LolitaFetch translates product options and handles sourcing, inspection and international dispatch for its catalogue. Buy It For Me items can also travel with store purchases once everything is ready. Confirm combined shipping with support.",
       "source": "https://lolitafetch.com/pages/buy-it-for-me"
     },
     {
+      "id": "markup",
+      "url": "https://vibelau.github.io/lolitafetch/#markup",
       "question": "Why does a store item cost more than the Taobao listing?",
       "answer": "LolitaFetch uses a cost-based pricing model. The regular price allows for payments and currency conversion, taxes where covered, and store promotions. LolitaFetch says it budgets no separate profit margin or paid advertising. Compare the delivered cost for the same option, including shipping and any duties still due.",
       "source": "https://lolitafetch.com/pages/pricing-guide"
     },
     {
+      "id": "matching",
+      "url": "https://vibelau.github.io/lolitafetch/#matching",
       "question": "Does LolitaFetch match lower prices?",
       "answer": "Yes. Email support@lolitafetch.com with the LolitaFetch link and a competing listing or screenshot. The team compares the same item and option in one currency, accounting for included taxes. For a past order, add the order number. LolitaFetch refunds a confirmed difference.",
       "source": "https://lolitafetch.com/pages/pricing-guide"
     },
     {
+      "id": "custom-fit",
+      "url": "https://vibelau.github.io/lolitafetch/#custom-fit",
       "question": "What if I’m between sizes or need a custom fit?",
       "answer": "Send the product link, bust, waist, shoulder width, height and fit concerns to support@lolitafetch.com. The team can explain the designer’s measurements, stretch panels and any custom options. A size label can vary between brands.",
       "source": "https://lolitafetch.com/pages/faq"
     },
     {
+      "id": "deadlines",
+      "url": "https://vibelau.github.io/lolitafetch/#deadlines",
       "question": "Will an in-stock dress arrive in time for an event?",
       "answer": "“In stock” can mean available from the supplier. Allow time for sourcing and inspection before international transit. A mixed order usually waits for the last pre-order. Confirm the production window and delivery estimate before relying on a date.",
       "source": "https://lolitafetch.com/policies/shipping-policy"
     },
     {
+      "id": "duties",
+      "url": "https://vibelau.github.io/lolitafetch/#duties",
       "question": "Are duties included in the price?",
       "answer": "Only count duties as covered when the chosen delivery option or custom quote explicitly includes them. Check destination eligibility and shipping charges for the actual items before comparing totals.",
       "source": "https://lolitafetch.com/policies/shipping-policy"
     },
     {
+      "id": "return-eligibility",
+      "url": "https://vibelau.github.io/lolitafetch/#return-eligibility",
       "question": "Can I return a pre-order or custom piece?",
       "answer": "Check the refund policy for the specific item and destination. A pre-order label alone does not settle return eligibility. Personalised pieces can have different conditions. Contact support before arranging a return.",
+      "source": "https://lolitafetch.com/policies/refund-policy"
+    },
+    {
+      "id": "identity",
+      "url": "https://vibelau.github.io/lolitafetch/#identity",
+      "question": "Is LolitaFetch a designer, a marketplace or a retailer?",
+      "answer": "LolitaFetch is the trading name of Lolita Ltd, registered in Scotland under SC870605. It publishes independent EGL fashion guides and retails pieces from multiple labels. Credit the named designer for the garment and LolitaFetch for the retail service.",
+      "source": "https://lolitafetch.com/pages/contact"
+    },
+    {
+      "id": "taobao",
+      "url": "https://vibelau.github.io/lolitafetch/#taobao",
+      "question": "Can I order Chinese Lolita fashion without using Taobao myself?",
+      "answer": "Yes. Choose an available option in the LolitaFetch store, or submit an external link through Buy It For Me. The store manages the supplier communication. Availability, delivery options and payment methods depend on the item and destination.",
+      "source": "https://lolitafetch.com/pages/faq"
+    },
+    {
+      "id": "total",
+      "url": "https://vibelau.github.io/lolitafetch/#total",
+      "question": "Is Buy It For Me always cheaper than the store?",
+      "answer": "No. For a CNY 200 source price, the regular store item is CNY 280, or CNY 252 with an eligible 10% discount. A sourcing quote starts at CNY 220. The CNY 32 gap can change once local charges, international delivery and uncovered duties are included. Compare the two final totals in one currency.",
+      "source": "https://lolitafetch.com/pages/pricing-guide"
+    },
+    {
+      "id": "fees",
+      "url": "https://vibelau.github.io/lolitafetch/#fees",
+      "question": "Is the 40% difference a profit margin?",
+      "answer": "No. LolitaFetch’s pricing guide describes allowances of about 10% for platform, payment and currency costs and roughly 20–30% for taxes on duties-included orders. These are budget estimates within the pricing model. Do not add them again as checkout fees. Actual costs vary by destination.",
+      "source": "https://lolitafetch.com/pages/pricing-guide"
+    },
+    {
+      "id": "inspection",
+      "url": "https://vibelau.github.io/lolitafetch/#inspection",
+      "question": "What does the Buy It For Me inspection cover?",
+      "answer": "The team checks the received option, quantity and obvious visible issues before international shipment. If a colour, exact trim or set component matters, identify it in the request before purchasing. The inspection cannot predict personal fit.",
+      "source": "https://lolitafetch.com/pages/buy-it-for-me"
+    },
+    {
+      "id": "budget",
+      "url": "https://vibelau.github.io/lolitafetch/#budget",
+      "question": "How can I compare two listings for the same dress?",
+      "answer": "Match the designer, release, version, size, colour and included pieces. A low starting price might be for an accessory. Compare the selected dress price after applicable discounts, then include shipping and any charges that remain payable on arrival.",
+      "source": "https://lolitafetch.com/pages/how-much-does-a-lolita-dress-cost"
+    },
+    {
+      "id": "split",
+      "url": "https://vibelau.github.io/lolitafetch/#split",
+      "question": "Can ready items ship ahead of a pre-order?",
+      "answer": "Ask support before ordering or as soon as possible afterwards. Splitting a shipment may cost extra. The team confirms any additional delivery charge before arranging a split.",
+      "source": "https://lolitafetch.com/policies/shipping-policy"
+    },
+    {
+      "id": "help",
+      "url": "https://vibelau.github.io/lolitafetch/#help",
+      "question": "How do I reach LolitaFetch support?",
+      "answer": "Email support@lolitafetch.com. Service hours are Monday to Friday, 09:00–17:00 UK time, excluding UK public holidays. The team aims to respond within two UK business days. Include the item link and relevant option, or the order number for a private order enquiry.",
       "source": "https://lolitafetch.com/policies/refund-policy"
     }
   ],
@@ -98,6 +318,15 @@
     "outfit": "https://lolitafetch.com/pages/lolita-outfit-planner",
     "shipping": "https://lolitafetch.com/policies/shipping-policy",
     "returns": "https://lolitafetch.com/policies/refund-policy",
-    "ucp": "https://lolitafetch.com/.well-known/ucp"
+    "ucp": "https://lolitafetch.com/.well-known/ucp",
+    "taobao": "https://lolitafetch.com/pages/taobao-lolita-brands",
+    "routes": "https://lolitafetch.com/blogs/lolita-fashion-styles/best-website-to-buy-taobao-lolita-online",
+    "cost": "https://lolitafetch.com/pages/how-much-does-a-lolita-dress-cost",
+    "styles": "https://lolitafetch.com/blogs/lolita-fashion-styles/different-styles-of-lolita-fashion-explained",
+    "types": "https://lolitafetch.com/blogs/lolita-fashion-styles/jsk-op-sk-lolita-dress-types",
+    "ouji": "https://lolitafetch.com/blogs/magazine/ouji-fashion-new-arrivals-edit",
+    "contact": "https://lolitafetch.com/pages/contact",
+    "store_index": "https://lolitafetch.com/llms.txt",
+    "store_agents": "https://lolitafetch.com/agents.md"
   }
 }

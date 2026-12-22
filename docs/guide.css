@@ -104,3 +104,31 @@ summary,.files a{font-size:17px}.files span{font-size:14px}
 .fields label{min-width:min(142px,100%)}.fields{gap:12px}.total{gap:4px}
 .actions{flex-wrap:wrap}.input{margin-top:4px}
 }
+.contents{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 4vw;padding:22px 0;border-bottom:1px solid var(--line);font-size:16px}
+.contents a:after{content:' ↓';color:var(--rose)}
+.reference{border-bottom:1px solid var(--line);padding:62px 0 42px}
+.reference h2{font-size:clamp(33px,3.2vw,46px);max-width:960px}
+.reference dl{margin:28px 0 0}
+.reference dl>div{display:grid;grid-template-columns:30% 1fr;gap:6%;padding:22px 0;border-top:1px solid var(--line)}
+.reference dt{font:normal 24px/1.25 Georgia,serif;letter-spacing:-.025em}
+.reference dd{margin:0;max-width:74ch}
+.reference dd .ref{display:block;margin-top:10px}
+.examples{padding:0 0 66px;border-bottom:0}
+.examples table{width:100%;border-collapse:collapse;text-align:left;font-variant-numeric:tabular-nums}
+.examples th,.examples td{padding:14px 0;border-bottom:1px solid var(--line);font-weight:500}
+.examples th:first-child{width:56%}
+.examples th:not(:first-child),.examples td{text-align:right;padding-left:10px}
+.examples thead{font-size:15px;color:var(--rose)}
+.examples small{font-weight:400}
+.examples caption{text-align:left;margin-top:18px}
+.examples p:not(.kicker){max-width:76ch;margin-top:22px}
+.permalink{font-size:15px;text-decoration:underline;text-underline-offset:4px;margin-left:14px}
+details:target{border-color:var(--rose)}
+@media(max-width:800px){
+.contents{gap:10px 20px;justify-content:flex-start;font-size:15px}
+.reference:not(.examples){padding:42px 0 20px}
+.reference dl>div{display:block}
+.reference dt{font-size:22px;margin-bottom:10px}
+.examples td,.examples th,.examples small{font-size:14px}
+.examples th:first-child{width:auto}
+}
