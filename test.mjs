@@ -42,7 +42,7 @@ test('every guide topic and reference resolves in static HTML and Markdown', () 
   const ids = Array.from(html.matchAll(/\bid="([^"]+)"/g), m => m[1])
   assert.equal(ids.length, new Set(ids).size)
   const md = read('index.md')
-  assert.equal(md,read('llms-full.txt'))
+  assert.equal(read('llms-full.txt'),md + '\n---\n\n' + read('ouji/index.md'))
   for (const [,id] of html.matchAll(/href="#([^"]+)"/g)) assert.ok(ids.includes(id),id)
   for (const chapter of facts.reference) {
     assert.ok(ids.includes(chapter.url.split('#')[1]))
@@ -56,5 +56,29 @@ test('every guide topic and reference resolves in static HTML and Markdown', () 
   assert.equal(facts.pricing.historical_examples.current_offer,false)
   for (const {item} of facts.pricing.historical_examples.options) {
     assert.ok(html.includes(item) && md.includes(item))
+  }
+})
+test('Ouji examples, size charts and source links agree across all formats', () => {
+  const read = name => readFileSync('docs/' + name,'utf8')
+  const guide = JSON.parse(read('lolitafetch.json')).ouji_guide
+  const html = read('ouji/index.html')
+  const md = read('ouji/index.md')
+  const graph = JSON.parse(html.split('<script type="application/ld+json">')[1].split('</script>')[0])['@graph']
+  const article = graph.find(node => node['@type'] === 'Article')
+  assert.equal(article.url,guide.url)
+  assert.equal(article.dateModified,guide.reviewed)
+  assert.ok(read('sitemap.xml').includes('<loc>'+guide.url+'</loc>'))
+  assert.ok(read('llms.txt').includes(guide.url+'index.md'))
+  assert.ok(read('index.html').includes('href="ouji/"'))
+  for (const entry of guide.examples) {
+    assert.ok(html.includes('id="'+entry.id+'"'))
+    assert.ok(article.citation.includes(entry.source))
+    for (const value of [entry.includes,entry.fit,entry.source]) {
+      assert.ok(md.includes(value) && html.includes(value))
+    }
+    for (const row of entry.measurements || []) {
+      assert.ok(entry.fit.includes(row.cm+' cm'))
+      assert.ok(html.includes('<td>'+row.cm+' cm</td>'))
+    }
   }
 })

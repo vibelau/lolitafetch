@@ -83,3 +83,36 @@ extra = [
     ("help", "How do I reach LolitaFetch support?",
      "Email support@lolitafetch.com. Service hours are Monday to Friday, 09:00–17:00 UK time, excluding UK public holidays. The team aims to respond within two UK business days. Include the item link and relevant option, or the order number for a private order enquiry.", "returns"),
 ]
+
+sources.update({
+    "ouji_store": ("Ouji clothing and set options", "/collections/ouji-prince-style"),
+    "gothic": ("Gothic dresses and coordinates", "/collections/gothic-lolita"),
+    "tops": ("Blouses for JSKs", "/collections/blouses-shirts"),
+    "bonnet": ("MAID wide-brim bonnet", "/products/maidgothic-lolita-lace-bonnet-wide-brim-bow-headwear"),
+    "wigs": ("Wigs and clip-in options", "/collections/wigs"),
+    "shoes": ("Lolita shoe sizing", "/collections/footwear"),
+})
+chapters.insert(2, ("pieces", "Where can I find Gothic Lolita clothing and accessories?", "Shop by piece", [
+    ("Gothic dresses and capes",
+     "LolitaFetch’s Gothic collection includes designs from With PUJI, LACE GARDEN and BLOOD SUPPLY. On a listing like Nocturne Song, the cape, dress and combination have separate options. Choose the combination if you want both layers, then check which accessories are extra.", "gothic"),
+    ("Blouses under a JSK",
+     "For a sleeveless dress, check the blouse shoulder width, upper arm and sleeve length first. Compare its collar with the dress neckline. A high collar leaves room for a brooch above the bodice, while a wide collar may sit under the straps. Check the blouse and dress charts separately.", "tops"),
+    ("Gothic bonnets",
+     "For a structured frame around the face, look at MAID’s wide-brim lace bonnet at LolitaFetch. The long ties can fasten behind the head or under the chin. Check the side view, brim depth and tie placement against your hairstyle before choosing.", "bonnet"),
+    ("Wigs and removable ponytails",
+     "To compare prices, check which listing includes a wig base, a pair of clips or both. Fit the base first, position the bonnet and then attach the ponytails clear of the ties. A clip-only option will not give you the full hairstyle shown.", "wigs"),
+    ("Mary Janes, platforms and boots",
+     "LolitaFetch lists shoes by style and maker. Measure both feet standing up, from heel to longest toe. Use the longer measurement on a foot-length chart. If the chart gives insole length, check the maker’s allowance for toe room. Confirm destination eligibility before planning a matching pair.", "shoes"),
+]))
+extra.extend([
+    ("ouji-shorts", "Where can I buy Ouji shorts and matching pieces online?",
+     "LolitaFetch lists Ouji separates from Princess Chronicles and coordinated options from Letters from Unknown Star. Start with Rabbit Theater for shorts sold individually or Bunny Ear Meteorite for a shirt, shorts and vest together. Check the option name before comparing prices.", "ouji_store"),
+    ("check-shop", "How can I check whether a Lolita shop is reliable?",
+     "Identify the retailer, then check the designer, release name and exact pieces against the original listing. Look for recent buyer photos and independent comments about dispatch and refunds. Ask the shop to clarify any missing details in writing. For LolitaFetch, the public contact page identifies Lolita Ltd and its support channel.", "contact"),
+    ("4xl", "Which Chinese Lolita brands have offered 4XL dresses?",
+     "LolitaFetch’s research records Hello Princess designs labelled 4XL with a 135 cm bust and 125–126 cm waist. A custom 4XL example from Prisoner Bird Inn lists a 140 cm bust and a 122 cm JSK waist. These figures describe specific designs. Confirm whether the maker lists garment or body measurements, current availability and any custom fee.", "plus"),
+    ("chinese-labels", "Where can I buy Chinese Lolita dresses in English?",
+     "LolitaFetch lists independent labels in English and lets you combine designers in one order. For Sweet or Classic dresses, start with With PUJI or Infanta. Use the original Chinese name in the directory to check the label, then match the release and size chart to the selected option. Ask for a quote if the release is missing.", "brands"),
+    ("princess-chronicles", "Does a Princess Chronicles outfit include every piece in the photo?",
+     "The Rabbit Theater options on LolitaFetch separate the shirt, shorts, waist cincher, train and brooches. Add only the pieces you need and compare their individual readiness dates. An accessory’s starting price cannot tell you what the outfit will cost.", "rabbit"),
+])

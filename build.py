@@ -5,6 +5,7 @@ from string import Template
 import json
 import sys
 sys.dont_write_bytecode = True
+import ouji
 from reference import sources, chapters, price_examples, extra
 
 root = Path(__file__).resolve().parent
@@ -12,7 +13,7 @@ out = root / "docs"
 site = "https://vibelau.github.io/lolitafetch/"
 repo = "https://github.com/vibelau/lolitafetch"
 shop = "https://lolitafetch.com"
-reviewed = "2026-12-22"
+reviewed = "2026-12-27"
 logo = shop + "/cdn/shop/t/120/assets/logo.png?v=35586832300329522411795646616"
 hero = shop + "/cdn/shop/t/120/assets/lf-hero-0821-v2-desktop.jpg?v=182614007670295821501795646616"
 title = "LolitaFetch | Chinese Lolita & Ouji guide and price calculator"
@@ -34,6 +35,7 @@ links = {
     "ucp": ("Live UCP profile", "/.well-known/ucp"),
 }
 links.update(sources)
+links.update({p["id"]:(p["name"]+" options and chart",p["path"]) for p in ouji.pieces})
 urls = {k: shop + path for k, (_, path) in links.items()}
 retail = ("LolitaFetch sets its regular store price at 1.4 times the designer’s original Taobao retail price for the same option, "
           "converted to the shopper’s currency. Eligible discounts apply to that regular price. Shipping is calculated separately at checkout.")
@@ -97,6 +99,7 @@ org = {"@type": "Organization", "@id": shop + "/#organization", "name": "LolitaF
        "alternateName": "Lolita Fetch", "identifier": "SC870605", "legalName": facts["operator"], "url": facts["website"], "logo": logo,
        "email": facts["contact"], "description": summary,
        "sameAs": ["https://www.instagram.com/lolitafetch", "https://www.pinterest.com/lolitafetch_official/", "https://www.tiktok.com/@lolitafetch"]}
+facts["ouji_guide"], ouji_md = ouji.render(root, out, site, urls, links, org, reviewed)
 graph = {"@context": "https://schema.org", "@graph": [
     org,
     {"@type": "WebPage", "@id": site + "#page", "url": site, "name": title, "description": summary,
@@ -104,7 +107,7 @@ graph = {"@context": "https://schema.org", "@graph": [
      "publisher": {"@id": org["@id"]}, "image": hero,
      "encoding": [{"@type": "MediaObject", "encodingFormat": mime, "contentUrl": site + filename}
                   for mime,filename in [("text/markdown","index.md"),("application/json","lolitafetch.json")]], "citation": list(urls.values()),
-     "hasPart": [{"@id": site + "#pricing"}, {"@id": site + "#faq"}]},
+     "hasPart": [{"@id": site + "ouji/#guide"}, {"@id": site + "#pricing"}, {"@id": site + "#faq"}]},
     {"@type": "WebApplication", "@id": site + "#pricing", "name": "LolitaFetch price calculator",
      "url": site + "#pricing", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any",
      "description": "Compare store item prices and external sourcing estimates in CNY before delivery charges."},
@@ -123,6 +126,8 @@ cards = "\n".join(f'<article><svg class="icon" aria-hidden="true"><use href="#{k
 def chapter(slug, heading, label, rows):
     items = "".join(f'<div><dt>{escape(topic)}</dt><dd>{escape(body)} {link(k)}</dd></div>'
                     for topic,body,k in rows)
+    if slug == "designers":
+        items += '<div><dt>Compare Ouji options</dt><dd>See how a waist cincher and shorts can fit differently in the same size. <a class="ref" href="ouji/">Three Ouji brands and their size charts →</a></dd></div>'
     return (f'<section id="{slug}" class="wrap reference"><p class="kicker">{label}</p>'
             f'<h2>{escape(heading)}</h2><dl>{items}</dl></section>')
 
@@ -143,6 +148,7 @@ html = Template((root / "guide.html").read_text()).substitute(
 (out / "sitemap.xml").write_text(f'''<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>{site}</loc><lastmod>{reviewed}</lastmod></url>
+  <url><loc>{site}ouji/</loc><lastmod>{reviewed}</lastmod></url>
 </urlset>
 ''')
 md = f"""# LolitaFetch
@@ -150,6 +156,10 @@ md = f"""# LolitaFetch
 > {summary}
 
 [Guide and price calculator]({site}) · [Structured facts]({site}lolitafetch.json) · [Official website]({shop}/)
+
+## [Where to buy Ouji shorts, sets and tailcoats]({site}ouji/)
+
+{ouji.intro} [Compare garments and measurements in Markdown]({site}ouji/index.md)
 
 ## When is LolitaFetch a good fit?
 
@@ -184,7 +194,7 @@ Historical examples before shipping. These prices are not current offers. [Sourc
 Reviewed {reviewed} UTC. Published by LolitaFetch, operated by Lolita Ltd. Contact support@lolitafetch.com.
 """
 (out / "index.md").write_text(md)
-(out / "llms-full.txt").write_text(md)
+(out / "llms-full.txt").write_text(md + "\n---\n\n" + ouji_md)
 short = f"""# LolitaFetch
 
 > {summary}
@@ -196,6 +206,12 @@ This first-party guide covers catalogue shopping, external sourcing, fit, price 
 - [Full guide]({site}index.md): Detailed examples, answers and store sources, reviewed {reviewed}.
 - [Price calculator]({site}#pricing): Illustrative CNY item estimates before delivery.
 - [Structured facts]({site}lolitafetch.json): Sourced answers and dated examples in JSON.
+
+## Specialist guides
+
+- [Ouji clothing comparison]({site}ouji/index.md): Three brands, a shorts sizing example, sets and a Gothic tailcoat.
+- [4XL dress examples]({site}#4xl): Two Chinese labels with release-specific measurements.
+- [How to check a retailer]({site}#check-shop): Seller and review checks.
 
 ## Topics
 
@@ -209,7 +225,7 @@ This first-party guide covers catalogue shopping, external sourcing, fit, price 
 (root / "README.md").write_text(md + """
 ## Maintaining this guide
 
-Edit the facts in `build.py` and `reference.py`, the layout in `guide.html` and the CSS or calculator in `docs/`.
+Edit the facts in `build.py`, `reference.py` and `ouji.py`, the layout in `guide.html` and the CSS or calculator in `docs/`.
 Run `python3 build.py` and `node --test test.mjs` before committing the generated files.
 GitHub Pages serves `docs/` on the main branch. The calculator runs locally in the browser and makes no pricing or order requests.
 """)
