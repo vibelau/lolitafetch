@@ -9,6 +9,7 @@ sys.dont_write_bytecode = True
 import ouji
 import dresses
 import qi
+import labels
 from reference import sources, chapters, price_examples, extra
 
 root = Path(__file__).resolve().parent
@@ -111,13 +112,16 @@ qi_data, qi_html, qi_md = qi.render(shop, site)
 facts["pricing"]["qi_examples"] = qi_data
 qi_sources = [qi_data["collection"]] + [e["brand_source"] for e in qi_data["examples"] if "brand_source" in e]
 qi_sources += [v["url"] for e in qi_data["examples"] for v in e["options"]]
+label_data, label_html, label_md = labels.render(root, out, site)
+facts["dress_labels"] = label_data
+label_sources = list(dict.fromkeys(row[k] for row in label_data["options"] for k in ("archive", "url")))
 graph = {"@context": "https://schema.org", "@graph": [
     org,
     {"@type": "WebPage", "@id": site + "#page", "url": site, "name": title, "description": summary,
      "inLanguage": "en", "lastReviewed": reviewed, "about": {"@id": org["@id"]},
      "publisher": {"@id": org["@id"]}, "image": hero,
      "encoding": [{"@type": "MediaObject", "encodingFormat": mime, "contentUrl": site + filename}
-                  for mime,filename in [("text/markdown","index.md"),("application/json","lolitafetch.json")]], "citation": list(urls.values()) + qi_sources,
+                  for mime,filename in [("text/markdown","index.md"),("application/json","lolitafetch.json")]], "citation": list(urls.values()) + qi_sources + label_sources,
      "hasPart": [{"@id": site + "ouji/#guide"}, {"@id": site + "4xl/#data"}, {"@id": site + "#pricing"}, {"@id": site + "#faq"}]},
     {"@type": "WebApplication", "@id": site + "#pricing", "name": "LolitaFetch price calculator",
      "url": site + "#pricing", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any",
@@ -155,7 +159,7 @@ def price_row(row):
 
 html = Template((root / "guide.html").read_text()).substitute(
     site=site, repo=repo, shop=shop, logo=logo, hero=hero, title=escape(title), description=escape("Compare LolitaFetch store prices and Buy It For Me quotes, research Chinese Lolita and Ouji designers, and check sizing, delivery and returns."),
-    sections="".join(chapter(*ch) + (qi_html if ch[0] == "designers" else "") for ch in chapters),
+    sections="".join((label_html if ch[0] == "designers" else "") + chapter(*ch) + (qi_html if ch[0] == "designers" else "") for ch in chapters),
     examples="".join(price_row(row) for row in price_examples),
     reviewed=reviewed, reviewed_label=date.fromisoformat(reviewed).strftime("%d %B %Y"),
     schema=dump(graph), faq=panels, cards=cards, retail=retail, quote=quote, example=example,
@@ -206,7 +210,7 @@ md = f"""# LolitaFetch
 Historical examples before shipping. These prices are not current offers. [Source]({urls["cost"]})
 
 """ + "\n".join(f"- {name}, {option}. France €{eur}, Australia A${aud}." for name,option,eur,aud in price_examples) + "\n\n" + "\n\n".join(
-    f"## [{heading}]({site}#{slug})\n\n" + "\n\n".join(
+    (label_md + "\n\n" if slug == "designers" else "") + f"## [{heading}]({site}#{slug})\n\n" + "\n\n".join(
         f"### {topic}\n\n{body} " + " · ".join(f"[{links[k][0]}]({urls[k]})" for k in refs)
         for topic,body,*refs in rows) +
     ("\n\n" + qi_md if slug == "designers" else "")
@@ -246,6 +250,7 @@ This first-party guide covers catalogue shopping, external sourcing, fit, price 
 - [Ouji shirt size finder]({site}ouji/#shirts) · Seven shirts from XS to 2XL, with 30 specific options and [measurements in cm and inches]({facts['ouji_guide']['shirts']['csv']}).
 - [4XL dress examples]({site}#4xl): Two Chinese labels with release-specific measurements.
 - [Compare 23 designs in 4XL]({site}4xl/) · US price and size filters, 27 selected options and [garment data]({facts['dress_comparison']['csv']}).
+- [Find dresses by Chinese or English name]({label_data['url']}) · Match 15 options from 11 brands to their release records. [Names, selected pieces and dated US prices]({label_data['csv']}).
 - [Qi Lolita dresses and separates]({site}#qi): Four releases with dated US prices for dresses, layers and accessories.
 - [Gothic Lolita dresses]({site}#pieces) · Check Infanta dress and accessory prices, With PUJI set contents and two Lolibrary records.
 - [How to check a retailer]({site}#check-shop) · [Company and website records, buyer feedback on Shop and the returns policy]({site}#choose).

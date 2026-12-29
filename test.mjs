@@ -4,6 +4,52 @@ import { readFileSync } from 'node:fs'
 import estimate from './docs/calculator.js'
 import matchesShirt from './docs/ouji/shirts.js'
 import compareSet from './docs/ouji/sets.js'
+import matchesLabel from './docs/labels.js'
+
+test('each dress links to an archive record and an exact, dated size M option',()=>{
+  const read = name => readFileSync('docs/'+name,'utf8')
+  const labels = JSON.parse(read('lolitafetch.json')).dress_labels
+  const html = read('index.html')
+  const md = read('index.md')
+  const csv = read(labels.csv.split('/').at(-1))
+  const citations = JSON.parse(html.split('<script type="application/ld+json">')[1].split('</script>')[0])['@graph'][1].citation
+  assert.equal(labels.current_offer,false)
+  assert.equal(labels.observed,'2026-12-29')
+  assert.equal(labels.size,'M')
+  assert.equal(labels.options.length,15)
+  assert.equal(new Set(labels.options.map(v=>v.brand)).size,11)
+  assert.equal(new Set(labels.options.map(v=>v.archive)).size,15)
+  assert.ok(read('llms.txt').includes(labels.url) && md.includes(labels.csv))
+  const rows=html.split('<ul role="list" id="label-list">')[1].split('</ul>')[0].split('<li ').slice(1)
+  assert.equal(rows.length,15)
+  for (const [i, r] of labels.options.entries()) {
+    assert.match(r.archive,/^https:\/\/lolitafetch\.com\/pages\/chinese-lolita-brands\/[a-z0-9-]+#series-\d+$/)
+    assert.match(r.url,/^https:\/\/lolitafetch\.com\/products\/[a-z0-9-]+\?variant=\d+$/)
+    assert.ok(citations.includes(r.url) && citations.includes(r.archive))
+    assert.ok(rows[i].includes('data-cut="'+r.cut+'"') && rows[i].includes('M · $'+r.usd))
+    for (const key of ['brand','brand_search','archive','release','archive_search','option','url','note']) {
+      assert.ok(rows[i].includes(r[key]) && md.includes(r[key]) && csv.includes(r[key]), r[key])
+    }
+  }
+})
+
+test('dress search combines English, Chinese, cut and an inclusive price limit',()=>{
+  const rows = JSON.parse(readFileSync('labels-2026-12-29.json','utf8'))
+  function select(q='',cut='',max=''){
+    return rows.filter(r=>matchesLabel({...r,names:[r.brand,r.brand_search,r.release,r.archive_search,r.option].join(' ')},q,cut,max)).map(r=>r.release)
+  }
+  assert.equal(select().length,15)
+  assert.equal(select('','OP').length,8)
+  assert.equal(select('','JSK').length,6)
+  assert.deepEqual(select('','Pinafore'),['Velvet Strawberry'])
+  assert.deepEqual(select('  婴梵塔 OP ','OP','54'),['Macaron Dolly House'])
+  assert.deepEqual(select('森林 衣橱','JSK'),['South of the Forest','Little Manor'])
+  assert.deepEqual(select('Ｇｈｏｓｔ 月之蚀'),['Ghost Jellyfish'])
+  assert.deepEqual(select('umBRA','OP','74.99'),[])
+  assert.deepEqual(select('','JSK','21'),['Caramel Cocoa'])
+  assert.deepEqual(select('幽灵水母','JSK','75'),[])
+  assert.deepEqual(select('','',0),[])
+})
 
 test('delivery guidance cites the current policy and keeps individual buyer accounts distinct',()=>{
   const read=name=>readFileSync('docs/'+name,'utf8')
