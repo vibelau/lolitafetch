@@ -60,6 +60,35 @@ For two lengths with the same bust and waist, compare Strawberry Letter. The 105
 
 We checked one option, the black long-sleeved Nelly 2.0. Its chart lists a 120 cm bust, 105 cm waist and 42 cm shoulders. Check the measurement type on other designs before comparing them. [Nelly 2.0 · 4XL](https://lolitafetch.com/products/strawberry-witch-nelly-2-0-cotton-lolita-dress?variant=48355935453345)
 
+## [Which blouse will tuck into a JSK?](https://vibelau.github.io/lolitafetch/4xl/#blouses)
+
+In size L, Yueele’s Summer Layering measures 63 cm long and Star Fantasy’s Summer Quartet measures 39 cm. To check whether a blouse will tuck in, compare the length with a top you wear under the same jumper skirt.
+
+We checked these white options on 29 December 2026. Bust is the garment circumference. Star Fantasy gives a range and leaves shoulder width unspecified. Ask how the maker measured the upper limit before relying on it.
+
+### Yueele · Summer Layering · white
+
+| Size | Bust (cm) | Shoulder (cm) | Sleeve (cm) | Length (cm) |
+|---|---:|---:|---:|---:|
+| [L](https://lolitafetch.com/products/yueele-summer-layering-plus-size-lolita-blouse-8725302411425?variant=47232698122401) | 100 | 40 | 24 | 63 |
+| [XL](https://lolitafetch.com/products/yueele-summer-layering-plus-size-lolita-blouse-8725302411425?variant=47232698155169) | 106 | 41 | 25 | 64 |
+| [2XL](https://lolitafetch.com/products/yueele-summer-layering-plus-size-lolita-blouse-8725302411425?variant=47232698187937) | 112 | 42 | 26 | 65 |
+| [3XL](https://lolitafetch.com/products/yueele-summer-layering-plus-size-lolita-blouse-8725302411425?variant=47232698220705) | 118 | 43 | 27 | 66 |
+| [4XL](https://lolitafetch.com/products/yueele-summer-layering-plus-size-lolita-blouse-8725302411425?variant=47232698253473) | 124 | 44 | 28 | 67 |
+
+### Star Fantasy · Summer Quartet · white
+
+| Size | Bust (cm) | Shoulder (cm) | Sleeve (cm) | Length (cm) |
+|---|---:|---:|---:|---:|
+| [S](https://lolitafetch.com/products/star-fantasy-summer-quartet-ruffled-mid-sleeve-blouse?variant=46812453339297) | 80–105 | — | 46 | 39 |
+| [L](https://lolitafetch.com/products/star-fantasy-summer-quartet-ruffled-mid-sleeve-blouse?variant=46812453372065) | 100–135 | — | 46 | 39 |
+
+### What did a reviewer measure?
+
+LolitaFetch gave Roli items to review. The post reports a 125 cm bust on one Summer Layering blouse, compared with 124 cm on the chart. The blouse did not button fully. Our current 4XL row lists 124 cm. The white options here illustrate the size charts. We haven’t confirmed the colour or size label of the reviewed piece.
+
+[Roli’s gifted review · 24 November 2026](https://rolisramblings.blogspot.com/2026/11/lolita-fetch.html)
+
 ## How we checked
 
 LolitaFetch sells these dresses. On 29 December 2026 we checked all 27 linked 4XL options in our size guide against the selected product pages and our US catalogue. The sample covers 20 one-piece dresses and three jumper skirts. Colours, lengths and trims count separately as options. Each design counts once, even when its options cost different amounts.

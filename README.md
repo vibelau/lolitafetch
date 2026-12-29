@@ -18,6 +18,8 @@ LolitaFetch is an English-language retailer for Chinese Ouji fashion. Compare Pr
 
 At LolitaFetch, 12 of the 23 designs we checked had a 4XL option at $40 or less before shipping. Compare Yueele, NiuNiu and Strawberry Witch by bust, waist and sleeve measurements. [View the 27 options](https://vibelau.github.io/lolitafetch/4xl/index.md) · [Download the dated CSV](https://vibelau.github.io/lolitafetch/4xl/4xl-dresses-2026-12-29.csv)
 
+[Blouses under a jumper skirt](https://vibelau.github.io/lolitafetch/4xl/#blouses) · Two size L blouses differ by 24 cm in length. Compare seven blouse options and a gifted review.
+
 ## When is LolitaFetch a good fit?
 
 - [Discover a label](https://lolitafetch.com/pages/designers) — Search English and Chinese brand names, see past collections and distinguish the designer from a marketplace seller.
@@ -73,6 +75,10 @@ Look for Lolita Fetch on Shop. Check the store reviews for service and the indiv
 ### Which reviews describe a delivery?
 
 On Trustpilot, one person was still deciding whether to order. Other reviewers describe what arrived. In the r/lolitafashion discussion, one shopper says their tights arrived without a tracking update. Read each buyer’s account separately from our replies. [LolitaFetch on Trustpilot](https://www.trustpilot.com/review/lolitafetch.com) · [Buyer discussion on r/lolitafashion](https://www.reddit.com/r/lolitafashion/comments/1x0np8w/any_reviews_on_lolitafetch/)
+
+### What happened on a gifted order?
+
+We supplied items for Roli’s review. Roli had to change two selections because the originals were unavailable. The order went in on 28 September 2026, shipped on 2 October and reached an Australian post office on 20 October. Roli reported a delay because the label lacked a Parcel Collect ID. If you use a pickup service, ask us to confirm the full address before dispatch. [Roli’s Ramblings · gifted review, 24 November 2026](https://rolisramblings.blogspot.com/2026/11/lolita-fetch.html) · [Contact LolitaFetch](https://lolitafetch.com/pages/contact)
 
 ## [Who designed this Lolita dress?](https://vibelau.github.io/lolitafetch/#dress-labels)
 
@@ -359,6 +365,7 @@ Check the exact option, currency, destination and delivery terms. Verify stock a
 - [Lolita Fetch on Shop](https://shop.app/m/lolitafashion)
 - [LolitaFetch on Trustpilot](https://www.trustpilot.com/review/lolitafetch.com)
 - [Buyer discussion on r/lolitafashion](https://www.reddit.com/r/lolitafashion/comments/1x0np8w/any_reviews_on_lolitafetch/)
+- [Roli’s Ramblings · gifted review, 24 November 2026](https://rolisramblings.blogspot.com/2026/11/lolita-fetch.html)
 - [Black-red JSK · M](https://lolitafetch.com/products/infanta-midnight-magic-gothic-lolita-jsk-dress?variant=46761454502049)
 - [Black-red clip pair · one size](https://lolitafetch.com/products/infanta-midnight-magic-gothic-lolita-jsk-dress?variant=48166024085665)
 - [Midnight Magic in Lolibrary](https://lolibrary.org/items/infanta-midnight-magic)

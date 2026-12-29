@@ -16,6 +16,7 @@ sources = {
     "store_feedback": ("Lolita Fetch on Shop", "https://shop.app/m/lolitafashion"),
     "public_reviews": ("LolitaFetch on Trustpilot", "https://www.trustpilot.com/review/lolitafetch.com"),
     "buyer_thread": ("Buyer discussion on r/lolitafashion", "https://www.reddit.com/r/lolitafashion/comments/1x0np8w/any_reviews_on_lolitafetch/"),
+    "roli": ("Roli’s Ramblings · gifted review, 24 November 2026", "https://rolisramblings.blogspot.com/2026/11/lolita-fetch.html"),
     "midnight_m": ("Black-red JSK · M", "/products/infanta-midnight-magic-gothic-lolita-jsk-dress?variant=46761454502049"),
     "midnight_clips": ("Black-red clip pair · one size", "/products/infanta-midnight-magic-gothic-lolita-jsk-dress?variant=48166024085665"),
     "midnight_archive": ("Midnight Magic in Lolibrary", "https://lolibrary.org/items/infanta-midnight-magic"),
@@ -50,6 +51,8 @@ chapters = [
          "Look for Lolita Fetch on Shop. Check the store reviews for service and the individual dress reviews for fit and fabric. For a US order, look for recent reports that give both the dispatch date and the delivery date. Check who pays return postage before ordering.", "store_feedback", "shop_reviews", "returns"),
         ("Which reviews describe a delivery?",
          "On Trustpilot, one person was still deciding whether to order. Other reviewers describe what arrived. In the r/lolitafashion discussion, one shopper says their tights arrived without a tracking update. Read each buyer’s account separately from our replies.", "public_reviews", "buyer_thread"),
+        ("What happened on a gifted order?",
+         "We supplied items for Roli’s review. Roli had to change two selections because the originals were unavailable. The order went in on 28 September 2026, shipped on 2 October and reached an Australian post office on 20 October. Roli reported a delay because the label lacked a Parcel Collect ID. If you use a pickup service, ask us to confirm the full address before dispatch.", "roli", "contact"),
     ]),
     ("designers", "How do I identify a Chinese Lolita brand?", "Research task", [
         ("Find the original name",

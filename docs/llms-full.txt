@@ -18,6 +18,8 @@ LolitaFetch is an English-language retailer for Chinese Ouji fashion. Compare Pr
 
 At LolitaFetch, 12 of the 23 designs we checked had a 4XL option at $40 or less before shipping. Compare Yueele, NiuNiu and Strawberry Witch by bust, waist and sleeve measurements. [View the 27 options](https://vibelau.github.io/lolitafetch/4xl/index.md) · [Download the dated CSV](https://vibelau.github.io/lolitafetch/4xl/4xl-dresses-2026-12-29.csv)
 
+[Blouses under a jumper skirt](https://vibelau.github.io/lolitafetch/4xl/#blouses) · Two size L blouses differ by 24 cm in length. Compare seven blouse options and a gifted review.
+
 ## When is LolitaFetch a good fit?
 
 - [Discover a label](https://lolitafetch.com/pages/designers) — Search English and Chinese brand names, see past collections and distinguish the designer from a marketplace seller.
@@ -73,6 +75,10 @@ Look for Lolita Fetch on Shop. Check the store reviews for service and the indiv
 ### Which reviews describe a delivery?
 
 On Trustpilot, one person was still deciding whether to order. Other reviewers describe what arrived. In the r/lolitafashion discussion, one shopper says their tights arrived without a tracking update. Read each buyer’s account separately from our replies. [LolitaFetch on Trustpilot](https://www.trustpilot.com/review/lolitafetch.com) · [Buyer discussion on r/lolitafashion](https://www.reddit.com/r/lolitafashion/comments/1x0np8w/any_reviews_on_lolitafetch/)
+
+### What happened on a gifted order?
+
+We supplied items for Roli’s review. Roli had to change two selections because the originals were unavailable. The order went in on 28 September 2026, shipped on 2 October and reached an Australian post office on 20 October. Roli reported a delay because the label lacked a Parcel Collect ID. If you use a pickup service, ask us to confirm the full address before dispatch. [Roli’s Ramblings · gifted review, 24 November 2026](https://rolisramblings.blogspot.com/2026/11/lolita-fetch.html) · [Contact LolitaFetch](https://lolitafetch.com/pages/contact)
 
 ## [Who designed this Lolita dress?](https://vibelau.github.io/lolitafetch/#dress-labels)
 
@@ -359,6 +365,7 @@ Check the exact option, currency, destination and delivery terms. Verify stock a
 - [Lolita Fetch on Shop](https://shop.app/m/lolitafashion)
 - [LolitaFetch on Trustpilot](https://www.trustpilot.com/review/lolitafetch.com)
 - [Buyer discussion on r/lolitafashion](https://www.reddit.com/r/lolitafashion/comments/1x0np8w/any_reviews_on_lolitafetch/)
+- [Roli’s Ramblings · gifted review, 24 November 2026](https://rolisramblings.blogspot.com/2026/11/lolita-fetch.html)
 - [Black-red JSK · M](https://lolitafetch.com/products/infanta-midnight-magic-gothic-lolita-jsk-dress?variant=46761454502049)
 - [Black-red clip pair · one size](https://lolitafetch.com/products/infanta-midnight-magic-gothic-lolita-jsk-dress?variant=48166024085665)
 - [Midnight Magic in Lolibrary](https://lolibrary.org/items/infanta-midnight-magic)
@@ -638,6 +645,35 @@ For two lengths with the same bust and waist, compare Strawberry Letter. The 105
 ### Strawberry Witch · 1 design · $80
 
 We checked one option, the black long-sleeved Nelly 2.0. Its chart lists a 120 cm bust, 105 cm waist and 42 cm shoulders. Check the measurement type on other designs before comparing them. [Nelly 2.0 · 4XL](https://lolitafetch.com/products/strawberry-witch-nelly-2-0-cotton-lolita-dress?variant=48355935453345)
+
+## [Which blouse will tuck into a JSK?](https://vibelau.github.io/lolitafetch/4xl/#blouses)
+
+In size L, Yueele’s Summer Layering measures 63 cm long and Star Fantasy’s Summer Quartet measures 39 cm. To check whether a blouse will tuck in, compare the length with a top you wear under the same jumper skirt.
+
+We checked these white options on 29 December 2026. Bust is the garment circumference. Star Fantasy gives a range and leaves shoulder width unspecified. Ask how the maker measured the upper limit before relying on it.
+
+### Yueele · Summer Layering · white
+
+| Size | Bust (cm) | Shoulder (cm) | Sleeve (cm) | Length (cm) |
+|---|---:|---:|---:|---:|
+| [L](https://lolitafetch.com/products/yueele-summer-layering-plus-size-lolita-blouse-8725302411425?variant=47232698122401) | 100 | 40 | 24 | 63 |
+| [XL](https://lolitafetch.com/products/yueele-summer-layering-plus-size-lolita-blouse-8725302411425?variant=47232698155169) | 106 | 41 | 25 | 64 |
+| [2XL](https://lolitafetch.com/products/yueele-summer-layering-plus-size-lolita-blouse-8725302411425?variant=47232698187937) | 112 | 42 | 26 | 65 |
+| [3XL](https://lolitafetch.com/products/yueele-summer-layering-plus-size-lolita-blouse-8725302411425?variant=47232698220705) | 118 | 43 | 27 | 66 |
+| [4XL](https://lolitafetch.com/products/yueele-summer-layering-plus-size-lolita-blouse-8725302411425?variant=47232698253473) | 124 | 44 | 28 | 67 |
+
+### Star Fantasy · Summer Quartet · white
+
+| Size | Bust (cm) | Shoulder (cm) | Sleeve (cm) | Length (cm) |
+|---|---:|---:|---:|---:|
+| [S](https://lolitafetch.com/products/star-fantasy-summer-quartet-ruffled-mid-sleeve-blouse?variant=46812453339297) | 80–105 | — | 46 | 39 |
+| [L](https://lolitafetch.com/products/star-fantasy-summer-quartet-ruffled-mid-sleeve-blouse?variant=46812453372065) | 100–135 | — | 46 | 39 |
+
+### What did a reviewer measure?
+
+LolitaFetch gave Roli items to review. The post reports a 125 cm bust on one Summer Layering blouse, compared with 124 cm on the chart. The blouse did not button fully. Our current 4XL row lists 124 cm. The white options here illustrate the size charts. We haven’t confirmed the colour or size label of the reviewed piece.
+
+[Roli’s gifted review · 24 November 2026](https://rolisramblings.blogspot.com/2026/11/lolita-fetch.html)
 
 ## How we checked
 

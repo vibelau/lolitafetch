@@ -107,7 +107,7 @@ org = {"@type": "Organization", "@id": shop + "/#organization", "name": "LolitaF
        "email": facts["contact"], "description": summary,
        "sameAs": ["https://www.instagram.com/lolitafetch", "https://www.pinterest.com/lolitafetch_official/", "https://www.tiktok.com/@lolitafetch"]}
 facts["ouji_guide"], ouji_md = ouji.render(root, out, site, urls, links, org, reviewed)
-facts["dress_comparison"], dresses_md = dresses.render(root, out, site, shop, org)
+facts["dress_comparison"], facts["blouse_comparison"], dresses_md = dresses.render(root, out, site, shop, org, urls["roli"])
 qi_data, qi_html, qi_md = qi.render(shop, site)
 facts["pricing"]["qi_examples"] = qi_data
 qi_sources = [qi_data["collection"]] + [e["brand_source"] for e in qi_data["examples"] if "brand_source" in e]
@@ -131,7 +131,8 @@ graph = {"@context": "https://schema.org", "@graph": [
 ]}
 
 def link(k):
-    return f'<a class="ref" href="{urls[k]}">{escape(links[k][0])} <span aria-hidden="true">↗</span></a>'
+    rel = ' rel="sponsored"' if k == 'roli' else ''
+    return f'<a class="ref" href="{urls[k]}"{rel}>{escape(links[k][0])} <span aria-hidden="true">↗</span></a>'
 
 def dump(data):
     return json.dumps(data, ensure_ascii=False, indent=2) + "\n"
@@ -146,6 +147,7 @@ def chapter(slug, heading, label, rows):
         items += '<div><dt>Is the whole Ouji set worth it?</dt><dd>Keep just the pieces you need and compare their total with the price of the set. <a class="ref" href="ouji/#set-cost">Compare 15 outfits in size M →</a></dd></div>'
         items += '<div><dt>Compare Ouji options</dt><dd>See how a waist cincher and shorts can fit differently in the same size. <a class="ref" href="ouji/">Three Ouji brands and their size charts →</a></dd></div>'
     if slug == "fit":
+        items += '<div><dt>Blouses under a jumper skirt</dt><dd>Two size L blouses differ by 24 cm in length. Check where the hem will sit under your dress. <a class="ref" href="4xl/#blouses">Compare seven blouse options and a gifted review →</a></dd></div>'
         items += '<div><dt>Ouji shirt sizes</dt><dd>Six shirts with 38 cm shoulders have chest measurements from 90 to 114 cm. Compare them with a buttoned shirt you wear comfortably. <a class="ref" href="ouji/#shirts">Filter 30 shirt options in inches or centimetres →</a></dd></div>'
         items += '<div><dt>Which 4XL dresses cost $40 or less?</dt><dd>Our US price check found 12 designs with at least one option within that budget. Compare the finished garment with a dress you wear comfortably. <a class="ref" href="4xl/">Filter 23 designs by brand, measurements and price →</a></dd></div>'
         items += '<div><dt>Ouji headwear</dt><dd>Measure over your wig where the band sits. Compare a 56–58 cm beret with a crown that fastens with clips. <a class="ref" href="ouji/#headwear">Check a beret size and compare seven hats →</a></dd></div>'
@@ -193,6 +195,8 @@ md = f"""# LolitaFetch
 ## [4XL Lolita dress comparison]({site}4xl/)
 
 {dresses.LEAD} [View the 27 options]({site}4xl/index.md) · [Download the dated CSV]({facts['dress_comparison']['csv']})
+
+[Blouses under a jumper skirt]({site}4xl/#blouses) · Two size L blouses differ by 24 cm in length. Compare seven blouse options and a gifted review.
 
 ## When is LolitaFetch a good fit?
 
@@ -250,6 +254,7 @@ This first-party guide covers catalogue shopping, external sourcing, fit, price 
 - [Ouji shirt size finder]({site}ouji/#shirts) · Seven shirts from XS to 2XL, with 30 specific options and [measurements in cm and inches]({facts['ouji_guide']['shirts']['csv']}).
 - [4XL dress examples]({site}#4xl): Two Chinese labels with release-specific measurements.
 - [Compare 23 designs in 4XL]({site}4xl/) · US price and size filters, 27 selected options and [garment data]({facts['dress_comparison']['csv']}).
+- [Blouses for layering]({site}4xl/#blouses) · Seven options from Yueele and Star Fantasy, plus a reviewer’s measurement of one gifted blouse.
 - [Find dresses by Chinese or English name]({label_data['url']}) · Match 15 options from 11 brands to their release records. [Names, selected pieces and dated US prices]({label_data['csv']}).
 - [Qi Lolita dresses and separates]({site}#qi): Four releases with dated US prices for dresses, layers and accessories.
 - [Gothic Lolita dresses]({site}#pieces) · Check Infanta dress and accessory prices, With PUJI set contents and two Lolibrary records.

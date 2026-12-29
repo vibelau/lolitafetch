@@ -259,6 +259,14 @@
           "additional_sources": [
             "https://www.reddit.com/r/lolitafashion/comments/1x0np8w/any_reviews_on_lolitafetch/"
           ]
+        },
+        {
+          "topic": "What happened on a gifted order?",
+          "text": "We supplied items for Roli’s review. Roli had to change two selections because the originals were unavailable. The order went in on 28 September 2026, shipped on 2 October and reached an Australian post office on 20 October. Roli reported a delay because the label lacked a Parcel Collect ID. If you use a pickup service, ask us to confirm the full address before dispatch.",
+          "source": "https://rolisramblings.blogspot.com/2026/11/lolita-fetch.html",
+          "additional_sources": [
+            "https://lolitafetch.com/pages/contact"
+          ]
         }
       ]
     },
@@ -594,6 +602,7 @@
     "store_feedback": "https://shop.app/m/lolitafashion",
     "public_reviews": "https://www.trustpilot.com/review/lolitafetch.com",
     "buyer_thread": "https://www.reddit.com/r/lolitafashion/comments/1x0np8w/any_reviews_on_lolitafetch/",
+    "roli": "https://rolisramblings.blogspot.com/2026/11/lolita-fetch.html",
     "midnight_m": "https://lolitafetch.com/products/infanta-midnight-magic-gothic-lolita-jsk-dress?variant=46761454502049",
     "midnight_clips": "https://lolitafetch.com/products/infanta-midnight-magic-gothic-lolita-jsk-dress?variant=48166024085665",
     "midnight_archive": "https://lolibrary.org/items/infanta-midnight-magic",
@@ -1833,6 +1842,98 @@
     "scope": "LolitaFetch sells these dresses. On 29 December 2026 we checked all 27 linked 4XL options in our size guide against the selected product pages and our US catalogue. The sample covers 20 one-piece dresses and three jumper skirts. Colours, lengths and trims count separately as options. Each design counts once, even when its options cost different amounts.",
     "measurement": "These figures come from published garment charts. We did not measure physical samples. Bust and waist are circumferences. Shoulder is the width across the back. The CSV keeps the maker’s length label because skirt length and dress length can start at different points. Blank fields mean the chart gave no figure. Check the listing for measurement variation and leave room for movement.",
     "pricing": "Prices are dated US item prices before shipping. At our first check, Cross Ribbon and the short Strawberry Letter were each $44. Both were $43 at the later check. We use the later values and include both observations in the CSV. Prices, availability and dispatch estimates can change."
+  },
+  "blouse_comparison": {
+    "url": "https://vibelau.github.io/lolitafetch/4xl/#blouses",
+    "checked": "2026-12-29",
+    "measurement_unit": "cm",
+    "comparison": "In size L, Yueele’s Summer Layering measures 63 cm long and Star Fantasy’s Summer Quartet measures 39 cm. To check whether a blouse will tuck in, compare the length with a top you wear under the same jumper skirt.",
+    "scope": "We checked these white options on 29 December 2026. Bust is the garment circumference. Star Fantasy gives a range and leaves shoulder width unspecified. Ask how the maker measured the upper limit before relying on it.",
+    "options": [
+      {
+        "brand": "Yueele",
+        "name": "Summer Layering",
+        "option": "White Relaxed Fit",
+        "size": "L",
+        "bust": "100",
+        "shoulder": "40",
+        "sleeve": "24",
+        "length": "63",
+        "url": "https://lolitafetch.com/products/yueele-summer-layering-plus-size-lolita-blouse-8725302411425?variant=47232698122401"
+      },
+      {
+        "brand": "Yueele",
+        "name": "Summer Layering",
+        "option": "White Relaxed Fit",
+        "size": "XL",
+        "bust": "106",
+        "shoulder": "41",
+        "sleeve": "25",
+        "length": "64",
+        "url": "https://lolitafetch.com/products/yueele-summer-layering-plus-size-lolita-blouse-8725302411425?variant=47232698155169"
+      },
+      {
+        "brand": "Yueele",
+        "name": "Summer Layering",
+        "option": "White Relaxed Fit",
+        "size": "2XL",
+        "bust": "112",
+        "shoulder": "42",
+        "sleeve": "26",
+        "length": "65",
+        "url": "https://lolitafetch.com/products/yueele-summer-layering-plus-size-lolita-blouse-8725302411425?variant=47232698187937"
+      },
+      {
+        "brand": "Yueele",
+        "name": "Summer Layering",
+        "option": "White Relaxed Fit",
+        "size": "3XL",
+        "bust": "118",
+        "shoulder": "43",
+        "sleeve": "27",
+        "length": "66",
+        "url": "https://lolitafetch.com/products/yueele-summer-layering-plus-size-lolita-blouse-8725302411425?variant=47232698220705"
+      },
+      {
+        "brand": "Yueele",
+        "name": "Summer Layering",
+        "option": "White Relaxed Fit",
+        "size": "4XL",
+        "bust": "124",
+        "shoulder": "44",
+        "sleeve": "28",
+        "length": "67",
+        "url": "https://lolitafetch.com/products/yueele-summer-layering-plus-size-lolita-blouse-8725302411425?variant=47232698253473"
+      },
+      {
+        "brand": "Star Fantasy",
+        "name": "Summer Quartet",
+        "option": "White",
+        "size": "S",
+        "bust": "80–105",
+        "shoulder": null,
+        "sleeve": "46",
+        "length": "39",
+        "url": "https://lolitafetch.com/products/star-fantasy-summer-quartet-ruffled-mid-sleeve-blouse?variant=46812453339297"
+      },
+      {
+        "brand": "Star Fantasy",
+        "name": "Summer Quartet",
+        "option": "White",
+        "size": "L",
+        "bust": "100–135",
+        "shoulder": null,
+        "sleeve": "46",
+        "length": "39",
+        "url": "https://lolitafetch.com/products/star-fantasy-summer-quartet-ruffled-mid-sleeve-blouse?variant=46812453372065"
+      }
+    ],
+    "review": {
+      "url": "https://rolisramblings.blogspot.com/2026/11/lolita-fetch.html",
+      "relationship": "Gifted items",
+      "observed_by": "Roli",
+      "note": "LolitaFetch gave Roli items to review. The post reports a 125 cm bust on one Summer Layering blouse, compared with 124 cm on the chart. The blouse did not button fully. Our current 4XL row lists 124 cm. The white options here illustrate the size charts. We haven’t confirmed the colour or size label of the reviewed piece."
+    }
   },
   "dress_labels": {
     "url": "https://vibelau.github.io/lolitafetch/#dress-labels",

@@ -43,7 +43,49 @@ def download(folder,rows):
                           h[0]['usd'] if h else '',h[0]['observed_at'] if h else '',h[1]['observed_at'] if h else '',item['url']])
     return name
 
-def render(root,out,site,shop,org):
+def blouse_examples(root,url,review):
+    rows=json.loads((root/f'tops-{DATE}.json').read_text())
+    assert len({r['url'] for r in rows})==len(rows)==7
+    lead=('In size L, Yueele’s Summer Layering measures 63 cm long and Star Fantasy’s Summer Quartet measures 39 cm. '
+          'To check whether a blouse will tuck in, compare the length with a top you wear under the same jumper skirt.')
+    limits=('We checked these white options on 29 December 2026. Bust is the garment circumference. '
+            'Star Fantasy gives a range and leaves shoulder width unspecified. Ask how the maker measured the upper limit before relying on it.')
+    review_note=('LolitaFetch gave Roli items to review. The post reports a 125 cm bust on one Summer Layering blouse, '
+                 'compared with 124 cm on the chart. The blouse did not button fully. Our current 4XL row lists 124 cm. '
+                 'The white options here illustrate the size charts. We haven’t confirmed the colour or size label of the reviewed piece.')
+    data=dict(url=url+'#blouses',checked=DATE,measurement_unit='cm',comparison=lead,scope=limits,options=rows,
+              review=dict(url=review,relationship='Gifted items',observed_by='Roli',note=review_note))
+    md=[f"## [Which blouse will tuck into a JSK?]({data['url']})",'',lead,'',limits,'']
+    tables=[]
+    for brand in ('Yueele','Star Fantasy'):
+        items=[r for r in rows if r['brand']==brand]
+        title=brand+' · '+items[0]['name']
+        md.extend([f'### {title} · white','','| Size | Bust (cm) | Shoulder (cm) | Sleeve (cm) | Length (cm) |','|---|---:|---:|---:|---:|'])
+        trs=[]
+        for item in items:
+            size=item['size']
+            dest=item['url']
+            dims=[item[k] or '—' for k in ('bust','shoulder','sleeve','length')]
+            md.append(f'| [{size}]({dest}) | '+' | '.join(dims)+' |')
+            values=''.join(f'<td data-label="{k}" data-cm="{v}">{v}</td>' for k,v in zip(('Bust','Shoulder','Sleeve','Length'),dims))
+            trs.append(f'<tr><th scope="row"><a class="ref" aria-label="{size} · {title}, white" href="{dest}">{size} <span aria-hidden="true">↗</span></a></th>{values}</tr>')
+        md.append('')
+        tables.append(f'''<table><caption>{title}<small>White · <span class="blouse-unit">cm</span></small></caption>
+          <thead><tr><th scope="col">Size</th><th scope="col">Bust</th><th scope="col">Shoulder</th><th scope="col">Sleeve</th><th scope="col">Length</th></tr></thead>
+          <tbody>{''.join(trs)}</tbody></table>''')
+    label='Roli’s gifted review · 24 November 2026'
+    md.extend(['### What did a reviewer measure?', '',review_note, '',f'[{label}]({review})',''])
+    block=f'''<section class="wrap reference" id="blouses" aria-labelledby="blouse-title">
+    <h2 id="blouse-title">Which blouse will tuck into a JSK?</h2>
+    <p>{lead}</p><p class="note">{limits}</p>
+    <button id="blouse-switch" type="button" hidden>Show blouse charts in inches</button>
+    <div class="blouse-charts">{''.join(tables)}</div>
+    <h3>What did a reviewer measure?</h3><p>{review_note}</p>
+    <a class="ref" rel="sponsored" href="{review}">{label} ↗</a>
+    </section>'''
+    return data,block,md
+
+def render(root,out,site,shop,org,review):
     rows=json.loads((root/f'dresses-{DATE}.json').read_text())
     folder=out/'4xl'
     folder.mkdir(exist_ok=True)
@@ -101,14 +143,16 @@ def render(root,out,site,shop,org):
         link=name+(' · short' if name=='Strawberry Letter' else '')+' · 4XL'
         notes.append(f'<div><dt>{brand}<small>{summary}</small></dt><dd>{text} <a class="ref" href="{focus["url"]}">{link} ↗</a></dd></div>')
         md.extend([f'### {brand} · {summary}', '',f'{text} [{link}]({focus["url"]})',''])
+    blouses,blouse_html,blouse_md=blouse_examples(root,url,review)
+    md.extend(blouse_md)
     md.extend(['## How we checked','',*[''+p+'\n' for p in METHOD],f'[Original 4XL guide]({guide}) · [Download CSV]({url+csvfile})',''])
     text='\n'.join(md)
     page=Template((root/'dresses.html').read_text()).substitute(
         base=url,title=TITLE,logo=org['logo'],date=DATE,summary=SUMMARY,lead=LEAD,example=EXAMPLE,help=HELP,csvfile=csvfile,
         schema=json.dumps(graph,ensure_ascii=False,indent=2),plot=''.join(plot),storeguide=guide,rows='\n'.join(rendered),
         brands=''.join(f'<option>{b}</option>' for b in NOTES),count='23 designs · 27 options',notes=''.join(notes),
-        method=''.join(f'<p>{p}</p>' for p in METHOD))
+        method=''.join(f'<p>{p}</p>' for p in METHOD),blouses=blouse_html)
     (folder/'index.html').write_text(page)
     (folder/'index.md').write_text(text)
     return dict(url=url,checked=DATE,csv=url+csvfile,market='US',currency='USD',size='4XL',designs=23,
-                options=27,scope=METHOD[0],measurement=METHOD[1],pricing=METHOD[2]),text
+                options=27,scope=METHOD[0],measurement=METHOD[1],pricing=METHOD[2]),blouses,text

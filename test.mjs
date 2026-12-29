@@ -461,6 +461,44 @@ test('headwear stays available in static and linked formats', () => {
 })
 
 import filter from './docs/4xl/filter.js'
+test('the gifted account is qualified and kept separate from the dress sample',()=>{
+  const read = name => readFileSync('docs/'+name,'utf8')
+  const facts = JSON.parse(read('lolitafetch.json'))
+  const tops = facts.blouse_comparison
+  const story = facts.reference.find(c=>c.url.endsWith('#choose')).entries.find(v=>v.source===tops.review.url)
+  assert.ok(story.text.includes('supplied items') && story.text.includes('Australian post office'))
+  assert.ok(story.text.includes('unavailable') && story.text.includes('Parcel Collect ID'))
+  assert.deepEqual(story.additional_sources,[facts.sources.contact])
+  assert.equal(tops.review.relationship,'Gifted items')
+  assert.match(tops.review.note,/125 cm.*124 cm/)
+  for(const file of ['index.html','4xl/index.html']){
+    const dom=read(file)
+    const a=dom.split('<a ').find(r=>r.split('>')[0].includes('href="'+tops.review.url+'"'))
+    assert.ok(a.split('>')[0].includes('rel="sponsored"') && a.split('</a>')[0].includes('gifted review'))
+  }
+  assert.ok(read('index.html').includes('href="4xl/#blouses"'))
+  assert.ok(read('llms.txt').includes(tops.url))
+  assert.equal(tops.options.length,7)
+  assert.equal(new Set(tops.options.map(r=>r.url)).size,7)
+  assert.deepEqual(tops.options,JSON.parse(readFileSync('tops-'+tops.checked+'.json','utf8')))
+  const html=read('4xl/index.html')
+  const table=html.split('<section class="wrap reference" id="blouses"')[1].split('</section>')[0]
+  const graph=JSON.parse(html.split('<script type="application/ld+json">')[1].split('</script>')[0])['@graph']
+  const sources=graph.find(d=>d['@type']==='Dataset').isBasedOn
+  assert.equal(sources.length,28)
+  for(const r of tops.options){
+    const link='href="'+r.url+'"'
+    const tr=table.split(link)[1].split('</tr>')[0]
+    assert.ok(read('4xl/index.md').includes('['+r.size+']('+r.url+')'))
+    assert.ok(!sources.includes(r.url))
+    assert.match(r.option,/White/)
+    assert.deepEqual([...tr.matchAll(/data-cm="([^"]+)"/g)].map(m=>m[1]),[r.bust,r.shoulder||'—',r.sleeve,r.length])
+  }
+  const [y,s]=tops.options.filter(r=>r.size==='L')
+  assert.equal(+y.length- +s.length,24)
+  assert.equal(s.bust,'100–135')
+  assert.equal(tops.options.find(r=>r.size==='4XL').bust,'124')
+})
 test('4XL comparison keeps the selected options and their dated prices together', () => {
   const read = name => readFileSync('docs/'+name,'utf8')
   const comparison = JSON.parse(read('lolitafetch.json')).dress_comparison
