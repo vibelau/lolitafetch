@@ -41,8 +41,11 @@
 .dresses .method p,.dresses .method .files{max-width:80ch}
 .dresses .method p{margin:20px 0}
 .dresses .files a{gap:12px}
-#blouses p{max-width:78ch}
-#blouses .note{margin-bottom:4px}
+#blouses p,#extended p{max-width:78ch}
+#blouses .note,#extended .note{margin-bottom:4px}
+#extended .layer-links{display:flex;flex-wrap:wrap;gap:0 28px;margin-top:10px}
+#extended .layer-links a{display:inline-flex;align-items:center;min-height:44px}
+#extended .blouse-charts small{display:block}
 #blouses>a{display:inline-flex;align-items:center;min-height:44px}
 .blouse-charts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 5%;align-items:start;margin-top:20px}
 .blouse-charts table{border-collapse:collapse;font-size:16px;font-variant-numeric:tabular-nums;width:100%;text-align:right}

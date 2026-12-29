@@ -595,6 +595,57 @@ test('headwear stays available in static and linked formats', () => {
 })
 
 import filter from './docs/4xl/filter.js'
+
+test('4XL to 5XL pairs retain their exact charts, set contents and US prices',()=>{
+  const read = file=>readFileSync('docs/'+file,'utf8')
+  const facts = JSON.parse(read('lolitafetch.json'))
+  const section=read('4xl/index.html').split('id="extended"')[1].split('</section>')[0]
+  const data=facts.extended_sizes
+  const src=JSON.parse(readFileSync('extended-'+data.checked+'.json','utf8'))
+  assert.equal(data.url,facts.dress_comparison.url+'#extended')
+  assert.equal(data.options.length,14)
+  assert.equal(new Set(data.options.map(r=>r.url)).size,14)
+  for(const option of Object.values(src)){
+    const r=data.options.find(v=>v.url===option.url)
+    for(const k of Object.keys(option)) assert.equal(r[k],option[k])
+    assert.ok(r.design && r.piece)
+    assert.ok(section.includes('href="'+r.url+'"'))
+    assert.ok(read('4xl/index.md').includes(']('+r.url+')'))
+    assert.ok(!read('4xl/'+facts.dress_comparison.csv.split('/').pop()).includes(r.url))
+    if(r.size==='6XL'||r.blouse_bust) continue
+    const tr=section.split('href="'+r.url+'"')[1].split('</tr>')[0]
+    assert.ok(tr.includes('>$'+r.usd+'</td>'))
+    for (const key of ['bust','waist','length']) assert.ok(tr.includes('data-cm="'+r[key]+'"'))
+  }
+  for(const n of ['4','5']) {
+    assert.equal(src['set'+n].usd-src['mint'+n].usd,19)
+    assert.equal(+src['long'+n].length- +src['short'+n].length,36)
+  }
+  assert.equal(src.set5.blouse_bust,'124')
+  assert.equal(src.op5.waist,src.short5.waist)
+  assert.equal(+src.op5.bust- +src.short5.bust,10)
+  assert.equal(section.match(/data-cm=/g).length,24)
+  assert.equal(filter.asUnit(134,'in'),'52.76')
+})
+
+test('6XL labels and accessories never become verified garment measurements',()=>{
+  const read=file=>readFileSync('docs/'+file,'utf8')
+  const data=JSON.parse(read('lolitafetch.json')).extended_sizes
+  const six=data.options.filter(r=>r.size==='6XL')
+  assert.equal(six.length,4)
+  assert.ok(six.every(r=>r.note && !('bust' in r || 'waist' in r || 'length' in r)))
+  const section=read('4xl/index.html').split('id="six-xl"')[1].split('</section>')[0]
+  assert.ok(section.includes(data.limits_6xl) && !section.includes('data-cm='))
+  for(const r of six) {
+    assert.ok(section.includes('href="'+r.url+'">'+r.piece+' · 6XL · $'+r.usd))
+    assert.ok(read('4xl/index.md').includes(r.note))
+  }
+  for (const anchor of ['extended','six-xl']) {
+    assert.ok(read('index.html').includes('href="4xl/#'+anchor+'"'))
+    assert.ok(read('4xl/index.html').includes('href="#'+anchor+'"'))
+    for(const file of ['index.md','llms.txt','llms-full.txt']) assert.ok(read(file).includes('4xl/#'+anchor))
+  }
+})
 test('the gifted account is qualified and kept separate from the dress sample',()=>{
   const read = name => readFileSync('docs/'+name,'utf8')
   const facts = JSON.parse(read('lolitafetch.json'))

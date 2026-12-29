@@ -2547,6 +2547,154 @@
       "note": "LolitaFetch gave Roli items to review. The post reports a 125 cm bust on one Summer Layering blouse, compared with 124 cm on the chart. The blouse did not button fully. Our current 4XL row lists 124 cm. The white options here illustrate the size charts. We haven’t confirmed the colour or size label of the reviewed piece."
     }
   },
+  "extended_sizes": {
+    "url": "https://vibelau.github.io/lolitafetch/4xl/#extended",
+    "checked": "2026-12-29",
+    "scope": "LolitaFetch sells these pieces. We checked the selected options and US prices before shipping on 29 December 2026. The tables use published garment measurements. These examples sit outside the 23 designs in the filter and CSV.",
+    "currency": "USD",
+    "measurement_unit": "cm",
+    "comparison": "In 5XL, Strawberry Chantilly and Gothic Maid Wardrobe both measure 110 cm at the waist. Strawberry Chantilly has a 130 cm bust. Gothic Maid Wardrobe has a 120 cm bust in both lengths.",
+    "layering": "The 5XL Choco Mint Froufrou chart gives a bust range of 124–134 cm for the jumper skirt and a single figure of 124 cm for the short-sleeved blouse. Compare the blouse with one you can button comfortably. If you have one already, the mint JSK with its hat costs $19 less than the set.",
+    "limits_6xl": "We found four jumper skirts with a 6XL option we could select. None of the four listings gave both a confirmed garment bust and waist for that size. Before ordering, ask for the finished bust, waist and length in centimetres. For shirring, ask for relaxed and stretched measurements.",
+    "options": [
+      {
+        "url": "https://lolitafetch.com/products/strawberry-chantilly-plus-size-sweet-lolita-op-dress?variant=47949527023777",
+        "size": "4XL",
+        "usd": 51,
+        "bust": "122",
+        "waist": "102",
+        "length": "89",
+        "shoulder": "44–45",
+        "design": "Strawberry Chantilly",
+        "piece": "Short-sleeved dress without the hat"
+      },
+      {
+        "url": "https://lolitafetch.com/products/strawberry-chantilly-plus-size-sweet-lolita-op-dress?variant=47949527056545",
+        "size": "5XL",
+        "usd": 51,
+        "bust": "130",
+        "waist": "110",
+        "length": "90",
+        "shoulder": "45–46",
+        "design": "Strawberry Chantilly",
+        "piece": "Short-sleeved dress without the hat"
+      },
+      {
+        "url": "https://lolitafetch.com/products/choco-mint-froufrou-plus-size-sweet-lolita-jsk-sets?variant=47949553860769",
+        "size": "4XL",
+        "usd": 57,
+        "bust": "118–128",
+        "waist": "98–108",
+        "length": "92",
+        "blouse_bust": "118",
+        "design": "Choco Mint Froufrou",
+        "piece": "Mint JSK, mini top hat and short-sleeved blouse"
+      },
+      {
+        "url": "https://lolitafetch.com/products/choco-mint-froufrou-plus-size-sweet-lolita-jsk-sets?variant=47949553893537",
+        "size": "5XL",
+        "usd": 57,
+        "bust": "124–134",
+        "waist": "104–114",
+        "length": "92",
+        "blouse_bust": "124",
+        "design": "Choco Mint Froufrou",
+        "piece": "Mint JSK, mini top hat and short-sleeved blouse"
+      },
+      {
+        "url": "https://lolitafetch.com/products/choco-mint-froufrou-plus-size-sweet-lolita-jsk-sets?variant=47949554647201",
+        "size": "4XL",
+        "usd": 38,
+        "bust": "118–128",
+        "waist": "98–108",
+        "length": "92",
+        "design": "Choco Mint Froufrou",
+        "piece": "Mint JSK with mini top hat"
+      },
+      {
+        "url": "https://lolitafetch.com/products/choco-mint-froufrou-plus-size-sweet-lolita-jsk-sets?variant=47949554679969",
+        "size": "5XL",
+        "usd": 38,
+        "bust": "124–134",
+        "waist": "104–114",
+        "length": "92",
+        "design": "Choco Mint Froufrou",
+        "piece": "Mint JSK with mini top hat"
+      },
+      {
+        "url": "https://lolitafetch.com/products/gothic-maid-wardrobe-plus-size-lolita-dress-sets?variant=47949557039265",
+        "size": "4XL",
+        "usd": 33,
+        "bust": "115",
+        "waist": "103",
+        "length": "94",
+        "design": "Gothic Maid Wardrobe · short",
+        "piece": "Short dress with apron and detachable sleeves"
+      },
+      {
+        "url": "https://lolitafetch.com/products/gothic-maid-wardrobe-plus-size-lolita-dress-sets?variant=47949557072033",
+        "size": "5XL",
+        "usd": 33,
+        "bust": "120",
+        "waist": "110",
+        "length": "96",
+        "design": "Gothic Maid Wardrobe · short",
+        "piece": "Short dress with apron and detachable sleeves"
+      },
+      {
+        "url": "https://lolitafetch.com/products/gothic-maid-wardrobe-plus-size-lolita-dress-sets?variant=47949557301409",
+        "size": "4XL",
+        "usd": 33,
+        "bust": "115",
+        "waist": "103",
+        "length": "130",
+        "design": "Gothic Maid Wardrobe · long",
+        "piece": "Long dress with apron and detachable sleeves"
+      },
+      {
+        "url": "https://lolitafetch.com/products/gothic-maid-wardrobe-plus-size-lolita-dress-sets?variant=47949557334177",
+        "size": "5XL",
+        "usd": 33,
+        "bust": "120",
+        "waist": "110",
+        "length": "132",
+        "design": "Gothic Maid Wardrobe · long",
+        "piece": "Long dress with apron and detachable sleeves"
+      },
+      {
+        "url": "https://lolitafetch.com/products/berry-country-picnic-plus-size-sweet-lolita-jsk-set?variant=47949562871969",
+        "size": "6XL",
+        "usd": 33,
+        "design": "Berry Country Picnic",
+        "piece": "Long JSK with belt",
+        "note": "This option includes the belt. Choose a separate bundle if you need a bonnet or petticoat."
+      },
+      {
+        "url": "https://lolitafetch.com/products/jade-star-river-classic-lolita-jsk-star-moon-gold-stamping?variant=46960287547553",
+        "size": "6XL",
+        "usd": 41,
+        "design": "Starlight Nocturne by Jade Star River",
+        "piece": "Black JSK only",
+        "note": "The back has shirring and adjustable lacing. The necklace, cuffs and headwear are separate options on the same page."
+      },
+      {
+        "url": "https://lolitafetch.com/products/pastel-bow-princess-plus-size-sweet-lolita-jsk-sets?variant=47949571489953",
+        "size": "6XL",
+        "usd": 42,
+        "design": "Pastel Bow Princess",
+        "piece": "Pink JSK only",
+        "note": "The veil, train and hair ribbon come with the full set. Check the option name for a petticoat."
+      },
+      {
+        "url": "https://lolitafetch.com/products/moonlit-bridal-plus-size-sweet-lolita-jsk-dress?variant=47949564280993",
+        "size": "6XL",
+        "usd": 42,
+        "design": "Moonlit Bridal",
+        "piece": "White JSK",
+        "note": "The label says “bust 130” without identifying whether it refers to the body or the dress. Leave that figure out of a garment comparison until confirmed."
+      }
+    ]
+  },
   "dress_labels": {
     "url": "https://vibelau.github.io/lolitafetch/#dress-labels",
     "retailer": "LolitaFetch",

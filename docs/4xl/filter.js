@@ -78,18 +78,19 @@ if (typeof document !== 'undefined') {
   changeUnits()
   el('controls').hidden=el('clear').hidden=false
 
-  // These tables describe tops. Dress filters and their CSV cover dresses alone.
-  const switcher=el('blouse-switch')
-  if (switcher) {
+  // The two additional comparisons are independent of the 27-option filters.
+  for (const [id,prefix,label] of [['blouses','blouse','blouse'],['extended','extended','dress']]) {
+    const switcher=el(prefix+'-switch')
+    if (!switcher) continue
     let unit='cm'
     switcher.addEventListener('click',()=>{
       unit=unit==='cm'?'in':'cm'
-      el('blouses').querySelectorAll('.blouse-unit').forEach(s=>s.textContent=unit==='in'?'inches':unit)
-      el('blouses').querySelectorAll('[data-cm]').forEach(td=>{
+      el(id).querySelectorAll('.'+prefix+'-unit').forEach(s=>s.textContent=unit==='in'?'inches':unit)
+      el(id).querySelectorAll('[data-cm]').forEach(td=>{
         const source=td.dataset.cm
         td.textContent=source==='—'?source:source.split('–').map(cm=>asUnit(+cm,unit)).join('–')
       })
-      switcher.textContent='Show blouse charts in '+(unit==='cm'?'inches':'cm')
+      switcher.textContent='Show '+label+' charts in '+(unit==='cm'?'inches':'cm')
     })
     switcher.hidden=false
   }

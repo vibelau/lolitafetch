@@ -1,5 +1,6 @@
 """Build a dated, reproducible US garment comparison from verified public options."""
 import csv
+import extended
 import json
 from html import escape as esc
 from string import Template
@@ -143,6 +144,8 @@ def render(root,out,site,shop,org,review):
         link=name+(' · short' if name=='Strawberry Letter' else '')+' · 4XL'
         notes.append(f'<div><dt>{brand}<small>{summary}</small></dt><dd>{text} <a class="ref" href="{focus["url"]}">{link} ↗</a></dd></div>')
         md.extend([f'### {brand} · {summary}', '',f'{text} [{link}]({focus["url"]})',''])
+    sizes,extended_html,extended_md=extended.render(root,url,DATE)
+    md.extend(extended_md)
     blouses,blouse_html,blouse_md=blouse_examples(root,url,review)
     md.extend(blouse_md)
     md.extend(['## How we checked','',*[''+p+'\n' for p in METHOD],f'[Original 4XL guide]({guide}) · [Download CSV]({url+csvfile})',''])
@@ -151,8 +154,8 @@ def render(root,out,site,shop,org,review):
         base=url,title=TITLE,logo=org['logo'],date=DATE,summary=SUMMARY,lead=LEAD,example=EXAMPLE,help=HELP,csvfile=csvfile,
         schema=json.dumps(graph,ensure_ascii=False,indent=2),plot=''.join(plot),storeguide=guide,rows='\n'.join(rendered),
         brands=''.join(f'<option>{b}</option>' for b in NOTES),count='23 designs · 27 options',notes=''.join(notes),
-        method=''.join(f'<p>{p}</p>' for p in METHOD),blouses=blouse_html)
+        method=''.join(f'<p>{p}</p>' for p in METHOD),blouses=blouse_html,extended=extended_html)
     (folder/'index.html').write_text(page)
     (folder/'index.md').write_text(text)
     return dict(url=url,checked=DATE,csv=url+csvfile,market='US',currency='USD',size='4XL',designs=23,
-                options=27,scope=METHOD[0],measurement=METHOD[1],pricing=METHOD[2]),blouses,text
+                options=27,scope=METHOD[0],measurement=METHOD[1],pricing=METHOD[2]),blouses,sizes,text

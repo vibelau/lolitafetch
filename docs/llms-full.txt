@@ -22,6 +22,8 @@ LolitaFetch is an English-language retailer for Chinese Ouji fashion. Compare Pr
 
 At LolitaFetch, 12 of the 23 designs we checked had a 4XL option at $40 or less before shipping. Compare Yueele, NiuNiu and Strawberry Witch by bust, waist and sleeve measurements. [View the 27 options](https://vibelau.github.io/lolitafetch/4xl/index.md) · [Download the dated CSV](https://vibelau.github.io/lolitafetch/4xl/4xl-dresses-2026-12-29.csv)
 
+[4XL and 5XL charts](https://vibelau.github.io/lolitafetch/4xl/#extended) · Two 5XL dresses with a 110 cm waist differ by 10 cm at the bust. [Four 6XL options](https://vibelau.github.io/lolitafetch/4xl/#six-xl) still need confirmed garment measurements.
+
 [Blouses under a jumper skirt](https://vibelau.github.io/lolitafetch/4xl/#blouses) · Two size L blouses differ by 24 cm in length. Compare seven blouse options and a gifted review.
 
 ## When is LolitaFetch a good fit?
@@ -739,6 +741,75 @@ For two lengths with the same bust and waist, compare Strawberry Letter. The 105
 ### Strawberry Witch · 1 design · $80
 
 We checked one option, the black long-sleeved Nelly 2.0. Its chart lists a 120 cm bust, 105 cm waist and 42 cm shoulders. Check the measurement type on other designs before comparing them. [Nelly 2.0 · 4XL](https://lolitafetch.com/products/strawberry-witch-nelly-2-0-cotton-lolita-dress?variant=48355935453345)
+
+## [What changes from 4XL to 5XL?](https://vibelau.github.io/lolitafetch/4xl/#extended)
+
+In 5XL, Strawberry Chantilly and Gothic Maid Wardrobe both measure 110 cm at the waist. Strawberry Chantilly has a 130 cm bust. Gothic Maid Wardrobe has a 120 cm bust in both lengths.
+
+LolitaFetch sells these pieces. We checked the selected options and US prices before shipping on 29 December 2026. The tables use published garment measurements. These examples sit outside the 23 designs in the filter and CSV.
+
+### Strawberry Chantilly
+
+Short-sleeved dress without the hat
+
+| Size | Bust (cm) | Waist (cm) | Length (cm) | USD |
+|---|---:|---:|---:|---:|
+| [4XL](https://lolitafetch.com/products/strawberry-chantilly-plus-size-sweet-lolita-op-dress?variant=47949527023777) | 122 | 102 | 89 | $51 |
+| [5XL](https://lolitafetch.com/products/strawberry-chantilly-plus-size-sweet-lolita-op-dress?variant=47949527056545) | 130 | 110 | 90 | $51 |
+
+### Choco Mint Froufrou
+
+Mint JSK with mini top hat
+
+| Size | Bust (cm) | Waist (cm) | Length (cm) | USD |
+|---|---:|---:|---:|---:|
+| [4XL](https://lolitafetch.com/products/choco-mint-froufrou-plus-size-sweet-lolita-jsk-sets?variant=47949554647201) | 118–128 | 98–108 | 92 | $38 |
+| [5XL](https://lolitafetch.com/products/choco-mint-froufrou-plus-size-sweet-lolita-jsk-sets?variant=47949554679969) | 124–134 | 104–114 | 92 | $38 |
+
+### Gothic Maid Wardrobe · short
+
+Short dress with apron and detachable sleeves
+
+| Size | Bust (cm) | Waist (cm) | Length (cm) | USD |
+|---|---:|---:|---:|---:|
+| [4XL](https://lolitafetch.com/products/gothic-maid-wardrobe-plus-size-lolita-dress-sets?variant=47949557039265) | 115 | 103 | 94 | $33 |
+| [5XL](https://lolitafetch.com/products/gothic-maid-wardrobe-plus-size-lolita-dress-sets?variant=47949557072033) | 120 | 110 | 96 | $33 |
+
+### Gothic Maid Wardrobe · long
+
+Long dress with apron and detachable sleeves
+
+| Size | Bust (cm) | Waist (cm) | Length (cm) | USD |
+|---|---:|---:|---:|---:|
+| [4XL](https://lolitafetch.com/products/gothic-maid-wardrobe-plus-size-lolita-dress-sets?variant=47949557301409) | 115 | 103 | 130 | $33 |
+| [5XL](https://lolitafetch.com/products/gothic-maid-wardrobe-plus-size-lolita-dress-sets?variant=47949557334177) | 120 | 110 | 132 | $33 |
+
+### Does the matching blouse fit too?
+
+The 5XL Choco Mint Froufrou chart gives a bust range of 124–134 cm for the jumper skirt and a single figure of 124 cm for the short-sleeved blouse. Compare the blouse with one you can button comfortably. If you have one already, the mint JSK with its hat costs $19 less than the set.
+
+- [4XL set · 118 cm blouse bust · $57](https://lolitafetch.com/products/choco-mint-froufrou-plus-size-sweet-lolita-jsk-sets?variant=47949553860769)
+- [5XL set · 124 cm blouse bust · $57](https://lolitafetch.com/products/choco-mint-froufrou-plus-size-sweet-lolita-jsk-sets?variant=47949553893537)
+
+### [Which dresses have a 6XL option?](https://vibelau.github.io/lolitafetch/4xl/#six-xl)
+
+We found four jumper skirts with a 6XL option we could select. None of the four listings gave both a confirmed garment bust and waist for that size. Before ordering, ask for the finished bust, waist and length in centimetres. For shirring, ask for relaxed and stretched measurements.
+
+**Berry Country Picnic** · [Long JSK with belt · 6XL · $33](https://lolitafetch.com/products/berry-country-picnic-plus-size-sweet-lolita-jsk-set?variant=47949562871969)
+
+This option includes the belt. Choose a separate bundle if you need a bonnet or petticoat.
+
+**Starlight Nocturne by Jade Star River** · [Black JSK only · 6XL · $41](https://lolitafetch.com/products/jade-star-river-classic-lolita-jsk-star-moon-gold-stamping?variant=46960287547553)
+
+The back has shirring and adjustable lacing. The necklace, cuffs and headwear are separate options on the same page.
+
+**Pastel Bow Princess** · [Pink JSK only · 6XL · $42](https://lolitafetch.com/products/pastel-bow-princess-plus-size-sweet-lolita-jsk-sets?variant=47949571489953)
+
+The veil, train and hair ribbon come with the full set. Check the option name for a petticoat.
+
+**Moonlit Bridal** · [White JSK · 6XL · $42](https://lolitafetch.com/products/moonlit-bridal-plus-size-sweet-lolita-jsk-dress?variant=47949564280993)
+
+The label says “bust 130” without identifying whether it refers to the body or the dress. Leave that figure out of a garment comparison until confirmed.
 
 ## [Which blouse will tuck into a JSK?](https://vibelau.github.io/lolitafetch/4xl/#blouses)
 

@@ -1,0 +1,106 @@
+{
+  "op4": {
+    "url": "https://lolitafetch.com/products/strawberry-chantilly-plus-size-sweet-lolita-op-dress?variant=47949527023777",
+    "size": "4XL",
+    "usd": 51,
+    "bust": "122",
+    "waist": "102",
+    "length": "89",
+    "shoulder": "44–45"
+  },
+  "op5": {
+    "url": "https://lolitafetch.com/products/strawberry-chantilly-plus-size-sweet-lolita-op-dress?variant=47949527056545",
+    "size": "5XL",
+    "usd": 51,
+    "bust": "130",
+    "waist": "110",
+    "length": "90",
+    "shoulder": "45–46"
+  },
+  "set4": {
+    "url": "https://lolitafetch.com/products/choco-mint-froufrou-plus-size-sweet-lolita-jsk-sets?variant=47949553860769",
+    "size": "4XL",
+    "usd": 57,
+    "bust": "118–128",
+    "waist": "98–108",
+    "length": "92",
+    "blouse_bust": "118"
+  },
+  "set5": {
+    "url": "https://lolitafetch.com/products/choco-mint-froufrou-plus-size-sweet-lolita-jsk-sets?variant=47949553893537",
+    "size": "5XL",
+    "usd": 57,
+    "bust": "124–134",
+    "waist": "104–114",
+    "length": "92",
+    "blouse_bust": "124"
+  },
+  "mint4": {
+    "url": "https://lolitafetch.com/products/choco-mint-froufrou-plus-size-sweet-lolita-jsk-sets?variant=47949554647201",
+    "size": "4XL",
+    "usd": 38,
+    "bust": "118–128",
+    "waist": "98–108",
+    "length": "92"
+  },
+  "mint5": {
+    "url": "https://lolitafetch.com/products/choco-mint-froufrou-plus-size-sweet-lolita-jsk-sets?variant=47949554679969",
+    "size": "5XL",
+    "usd": 38,
+    "bust": "124–134",
+    "waist": "104–114",
+    "length": "92"
+  },
+  "short4": {
+    "url": "https://lolitafetch.com/products/gothic-maid-wardrobe-plus-size-lolita-dress-sets?variant=47949557039265",
+    "size": "4XL",
+    "usd": 33,
+    "bust": "115",
+    "waist": "103",
+    "length": "94"
+  },
+  "short5": {
+    "url": "https://lolitafetch.com/products/gothic-maid-wardrobe-plus-size-lolita-dress-sets?variant=47949557072033",
+    "size": "5XL",
+    "usd": 33,
+    "bust": "120",
+    "waist": "110",
+    "length": "96"
+  },
+  "long4": {
+    "url": "https://lolitafetch.com/products/gothic-maid-wardrobe-plus-size-lolita-dress-sets?variant=47949557301409",
+    "size": "4XL",
+    "usd": 33,
+    "bust": "115",
+    "waist": "103",
+    "length": "130"
+  },
+  "long5": {
+    "url": "https://lolitafetch.com/products/gothic-maid-wardrobe-plus-size-lolita-dress-sets?variant=47949557334177",
+    "size": "5XL",
+    "usd": 33,
+    "bust": "120",
+    "waist": "110",
+    "length": "132"
+  },
+  "berry": {
+    "url": "https://lolitafetch.com/products/berry-country-picnic-plus-size-sweet-lolita-jsk-set?variant=47949562871969",
+    "size": "6XL",
+    "usd": 33
+  },
+  "jade": {
+    "url": "https://lolitafetch.com/products/jade-star-river-classic-lolita-jsk-star-moon-gold-stamping?variant=46960287547553",
+    "size": "6XL",
+    "usd": 41
+  },
+  "pink": {
+    "url": "https://lolitafetch.com/products/pastel-bow-princess-plus-size-sweet-lolita-jsk-sets?variant=47949571489953",
+    "size": "6XL",
+    "usd": 42
+  },
+  "moon": {
+    "url": "https://lolitafetch.com/products/moonlit-bridal-plus-size-sweet-lolita-jsk-dress?variant=47949564280993",
+    "size": "6XL",
+    "usd": 42
+  }
+}
