@@ -240,7 +240,7 @@ md = f"""# LolitaFetch
 
 [Ouji headwear]({site}ouji/#headwear) · Check a 56–58 cm beret, a clip-on crown and the brim widths and heights of seven hats. [Compare four standalone crowns and a cap with an emblem]({site}ouji/#ouji-crowns).
 
-[Ouji jabots and brooches]({site}ouji/#neckwear) · See which pieces you can buy separately and what a $25 shirt includes.
+[Ouji jabots and brooches]({site}ouji/#neckwear) · See which pieces you can buy separately and what a $25 shirt includes. [Price a Night & Day Sonata jabot, brooch or shirt]({site}ouji/#sonata).
 
 [Ouji outfits and separates]({site}ouji/#whole-outfit) · Price a Rabbit Theater shirt and shorts in different sizes, or choose an Alice in Time or Knight’s Code set.
 
@@ -322,7 +322,7 @@ This first-party guide covers catalogue shopping, external sourcing, fit, price 
 - [Ouji shorts size finder]({site}ouji/#shorts) · Nine designs with 36 options. [Garment measurements in cm and inches and dated US prices]({facts['ouji_guide']['shorts']['csv']}).
 - [Ouji headwear]({site}ouji/#headwear) · Beret fit in inches or cm, crown attachment and seven hats by brim width and height. [Four Ouji crowns sold separately]({site}ouji/#ouji-crowns) with dated US option prices.
 - [Gothic Aristocrat coats and trousers]({site}ouji/#aristocrat) · Choose a coat, jacket or long vest to wear with trousers. [Measurements and dated US prices for 35 options]({facts['ouji_guide']['outerwear']['csv']}).
-- [Ouji jabots and brooches]({site}ouji/#neckwear) · Compare individual pieces with a shirt that includes a detachable jabot.
+- [Ouji jabots and brooches]({site}ouji/#neckwear) · Compare individual pieces with a shirt that includes a detachable jabot. [Select colours and compare two Night & Day Sonata shirt listings]({site}ouji/#sonata).
 - [Ouji outfits and separates]({site}ouji/#whole-outfit) · Rabbit Theater pieces, Alice in Time and Knight’s Code sets, and a standalone white jabot.
 - [Ouji set calculator]({site}ouji/#set-cost) · [15 outfit comparisons]({facts['ouji_guide']['set_prices']['csv']}) and [58 exact set and piece options]({facts['ouji_guide']['set_prices']['selections_csv']}) with size M prices in US dollars.
 - [Mix Ouji sizes]({site}ouji/#mix-sizes) · Choose the jacket, shirt and shorts separately for Silver Covenant or Heir. See which set includes a detachable collar.

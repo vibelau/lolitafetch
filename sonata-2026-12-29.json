@@ -1,0 +1,82 @@
+{
+  "white": {
+    "variant": "46761132851361",
+    "option": "White Jabot Only (one size) / One Size",
+    "url": "https://lolitafetch.com/products/ouji-lolita-princess-sleeve-shirt-pants-suit?variant=46761132851361",
+    "usd": 14,
+    "shirt_cm": null
+  },
+  "red": {
+    "variant": "46761132720289",
+    "option": "Red Jabot Only (one size) / One Size",
+    "url": "https://lolitafetch.com/products/ouji-lolita-princess-sleeve-shirt-pants-suit?variant=46761132720289",
+    "usd": 14,
+    "shirt_cm": null
+  },
+  "gold": {
+    "variant": "46761132458145",
+    "option": "Gold Brooch Only (one size) / One Size",
+    "url": "https://lolitafetch.com/products/ouji-lolita-princess-sleeve-shirt-pants-suit?variant=46761132458145",
+    "usd": 11,
+    "shirt_cm": null
+  },
+  "silver": {
+    "variant": "46761132589217",
+    "option": "Silver Brooch Only (one size) / One Size",
+    "url": "https://lolitafetch.com/products/ouji-lolita-princess-sleeve-shirt-pants-suit?variant=46761132589217",
+    "usd": 11,
+    "shirt_cm": null
+  },
+  "setS": {
+    "variant": "46761212346529",
+    "option": "White Shirt Only (without jabot) / S",
+    "url": "https://lolitafetch.com/products/ouji-lolita-princess-sleeve-shirt-pants-set?variant=46761212346529",
+    "usd": 63,
+    "shirt_cm": null
+  },
+  "setM": {
+    "variant": "46761212412065",
+    "option": "White Shirt Only (without jabot) / M",
+    "url": "https://lolitafetch.com/products/ouji-lolita-princess-sleeve-shirt-pants-set?variant=46761212412065",
+    "usd": 63,
+    "shirt_cm": null
+  },
+  "setL": {
+    "variant": "46761212379297",
+    "option": "White Shirt Only (without jabot) / L",
+    "url": "https://lolitafetch.com/products/ouji-lolita-princess-sleeve-shirt-pants-set?variant=46761212379297",
+    "usd": 63,
+    "shirt_cm": null
+  },
+  "suitS": {
+    "variant": "46761131180193",
+    "option": "White Shirt Only (without jabot) / S",
+    "url": "https://lolitafetch.com/products/ouji-lolita-princess-sleeve-shirt-pants-suit?variant=46761131180193",
+    "usd": 65,
+    "shirt_cm": {
+      "chest": 94,
+      "length": 60,
+      "sleeve": 60,
+      "shoulder": 35
+    }
+  },
+  "suitM": {
+    "variant": "46761131245729",
+    "option": "White Shirt Only (without jabot) / M",
+    "url": "https://lolitafetch.com/products/ouji-lolita-princess-sleeve-shirt-pants-suit?variant=46761131245729",
+    "usd": 65,
+    "shirt_cm": null
+  },
+  "suitL": {
+    "variant": "46761131212961",
+    "option": "White Shirt Only (without jabot) / L",
+    "url": "https://lolitafetch.com/products/ouji-lolita-princess-sleeve-shirt-pants-suit?variant=46761131212961",
+    "usd": 65,
+    "shirt_cm": {
+      "chest": 110,
+      "length": 64,
+      "sleeve": 63,
+      "shoulder": 38
+    }
+  }
+}

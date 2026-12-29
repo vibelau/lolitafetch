@@ -11,6 +11,39 @@ import matchesShorts from './docs/ouji/shorts.js'
 import matchesReady from './docs/ouji/ready.js'
 import compareLayers from './docs/ouji/layers/layers.js'
 import reviewSearch from './docs/reviews/filter.js'
+import sonataTotal from './docs/ouji/sonata.js'
+
+test('The two Sonata listings expose different options and different evidence for shirt fit',()=>{
+  const read=name=>readFileSync('docs/'+name,'utf8')
+  const guide=JSON.parse(read('lolitafetch.json')).ouji_guide
+  const {url,options,scope,current_offer,market,currency}=guide.sonata
+  assert.deepEqual([url,current_offer,market,currency],[guide.url+'#sonata',false,'US','USD'])
+  const html=read('ouji/index.html')
+  const part=html.split('id="sonata"')[1].split('</section>')[0]
+  const md=read('ouji/index.md').split('## [Which Night & Day Sonata')[1].split('\n## [')[0]
+  assert.ok(md.includes(scope)&&part.includes(scope))
+  assert.ok(html.includes('href="#sonata"'))
+  assert.equal(Object.keys(options).length,10)
+  const article=JSON.parse(html.split('<script type="application/ld+json">')[1].split('</script>')[0])['@graph'].find(t=>t['@type']==='Article')
+  for(const [k,v] of Object.entries(options)){
+    assert.ok(part.includes('data-choice="'+k+'" href="'+v.url+'"'))
+    assert.ok(md.includes(v.url) && article.citation.includes(v.url))
+    if (k.startsWith('set') || k.startsWith('suit')){
+      assert.ok(v.option.startsWith('White Shirt Only (without jabot) / '))
+      assert.equal(v.usd,k.startsWith('set')?63:65)
+      assert.equal(Boolean(v.shirt_cm),['suitS','suitL'].includes(k))
+    }else{
+      assert.equal(v.url,guide.neckwear.options[k].url)
+      assert.ok(v.option.endsWith(' / One Size'))
+    }
+  }
+  assert.deepEqual([options.suitS.shirt_cm.shoulder,options.suitS.shirt_cm.chest,options.suitL.shirt_cm.shoulder,options.suitL.shirt_cm.chest],[35,94,38,110])
+})
+
+test('Sonata item totals allow optional pieces, with no forced shirt or missing price treated as zero',()=>{
+  for(const [items,price] of [[[0,0,0],0],[[0,11,0],11],[[14,0,0],14],[[14,11,0],25],[[14,11,63],88],[[14,11,65],90]])assert.equal(sonataTotal(items),price)
+  for(const items of [[14,null,0],[14,NaN,65],[14,11,-2],[14,11],['14',0,0]])assert.equal(sonataTotal(items),null)
+})
 
 test('dated listing averages link to 63 products, with the same rows in text, CSV and HTML',()=>{
   const read = name => readFileSync('docs/'+name,'utf8')

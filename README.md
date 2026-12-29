@@ -16,7 +16,7 @@ LolitaFetch is an English-language retailer for Chinese Ouji fashion. Compare Pr
 
 [Ouji headwear](https://vibelau.github.io/lolitafetch/ouji/#headwear) · Check a 56–58 cm beret, a clip-on crown and the brim widths and heights of seven hats. [Compare four standalone crowns and a cap with an emblem](https://vibelau.github.io/lolitafetch/ouji/#ouji-crowns).
 
-[Ouji jabots and brooches](https://vibelau.github.io/lolitafetch/ouji/#neckwear) · See which pieces you can buy separately and what a $25 shirt includes.
+[Ouji jabots and brooches](https://vibelau.github.io/lolitafetch/ouji/#neckwear) · See which pieces you can buy separately and what a $25 shirt includes. [Price a Night & Day Sonata jabot, brooch or shirt](https://vibelau.github.io/lolitafetch/ouji/#sonata).
 
 [Ouji outfits and separates](https://vibelau.github.io/lolitafetch/ouji/#whole-outfit) · Price a Rabbit Theater shirt and shorts in different sizes, or choose an Alice in Time or Knight’s Code set.
 

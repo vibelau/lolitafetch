@@ -42,6 +42,7 @@ def render(root, base, source, shirts):
     for anchor, title, answer, keys in rows:
         options = [(f"{labels[k]} · ${prices[k]}", pieces[k]['url']) for k in keys]
         if anchor == 'neckwear':
+            options.append(('Choose a colour and price your pieces',base+'#sonata'))
             options.append(('See 14 jabots and brooches in photos',source))
             options.append(('Compare a jabot or brooch with delivery',base.removesuffix('ouji/')+'#compare'))
         if anchor == 'long-sleeves':
