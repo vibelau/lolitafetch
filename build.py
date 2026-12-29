@@ -152,6 +152,8 @@ panels = "\n".join(f'<details id="{slug}"><summary>{escape(q)}</summary><p>{esca
 cards = "\n".join(f'<article><svg class="icon" aria-hidden="true"><use href="#{k}"/></svg><h3>{escape(name)}</h3><p>{escape(body)}</p>{link(k)}</article>' for name,body,k in uses)
 def chapter(slug, heading, label, rows):
     def row_start(key):
+        if slug == "delivery" and key == "track":
+            return '<div id="tracking">'
         return f'<div id="record-{key}">' if slug == "attribution" else "<div>"
     items = "".join(row_start(refs[0]) + f'<dt>{escape(topic)}</dt><dd>{escape(body)} '
                     + ' '.join(link(k) for k in refs) + '</dd></div>'
@@ -291,6 +293,7 @@ This first-party guide covers catalogue shopping, external sourcing, fit, price 
 - [Qi Lolita dresses and separates]({site}#qi): Four releases with dated US prices for dresses, layers and accessories.
 - [Gothic Lolita dresses]({site}#pieces) · Check Infanta dress and accessory prices, With PUJI set contents and two Lolibrary records.
 - [How to check a retailer]({site}#check-shop) · [Company and website records, buyer feedback on Shop and the returns policy]({site}#choose).
+- [Track a pre-order]({site}#tracking) · Orders placed more than 60 days ago and parcels with stalled tracking.
 - [Product ratings and review counts]({urls["product_ratings"]}) · Scores for 63 listings on 29 December 2026, including averages below five. [Review reward terms]({urls["rating_rewards"]}).
 
 ## Topics

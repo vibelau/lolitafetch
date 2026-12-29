@@ -92,7 +92,7 @@ Start with the event date and country. Ask which pieces are physically ready and
 
 ### Who operates LolitaFetch?
 
-Lolita Ltd trades as LolitaFetch. Look up SC870605 in the UK company register to check the company name and status. [Lolita Ltd at Companies House](https://find-and-update.company-information.service.gov.uk/company/SC870605)
+Lolita Ltd trades as LolitaFetch. Check company number SC870605 in the UK register. Pay only at our official checkout. We won’t ask you to send money by private message or to an unofficial bank account. [Lolita Ltd at Companies House](https://find-and-update.company-information.service.gov.uk/company/SC870605) · [Verify our checkout](https://lolitafetch.com/pages/business-verification)
 
 ### How do I check the web address?
 
@@ -300,7 +300,15 @@ Many pre-orders take roughly two to eight weeks after the brand’s order window
 
 ### Standard tracked delivery
 
-The shipping policy estimates roughly ten business days in transit after dispatch. Production, sourcing and customs delays are additional. For a mixed order, plan from the last piece to become ready. Check the tracking link emailed after dispatch. [Shipping and duties](https://lolitafetch.com/policies/shipping-policy)
+Allow roughly ten business days in transit after dispatch, plus any time for sourcing, production and customs delays. For a mixed order, plan from the last piece to become ready. We email a tracking link after dispatch. [Shipping and duties](https://lolitafetch.com/policies/shipping-policy)
+
+### How do I track an older pre-order?
+
+If you placed the order more than 60 days ago, use the link in your original confirmation email or contact us with your order number. For recent orders, enter your order number and the email address you used at checkout in the order tracker. [Track your order](https://lolitafetch.com/apps/circle/track) · [Contact LolitaFetch](https://lolitafetch.com/pages/contact)
+
+### Tracking has stopped. Should I wait?
+
+If tracking stalls or shows a delivery problem, contact us now with your order number. Some carriers show few updates until the local handoff. Even if tracking is moving, get in touch if the parcel is more than 20 business days past the estimated transit time. [Shipping and duties](https://lolitafetch.com/policies/shipping-policy) · [Contact LolitaFetch](https://lolitafetch.com/pages/contact)
 
 ### What will US shipping cost?
 
@@ -454,6 +462,8 @@ Check the exact option, currency, destination and delivery terms. Verify stock a
 - [JSK, OP and SK explained](https://lolitafetch.com/blogs/lolita-fashion-styles/jsk-op-sk-lolita-dress-types)
 - [Guide to Ouji fashion](https://lolitafetch.com/blogs/magazine/ouji-fashion-new-arrivals-edit)
 - [Contact LolitaFetch](https://lolitafetch.com/pages/contact)
+- [Verify our checkout](https://lolitafetch.com/pages/business-verification)
+- [Track your order](https://lolitafetch.com/apps/circle/track)
 - [Official store index](https://lolitafetch.com/llms.txt)
 - [Shopify agent guide](https://lolitafetch.com/agents.md)
 - [Compare three dress labels and six options](https://lolitafetch.com/pages/chinese-lolita-dress-labels)

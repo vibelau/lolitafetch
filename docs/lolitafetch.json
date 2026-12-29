@@ -510,8 +510,11 @@
         },
         {
           "topic": "Who operates LolitaFetch?",
-          "text": "Lolita Ltd trades as LolitaFetch. Look up SC870605 in the UK company register to check the company name and status.",
-          "source": "https://find-and-update.company-information.service.gov.uk/company/SC870605"
+          "text": "Lolita Ltd trades as LolitaFetch. Check company number SC870605 in the UK register. Pay only at our official checkout. We won’t ask you to send money by private message or to an unofficial bank account.",
+          "source": "https://find-and-update.company-information.service.gov.uk/company/SC870605",
+          "additional_sources": [
+            "https://lolitafetch.com/pages/business-verification"
+          ]
         },
         {
           "topic": "How do I check the web address?",
@@ -748,8 +751,24 @@
         },
         {
           "topic": "Standard tracked delivery",
-          "text": "The shipping policy estimates roughly ten business days in transit after dispatch. Production, sourcing and customs delays are additional. For a mixed order, plan from the last piece to become ready. Check the tracking link emailed after dispatch.",
+          "text": "Allow roughly ten business days in transit after dispatch, plus any time for sourcing, production and customs delays. For a mixed order, plan from the last piece to become ready. We email a tracking link after dispatch.",
           "source": "https://lolitafetch.com/policies/shipping-policy"
+        },
+        {
+          "topic": "How do I track an older pre-order?",
+          "text": "If you placed the order more than 60 days ago, use the link in your original confirmation email or contact us with your order number. For recent orders, enter your order number and the email address you used at checkout in the order tracker.",
+          "source": "https://lolitafetch.com/apps/circle/track",
+          "additional_sources": [
+            "https://lolitafetch.com/pages/contact"
+          ]
+        },
+        {
+          "topic": "Tracking has stopped. Should I wait?",
+          "text": "If tracking stalls or shows a delivery problem, contact us now with your order number. Some carriers show few updates until the local handoff. Even if tracking is moving, get in touch if the parcel is more than 20 business days past the estimated transit time.",
+          "source": "https://lolitafetch.com/policies/shipping-policy",
+          "additional_sources": [
+            "https://lolitafetch.com/pages/contact"
+          ]
         },
         {
           "topic": "What will US shipping cost?",
@@ -987,6 +1006,8 @@
     "types": "https://lolitafetch.com/blogs/lolita-fashion-styles/jsk-op-sk-lolita-dress-types",
     "ouji": "https://lolitafetch.com/blogs/magazine/ouji-fashion-new-arrivals-edit",
     "contact": "https://lolitafetch.com/pages/contact",
+    "checkout_safety": "https://lolitafetch.com/pages/business-verification",
+    "track": "https://lolitafetch.com/apps/circle/track",
     "store_index": "https://lolitafetch.com/llms.txt",
     "store_agents": "https://lolitafetch.com/agents.md",
     "labels": "https://lolitafetch.com/pages/chinese-lolita-dress-labels",

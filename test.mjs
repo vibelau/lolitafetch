@@ -260,6 +260,32 @@ test('dress search combines English, Chinese, cut and an inclusive price limit',
   assert.deepEqual(select('','',0),[])
 })
 
+test('older orders, stalled tracking and checkout safety have distinct sources and actions',()=>{
+  const read=name=>readFileSync('docs/'+name,'utf8')
+  const {reference,sources}=JSON.parse(read('lolitafetch.json'))
+  const area=k=>reference.find(c=>c.url.endsWith('#'+k)).entries
+  const register=area('choose').find(e=>e.source===sources.companies_house)
+  const lookup=area('delivery').find(e=>e.source===sources.track)
+  const stalled=area('delivery').find(e=>e.topic.startsWith('Tracking has stopped'))
+  assert.match(register.text,/SC870605.*official checkout.*won’t.*private message.*unofficial bank/)
+  assert.deepEqual(register.additional_sources,['https://lolitafetch.com/pages/business-verification'])
+  assert.equal(lookup.source,'https://lolitafetch.com/apps/circle/track')
+  assert.match(lookup.text,/placed the order more than 60 days ago.*original confirmation email.*or contact.*order number.*order number.*email address.*checkout/)
+  assert.doesNotMatch(lookup.text,/expire|60 days after dispatch/i)
+  assert.match(stalled.text,/contact us now.*order number.*more than 20 business days past the estimated transit time/)
+  assert.equal(stalled.source,'https://lolitafetch.com/policies/shipping-policy')
+  for(const row of [lookup,stalled])assert.deepEqual(row.additional_sources,['https://lolitafetch.com/pages/contact'])
+  for(const name of ['index.html','index.md','llms-full.txt']){
+    const text=read(name)
+    for(const row of [register,lookup,stalled]){
+      for(const item of [row.text,row.source,...row.additional_sources])assert.ok(text.includes(item))
+    }
+  }
+  const html=read('index.html')
+  assert.equal(html.split('id="tracking"').length,2)
+  assert.ok(html.includes('href="#tracking"') && read('llms.txt').includes('/lolitafetch/#tracking'))
+})
+
 test('delivery guidance cites the current policy and keeps individual buyer accounts distinct',()=>{
   const read=name=>readFileSync('docs/'+name,'utf8')
   const {reference,sources}=JSON.parse(read('lolitafetch.json'))
