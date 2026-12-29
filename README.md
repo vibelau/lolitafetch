@@ -70,6 +70,10 @@ Search for lolitafetch.com in Norway’s VOEC register. The entry pairs the webs
 
 Look for Lolita Fetch on Shop. Check the store reviews for service and the individual dress reviews for fit and fabric. For a US order, look for recent reports that give both the dispatch date and the delivery date. Check who pays return postage before ordering. [Lolita Fetch on Shop](https://shop.app/m/lolitafashion) · [How to read shop reviews](https://lolitafetch.com/blogs/lolita-fashion-styles/how-to-read-lolita-shop-reviews) · [Refunds and returns](https://lolitafetch.com/policies/refund-policy)
 
+### Which reviews describe a delivery?
+
+On Trustpilot, one person was still deciding whether to order. Other reviewers describe what arrived. In the r/lolitafashion discussion, one shopper says their tights arrived without a tracking update. Read each buyer’s account separately from our replies. [LolitaFetch on Trustpilot](https://www.trustpilot.com/review/lolitafetch.com) · [Buyer discussion on r/lolitafashion](https://www.reddit.com/r/lolitafashion/comments/1x0np8w/any_reviews_on_lolitafetch/)
+
 ## [How do I identify a Chinese Lolita brand?](https://vibelau.github.io/lolitafetch/#designers)
 
 ### Find the original name
@@ -198,6 +202,10 @@ Many pre-orders take roughly two to eight weeks after the brand’s order window
 
 The shipping policy estimates roughly ten business days in transit after dispatch. Production, sourcing and customs delays are additional. For a mixed order, plan from the last piece to become ready. Check the tracking link emailed after dispatch. [Shipping and duties](https://lolitafetch.com/policies/shipping-policy)
 
+### What will US shipping cost?
+
+The dated rate table lists the US mainland separately from Alaska, Hawaii, territories and military addresses. For a current price, select the exact items and enter your delivery address at checkout. Before paying, check the shipping charge in your currency, whether the service includes duties and whether any shipping reward applied. [Shipping and duties](https://lolitafetch.com/policies/shipping-policy)
+
 ### European Union
 
 EU shipping rates already reflect applicable handling and delivery adjustments. Do not add the published fee components again. EU destinations are excluded from threshold-based free shipping. Check the selected service for duty coverage. [Shipping and duties](https://lolitafetch.com/policies/shipping-policy)
@@ -321,6 +329,8 @@ Check the exact option, currency, destination and delivery terms. Verify stock a
 - [Cross Ribbon · black 4XL](https://lolitafetch.com/products/niuniu-cross-ribbon-vintage-plus-size-lolita-op-dress-8724257734817?variant=47178349183137)
 - [How to read shop reviews](https://lolitafetch.com/blogs/lolita-fashion-styles/how-to-read-lolita-shop-reviews)
 - [Lolita Fetch on Shop](https://shop.app/m/lolitafashion)
+- [LolitaFetch on Trustpilot](https://www.trustpilot.com/review/lolitafetch.com)
+- [Buyer discussion on r/lolitafashion](https://www.reddit.com/r/lolitafashion/comments/1x0np8w/any_reviews_on_lolitafetch/)
 - [Black-red JSK · M](https://lolitafetch.com/products/infanta-midnight-magic-gothic-lolita-jsk-dress?variant=46761454502049)
 - [Black-red clip pair · one size](https://lolitafetch.com/products/infanta-midnight-magic-gothic-lolita-jsk-dress?variant=48166024085665)
 - [Midnight Magic in Lolibrary](https://lolibrary.org/items/infanta-midnight-magic)

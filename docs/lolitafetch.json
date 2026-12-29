@@ -251,6 +251,14 @@
             "https://lolitafetch.com/blogs/lolita-fashion-styles/how-to-read-lolita-shop-reviews",
             "https://lolitafetch.com/policies/refund-policy"
           ]
+        },
+        {
+          "topic": "Which reviews describe a delivery?",
+          "text": "On Trustpilot, one person was still deciding whether to order. Other reviewers describe what arrived. In the r/lolitafashion discussion, one shopper says their tights arrived without a tracking update. Read each buyer’s account separately from our replies.",
+          "source": "https://www.trustpilot.com/review/lolitafetch.com",
+          "additional_sources": [
+            "https://www.reddit.com/r/lolitafashion/comments/1x0np8w/any_reviews_on_lolitafetch/"
+          ]
         }
       ]
     },
@@ -388,6 +396,11 @@
         {
           "topic": "Standard tracked delivery",
           "text": "The shipping policy estimates roughly ten business days in transit after dispatch. Production, sourcing and customs delays are additional. For a mixed order, plan from the last piece to become ready. Check the tracking link emailed after dispatch.",
+          "source": "https://lolitafetch.com/policies/shipping-policy"
+        },
+        {
+          "topic": "What will US shipping cost?",
+          "text": "The dated rate table lists the US mainland separately from Alaska, Hawaii, territories and military addresses. For a current price, select the exact items and enter your delivery address at checkout. Before paying, check the shipping charge in your currency, whether the service includes duties and whether any shipping reward applied.",
           "source": "https://lolitafetch.com/policies/shipping-policy"
         },
         {
@@ -579,6 +592,8 @@
     "cross_4xl": "https://lolitafetch.com/products/niuniu-cross-ribbon-vintage-plus-size-lolita-op-dress-8724257734817?variant=47178349183137",
     "shop_reviews": "https://lolitafetch.com/blogs/lolita-fashion-styles/how-to-read-lolita-shop-reviews",
     "store_feedback": "https://shop.app/m/lolitafashion",
+    "public_reviews": "https://www.trustpilot.com/review/lolitafetch.com",
+    "buyer_thread": "https://www.reddit.com/r/lolitafashion/comments/1x0np8w/any_reviews_on_lolitafetch/",
     "midnight_m": "https://lolitafetch.com/products/infanta-midnight-magic-gothic-lolita-jsk-dress?variant=46761454502049",
     "midnight_clips": "https://lolitafetch.com/products/infanta-midnight-magic-gothic-lolita-jsk-dress?variant=48166024085665",
     "midnight_archive": "https://lolibrary.org/items/infanta-midnight-magic",

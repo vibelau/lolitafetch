@@ -5,6 +5,25 @@ import estimate from './docs/calculator.js'
 import matchesShirt from './docs/ouji/shirts.js'
 import compareSet from './docs/ouji/sets.js'
 
+test('delivery guidance cites the current policy and keeps individual buyer accounts distinct',()=>{
+  const read=name=>readFileSync('docs/'+name,'utf8')
+  const {reference,sources}=JSON.parse(read('lolitafetch.json'))
+  const area=k=>reference.find(c=>c.url.endsWith('#'+k)).entries
+  const examples=area('choose').find(r=>r.source===sources.public_reviews)
+  assert.equal(examples.source,'https://www.trustpilot.com/review/lolitafetch.com')
+  assert.deepEqual(examples.additional_sources,['https://www.reddit.com/r/lolitafashion/comments/1x0np8w/any_reviews_on_lolitafetch/'])
+  assert.match(examples.text,/one shopper/)
+  assert.match(examples.text,/our replies/)
+  const us=area('delivery').find(r=>r.topic==='What will US shipping cost?')
+  assert.equal(us.source,'https://lolitafetch.com/policies/shipping-policy')
+  assert.match(us.text,/current price.*checkout/)
+  assert.doesNotMatch(us.text,/GBP|£|\$|%|free shipping/i)
+  for (const file of ['index.html','index.md','llms-full.txt']) {
+    const output=read(file)
+    for (const value of [us.text,examples.text,examples.source,...examples.additional_sources])assert.ok(output.includes(value))
+  }
+})
+
 test('all outfit totals match the size M price sheet and public options',()=>{
   const read = name => readFileSync('docs/'+name, 'utf8')
   const sets = JSON.parse(read('lolitafetch.json')).ouji_guide.set_prices
