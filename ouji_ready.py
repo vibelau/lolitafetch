@@ -16,9 +16,10 @@ title='How can I buy an Ouji outfit without a preorder?'
 answer=('At LolitaFetch, the Princess Chronicles Night Instructions shirt in S and shorts in M cost $49 together. '
         'Both said Ready Stock. The shirt measures 99 cm around the chest. The shorts measure 72–76 cm at the waist and 94 cm at the hips.')
 dates='US prices on December 29, 2026, before shipping and discounts. Recheck both pieces before ordering.'
-timing=('Ready Stock can mean the brand holds the item. Allow about 3 UK business days for LolitaFetch to source, inspect and dispatch, '
-        'then about 10 business days for standard international shipping. A preorder can delay the whole parcel. '
-        'Confirm timing before prom. Arrival dates are estimates.')
+timing=('Ready Stock can mean the brand holds the item. Allow about 3 UK business days for sourcing and dispatch. '
+        'For standard international shipping after dispatch, the policy estimates about 10 business days. '
+        'The FAQ gives a range of 8–15 business days. A preorder can delay the whole parcel. '
+        'Confirm timing before prom and allow extra time for customs. Arrival dates are estimates.')
 def sizes(values):
     return ''.join(f'<option value="{x:g}">{x:g} cm · {x/2.54:.1f} in</option>' for x in sorted(values))
 def table(items):
@@ -54,12 +55,12 @@ def render(root,folder,base,urls):
     shorts,=[r for r in rows if r['series']=='Night Instructions' and r['item']=='shorts' and r['cut']=='M']
     assert (sample['usd'],shorts['usd'],sample['cm']['bust'],shorts['cm']['waist'],shorts['cm']['hips'])==(28,21,'99','72-76','94')
     name='ready-ouji-pairs-'+d['observed']+'.csv'
-    d.update(url=base+'#ready-ouji',csv=base+name,source=urls['ouji_ready'],shipping=urls['shipping'],
+    d.update(url=base+'#ready-ouji',csv=base+name,source=urls['ouji_ready'],shipping=urls['shipping'],faq=urls['faq'],
              question=title,summary=answer,scope=dates,dispatch=timing)
     blocks=[]
     md=[f'## [{title}]({d["url"]})',answer,dates,
         f'[Shirt S · $28]({sample["url"]}) · [Shorts M · $21]({shorts["url"]})',timing,
-        f'[US size links]({d["source"]}) · [Dispatch policy]({d["shipping"]}) · [Prom guide]({urls["ouji_prom"]}) · [All 68 pairings]({d["csv"]})',
+        f'[US size links]({d["source"]}) · [Dispatch policy]({d["shipping"]}) · [Delivery FAQ]({d["faq"]}) · [Prom guide]({urls["ouji_prom"]}) · [All 68 pairings]({d["csv"]})',
         'Finished garment measurements in centimetres. Allow 2–4 cm for measurement variation. Men and Women indicate the maker’s cuts.']
     pairs=[]
     for series,bottom,note in groups:
@@ -86,6 +87,6 @@ def render(root,folder,base,urls):
         return {float(r['cm'][key]) for r in rows if key in r['cm']}
     block=Template((root/'ready.html').read_text()).substitute(
         title=title,answer=answer,timing=timing,dates=dates,stock=d['source'],shipping=d['shipping'],event=urls['ouji_prom'],
-        shirt=sample['url'],shorts=shorts['url'],groups=''.join(blocks),csv=name,
+        shirt=sample['url'],shorts=shorts['url'],faq=d['faq'],groups=''.join(blocks),csv=name,
         chest=sizes(values('bust')),hips=sizes(values('hips')),waist=sizes(range(64,85)))
     return d,block,'\n\n'.join(md)

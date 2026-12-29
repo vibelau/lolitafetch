@@ -1022,7 +1022,8 @@ test('68 ready-stock combinations link two pieces from one series with their exa
   assert.equal(dataset.temporalCoverage,data.observed)
   assert.equal(data.current_offer,false)
   assert.ok(read('index.html').includes('href="ouji/#ready-ouji"'))
-  for (const x of [data.source,data.shipping,data.dispatch,data.scope]) {
+  assert.match(data.dispatch,/3 UK business days.*after dispatch.*10 business days.*8–15 business days/)
+  for (const x of [data.source,data.shipping,data.faq,data.dispatch,data.scope]) {
     assert.ok(html.includes(x) && md.includes(x))
   }
   const options=new Map(data.options.map(o=>[o.url,o]))
