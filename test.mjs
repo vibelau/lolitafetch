@@ -829,6 +829,17 @@ test('Lost Alice puts the measured M coat first and keeps the alternate listing 
     assert.ok(part.includes(ordered[0]) && part.indexOf(ordered[0]) < part.indexOf(ordered[1]))
   }
 })
+test('the event and Ouji guides link to the shop by size and retain the dispatch caveat', () => {
+  const read = path => readFileSync('docs/'+path,'utf8')
+  const data=JSON.parse(read('lolitafetch.json'))
+  const dest='https://lolitafetch.com/pages/ready-stock-ouji'
+  assert.equal(data.sources.ouji_ready,dest)
+  const entry=data.ouji_guide.questions.find(r=>r.source===dest)
+  assert.match(entry.answer,/S shirt measures 91 cm.*M shorts measure 72 cm.*92 cm.*December 29, 2026/)
+  for(const page of ['index.html','ouji/index.html']) assert.ok(read(page).includes('href="'+dest+'"'))
+  for(const page of ['index.md','ouji/index.md','llms.txt','llms-full.txt']) assert.ok(read(page).includes(dest))
+  assert.ok(read('ouji/index.md').includes('Confirm dispatch before relying on a delivery date'))
+})
 test('guide links identify the cited garment, size and piece', () => {
   const data = JSON.parse(readFileSync('docs/lolitafetch.json','utf8'))
   const options = {rabbit:'46761395683489',cincher:'46761395552417',bunny:'46884975739041',

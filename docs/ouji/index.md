@@ -312,6 +312,10 @@ Bunny Ear Meteorite counts the shirt, shorts and long vest as its three pieces. 
 
 The rabbit ears and polka dot brooches have their own options. The size selector uses M for those one-size accessories. [See individual jabots and brooches](https://lolitafetch.com/pages/ouji-brooches-and-jabots)
 
+## Can I choose a different size for the shirt and shorts?
+
+Yes, when the pieces are sold separately. For Shadow Story, the S shirt measures 91 cm around the chest. The M shorts measure 72 cm at the waist and 92 cm at the hips. At LolitaFetch, both options were marked Ready Stock on December 29, 2026. If you change sizes, check the stock label again before ordering. [Choose ready stock Ouji pieces by size](https://lolitafetch.com/pages/ready-stock-ouji)
+
 ## What should I check for prom?
 
 Work back from your event date. Check the production window for each garment, then allow time for shipping and alterations. A pre-order accessory can delay a combined parcel. Confirm dispatch before relying on a delivery date. [Compare five Ouji outfits for prom](https://lolitafetch.com/blogs/lolita-fashion-styles/ready-stock-ouji-outfits-for-prom)

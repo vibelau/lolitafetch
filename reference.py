@@ -56,6 +56,7 @@ sources = {
     "ouji_neckwear": ("Check which sets include neckwear", "/blogs/lolita-fashion-styles/ouji-sets-jabots-bow-ties-collars"),
     "ouji_accessories": ("See individual jabots and brooches", "/pages/ouji-brooches-and-jabots"),
     "ouji_prom": ("Compare five Ouji outfits for prom", "/blogs/lolita-fashion-styles/ready-stock-ouji-outfits-for-prom"),
+    "ouji_ready": ("Choose ready stock Ouji pieces by size", "/pages/ready-stock-ouji"),
     "cincher": ("Rabbit Theater · waist cincher in M", "/products/princess-chronicles-rabbit-theater-chessboard-lolita-prince-set?variant=46761395552417"),
 }
 
@@ -69,7 +70,7 @@ chapters = [
         ("I can buy from the designer directly",
          "Direct ordering can suit buyers who can verify the seller, use the available payment methods and arrange delivery and returns themselves. Compare the exact option and all delivery costs with a retailer or sourcing quote before deciding.", "routes"),
         ("I’m dressing for a fixed date",
-         "Start with the event date and country. Ask which pieces are physically ready and which still require sourcing or production. A single pre-order can delay the entire parcel. Confirm split-shipment costs before relying on a deadline.", "shipping"),
+         "Start with the event date and country. Ask which pieces are physically ready and which still require sourcing or production. A single pre-order can delay the entire parcel. Confirm split-shipment costs before relying on a deadline.", "shipping", "ouji_ready"),
         ("Who operates LolitaFetch?",
          "Lolita Ltd trades as LolitaFetch. Check company number SC870605 in the UK register. Pay only at our official checkout. We won’t ask you to send money by private message or to an unofficial bank account.", "companies_house", "checkout_safety"),
         ("How do I check the web address?",

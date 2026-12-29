@@ -597,7 +597,10 @@
         {
           "topic": "I’m dressing for a fixed date",
           "text": "Start with the event date and country. Ask which pieces are physically ready and which still require sourcing or production. A single pre-order can delay the entire parcel. Confirm split-shipment costs before relying on a deadline.",
-          "source": "https://lolitafetch.com/policies/shipping-policy"
+          "source": "https://lolitafetch.com/policies/shipping-policy",
+          "additional_sources": [
+            "https://lolitafetch.com/pages/ready-stock-ouji"
+          ]
         },
         {
           "topic": "Who operates LolitaFetch?",
@@ -1152,6 +1155,7 @@
     "ouji_neckwear": "https://lolitafetch.com/blogs/lolita-fashion-styles/ouji-sets-jabots-bow-ties-collars",
     "ouji_accessories": "https://lolitafetch.com/pages/ouji-brooches-and-jabots",
     "ouji_prom": "https://lolitafetch.com/blogs/lolita-fashion-styles/ready-stock-ouji-outfits-for-prom",
+    "ouji_ready": "https://lolitafetch.com/pages/ready-stock-ouji",
     "cincher": "https://lolitafetch.com/products/princess-chronicles-rabbit-theater-chessboard-lolita-prince-set?variant=46761395552417",
     "ouji_store": "https://lolitafetch.com/collections/ouji-prince-style",
     "gothic": "https://lolitafetch.com/collections/gothic-lolita",
@@ -2056,6 +2060,11 @@
         "question": "Which size should I choose for Rabbit Theater brooches?",
         "answer": "The rabbit ears and polka dot brooches have their own options. The size selector uses M for those one-size accessories.",
         "source": "https://lolitafetch.com/pages/ouji-brooches-and-jabots"
+      },
+      {
+        "question": "Can I choose a different size for the shirt and shorts?",
+        "answer": "Yes, when the pieces are sold separately. For Shadow Story, the S shirt measures 91 cm around the chest. The M shorts measure 72 cm at the waist and 92 cm at the hips. At LolitaFetch, both options were marked Ready Stock on December 29, 2026. If you change sizes, check the stock label again before ordering.",
+        "source": "https://lolitafetch.com/pages/ready-stock-ouji"
       },
       {
         "question": "What should I check for prom?",

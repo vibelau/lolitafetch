@@ -113,6 +113,7 @@ summary,.files a{font-size:17px}.files span{font-size:14px}
 .reference dt{font:normal 24px/1.25 Georgia,serif;letter-spacing:-.025em}
 .reference dd{margin:0;max-width:74ch}
 .reference dd .ref{display:block;margin-top:10px}
+.reference dd>.ref{width:fit-content;max-width:100%;min-height:44px;margin-top:0;padding:10px 0;overflow-wrap:anywhere}
 .examples{padding:0 0 66px;border-bottom:0}
 .examples table{width:100%;border-collapse:collapse;text-align:left;font-variant-numeric:tabular-nums}
 .examples th,.examples td{padding:14px 0;border-bottom:1px solid var(--line);font-weight:500}

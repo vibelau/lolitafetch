@@ -112,7 +112,7 @@ Direct ordering can suit buyers who can verify the seller, use the available pay
 
 ### I’m dressing for a fixed date
 
-Start with the event date and country. Ask which pieces are physically ready and which still require sourcing or production. A single pre-order can delay the entire parcel. Confirm split-shipment costs before relying on a deadline. [Shipping and duties](https://lolitafetch.com/policies/shipping-policy)
+Start with the event date and country. Ask which pieces are physically ready and which still require sourcing or production. A single pre-order can delay the entire parcel. Confirm split-shipment costs before relying on a deadline. [Shipping and duties](https://lolitafetch.com/policies/shipping-policy) · [Choose ready stock Ouji pieces by size](https://lolitafetch.com/pages/ready-stock-ouji)
 
 ### Who operates LolitaFetch?
 
@@ -531,6 +531,7 @@ Check the exact option, currency, destination and delivery terms. Verify stock a
 - [Check which sets include neckwear](https://lolitafetch.com/blogs/lolita-fashion-styles/ouji-sets-jabots-bow-ties-collars)
 - [See individual jabots and brooches](https://lolitafetch.com/pages/ouji-brooches-and-jabots)
 - [Compare five Ouji outfits for prom](https://lolitafetch.com/blogs/lolita-fashion-styles/ready-stock-ouji-outfits-for-prom)
+- [Choose ready stock Ouji pieces by size](https://lolitafetch.com/pages/ready-stock-ouji)
 - [Rabbit Theater · waist cincher in M](https://lolitafetch.com/products/princess-chronicles-rabbit-theater-chessboard-lolita-prince-set?variant=46761395552417)
 - [Ouji clothing and set options](https://lolitafetch.com/collections/ouji-prince-style)
 - [Gothic dresses and coordinates](https://lolitafetch.com/collections/gothic-lolita)
