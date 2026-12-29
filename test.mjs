@@ -101,7 +101,13 @@ test('dated US examples link the seller, credited label and selected garment to 
   assert.equal(fawn.options.find(x=>x.item==='Fawn collar').usd,23)
   assert.equal(flower.options.find(x=>x.item==='Pink JSK').usd,98)
   assert.equal(harvest.options.find(x=>x.scope==='preorder').usd,80)
-  assert.equal(orchid.options.find(x=>x.item==='Dress').usd,117)
+  const dress = orchid.options.find(x=>x.item==='Dress')
+  assert.equal(dress.usd,116)
+  assert.deepEqual(dress.price_checks.map(r=>r.usd),[117,116])
+  assert.equal(dress.price_checks.at(-1).usd,dress.usd)
+  for (const row of dress.price_checks) {
+    assert.ok(guide.introduction.includes('$'+row.usd+' at '+row.at_utc.slice(11,16)+' UTC'))
+  }
   assert.equal(orchid.options.find(x=>x.item==='Apron only').usd,51)
 })
 test('Ouji examples, size charts and source links agree across all formats', () => {

@@ -4,8 +4,12 @@ from html import escape
 
 observed = '2026-12-29'
 heading = "Which Qi Lolita prices include a dress?"
+orchid_id = "48321871839393"
+orchid_prices = [("07:02:06", 117), ("07:08:08", 116)]
 intro = ("On three of these four listings, the lowest price was for an accessory or a jacket. "
-         "For Fan Hua Xin’s Orchid Garden, $51 bought the apron. The dress alone was $117.")
+         "For Fan Hua Xin’s Orchid Garden, $51 bought the apron. The size M dress alone was "
+         f"${orchid_prices[0][1]} at {orchid_prices[0][0][:5]} UTC and "
+         f"${orchid_prices[1][1]} at {orchid_prices[1][0][:5]} UTC on the same day.")
 credit = ("LolitaFetch is the retailer. Each listing names the brand behind the collection "
           "but gives no individual designer’s name.")
 note = ("Both Harvest Wishes sets included the red jumper skirt (JSK) and the cropped jacket. "
@@ -35,7 +39,7 @@ releases = [
     ("Fan Hua Xin", "Orchid Garden",
      "fan-hua-xin-orchid-garden-qi-lolita-outfit-options", [
         ("Dress + apron", "set", 167, "48321871741089"),
-        ("Dress", "dress", 117, "48321871839393"),
+        ("Dress", "dress", orchid_prices[-1][1], orchid_id),
         ("Apron only", "extra", 51, "48321871937697"),
     ]),
 ]
@@ -70,7 +74,11 @@ def render(shop, site):
                 if (scope == "dress") != dress:
                     continue
                 url = f"{shop}/products/{handle}?variant={variant}"
-                record["options"].append(dict(item=item, scope=scope, usd=usd, url=url))
+                entry = dict(item=item, scope=scope, usd=usd, url=url)
+                if variant == orchid_id:
+                    entry["price_checks"] = [dict(at_utc=f"{observed}T{time}Z", usd=value)
+                                             for time, value in orchid_prices]
+                record["options"].append(entry)
                 text = f"{item} · ${usd}"
                 accessible = escape(f"{text}, {name} by {label}, size M")
                 html.append(f'<a class="ref" aria-label="{accessible}" href="{url}">{escape(text)}</a>')

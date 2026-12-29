@@ -80,7 +80,7 @@ Ouji is a prince-inspired style built around a shirt, waistcoat and tailored sho
 
 ## [Which Qi Lolita prices include a dress?](https://vibelau.github.io/lolitafetch/#qi)
 
-On three of these four listings, the lowest price was for an accessory or a jacket. For Fan Hua Xin’s Orchid Garden, $51 bought the apron. The dress alone was $117.
+On three of these four listings, the lowest price was for an accessory or a jacket. For Fan Hua Xin’s Orchid Garden, $51 bought the apron. The size M dress alone was $117 at 07:02 UTC and $116 at 07:08 UTC on the same day.
 
 US storefront prices in dollars on 29 December 2026, before shipping. Links open size M. Check the current price and size before ordering.
 
@@ -101,7 +101,7 @@ US storefront prices in dollars on 29 December 2026, before shipping. Links open
 
 ### Orchid Garden · Fan Hua Xin
 
-- Dress alone — [Dress · $117](https://lolitafetch.com/products/fan-hua-xin-orchid-garden-qi-lolita-outfit-options?variant=48321871839393)
+- Dress alone — [Dress · $116](https://lolitafetch.com/products/fan-hua-xin-orchid-garden-qi-lolita-outfit-options?variant=48321871839393)
 - Sets and separates — [Dress + apron · $167](https://lolitafetch.com/products/fan-hua-xin-orchid-garden-qi-lolita-outfit-options?variant=48321871741089), [Apron only · $51](https://lolitafetch.com/products/fan-hua-xin-orchid-garden-qi-lolita-outfit-options?variant=48321871937697)
 
 Both Harvest Wishes sets included the red jumper skirt (JSK) and the cropped jacket. Only the $80 option was marked for preorder. Ask about dispatch dates before choosing either set.

@@ -78,7 +78,7 @@
       "current_offer": false,
       "selection_size": "M",
       "seller": "LolitaFetch",
-      "introduction": "On three of these four listings, the lowest price was for an accessory or a jacket. For Fan Hua Xin’s Orchid Garden, $51 bought the apron. The dress alone was $117.",
+      "introduction": "On three of these four listings, the lowest price was for an accessory or a jacket. For Fan Hua Xin’s Orchid Garden, $51 bought the apron. The size M dress alone was $117 at 07:02 UTC and $116 at 07:08 UTC on the same day.",
       "credit": "LolitaFetch is the retailer. Each listing names the brand behind the collection but gives no individual designer’s name.",
       "note": "Both Harvest Wishes sets included the red jumper skirt (JSK) and the cropped jacket. Only the $80 option was marked for preorder. Ask about dispatch dates before choosing either set.",
       "collection": "https://lolitafetch.com/collections/qi-lolita",
@@ -170,8 +170,18 @@
             {
               "item": "Dress",
               "scope": "dress",
-              "usd": 117,
-              "url": "https://lolitafetch.com/products/fan-hua-xin-orchid-garden-qi-lolita-outfit-options?variant=48321871839393"
+              "usd": 116,
+              "url": "https://lolitafetch.com/products/fan-hua-xin-orchid-garden-qi-lolita-outfit-options?variant=48321871839393",
+              "price_checks": [
+                {
+                  "at_utc": "2026-12-29T07:02:06Z",
+                  "usd": 117
+                },
+                {
+                  "at_utc": "2026-12-29T07:08:08Z",
+                  "usd": 116
+                }
+              ]
             },
             {
               "item": "Dress + apron",
