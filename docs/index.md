@@ -10,6 +10,8 @@ LolitaFetch is an English-language retailer for Chinese Ouji fashion. Compare Pr
 
 [Ouji headwear](https://vibelau.github.io/lolitafetch/ouji/#headwear) · Check a 56–58 cm beret, a clip-on crown and the brim widths and heights of seven hats.
 
+[Ouji set calculator](https://vibelau.github.io/lolitafetch/ouji/#set-cost) · Choose the pieces you still need from 15 outfits. [Download the US price comparison in size M](https://vibelau.github.io/lolitafetch/ouji/ouji-sets-2026-12-29.csv)
+
 [Ouji shirt size finder](https://vibelau.github.io/lolitafetch/ouji/#shirts) · Compare 30 choices from four brands by shoulder, chest, waist and sleeve. [Download measurements in both units](https://vibelau.github.io/lolitafetch/ouji/shirts-2026-12-29.csv)
 
 ## [4XL Lolita dress comparison](https://vibelau.github.io/lolitafetch/4xl/)

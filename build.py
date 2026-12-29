@@ -139,6 +139,7 @@ def chapter(slug, heading, label, rows):
                     + ' '.join(link(k) for k in refs) + '</dd></div>'
                     for topic,body,*refs in rows)
     if slug == "designers":
+        items += '<div><dt>Is the whole Ouji set worth it?</dt><dd>Keep just the pieces you need and compare their total with the price of the set. <a class="ref" href="ouji/#set-cost">Compare 15 outfits in size M →</a></dd></div>'
         items += '<div><dt>Compare Ouji options</dt><dd>See how a waist cincher and shorts can fit differently in the same size. <a class="ref" href="ouji/">Three Ouji brands and their size charts →</a></dd></div>'
     if slug == "fit":
         items += '<div><dt>Ouji shirt sizes</dt><dd>Six shirts with 38 cm shoulders have chest measurements from 90 to 114 cm. Compare them with a buttoned shirt you wear comfortably. <a class="ref" href="ouji/#shirts">Filter 30 shirt options in inches or centimetres →</a></dd></div>'
@@ -180,6 +181,8 @@ md = f"""# LolitaFetch
 {ouji.intro} [Compare garments and measurements in Markdown]({site}ouji/index.md)
 
 [Ouji headwear]({site}ouji/#headwear) · Check a 56–58 cm beret, a clip-on crown and the brim widths and heights of seven hats.
+
+[Ouji set calculator]({site}ouji/#set-cost) · Choose the pieces you still need from 15 outfits. [Download the US price comparison in size M]({facts['ouji_guide']['set_prices']['csv']})
 
 [Ouji shirt size finder]({site}ouji/#shirts) · Compare 30 choices from four brands by shoulder, chest, waist and sleeve. [Download measurements in both units]({facts['ouji_guide']['shirts']['csv']})
 
@@ -239,6 +242,7 @@ This first-party guide covers catalogue shopping, external sourcing, fit, price 
 
 - [Ouji clothing comparison]({site}ouji/index.md): Two S–2XL garment charts, a tailcoat and a cape sold separately or in a set.
 - [Ouji headwear]({site}ouji/#headwear) · Beret fit in inches or cm, crown attachment and seven hats by brim width and height.
+- [Ouji set calculator]({site}ouji/#set-cost) · Compare the parts you need against a full set. [Size M prices for 15 outfits]({facts['ouji_guide']['set_prices']['csv']}).
 - [Ouji shirt size finder]({site}ouji/#shirts) · Seven shirts from XS to 2XL, with 30 specific options and [measurements in cm and inches]({facts['ouji_guide']['shirts']['csv']}).
 - [4XL dress examples]({site}#4xl): Two Chinese labels with release-specific measurements.
 - [Compare 23 designs in 4XL]({site}4xl/) · US price and size filters, 27 selected options and [garment data]({facts['dress_comparison']['csv']}).

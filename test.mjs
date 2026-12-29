@@ -3,6 +3,57 @@ import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import estimate from './docs/calculator.js'
 import matchesShirt from './docs/ouji/shirts.js'
+import compareSet from './docs/ouji/sets.js'
+
+test('all outfit totals match the size M price sheet and public options',()=>{
+  const read = name => readFileSync('docs/'+name, 'utf8')
+  const sets = JSON.parse(read('lolitafetch.json')).ouji_guide.set_prices
+  const html = read('ouji/index.html')
+  const md = read('ouji/index.md')
+  const article = JSON.parse(html.split('<script type="application/ld+json">')[1].split('</script>')[0])['@graph'][1]
+  const csv = read('ouji/'+sets.csv.split('/').at(-1)).trim().split('\n').slice(1)
+  const parts = html.split('<div class="set-panel" data-full="').slice(1)
+  assert.ok(read('index.html').includes('href="ouji/#set-cost"'))
+  assert.ok(read('llms.txt').includes(sets.url) && read('index.md').includes(sets.csv))
+  assert.ok(article.citation.includes(sets.source) && md.includes(sets.source))
+  assert.equal(sets.outfits.length,15)
+  assert.equal(parts.length,15)
+  assert.equal(csv.length,15)
+  const gaps=[]
+  let count=0
+  for(const [i,row] of sets.outfits.entries()){
+    const fields = row.options.map(x=>x.label+' $'+x.usd).join(' / ')
+    const charges = row.options.map(x=>x.usd)
+    const sum = charges.reduce((a,b)=>a+b,0)
+    gaps.push(sum-row.usd)
+    count+=charges.length
+    assert.ok(parts[i].startsWith(row.usd+'">'))
+    assert.ok(parts[i].includes('href="'+row.url+'"') && article.citation.includes(row.url))
+    assert.deepEqual([...parts[i].split('</h3>')[1].split('</div>')[0].matchAll(/checked value="(\d+)"/g)].map(m=>Number(m[1])),charges)
+    assert.ok(md.includes(row.url) && md.includes(fields))
+    assert.equal(csv[i],['2026-12-29','US','USD','M',row.brand,row.name,fields,row.usd,sum,sum-row.usd,row.url].join(','))
+    for (let mask=0;mask<2**charges.length;mask++) {
+      const kept=charges.filter((_,k)=>mask & (1<<k))
+      const removed=charges.filter((_,k)=>!(mask & (1<<k)))
+      const result=compareSet(row.usd,kept)
+      assert.equal(result.total,sum-removed.reduce((a,b)=>a+b,0))
+      if (!mask) assert.match(result.message,/No pieces selected/)
+      else if(result.total>row.usd)assert.ok(result.message.includes('The set costs $'+(result.total-row.usd)+' less'))
+      else if(result.total<row.usd)assert.ok(result.message.includes('Your selection costs $'+(row.usd-result.total)+' less'))
+      else assert.match(result.message,/same/)
+    }
+  }
+  assert.equal(count,43)
+  assert.equal(gaps.filter(g=>g>0).length,14)
+  assert.equal(gaps.sort((a,b)=>a-b)[7],4)
+  assert.equal(sets.outfits.find(r=>r.name==='Nightblade').options[1].label,'Apron + Belt')
+})
+
+test('a coat without the blouse or pants, a tie, and unsupported prices',()=>{
+  assert.deepEqual(compareSet(122,[77]),{total:77,message:'Your selection costs $45 less.'})
+  assert.match(compareSet(85,[45,40]).message,/same/)
+  for (const bad of [NaN,Infinity,-1,50.3,0,'42'])assert.throws(()=>compareSet(79,[bad]),RangeError)
+})
 
 test('all 30 shirt options and 148 measurements are available without scripts', () => {
   const read = name => readFileSync('docs/'+name, 'utf8')

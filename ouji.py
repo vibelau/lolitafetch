@@ -5,6 +5,7 @@ import json
 from ouji_sizes import CHARTS, render_chart, cape_options
 import ouji_hats
 import ouji_shirts
+import ouji_sets
 
 pieces = [
     dict(id="rabbit", label="Princess Chronicles", name="Rabbit Theater", kind="Separate pieces",
@@ -87,10 +88,15 @@ def render(root, out, site, urls, links, org, reviewed):
         notes += f'<div><dt>{q}</dt><dd>{a} <a class="ref" href="{urls[k]}">{links[k][0]} ↗</a></dd></div>'
         markdown.append(f"## {q}\n\n{a} [{links[k][0]}]({urls[k]})")
     shirts, shirt_html, shirt_md = ouji_shirts.render(root, folder, base, urls["ouji_shirts"])
+    sets, set_html, set_md = ouji_sets.render(root, folder, base)
+    markdown.insert(len(pieces), set_md)
     markdown.append(shirt_md)
     data = {"url":base, "title":title, "summary":intro, "reviewed":reviewed, "examples":entries, "cape_comparison":cape, "shirts":shirts,
             "headwear":hats,"questions":[{"question":q,"answer":a,"source":urls[k]} for q,a,k in tips]}
+    data["set_prices"] = sets
     sources = [o["url"] for e in entries for o in e["options"]]
+    sources.append(sets["source"])
+    sources.extend(o["url"] for o in sets["outfits"])
     sources.extend(o["url"] for e in entries for size in e.get("sizes", []) for o in size["options"])
     sources.extend(o["url"] for o in cape["options"])
     sources.extend(hat_sources)
@@ -117,7 +123,7 @@ def render(root, out, site, urls, links, org, reviewed):
     page = Template((root/"ouji.html").read_text()).substitute(
         title=title, base=base, logo=org["logo"], description=intro, cover=escape(ld["@graph"][1]["image"][0]),
         schema=json.dumps(ld,ensure_ascii=False,indent=2), cards="".join(cards), notes=notes,
-        collection=urls["ouji_store"], reviewed=reviewed, headwear=headwear, shirts=shirt_html)
+        collection=urls["ouji_store"], reviewed=reviewed, headwear=headwear, shirts=shirt_html, sets=set_html)
     (folder/"index.html").write_text(page)
     md = f"# {title}\n\n> {intro}\n\n" + "\n\n".join(markdown) + f"\n\nChecked {reviewed}. [Ouji collection]({urls['ouji_store']}) · [LolitaFetch guide]({site})\n"
     (folder/"index.md").write_text(md)

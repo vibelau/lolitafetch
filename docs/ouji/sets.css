@@ -1,0 +1,14 @@
+#set-cost {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:7%;align-items:start;padding-block:clamp(46px,6vw,88px);border-top:1px solid var(--line)}
+#set-cost .set-box {border:1px solid var(--line);border-radius:14px;background:#fffcf8;padding:clamp(18px,3vw,36px);min-width:0;font-variant-numeric:tabular-nums}
+#set-picker {display:block;width:100%;font:inherit;color:inherit;background:white;margin-top:6px;min-height:46px;padding:7px;border:1px solid var(--muted);border-radius:5px}
+#set-cost label {font-weight:500}
+#set-cost h3 {font-size:clamp(24px,2.3vw,30px);margin:8px 0 16px;line-height:1.16;overflow-wrap:anywhere}
+#set-cost .set-panel label {display:flex;align-items:center;gap:10px;min-height:45px;padding:7px 0;border-top:1px solid var(--line);cursor:pointer;font-weight:400}
+#set-cost input {accent-color:var(--rose);width:21px;height:21px;flex:none;margin:0}
+#set-cost input:not(:checked)+span {color:var(--muted);text-decoration:line-through}
+#set-cost .set-panel label b {margin-left:auto}
+#set-cost .set-prices {border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-top:15px}
+#set-cost .set-prices b {display:block;font:32px/1.3 Georgia,serif;color:var(--ink)}
+#set-cost .set-result {font-weight:500;color:var(--rose);margin:14px 0}
+#set-cost .set-panel:not([hidden])+.set-panel:not([hidden]) {padding-top:34px}
+@media(max-width:780px){#set-cost {grid-template-columns:minmax(0,1fr);gap:26px}}
