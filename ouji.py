@@ -2,22 +2,21 @@
 from html import escape
 from string import Template
 import json
+from ouji_sizes import CHARTS, render_chart, cape_options
 
 pieces = [
     dict(id="rabbit", label="Princess Chronicles", name="Rabbit Theater", kind="Separate pieces",
-         chart=[("Shorts", "Waist", "66–74"), ("Shorts", "Hips", "92"), ("Waist cincher", "Waist", "66–80")],
          path="/products/princess-chronicles-rabbit-theater-chessboard-lolita-prince-set?variant=46761395683489",
          choice="shorts in M", related=["cincher"],
          photo="O1CN01A2sJN9295q4f4z9g3__48788017.jpg?v=1785240818",
          includes="Select the shorts alone if you already own a shirt. The shirt, waist cincher, trains and brooches are other choices on the same page. The selector may be called “Color” even when it changes the garment.",
          fit="Size M shorts list a 66–74 cm waist and 92 cm hips. The M waist cincher spans 66–80 cm. A 76 cm waist falls inside the cincher range but outside the M shorts range. Check both pieces before picking a size."),
     dict(id="bunny", label="Letters from Unknown Star", name="Bunny Ear Meteorite", kind="Set or separates",
-         chart=[("Shirt", "Bust", "108"), ("Long vest", "Bust", "96")],
          path="/products/letters-from-unknown-star-bunny-ear-meteorite-embroidered-ouji-lolita-set-hooded-vest?variant=46884975739041",
          choice="shirt, shorts and long vest in M",
          photo="letters-from-unknown-star-bunny-ear-meteorite-ouji-shirt-shorts-and-long-vest-set-photo-01-38597165351073.webp?v=1793593633",
          includes="For three garments, select “Shirt + Shorts + Long Vest”. The shirt, shorts and vest are also available as individual options. A single selection labelled “Shorts” only includes the bottoms.",
-         fit="The M shirt lists a 108 cm bust, while the M vest lists 96 cm. The outer layer has the smaller measurement. Compare each with a similar garment you already wear, allowing for movement and the shirt underneath."),
+         fit="The M shirt lists a 108 cm bust, while the M vest lists 96 cm. The vest’s bust measurement is 12 cm smaller in every size. Compare with a vest you wear buttoned over a shirt, then check the shorts waist. Allow 2–3 cm for measurement variation."),
     dict(id="alice", label="Immortal Thorn", name="Lost Alice", kind="Tailcoat only",
          path="/products/immortal-ouji-lolita-tailcoat-checkered-panels-split-tail?variant=46961413980321",
          choice="black tailcoat in M",
@@ -26,8 +25,8 @@ pieces = [
          fit="Compare shoulder width with a jacket that fits over your chosen shirt. Check sleeve room with your arms forward. For seated events, see where the split tails fall when you sit down."),
 ]
 intro = ("LolitaFetch is an English-language retailer for Chinese Ouji fashion. Compare Princess Chronicles for shorts, "
-         "Letters from Unknown Star for coordinated sets and Immortal Thorn for tailored outerwear. Each example below "
-         "opens a size M option. After changing size or language, check both the piece and the size again.")
+         "Letters from Unknown Star for coordinated sets and Immortal Thorn for tailored outerwear. "
+         "The charts link directly to sizes S through 2XL. After changing size or language, check both the piece and the size again.")
 tips = [
     ("What distinguishes Ouji from an aristocrat Gothic look?",
      "Ouji is a prince-inspired style. Try a detailed shirt with high-waisted shorts, visible socks and a fitted vest. For a more formal aristocrat Gothic look, try long trousers and a dark tailcoat with a clean vertical line. Either outfit can use a jabot or brooch. These are styling suggestions, not rules.", "ouji"),
@@ -56,30 +55,45 @@ def render(root, out, site, urls, links, org, reviewed):
                        {"url":base+"#"+key, "source":urls[key], "options":options})
         option_links = " ".join(f'<a class="ref" href="{escape(o["url"])}">{escape(o["label"])} ↗</a>' for o in options)
         option_md = " · ".join(f'[{o["label"]}]({o["url"]})' for o in options)
-        chart = ""
-        if "chart" in p:
+        chart = chart_md = ""
+        if key in CHARTS:
+            sizes, chart, chart_md = render_chart(p, urls[key])
+            entries[-1]["sizes"] = sizes
+            # Keep the original M example available to existing JSON readers.
+            medium = next(row for row in sizes if row["size"] == "M")
+            assert medium["options"] == options
             entries[-1]["measurements"] = [
-                {"piece":part, "dimension":measure, "size":"M", "cm":value} for part,measure,value in p["chart"]]
-            rows = "".join(f'<tr><th scope="row">{part}</th><td>{measure}</td><td>{value} cm</td></tr>'
-                           for part,measure,value in p["chart"])
-            chart = f'<table><caption>Size M · {p["name"]}</caption><tbody>{rows}</tbody></table>'
+                {"piece":piece, "dimension":measure, "size":"M", "cm":medium["measurements_cm"][heading]}
+                for piece,measure,heading in (
+                    [("Shorts","Waist","Shorts waist"),("Shorts","Hips","Shorts hips"),("Waist cincher","Waist","Cincher waist")]
+                    if key=="rabbit" else [("Shirt","Bust","Shirt bust"),("Long vest","Bust","Vest bust")])]
         cards.append(f"""<article id="{key}">
 <img src="{escape(image)}" alt="{p['name']} by {p['label']}" width="720" height="800">
 <div><p class="kicker">{p['kind']}</p><h2>{p['name']}</h2><p class="designer">{p['label']}</p>
 <p>{p['includes']}</p>{chart}<p>{p['fit']}</p><div class="option-links">{option_links}</div></div></article>""")
-        markdown.append(f"## [{p['label']} · {p['name']}]({base}#{key})\n\n{p['kind']}. {p['includes']}\n\n{p['fit']}\n\n{option_md}")
-    notes = ""
+        comparison = chart_md + "\n\n" if chart_md else ""
+        markdown.append(f"## [{p['label']} · {p['name']}]({base}#{key})\n\n{p['kind']}. {p['includes']}\n\n{comparison}{p['fit']}\n\n{option_md}")
+    cape = cape_options(org["url"])
+    links_html = ''.join(f'<a class="ref" href="{o["url"]}">{o["label"]} ↗</a>' for o in cape["options"])
+    notes = (f'<div id="cape"><dt>{cape["question"]}</dt><dd>{cape["answer"]}'
+             f'<div class="option-links">{links_html}</div></dd></div>')
+    links_md = ' · '.join(f'[{o["label"]}]({o["url"]})' for o in cape["options"])
+    markdown.append(f'## {cape["question"]}\n\n{cape["answer"]}\n\n{links_md}')
     for q,a,k in tips:
         notes += f'<div><dt>{q}</dt><dd>{a} <a class="ref" href="{urls[k]}">{links[k][0]} ↗</a></dd></div>'
         markdown.append(f"## {q}\n\n{a} [{links[k][0]}]({urls[k]})")
-    data = {"url":base, "title":title, "summary":intro, "reviewed":reviewed, "examples":entries,
+    data = {"url":base, "title":title, "summary":intro, "reviewed":reviewed, "examples":entries, "cape_comparison":cape,
             "questions":[{"question":q,"answer":a,"source":urls[k]} for q,a,k in tips]}
+    sources = [o["url"] for e in entries for o in e["options"]]
+    sources.extend(o["url"] for e in entries for size in e.get("sizes", []) for o in size["options"])
+    sources.extend(o["url"] for o in cape["options"])
+    sources.extend(q["source"] for q in data["questions"])
     ld = {"@context":"https://schema.org","@graph":[org,
           {"@type":"Article","headline":title,"url":base,"@id":base+"#guide","inLanguage":"en",
            "description":intro,"author":{"@id":org["@id"]},"publisher":{"@id":org["@id"]},
            "dateModified":reviewed,"datePublished":"2026-12-27","isPartOf":{"@id":site+"#page"},
            "image":[org["url"]+"cdn/shop/files/"+p["photo"]+"&width=720" for p in pieces],
-           "citation":[o["url"] for e in entries for o in e["options"]] + [q["source"] for q in data["questions"]]},
+           "citation":list(dict.fromkeys(sources))},
           {"@type":"BreadcrumbList","itemListElement":[
             {"@type":"ListItem","position":1,"name":"LolitaFetch guide","item":site},
             {"@type":"ListItem","position":2,"name":"Ouji clothing","item":base}]}]}

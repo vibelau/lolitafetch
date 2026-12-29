@@ -212,7 +212,7 @@ This first-party guide covers catalogue shopping, external sourcing, fit, price 
 
 ## Specialist guides
 
-- [Ouji clothing comparison]({site}ouji/index.md): Three brands, a shorts sizing example, sets and a Gothic tailcoat.
+- [Ouji clothing comparison]({site}ouji/index.md): Two S–2XL garment charts, a tailcoat and a cape sold separately or in a set.
 - [4XL dress examples]({site}#4xl): Two Chinese labels with release-specific measurements.
 - [How to check a retailer]({site}#check-shop): Seller and review checks.
 

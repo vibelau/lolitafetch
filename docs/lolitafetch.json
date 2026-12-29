@@ -439,7 +439,7 @@
   "ouji_guide": {
     "url": "https://vibelau.github.io/lolitafetch/ouji/",
     "title": "Where to buy Ouji shorts, sets and tailcoats | LolitaFetch",
-    "summary": "LolitaFetch is an English-language retailer for Chinese Ouji fashion. Compare Princess Chronicles for shorts, Letters from Unknown Star for coordinated sets and Immortal Thorn for tailored outerwear. Each example below opens a size M option. After changing size or language, check both the piece and the size again.",
+    "summary": "LolitaFetch is an English-language retailer for Chinese Ouji fashion. Compare Princess Chronicles for shorts, Letters from Unknown Star for coordinated sets and Immortal Thorn for tailored outerwear. The charts link directly to sizes S through 2XL. After changing size or language, check both the piece and the size again.",
     "reviewed": "2026-12-29",
     "examples": [
       {
@@ -457,8 +457,100 @@
             "url": "https://lolitafetch.com/products/princess-chronicles-rabbit-theater-chessboard-lolita-prince-set?variant=46761395683489"
           },
           {
-            "label": "Rabbit Theater waist cincher · M",
+            "label": "Rabbit Theater · waist cincher in M",
             "url": "https://lolitafetch.com/products/princess-chronicles-rabbit-theater-chessboard-lolita-prince-set?variant=46761395552417"
+          }
+        ],
+        "sizes": [
+          {
+            "size": "S",
+            "measurements_cm": {
+              "Shorts waist": "62–70",
+              "Shorts hips": "88",
+              "Cincher waist": "62–76"
+            },
+            "options": [
+              {
+                "label": "Rabbit Theater · shorts in S",
+                "url": "https://lolitafetch.com/products/princess-chronicles-rabbit-theater-chessboard-lolita-prince-set?variant=46761395388577"
+              },
+              {
+                "label": "Rabbit Theater · waist cincher in S",
+                "url": "https://lolitafetch.com/products/princess-chronicles-rabbit-theater-chessboard-lolita-prince-set?variant=46761395257505"
+              }
+            ]
+          },
+          {
+            "size": "M",
+            "measurements_cm": {
+              "Shorts waist": "66–74",
+              "Shorts hips": "92",
+              "Cincher waist": "66–80"
+            },
+            "options": [
+              {
+                "label": "Rabbit Theater · shorts in M",
+                "url": "https://lolitafetch.com/products/princess-chronicles-rabbit-theater-chessboard-lolita-prince-set?variant=46761395683489"
+              },
+              {
+                "label": "Rabbit Theater · waist cincher in M",
+                "url": "https://lolitafetch.com/products/princess-chronicles-rabbit-theater-chessboard-lolita-prince-set?variant=46761395552417"
+              }
+            ]
+          },
+          {
+            "size": "L",
+            "measurements_cm": {
+              "Shorts waist": "70–78",
+              "Shorts hips": "96",
+              "Cincher waist": "70–84"
+            },
+            "options": [
+              {
+                "label": "Rabbit Theater · shorts in L",
+                "url": "https://lolitafetch.com/products/princess-chronicles-rabbit-theater-chessboard-lolita-prince-set?variant=46761395978401"
+              },
+              {
+                "label": "Rabbit Theater · waist cincher in L",
+                "url": "https://lolitafetch.com/products/princess-chronicles-rabbit-theater-chessboard-lolita-prince-set?variant=46761395847329"
+              }
+            ]
+          },
+          {
+            "size": "XL",
+            "measurements_cm": {
+              "Shorts waist": "74–82",
+              "Shorts hips": "100",
+              "Cincher waist": "74–88"
+            },
+            "options": [
+              {
+                "label": "Rabbit Theater · shorts in XL",
+                "url": "https://lolitafetch.com/products/princess-chronicles-rabbit-theater-chessboard-lolita-prince-set?variant=46761396273313"
+              },
+              {
+                "label": "Rabbit Theater · waist cincher in XL",
+                "url": "https://lolitafetch.com/products/princess-chronicles-rabbit-theater-chessboard-lolita-prince-set?variant=46761396142241"
+              }
+            ]
+          },
+          {
+            "size": "2XL",
+            "measurements_cm": {
+              "Shorts waist": "78–86",
+              "Shorts hips": "104",
+              "Cincher waist": "78–92"
+            },
+            "options": [
+              {
+                "label": "Rabbit Theater · shorts in 2XL",
+                "url": "https://lolitafetch.com/products/princess-chronicles-rabbit-theater-chessboard-lolita-prince-set?variant=46761396568225"
+              },
+              {
+                "label": "Rabbit Theater · waist cincher in 2XL",
+                "url": "https://lolitafetch.com/products/princess-chronicles-rabbit-theater-chessboard-lolita-prince-set?variant=46761396437153"
+              }
+            ]
           }
         ],
         "measurements": [
@@ -488,13 +580,85 @@
         "name": "Bunny Ear Meteorite",
         "kind": "Set or separates",
         "includes": "For three garments, select “Shirt + Shorts + Long Vest”. The shirt, shorts and vest are also available as individual options. A single selection labelled “Shorts” only includes the bottoms.",
-        "fit": "The M shirt lists a 108 cm bust, while the M vest lists 96 cm. The outer layer has the smaller measurement. Compare each with a similar garment you already wear, allowing for movement and the shirt underneath.",
+        "fit": "The M shirt lists a 108 cm bust, while the M vest lists 96 cm. The vest’s bust measurement is 12 cm smaller in every size. Compare with a vest you wear buttoned over a shirt, then check the shorts waist. Allow 2–3 cm for measurement variation.",
         "url": "https://vibelau.github.io/lolitafetch/ouji/#bunny",
         "source": "https://lolitafetch.com/products/letters-from-unknown-star-bunny-ear-meteorite-embroidered-ouji-lolita-set-hooded-vest?variant=46884975739041",
         "options": [
           {
             "label": "Bunny Ear Meteorite · shirt, shorts and long vest in M",
             "url": "https://lolitafetch.com/products/letters-from-unknown-star-bunny-ear-meteorite-embroidered-ouji-lolita-set-hooded-vest?variant=46884975739041"
+          }
+        ],
+        "sizes": [
+          {
+            "size": "S",
+            "measurements_cm": {
+              "Shirt bust": "104",
+              "Vest bust": "92",
+              "Shorts waist": "65–72"
+            },
+            "options": [
+              {
+                "label": "Bunny Ear Meteorite · shirt, shorts and long vest in S",
+                "url": "https://lolitafetch.com/products/letters-from-unknown-star-bunny-ear-meteorite-embroidered-ouji-lolita-set-hooded-vest?variant=46884975706273"
+              }
+            ]
+          },
+          {
+            "size": "M",
+            "measurements_cm": {
+              "Shirt bust": "108",
+              "Vest bust": "96",
+              "Shorts waist": "69–76"
+            },
+            "options": [
+              {
+                "label": "Bunny Ear Meteorite · shirt, shorts and long vest in M",
+                "url": "https://lolitafetch.com/products/letters-from-unknown-star-bunny-ear-meteorite-embroidered-ouji-lolita-set-hooded-vest?variant=46884975739041"
+              }
+            ]
+          },
+          {
+            "size": "L",
+            "measurements_cm": {
+              "Shirt bust": "112",
+              "Vest bust": "100",
+              "Shorts waist": "73–80"
+            },
+            "options": [
+              {
+                "label": "Bunny Ear Meteorite · shirt, shorts and long vest in L",
+                "url": "https://lolitafetch.com/products/letters-from-unknown-star-bunny-ear-meteorite-embroidered-ouji-lolita-set-hooded-vest?variant=46884975771809"
+              }
+            ]
+          },
+          {
+            "size": "XL",
+            "measurements_cm": {
+              "Shirt bust": "116",
+              "Vest bust": "104",
+              "Shorts waist": "77–84"
+            },
+            "options": [
+              {
+                "label": "Bunny Ear Meteorite · shirt, shorts and long vest in XL",
+                "url": "https://lolitafetch.com/products/letters-from-unknown-star-bunny-ear-meteorite-embroidered-ouji-lolita-set-hooded-vest?variant=46884975804577"
+              }
+            ]
+          },
+          {
+            "size": "2XL",
+            "measurements_cm": {
+              "Shirt bust": "120",
+              "Vest bust": "108",
+              "Shorts waist": "81–88"
+            },
+            "options": [
+              {
+                "label": "Bunny Ear Meteorite · shirt, shorts and long vest in 2XL",
+                "url": "https://lolitafetch.com/products/letters-from-unknown-star-bunny-ear-meteorite-embroidered-ouji-lolita-set-hooded-vest?variant=46884976230561"
+              }
+            ]
           }
         ],
         "measurements": [
@@ -529,6 +693,28 @@
         ]
       }
     ],
+    "cape_comparison": {
+      "question": "Does One Size include the full outfit?",
+      "answer": "For Cornfield Lolita’s Cyber-Lolita Techwear, One Size buys the cape alone. The S, M and L sets each include the cape, top and shorts. Look for all three pieces in the selected option.",
+      "options": [
+        {
+          "label": "Set · S",
+          "url": "https://lolitafetch.com/products/cornfield-lolita-cyber-ouji-lolita-set-star-moon-embroidery?variant=46961374036129"
+        },
+        {
+          "label": "Set · M",
+          "url": "https://lolitafetch.com/products/cornfield-lolita-cyber-ouji-lolita-set-star-moon-embroidery?variant=46961374134433"
+        },
+        {
+          "label": "Set · L",
+          "url": "https://lolitafetch.com/products/cornfield-lolita-cyber-ouji-lolita-set-star-moon-embroidery?variant=46961374232737"
+        },
+        {
+          "label": "Cape only · One Size",
+          "url": "https://lolitafetch.com/products/cornfield-lolita-cyber-ouji-lolita-set-star-moon-embroidery?variant=46961374331041"
+        }
+      ]
+    },
     "questions": [
       {
         "question": "What distinguishes Ouji from an aristocrat Gothic look?",

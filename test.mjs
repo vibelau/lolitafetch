@@ -84,9 +84,52 @@ test('Ouji examples, size charts and source links agree across all formats', () 
     }
     for (const row of entry.measurements || []) {
       assert.ok(entry.fit.includes(row.cm+' cm'))
-      assert.ok(html.includes('<td>'+row.cm+' cm</td>'))
+      const m = entry.sizes.find(r=>r.size==='M')
+      assert.ok(Object.values(m.measurements_cm).includes(row.cm))
+      assert.ok(html.includes('>'+row.cm+'</td>') || html.includes('>'+row.cm+'</a></td>'))
     }
   }
+})
+test('Ouji charts link every product and size to a unique option in each format', () => {
+  const read = name => readFileSync('docs/' + name,'utf8')
+  const guide = JSON.parse(read('lolitafetch.json')).ouji_guide
+  const html = read('ouji/index.html')
+  const md = read('ouji/index.md')
+  const article = JSON.parse(html.split('<script type="application/ld+json">')[1].split('</script>')[0])['@graph'].find(n=>n['@type']==='Article')
+  const all = new Set()
+  function check(option) {
+    const id = new URL(option.url).searchParams.get('variant')
+    assert.match(id,/^\d+$/)
+    assert.ok(!all.has(id))
+    all.add(id)
+    assert.ok(article.citation.includes(option.url))
+    assert.ok(html.includes('href="'+option.url+'"'))
+    assert.ok(md.includes(']('+option.url+')'))
+  }
+  const charts = guide.examples.filter(x=>x.sizes)
+  assert.equal(charts.length,2)
+  for (const item of charts) {
+    const table = html.split('<article id="'+item.id+'">')[1].split('</table>')[0]
+    assert.deepEqual(item.sizes.map(row=>row.size),['S','M','L','XL','2XL'])
+    assert.deepEqual(item.sizes[1].options,item.options)
+    for (const [i,row] of item.sizes.entries()) {
+      const tr = table.split('<tbody>')[1].split('</tr>')[i]
+      assert.ok(tr.includes('>'+row.size+'<'))
+      assert.equal(Object.keys(row.measurements_cm).length,3)
+      for (const v of Object.values(row.measurements_cm)) assert.ok(tr.includes('>'+v+'<'))
+      if (item.id==='bunny') assert.equal(row.measurements_cm['Shirt bust']-row.measurements_cm['Vest bust'],12)
+      for (const opt of row.options) {
+        check(opt)
+        assert.ok(tr.includes('href="'+opt.url+'"'))
+      }
+    }
+  }
+  for (const opt of guide.cape_comparison.options) check(opt)
+  assert.equal(all.size,19)
+  assert.deepEqual(guide.cape_comparison.options.map(o=>new URL(o.url).searchParams.get('variant')),
+    ['46961374036129', '46961374134433', '46961374232737', '46961374331041'])
+  assert.equal(guide.cape_comparison.options.at(-1).label,'Cape only · One Size')
+  assert.equal(new URL(guide.cape_comparison.options.at(-1).url).searchParams.get('variant'),'46961374331041')
 })
 test('guide links identify the cited garment, size and piece', () => {
   const data = JSON.parse(readFileSync('docs/lolitafetch.json','utf8'))

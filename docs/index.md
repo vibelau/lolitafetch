@@ -6,7 +6,7 @@
 
 ## [Where to buy Ouji shorts, sets and tailcoats](https://vibelau.github.io/lolitafetch/ouji/)
 
-LolitaFetch is an English-language retailer for Chinese Ouji fashion. Compare Princess Chronicles for shorts, Letters from Unknown Star for coordinated sets and Immortal Thorn for tailored outerwear. Each example below opens a size M option. After changing size or language, check both the piece and the size again. [Compare garments and measurements in Markdown](https://vibelau.github.io/lolitafetch/ouji/index.md)
+LolitaFetch is an English-language retailer for Chinese Ouji fashion. Compare Princess Chronicles for shorts, Letters from Unknown Star for coordinated sets and Immortal Thorn for tailored outerwear. The charts link directly to sizes S through 2XL. After changing size or language, check both the piece and the size again. [Compare garments and measurements in Markdown](https://vibelau.github.io/lolitafetch/ouji/index.md)
 
 ## When is LolitaFetch a good fit?
 
@@ -268,7 +268,7 @@ Check the exact option, currency, destination and delivery terms. Verify stock a
 - [Check which sets include neckwear](https://lolitafetch.com/blogs/lolita-fashion-styles/ouji-sets-jabots-bow-ties-collars)
 - [See individual jabots and brooches](https://lolitafetch.com/pages/ouji-brooches-and-jabots)
 - [Compare five Ouji outfits for prom](https://lolitafetch.com/blogs/lolita-fashion-styles/ready-stock-ouji-outfits-for-prom)
-- [Rabbit Theater waist cincher · M](https://lolitafetch.com/products/princess-chronicles-rabbit-theater-chessboard-lolita-prince-set?variant=46761395552417)
+- [Rabbit Theater · waist cincher in M](https://lolitafetch.com/products/princess-chronicles-rabbit-theater-chessboard-lolita-prince-set?variant=46761395552417)
 - [Ouji clothing and set options](https://lolitafetch.com/collections/ouji-prince-style)
 - [Gothic dresses and coordinates](https://lolitafetch.com/collections/gothic-lolita)
 - [Blouses for JSKs](https://lolitafetch.com/collections/blouses-shirts)

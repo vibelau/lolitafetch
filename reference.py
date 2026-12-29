@@ -19,7 +19,7 @@ sources = {
     "ouji_neckwear": ("Check which sets include neckwear", "/blogs/lolita-fashion-styles/ouji-sets-jabots-bow-ties-collars"),
     "ouji_accessories": ("See individual jabots and brooches", "/pages/ouji-brooches-and-jabots"),
     "ouji_prom": ("Compare five Ouji outfits for prom", "/blogs/lolita-fashion-styles/ready-stock-ouji-outfits-for-prom"),
-    "cincher": ("Rabbit Theater waist cincher · M", "/products/princess-chronicles-rabbit-theater-chessboard-lolita-prince-set?variant=46761395552417"),
+    "cincher": ("Rabbit Theater · waist cincher in M", "/products/princess-chronicles-rabbit-theater-chessboard-lolita-prince-set?variant=46761395552417"),
 }
 
 # Rows carry their own source so each can stand alone in a search result.
