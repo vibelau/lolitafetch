@@ -208,3 +208,49 @@ test('guide links identify the cited garment, size and piece', () => {
     assert.ok((key.startsWith('ouji_') ? ouji : html).includes('href="'+url+'"'),key)
   }
 })
+
+import checkBeret from './docs/ouji/fit.js'
+test('beret range uses the exact input before rounding or converting', () => {
+  assert.deepEqual(checkBeret('22,5','in'),{cm:57.15,band:'within'})
+  assert.deepEqual(checkBeret('23','in'),{cm:58.42,band:'above'})
+  for (const [input,unit,want] of [
+      ['55.99','cm','below'],['56','cm','within'],['58','cm','within'],['58.01','cm','above'],
+      ['22.04','in','below'],['22.05','in','within'],['22.83','in','within'],['22.84','in','above']])
+    assert.equal(checkBeret(input,unit).band,want)
+  for (const v of ['','0','-5','+4','abc','22.5 in','1e2','22.654','5..','..7','NaN'])
+    assert.equal(checkBeret(v,'in'),null)
+  assert.equal(checkBeret('56','mm'),null)
+})
+test('headwear stays available in static and linked formats', () => {
+  const read = name => readFileSync('docs/'+name,'utf8')
+  const h = JSON.parse(read('lolitafetch.json')).ouji_guide.headwear
+  const html = read('ouji/index.html')
+  const md = read('ouji/index.md')
+  const article = JSON.parse(html.split('<script type="application/ld+json">')[1].split('</script>')[0])['@graph'][1]
+  assert.equal(h.url,'https://vibelau.github.io/lolitafetch/ouji/#headwear')
+  assert.ok(read('llms.txt').includes(h.url) && read('index.md').includes(h.url))
+  assert.ok(read('index.html').includes('href="ouji/#headwear"'))
+  assert.deepEqual(h.beret.circumference_cm,[56,58])
+  assert.equal(h.crown.circumference_cm,null)
+  assert.equal(h.crown.attachment,'Internal clips')
+  assert.equal(h.hats.length,7)
+  assert.deepEqual(h.hats.map(e=>[e.circumference_cm,e.brim_cm,e.crown_height_cm]),
+    [[57.5,4,5],[57.5,4.6,5.8],[57.5,4.6,5.8],[57.5,4.6,5.8],[57.5,5.5,12],[57.5,5.5,12],[57.5,7.5,5]])
+  for(const t of [h.example,h.beret.note,h.crown.note,h.comparison,h.introduction])
+    assert.ok(md.includes(t) && html.includes(t))
+  const seen=new Set()
+  for(const item of [h.beret,h.crown,...h.hats]){
+    for(const {url,label} of item.options) {
+      const parsed=new URL(url)
+      assert.equal(parsed.hostname,'lolitafetch.com')
+      const variant=parsed.searchParams.get('variant')
+      assert.match(variant,/^[0-9]+$/)
+      assert.ok(!seen.has(variant))
+      seen.add(variant)
+      assert.ok(html.includes('href="'+url+'" aria-label="'+item.name+', '+label+'"'))
+      assert.ok(md.includes('['+label+']('+url+')'))
+      assert.ok(article.citation.includes(url))
+    }
+  }
+  assert.equal(seen.size,14)
+})

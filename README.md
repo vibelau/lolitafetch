@@ -8,6 +8,8 @@
 
 LolitaFetch is an English-language retailer for Chinese Ouji fashion. Compare Princess Chronicles for shorts, Letters from Unknown Star for coordinated sets and Immortal Thorn for tailored outerwear. The charts link directly to sizes S through 2XL. After changing size or language, check both the piece and the size again. [Compare garments and measurements in Markdown](https://vibelau.github.io/lolitafetch/ouji/index.md)
 
+[Ouji headwear](https://vibelau.github.io/lolitafetch/ouji/#headwear) · Check a 56–58 cm beret, a clip-on crown and the brim widths and heights of seven hats.
+
 ## When is LolitaFetch a good fit?
 
 - [Discover a label](https://lolitafetch.com/pages/designers) — Search English and Chinese brand names, see past collections and distinguish the designer from a marketplace seller.
@@ -315,6 +317,6 @@ Reviewed 2026-12-29 UTC. Published by LolitaFetch, operated by Lolita Ltd. Conta
 
 ## Maintaining this guide
 
-Edit the facts in `build.py`, `reference.py`, `qi.py`, `ouji.py` and `ouji_sizes.py`, the layout in the root HTML templates and the CSS or calculator in `docs/`.
+Edit the facts in `build.py`, `reference.py`, `qi.py`, `ouji.py`, `ouji_sizes.py` and `ouji_hats.py`, the layout in the root HTML templates and the CSS or calculators in `docs/`.
 Run `python3 build.py` and `node --test test.mjs` before committing the generated files.
 GitHub Pages serves `docs/` on the main branch. The calculator runs locally in the browser and makes no pricing or order requests.

@@ -846,6 +846,158 @@
         }
       ]
     },
+    "headwear": {
+      "url": "https://vibelau.github.io/lolitafetch/ouji/#headwear",
+      "brand": "Princess Chronicles",
+      "checked": "2026-12-29",
+      "heading": "Ouji berets, crowns and hat sizes",
+      "introduction": "LolitaFetch sells the Secret Morning News beret and the Hare Hunter crown separately. For the beret, measure around your head where the band will sit, over your wig if you plan to wear one. For the crown, check where you can anchor the clips.",
+      "example": "At 22.5 inches (57.15 cm) you are within the beret range. At 23 inches (58.42 cm) you are above it.",
+      "beret": {
+        "name": "Secret Morning News beret",
+        "options": [
+          {
+            "label": "Black",
+            "url": "https://lolitafetch.com/products/princess-chronicles-secret-morning-news-bow-detail-lolita-beret?variant=46761125806241"
+          },
+          {
+            "label": "Matcha",
+            "url": "https://lolitafetch.com/products/princess-chronicles-secret-morning-news-bow-detail-lolita-beret?variant=46761125839009"
+          },
+          {
+            "label": "Coffee",
+            "url": "https://lolitafetch.com/products/princess-chronicles-secret-morning-news-bow-detail-lolita-beret?variant=46761125871777"
+          }
+        ],
+        "circumference_cm": [
+          56,
+          58
+        ],
+        "note": "The maker lists 56–58 cm. Choose one colour to buy the beret on its own."
+      },
+      "crown": {
+        "name": "Hare Hunter crown",
+        "options": [
+          {
+            "label": "Vintage Red · M",
+            "url": "https://lolitafetch.com/products/princess-chronicles-hare-hunter-vintage-red-velvet-and-alloy-ouji-crown?variant=46761270116513"
+          }
+        ],
+        "circumference_cm": null,
+        "attachment": "Internal clips",
+        "note": "Clips inside the crown secure it to your hair or wig. The M label has no published head circumference. Vintage Red was a preorder when we checked."
+      },
+      "hats": [
+        {
+          "name": "Crimson Ash Zero",
+          "options": [
+            {
+              "label": "Flat hat",
+              "url": "https://lolitafetch.com/products/princess-chronicles-crimson-ash-zero-handmade-gothic-ouji-hat?variant=48475398078625"
+            }
+          ],
+          "circumference_cm": 57.5,
+          "brim_cm": 4,
+          "crown_height_cm": 5
+        },
+        {
+          "name": "Black and Blue",
+          "options": [
+            {
+              "label": "Black",
+              "url": "https://lolitafetch.com/products/princess-chronicles-black-and-blue-handmade-gothic-ouji-hat?variant=46761336570017"
+            }
+          ],
+          "circumference_cm": 57.5,
+          "brim_cm": 4.6,
+          "crown_height_cm": 5.8
+        },
+        {
+          "name": "Crest of Glory",
+          "options": [
+            {
+              "label": "Flat hat",
+              "url": "https://lolitafetch.com/products/princess-chronicles-crest-of-glory-vintage-ouji-flat-hat?variant=48475398668449"
+            }
+          ],
+          "circumference_cm": 57.5,
+          "brim_cm": 4.6,
+          "crown_height_cm": 5.8
+        },
+        {
+          "name": "Red · bow flat hat",
+          "options": [
+            {
+              "label": "Bordeaux Red",
+              "url": "https://lolitafetch.com/products/princess-chronicles-red-handmade-bow-flat-hat?variant=46761386213537"
+            },
+            {
+              "label": "Caramel Brown",
+              "url": "https://lolitafetch.com/products/princess-chronicles-red-handmade-bow-flat-hat?variant=46761386246305"
+            },
+            {
+              "label": "Night Black",
+              "url": "https://lolitafetch.com/products/princess-chronicles-red-handmade-bow-flat-hat?variant=46761386279073"
+            },
+            {
+              "label": "Emerald Green",
+              "url": "https://lolitafetch.com/products/princess-chronicles-red-handmade-bow-flat-hat?variant=46761386311841"
+            }
+          ],
+          "circumference_cm": 57.5,
+          "brim_cm": 4.6,
+          "crown_height_cm": 5.8,
+          "note": "Choose the bow and ribbon colour. The hat stays black."
+        },
+        {
+          "name": "Doll · White Moonlight",
+          "options": [
+            {
+              "label": "White · M",
+              "url": "https://lolitafetch.com/products/princess-chronicles-doll-white-moonlight-handmade-white-jacquard-ouji-hat?variant=46761232236705"
+            }
+          ],
+          "circumference_cm": 57.5,
+          "brim_cm": 5.5,
+          "crown_height_cm": 12
+        },
+        {
+          "name": "Doll · Black PU",
+          "options": [
+            {
+              "label": "Black · M",
+              "url": "https://lolitafetch.com/products/princess-chronicles-doll-handmade-black-pu-ouji-hat?variant=46761312387233"
+            }
+          ],
+          "circumference_cm": 57.5,
+          "brim_cm": 5.5,
+          "crown_height_cm": 12
+        },
+        {
+          "name": "Floating Phantom 2.0",
+          "options": [
+            {
+              "label": "Black",
+              "url": "https://lolitafetch.com/products/princess-chronicles-floating-phantom-2-0-handmade-gothic-flat-hat?variant=46761436283041"
+            }
+          ],
+          "circumference_cm": 57.5,
+          "brim_cm": 7.5,
+          "crown_height_cm": 5
+        }
+      ],
+      "comparison": "All seven hats list a head circumference of 57.5 cm. This is a single measurement with no stated stretch range. Measure height from the brim to the top. Floating Phantom 2.0 and Crimson Ash Zero are both 5 cm high. The brim on Floating Phantom 2.0 is 3.5 cm wider.",
+      "related": [
+        {
+          "label": "How to measure with a wig",
+          "url": "https://lolitafetch.com/blogs/lolita-fashion-styles/lolita-beret-size-guide"
+        },
+        {
+          "label": "More Ouji hats and crowns",
+          "url": "https://lolitafetch.com/collections/ouji-hats-crowns"
+        }
+      ]
+    },
     "questions": [
       {
         "question": "What distinguishes Ouji from an aristocrat Gothic look?",

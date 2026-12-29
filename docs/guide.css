@@ -194,3 +194,52 @@ details:target{border-color:var(--rose)}
 .ouji #cape .option-links{gap:0 1.25rem;margin-top:.4rem}
 .ouji #cape .option-links .ref{display:inline-flex;align-items:center;min-height:44px;margin:0}
 @media(max-width:480px){.ouji h1 em{display:block}.ouji table{font-size:15px}}
+
+/* Ouji headwear */
+#headwear{padding-block:clamp(36px,5vw,74px);border-bottom:1px solid var(--line)}
+#headwear>p:not(.kicker){max-width:86ch}
+.headpieces,.hat-specs{display:grid;grid-template-columns:1fr 1fr;gap:4%}
+.headpieces{margin-block:30px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.headpiece{display:grid;grid-template-columns:32% minmax(0,1fr);gap:6%;align-items:start}
+.headpiece img{display:block;width:100%;height:auto;border-radius:7px}
+#headwear h3{font-size:clamp(25px,2.15vw,32px);margin-top:0}
+.headpiece p{margin:8px 0 0}
+#headwear .option-links{gap:0 1.1em}
+#headwear .ref{display:inline-flex;align-items:center;min-width:44px;min-height:44px}
+#band-check{display:grid;grid-template-columns:minmax(218px,33%) 1fr;gap:6%;align-items:center;padding:22px 28px;background:var(--soft);border-radius:8px}
+#band-check label{font-weight:500}
+.measure-field{display:flex;gap:8px;margin-top:6px}
+.measure-field :is(input,select){font:inherit;color:inherit;min-width:0;min-height:46px;border:1px solid var(--muted);border-radius:5px;padding:7px 10px;background:#fff}
+.measure-field input{width:100%;max-width:14rem;font-variant-numeric:tabular-nums}
+.measure-field select{flex:none}
+#head-result{font:inherit;letter-spacing:normal;color:var(--ink);max-width:56ch}
+#head-note{margin:12px 0 0}
+.hat-specs{border-top:1px solid var(--line);margin-top:30px;padding-top:34px;grid-template-columns:minmax(0,34%) minmax(0,1fr);gap:7%}
+#headwear table{margin:0;width:100%;font-variant-numeric:tabular-nums}
+#headwear caption{font-weight:500}
+#headwear tr>*{vertical-align:top;padding:10px 4px 0 0}
+#headwear thead th{padding-bottom:8px}
+#headwear tr>*:not(:first-child){text-align:right;padding-left:9px;white-space:nowrap;font-weight:500}
+#headwear tr>*:last-child{padding-right:0}
+#headwear .hat-specs .ref{font-size:15px}
+@media(max-width:1030px){
+  .headpiece{display:block}
+  .headpiece img{width:min(210px,100%);margin-bottom:16px}
+  .hat-specs{display:block}
+}
+@media(max-width:700px){
+  #band-check{grid-template-columns:1fr;gap:15px;padding:18px}
+  .headpieces{grid-template-columns:1fr;gap:24px;margin-block:24px}
+  .headpiece{display:grid;grid-template-columns:minmax(78px,26%) minmax(0,1fr);gap:5%}
+  .headpiece img{margin:0}
+}
+@media(max-width:460px){
+  .headpiece{display:block}
+  .headpiece img{width:140px;float:right;margin:0 0 10px 14px}
+  .headpiece .option-links{clear:both}
+  #headwear tr>*:not(:first-child){padding-left:6px}
+}
+@media(max-width:370px){
+  .headpiece img{width:102px;margin-left:10px}
+  #band-check{padding:14px}
+}

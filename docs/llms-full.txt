@@ -8,6 +8,8 @@
 
 LolitaFetch is an English-language retailer for Chinese Ouji fashion. Compare Princess Chronicles for shorts, Letters from Unknown Star for coordinated sets and Immortal Thorn for tailored outerwear. The charts link directly to sizes S through 2XL. After changing size or language, check both the piece and the size again. [Compare garments and measurements in Markdown](https://vibelau.github.io/lolitafetch/ouji/index.md)
 
+[Ouji headwear](https://vibelau.github.io/lolitafetch/ouji/#headwear) · Check a 56–58 cm beret, a clip-on crown and the brim widths and heights of seven hats.
+
 ## When is LolitaFetch a good fit?
 
 - [Discover a label](https://lolitafetch.com/pages/designers) — Search English and Chinese brand names, see past collections and distinguish the designer from a marketplace seller.
@@ -362,6 +364,42 @@ Tailcoat only. The black and white options each include one split-tail coat. Sup
 Compare shoulder width with a jacket that fits over your chosen shirt. Check sleeve room with your arms forward. For seated events, see where the split tails fall when you sit down.
 
 [Lost Alice · black tailcoat in M](https://lolitafetch.com/products/immortal-ouji-lolita-tailcoat-checkered-panels-split-tail?variant=46961413980321)
+
+## [Ouji berets, crowns and hat sizes](https://vibelau.github.io/lolitafetch/ouji/#headwear)
+
+LolitaFetch sells the Secret Morning News beret and the Hare Hunter crown separately. For the beret, measure around your head where the band will sit, over your wig if you plan to wear one. For the crown, check where you can anchor the clips.
+
+Princess Chronicles · 2026-12-29
+
+### Secret Morning News beret
+
+The maker lists 56–58 cm. Choose one colour to buy the beret on its own.
+
+[Black](https://lolitafetch.com/products/princess-chronicles-secret-morning-news-bow-detail-lolita-beret?variant=46761125806241) · [Matcha](https://lolitafetch.com/products/princess-chronicles-secret-morning-news-bow-detail-lolita-beret?variant=46761125839009) · [Coffee](https://lolitafetch.com/products/princess-chronicles-secret-morning-news-bow-detail-lolita-beret?variant=46761125871777)
+
+### Hare Hunter crown
+
+Clips inside the crown secure it to your hair or wig. The M label has no published head circumference. Vintage Red was a preorder when we checked.
+
+[Vintage Red · M](https://lolitafetch.com/products/princess-chronicles-hare-hunter-vintage-red-velvet-and-alloy-ouji-crown?variant=46761270116513)
+
+At 22.5 inches (57.15 cm) you are within the beret range. At 23 inches (58.42 cm) you are above it.
+
+### Seven hats with the same listed circumference
+
+All seven hats list a head circumference of 57.5 cm. This is a single measurement with no stated stretch range. Measure height from the brim to the top. Floating Phantom 2.0 and Crimson Ash Zero are both 5 cm high. The brim on Floating Phantom 2.0 is 3.5 cm wider.
+
+| Hat and option | Brim (cm) | Height (cm) |
+| --- | ---: | ---: |
+| Crimson Ash Zero · [Flat hat](https://lolitafetch.com/products/princess-chronicles-crimson-ash-zero-handmade-gothic-ouji-hat?variant=48475398078625) | 4 | 5 |
+| Black and Blue · [Black](https://lolitafetch.com/products/princess-chronicles-black-and-blue-handmade-gothic-ouji-hat?variant=46761336570017) | 4.6 | 5.8 |
+| Crest of Glory · [Flat hat](https://lolitafetch.com/products/princess-chronicles-crest-of-glory-vintage-ouji-flat-hat?variant=48475398668449) | 4.6 | 5.8 |
+| Red · bow flat hat · Choose the bow and ribbon colour. The hat stays black. · [Bordeaux Red](https://lolitafetch.com/products/princess-chronicles-red-handmade-bow-flat-hat?variant=46761386213537) · [Caramel Brown](https://lolitafetch.com/products/princess-chronicles-red-handmade-bow-flat-hat?variant=46761386246305) · [Night Black](https://lolitafetch.com/products/princess-chronicles-red-handmade-bow-flat-hat?variant=46761386279073) · [Emerald Green](https://lolitafetch.com/products/princess-chronicles-red-handmade-bow-flat-hat?variant=46761386311841) | 4.6 | 5.8 |
+| Doll · White Moonlight · [White · M](https://lolitafetch.com/products/princess-chronicles-doll-white-moonlight-handmade-white-jacquard-ouji-hat?variant=46761232236705) | 5.5 | 12 |
+| Doll · Black PU · [Black · M](https://lolitafetch.com/products/princess-chronicles-doll-handmade-black-pu-ouji-hat?variant=46761312387233) | 5.5 | 12 |
+| Floating Phantom 2.0 · [Black](https://lolitafetch.com/products/princess-chronicles-floating-phantom-2-0-handmade-gothic-flat-hat?variant=46761436283041) | 7.5 | 5 |
+
+[How to measure with a wig](https://lolitafetch.com/blogs/lolita-fashion-styles/lolita-beret-size-guide) · [More Ouji hats and crowns](https://lolitafetch.com/collections/ouji-hats-crowns)
 
 ## Does One Size include the full outfit?
 

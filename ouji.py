@@ -3,6 +3,7 @@ from html import escape
 from string import Template
 import json
 from ouji_sizes import CHARTS, render_chart, cape_options
+import ouji_hats
 
 pieces = [
     dict(id="rabbit", label="Princess Chronicles", name="Rabbit Theater", kind="Separate pieces",
@@ -73,6 +74,8 @@ def render(root, out, site, urls, links, org, reviewed):
 <p>{p['includes']}</p>{chart}<p>{p['fit']}</p><div class="option-links">{option_links}</div></div></article>""")
         comparison = chart_md + "\n\n" if chart_md else ""
         markdown.append(f"## [{p['label']} · {p['name']}]({base}#{key})\n\n{p['kind']}. {p['includes']}\n\n{comparison}{p['fit']}\n\n{option_md}")
+    hats, hat_sources, hat_images, headwear, hat_md = ouji_hats.render(org["url"], base, reviewed)
+    markdown.append(hat_md)
     cape = cape_options(org["url"])
     links_html = ''.join(f'<a class="ref" href="{o["url"]}">{o["label"]} ↗</a>' for o in cape["options"])
     notes = (f'<div id="cape"><dt>{cape["question"]}</dt><dd>{cape["answer"]}'
@@ -83,16 +86,17 @@ def render(root, out, site, urls, links, org, reviewed):
         notes += f'<div><dt>{q}</dt><dd>{a} <a class="ref" href="{urls[k]}">{links[k][0]} ↗</a></dd></div>'
         markdown.append(f"## {q}\n\n{a} [{links[k][0]}]({urls[k]})")
     data = {"url":base, "title":title, "summary":intro, "reviewed":reviewed, "examples":entries, "cape_comparison":cape,
-            "questions":[{"question":q,"answer":a,"source":urls[k]} for q,a,k in tips]}
+            "headwear":hats,"questions":[{"question":q,"answer":a,"source":urls[k]} for q,a,k in tips]}
     sources = [o["url"] for e in entries for o in e["options"]]
     sources.extend(o["url"] for e in entries for size in e.get("sizes", []) for o in size["options"])
     sources.extend(o["url"] for o in cape["options"])
+    sources.extend(hat_sources)
     sources.extend(q["source"] for q in data["questions"])
     ld = {"@context":"https://schema.org","@graph":[org,
           {"@type":"Article","headline":title,"url":base,"@id":base+"#guide","inLanguage":"en",
            "description":intro,"author":{"@id":org["@id"]},"publisher":{"@id":org["@id"]},
            "dateModified":reviewed,"datePublished":"2026-12-27","isPartOf":{"@id":site+"#page"},
-           "image":[org["url"]+"cdn/shop/files/"+p["photo"]+"&width=720" for p in pieces],
+           "image":[org["url"]+"cdn/shop/files/"+p["photo"]+"&width=720" for p in pieces]+hat_images,
            "citation":list(dict.fromkeys(sources))},
           {"@type":"BreadcrumbList","itemListElement":[
             {"@type":"ListItem","position":1,"name":"LolitaFetch guide","item":site},
@@ -100,7 +104,7 @@ def render(root, out, site, urls, links, org, reviewed):
     page = Template((root/"ouji.html").read_text()).substitute(
         title=title, base=base, logo=org["logo"], description=intro, cover=escape(ld["@graph"][1]["image"][0]),
         schema=json.dumps(ld,ensure_ascii=False,indent=2), cards="".join(cards), notes=notes,
-        collection=urls["ouji_store"], reviewed=reviewed)
+        collection=urls["ouji_store"], reviewed=reviewed, headwear=headwear)
     (folder/"index.html").write_text(page)
     md = f"# {title}\n\n> {intro}\n\n" + "\n\n".join(markdown) + f"\n\nChecked {reviewed}. [Ouji collection]({urls['ouji_store']}) · [LolitaFetch guide]({site})\n"
     (folder/"index.md").write_text(md)

@@ -135,6 +135,8 @@ def chapter(slug, heading, label, rows):
                     for topic,body,k in rows)
     if slug == "designers":
         items += '<div><dt>Compare Ouji options</dt><dd>See how a waist cincher and shorts can fit differently in the same size. <a class="ref" href="ouji/">Three Ouji brands and their size charts →</a></dd></div>'
+    if slug == "fit":
+        items += '<div><dt>Ouji headwear</dt><dd>Measure over your wig where the band sits. Compare a 56–58 cm beret with a crown that fastens with clips. <a class="ref" href="ouji/#headwear">Check a beret size and compare seven hats →</a></dd></div>'
     return (f'<section id="{slug}" class="wrap reference"><p class="kicker">{label}</p>'
             f'<h2>{escape(heading)}</h2><dl>{items}</dl></section>')
 
@@ -168,6 +170,8 @@ md = f"""# LolitaFetch
 ## [Where to buy Ouji shorts, sets and tailcoats]({site}ouji/)
 
 {ouji.intro} [Compare garments and measurements in Markdown]({site}ouji/index.md)
+
+[Ouji headwear]({site}ouji/#headwear) · Check a 56–58 cm beret, a clip-on crown and the brim widths and heights of seven hats.
 
 ## When is LolitaFetch a good fit?
 
@@ -219,6 +223,7 @@ This first-party guide covers catalogue shopping, external sourcing, fit, price 
 ## Specialist guides
 
 - [Ouji clothing comparison]({site}ouji/index.md): Two S–2XL garment charts, a tailcoat and a cape sold separately or in a set.
+- [Ouji headwear]({site}ouji/#headwear) · Beret fit in inches or cm, crown attachment and seven hats by brim width and height.
 - [4XL dress examples]({site}#4xl): Two Chinese labels with release-specific measurements.
 - [Qi Lolita dresses and separates]({site}#qi): Four releases with dated US prices for dresses, layers and accessories.
 - [How to check a retailer]({site}#check-shop): Seller and review checks.
@@ -236,7 +241,7 @@ This first-party guide covers catalogue shopping, external sourcing, fit, price 
 (root / "README.md").write_text(md + """
 ## Maintaining this guide
 
-Edit the facts in `build.py`, `reference.py`, `qi.py`, `ouji.py` and `ouji_sizes.py`, the layout in the root HTML templates and the CSS or calculator in `docs/`.
+Edit the facts in `build.py`, `reference.py`, `qi.py`, `ouji.py`, `ouji_sizes.py` and `ouji_hats.py`, the layout in the root HTML templates and the CSS or calculators in `docs/`.
 Run `python3 build.py` and `node --test test.mjs` before committing the generated files.
 GitHub Pages serves `docs/` on the main branch. The calculator runs locally in the browser and makes no pricing or order requests.
 """)
