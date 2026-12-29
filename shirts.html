@@ -2,7 +2,8 @@
   <p class="kicker">Shirt measurements · XS to 2XL</p>
   <h2 id="shirt-heading">$title</h2>
   <p>$intro</p>
-  <div class="shirt-actions"><a class="ref" href="#shirt-cuts">Compare two shirts side by side ↓</a></div>
+  <div class="shirt-actions"><a class="ref" href="#shirt-cuts">Compare two shirts side by side ↓</a>
+    <a class="ref" href="#immortal-xl">Compare Immortal Thorn in XL ↓</a></div>
   <details>
     <summary>How to measure a shirt and read the chart</summary>
     <p>$how</p>
@@ -23,7 +24,7 @@
       <span id="shirt-count" role="status" aria-live="polite" aria-atomic="true"></span>
     </div>
   </div>
-  <p class="shirt-tip">Each link opens the selected shirt. The store can show an S example above the size selector even when you choose M or L. Open Size &amp; fit and read your row. A dash marks a missing measurement.</p>
+  <p class="shirt-tip">Each link opens the selected shirt. The example above the size selector can show a different size. Open Size and fit and read your row. A dash marks a missing measurement.</p>
   <p class="shirt-tip">$prices</p>
   <table id="shirt-chart">
     <caption>Ouji shirt measurements in <span id="shirt-units">cm</span> · 29 December 2026</caption>
@@ -68,4 +69,12 @@
   </div>
   <p class="shirt-tip">Compare with a buttoned shirt laid flat. Double the flat chest and waist widths. Keep the shoulder width as measured. Princess Chronicles allows 2–4 cm of variation. A dash means the chart omits a value. $prices</p>
   <div class="shirt-actions"><a class="ref" href="#shirts">All 46 options ↑</a><a class="ref" href="$pair_source">Read the size M guide ↗</a></div>
+  <h3 id="immortal-xl">$xl_title</h3>
+  <p>$xl_note</p>
+  <div class="shirt-actions">
+    <button type="button" id="cut-show-xl" aria-controls="cut-controls cut-table" hidden>Compare both XL shirts</button>
+    <a class="ref" id="cut-xl-a" href="$xl_a">Retro Ouji XL ↗</a>
+    <a class="ref" id="cut-xl-b" href="$xl_b">Eternal Treasure Voyage XL ↗</a>
+    <a class="ref" href="$xl_profile">Immortal Thorn size notes ↗</a>
+  </div>
 </section>

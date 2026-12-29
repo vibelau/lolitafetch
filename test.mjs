@@ -676,6 +676,20 @@ test('set and shirt comparisons each link to the complete size chart outside the
   }
   assert.ok(readFileSync('docs/ouji/index.md','utf8').includes(']('+url+')'))
 })
+test('Immortal Thorn XL comparison uses both charted blouses and preserves the brand source without JS', () => {
+  const {shirts} = JSON.parse(readFileSync('docs/lolitafetch.json','utf8')).ouji_guide
+  const x=shirts.comparison.immortal_xl
+  const [a,b]=[x.a,x.b].map(u=>shirts.options.find(r=>r.url===u))
+  assert.deepEqual([a,b].map(r=>[r.style,r.colour,r.size,r.cm.shoulder,r.cm.bust,r.cm.waist]),
+    [['Retro Ouji','White','XL',40,100,86],['Eternal Treasure Voyage','White','XL',39,118,112]])
+  assert.ok(a.url.endsWith('variant=46885019222177') && b.url.endsWith('variant=46884965351585'))
+  assert.equal(x.profile,'https://lolitafetch.com/pages/chinese-lolita-brands/immortal-thorn')
+  const section=readFileSync('docs/ouji/index.html','utf8').split('id="immortal-xl">')[1].split('</section>')[0]
+  const md=readFileSync('docs/ouji/index.md','utf8')
+  assert.ok(md.includes(x.answer) && md.includes(x.url))
+  assert.ok(section.includes(x.answer.replaceAll('&','&amp;')))
+  for(const u of [x.a,x.b,x.profile])assert.ok(section.includes('href="'+u+'"') && md.includes(']('+u+')'))
+})
 test('shirt comparisons keep the selected cut and exclude missing waist measurements', () => {
   const {shirts} = JSON.parse(readFileSync('docs/lolitafetch.json','utf8')).ouji_guide
   const rows = shirts.options.map(r=>({...r.cm,brand:r.brand,sleeve:r.cm.sleeve<35?'short':'long'}))

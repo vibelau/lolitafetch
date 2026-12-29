@@ -22,6 +22,12 @@ LIMITS = ('These 46 options cover ten designs from four brands. “Men” identi
 PRICES = ('US item prices on 29 December 2026, before shipping and checkout discounts. '
           'Prices and availability can change.')
 PAIR_SOURCE = 'https://lolitafetch.com/blogs/lolita-fashion-styles/ouji-shirt-size-guide'
+XL_PROFILE = 'https://lolitafetch.com/pages/chinese-lolita-brands/immortal-thorn'
+XL_TITLE = 'Which Immortal Thorn XL shirt gives me more room?'
+XL_NOTE = ('For more room at the chest, choose the white Eternal Treasure Voyage chiffon blouse. '
+           'Its chart lists a 118 cm chest and 112 cm waist, compared with 100 cm and 86 cm for the white Retro Ouji blouse. '
+           'For more room across the shoulders, Retro Ouji measures 40 cm, one centimetre wider. '
+           'The example at the top of each listing shows XS or S. Open Size and fit and check the XL row.')
 PAIR_NOTE = ('Across four Princess Chronicles shirts in size L, the men’s cut measures 3.5–6 cm wider at the shoulders '
              'and 2–6 cm more around the chest. On the red Black Dragon shirt, both L cuts cost $25 at our check. '
              'The men’s L adds 10 cm at the waist and 6 cm in length, but only 2 cm at the chest.')
@@ -58,6 +64,13 @@ def render(root, folder, base, guide):
     assert len(pairs)==10 and len(by_cut)==46
     pairs.sort(key=lambda p:(p['style'],p['colour'],p['size']=='L'))
     pair_data=dict(url=base+'#shirt-cuts',source=PAIR_SOURCE,example=PAIR_NOTE,pairs=pairs)
+    retro=by_cut['Retro Ouji','White','XL']
+    voyage=by_cut['Eternal Treasure Voyage','White','XL']
+    assert [r['brand'] for r in (retro,voyage)]==['Immortal Thorn']*2
+    assert [[r['cm'][x] for x in FIELDS[:3]] for r in (retro,voyage)]==[[40,100,86],[39,118,112]]
+    xl=dict(url=base+'#immortal-xl',title=XL_TITLE,answer=XL_NOTE,profile=XL_PROFILE,
+            a=retro['url'],b=voyage['url'])
+    pair_data['immortal_xl']=xl
     data = dict(url=base+'#shirts',observed=DATE,source=guide,csv=base+file,title=TITLE,
                 introduction=INTRO,choosing=HOW,notes=LIMITS,pricing=PRICES,comparison=pair_data,neckwear=NECK,options=rows)
     body = []
@@ -102,6 +115,8 @@ def render(root, folder, base, guide):
         md.append(f"- {label} · [Women]({a}) · [Men]({b})")
         selected=' selected' if label=='Black Dragon · Red · L' else ''
         examples.append(f'<option value="{a.split("=")[-1]},{b.split("=")[-1]}"{selected}>{escape(label)}</option>')
+    md.extend(['',f"### [{XL_TITLE}]({xl['url']})",'',XL_NOTE,'',
+               f"[Retro Ouji XL]({xl['a']}) · [Eternal Treasure Voyage XL]({xl['b']}) · [Immortal Thorn size notes]({XL_PROFILE})"])
     main_a=by_cut['Black Dragon','Red','L']
     main_b=by_cut['Black Dragon','Red','L (Men)']
     assert main_a['usd']==main_b['usd']==25
@@ -113,5 +128,6 @@ def render(root, folder, base, guide):
         title=TITLE, intro=INTRO, how=HOW, notes=escape(LIMITS), neck=escape(NECK), file=file, guide=guide,
         headings=''.join(f'<th scope="col">{name}</th>' for name in NAMES), body='\n'.join(body),
         prices=PRICES, pair_note=PAIR_NOTE, pair_source=PAIR_SOURCE, pair_choices=''.join(examples), comparison=default_rows,
-        link_a=main_a['url'],link_b=main_b['url'])
+        link_a=main_a['url'],link_b=main_b['url'],xl_title=XL_TITLE,xl_note=escape(XL_NOTE),
+        xl_a=xl['a'],xl_b=xl['b'],xl_profile=XL_PROFILE)
     return data, view, '\n'.join(md)

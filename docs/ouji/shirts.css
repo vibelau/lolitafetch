@@ -56,7 +56,9 @@
 }
 
 #shirt-cuts p{max-width:78ch}
-#cut-controls{background:var(--soft);border-radius:8px;padding:clamp(14px,2vw,24px)}
+#immortal-xl{margin:1.6em 0 .5em;scroll-margin-top:1em}
+#cut-show-xl[hidden]{display:none}
+#cut-controls{scroll-margin-top:1em;background:var(--soft);border-radius:8px;padding:clamp(14px,2vw,24px)}
 #cut-controls .cut-help{font-size:16px;margin:0 0 14px}
 #cut-controls .shirt-filters{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 24px}
 #cut-controls .shirt-filters+.shirt-filters{margin-top:16px}

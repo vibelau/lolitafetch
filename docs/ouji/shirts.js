@@ -129,4 +129,25 @@ if (typeof document !== 'undefined' && document.getElementById('cut-controls')) 
   })
   choosePair()
   control.hidden=false
+  const showXL=el('show-xl')
+  if(showXL) {
+    const xl=['xl-a','xl-b'].map(key=>new URL(el(key).href).searchParams.get('variant'))
+    if(xl.every(id=>options.has(id))) {
+      const compareXL=()=>{
+        pair.value=''
+        left.value=xl[0]
+        right.value=xl[1]
+        renderPair()
+      }
+      showXL.hidden=false
+      showXL.addEventListener('click',()=>{
+        compareXL()
+        left.focus({preventScroll:true})
+        control.scrollIntoView({block:'start'})
+      })
+      const deepLink=()=>{if(location.hash==='#immortal-xl') compareXL()}
+      window.addEventListener('hashchange',deepLink)
+      deepLink()
+    }
+  }
 }
