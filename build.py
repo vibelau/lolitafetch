@@ -176,7 +176,7 @@ def chapter(slug, heading, label, rows):
         items += '<div><dt>After delivery</dt><dd><a class="ref" href="#returns">Find the return window for one or more parcels, exchange costs and refund timing →</a></dd></div>'
     if slug == "designers":
         items += '<div><dt>Gothic Aristocrat coats and trousers</dt><dd>See how a 125 cm Immortal Thorn coat compares with a short Princess Chronicles jacket. <a class="ref" href="ouji/#aristocrat">Choose two pieces and compare sizes →</a></dd></div>'
-        items += '<div><dt>Is the whole Ouji set worth it?</dt><dd>The Rabbit Theater shirt and shorts cost $55 together in S to L on December 29, 2026. The $48 waist cincher is a separate piece. <a class="ref" href="ouji/#whole-outfit">Check the pieces and sizes →</a> <a class="ref" href="ouji/#set-cost">Compare 15 outfits in size M →</a></dd></div>'
+        items += '<div><dt>Is the whole Ouji set worth it?</dt><dd>The Rabbit Theater shirt and shorts cost $55 together in S to L on December 29, 2026. The $48 waist cincher is a separate piece. <a class="ref" href="ouji/#whole-outfit">Check the pieces and sizes →</a> <a class="ref" href="ouji/#set-cost">Compare 15 outfits in size M →</a> <a class="ref" href="ouji/#mix-sizes">Mix sizes in Heir or Silver Covenant →</a></dd></div>'
         items += '<div><dt>Compare Ouji options</dt><dd>See how a waist cincher and shorts can fit differently in the same size. <a class="ref" href="ouji/">Three Ouji brands and their size charts →</a><a class="ref" href="ouji/#neckwear">Buy a jabot or brooch separately and check which shirts include one →</a></dd></div>'
     if slug == "fit":
         items += '<div><dt>Blouses under a jumper skirt</dt><dd>Two size L blouses differ by 24 cm in length. Check where the hem will sit under your dress. <a class="ref" href="4xl/#blouses">Compare seven blouse options and a gifted review →</a></dd></div>'
@@ -233,6 +233,8 @@ md = f"""# LolitaFetch
 [Ouji outfits and separates]({site}ouji/#whole-outfit) · Price a Rabbit Theater shirt and shorts in different sizes, or choose an Alice in Time or Knight’s Code set.
 
 [Ouji set calculator]({site}ouji/#set-cost) · Find a set with a vest, shorts or other pieces. Compare all 15 outfits and open 43 separate options in size M. [US price comparison]({facts['ouji_guide']['set_prices']['csv']}) · [All 58 options]({facts['ouji_guide']['set_prices']['selections_csv']})
+
+[Mix Ouji sizes]({site}ouji/#mix-sizes) · Choose the jacket, shirt and shorts separately for Silver Covenant or Heir. See which set includes a detachable collar.
 
 [Ouji shirt size finder]({site}ouji/#shirts) · Compare 46 options from four brands by shoulder, chest, waist and sleeve. [Compare any two shirts]({site}ouji/#shirt-cuts). [Download measurements in both units]({facts['ouji_guide']['shirts']['csv']})
 
@@ -306,6 +308,7 @@ This first-party guide covers catalogue shopping, external sourcing, fit, price 
 - [Ouji jabots and brooches]({site}ouji/#neckwear) · Compare individual pieces with a shirt that includes a detachable jabot.
 - [Ouji outfits and separates]({site}ouji/#whole-outfit) · Rabbit Theater pieces, Alice in Time and Knight’s Code sets, and a standalone white jabot.
 - [Ouji set calculator]({site}ouji/#set-cost) · [15 outfit comparisons]({facts['ouji_guide']['set_prices']['csv']}) and [58 exact set and piece options]({facts['ouji_guide']['set_prices']['selections_csv']}) with size M prices in US dollars.
+- [Mix Ouji sizes]({site}ouji/#mix-sizes) · Choose the jacket, shirt and shorts separately for Silver Covenant or Heir. See which set includes a detachable collar.
 - [Ouji shirt size finder]({site}ouji/#shirts) · Ten designs from XS to 2XL, with [46 options to compare side by side]({site}ouji/#shirt-cuts) and [measurements in cm and inches]({facts['ouji_guide']['shirts']['csv']}).
 - [4XL dress examples]({site}#4xl): Two Chinese labels with release-specific measurements.
 - [Compare 23 designs in 4XL]({site}4xl/) · US price and size filters, 27 selected options and [garment data]({facts['dress_comparison']['csv']}).

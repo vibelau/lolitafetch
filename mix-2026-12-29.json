@@ -1,0 +1,430 @@
+{
+  "brand": "Letters from Unknown Star",
+  "market": "US",
+  "currency": "USD",
+  "designs": [
+    {
+      "name": "Silver Covenant",
+      "measurements_cm": {
+        "Jacket": {
+          "S": {
+            "Garment Length": "37",
+            "Bust": "92",
+            "Shoulder Width": "38.5",
+            "Sleeve Length": "58",
+            "Cuff": "40"
+          },
+          "M": {
+            "Garment Length": "38",
+            "Bust": "96",
+            "Shoulder Width": "39.5",
+            "Sleeve Length": "59",
+            "Cuff": "41"
+          },
+          "L": {
+            "Garment Length": "39",
+            "Bust": "100",
+            "Shoulder Width": "40.5",
+            "Sleeve Length": "60",
+            "Cuff": "42"
+          },
+          "XL": {
+            "Garment Length": "40",
+            "Bust": "104",
+            "Shoulder Width": "41.5",
+            "Sleeve Length": "61",
+            "Cuff": "43"
+          }
+        },
+        "Shorts": {
+          "S": {
+            "Trouser Length": "45",
+            "Train Length": "95",
+            "Waist": "64-74",
+            "Hips": "93",
+            "Leg Circumference": "67"
+          },
+          "M": {
+            "Trouser Length": "46",
+            "Train Length": "96",
+            "Waist": "68-78",
+            "Hips": "97",
+            "Leg Circumference": "69"
+          },
+          "L": {
+            "Trouser Length": "47",
+            "Train Length": "97",
+            "Waist": "72-82",
+            "Hips": "101",
+            "Leg Circumference": "71"
+          },
+          "XL": {
+            "Trouser Length": "48",
+            "Train Length": "98",
+            "Waist": "76-86",
+            "Hips": "105",
+            "Leg Circumference": "73"
+          }
+        },
+        "Shirt": {
+          "S": {
+            "Garment Length": "57",
+            "Bust": "90",
+            "Waist": "74",
+            "Shoulder Width": "34",
+            "Sleeve Length": "73",
+            "Cuff": "19"
+          },
+          "M": {
+            "Garment Length": "58",
+            "Bust": "94",
+            "Waist": "78",
+            "Shoulder Width": "35",
+            "Sleeve Length": "74",
+            "Cuff": "20"
+          },
+          "L": {
+            "Garment Length": "59",
+            "Bust": "98",
+            "Waist": "82",
+            "Shoulder Width": "36",
+            "Sleeve Length": "75",
+            "Cuff": "21"
+          },
+          "XL": {
+            "Garment Length": "60",
+            "Bust": "102",
+            "Waist": "86",
+            "Shoulder Width": "37",
+            "Sleeve Length": "76",
+            "Cuff": "22"
+          }
+        }
+      },
+      "options": [
+        {
+          "style": "Detachable Collar + Jacket + Shirt + Shorts",
+          "size": "S",
+          "url": "https://lolitafetch.com/products/letters-from-unknown-star-silver-covenant-white-ouji-lolita-embroidery-coat-and-shorts-set-with-cross?variant=46884958863521",
+          "usd": 100
+        },
+        {
+          "style": "Detachable Collar + Jacket + Shirt + Shorts",
+          "size": "M",
+          "url": "https://lolitafetch.com/products/letters-from-unknown-star-silver-covenant-white-ouji-lolita-embroidery-coat-and-shorts-set-with-cross?variant=46884958896289",
+          "usd": 100
+        },
+        {
+          "style": "Detachable Collar + Jacket + Shirt + Shorts",
+          "size": "L",
+          "url": "https://lolitafetch.com/products/letters-from-unknown-star-silver-covenant-white-ouji-lolita-embroidery-coat-and-shorts-set-with-cross?variant=46884958929057",
+          "usd": 100
+        },
+        {
+          "style": "Detachable Collar + Jacket + Shirt + Shorts",
+          "size": "XL",
+          "url": "https://lolitafetch.com/products/letters-from-unknown-star-silver-covenant-white-ouji-lolita-embroidery-coat-and-shorts-set-with-cross?variant=46884958961825",
+          "usd": 100
+        },
+        {
+          "style": "Jacket",
+          "size": "S",
+          "url": "https://lolitafetch.com/products/letters-from-unknown-star-silver-covenant-white-ouji-lolita-embroidery-coat-and-shorts-set-with-cross?variant=46884959027361",
+          "usd": 29
+        },
+        {
+          "style": "Jacket",
+          "size": "M",
+          "url": "https://lolitafetch.com/products/letters-from-unknown-star-silver-covenant-white-ouji-lolita-embroidery-coat-and-shorts-set-with-cross?variant=46884959060129",
+          "usd": 29
+        },
+        {
+          "style": "Jacket",
+          "size": "L",
+          "url": "https://lolitafetch.com/products/letters-from-unknown-star-silver-covenant-white-ouji-lolita-embroidery-coat-and-shorts-set-with-cross?variant=46884959092897",
+          "usd": 29
+        },
+        {
+          "style": "Jacket",
+          "size": "XL",
+          "url": "https://lolitafetch.com/products/letters-from-unknown-star-silver-covenant-white-ouji-lolita-embroidery-coat-and-shorts-set-with-cross?variant=46884959125665",
+          "usd": 29
+        },
+        {
+          "style": "Shirt",
+          "size": "S",
+          "url": "https://lolitafetch.com/products/letters-from-unknown-star-silver-covenant-white-ouji-lolita-embroidery-coat-and-shorts-set-with-cross?variant=46884959191201",
+          "usd": 21
+        },
+        {
+          "style": "Shirt",
+          "size": "M",
+          "url": "https://lolitafetch.com/products/letters-from-unknown-star-silver-covenant-white-ouji-lolita-embroidery-coat-and-shorts-set-with-cross?variant=46884959223969",
+          "usd": 21
+        },
+        {
+          "style": "Shirt",
+          "size": "L",
+          "url": "https://lolitafetch.com/products/letters-from-unknown-star-silver-covenant-white-ouji-lolita-embroidery-coat-and-shorts-set-with-cross?variant=46884959256737",
+          "usd": 21
+        },
+        {
+          "style": "Shirt",
+          "size": "XL",
+          "url": "https://lolitafetch.com/products/letters-from-unknown-star-silver-covenant-white-ouji-lolita-embroidery-coat-and-shorts-set-with-cross?variant=46884959289505",
+          "usd": 21
+        },
+        {
+          "style": "Shorts",
+          "size": "S",
+          "url": "https://lolitafetch.com/products/letters-from-unknown-star-silver-covenant-white-ouji-lolita-embroidery-coat-and-shorts-set-with-cross?variant=46884959355041",
+          "usd": 41
+        },
+        {
+          "style": "Shorts",
+          "size": "M",
+          "url": "https://lolitafetch.com/products/letters-from-unknown-star-silver-covenant-white-ouji-lolita-embroidery-coat-and-shorts-set-with-cross?variant=46884959387809",
+          "usd": 41
+        },
+        {
+          "style": "Shorts",
+          "size": "L",
+          "url": "https://lolitafetch.com/products/letters-from-unknown-star-silver-covenant-white-ouji-lolita-embroidery-coat-and-shorts-set-with-cross?variant=46884959420577",
+          "usd": 41
+        },
+        {
+          "style": "Shorts",
+          "size": "XL",
+          "url": "https://lolitafetch.com/products/letters-from-unknown-star-silver-covenant-white-ouji-lolita-embroidery-coat-and-shorts-set-with-cross?variant=46884959453345",
+          "usd": 41
+        },
+        {
+          "style": "Detachable Collar",
+          "size": "One Size",
+          "url": "https://lolitafetch.com/products/letters-from-unknown-star-silver-covenant-white-ouji-lolita-embroidery-coat-and-shorts-set-with-cross?variant=46884959649953",
+          "usd": 19
+        }
+      ]
+    },
+    {
+      "name": "Heir",
+      "measurements_cm": {
+        "Jacket": {
+          "S": {
+            "Garment Length": "43-105",
+            "Bust": "100",
+            "Shoulder Width": "38",
+            "Sleeve Length": "40",
+            "Cuff": "53"
+          },
+          "M": {
+            "Garment Length": "44-107",
+            "Bust": "104",
+            "Shoulder Width": "39",
+            "Sleeve Length": "41",
+            "Cuff": "54"
+          },
+          "L": {
+            "Garment Length": "45-109",
+            "Bust": "108",
+            "Shoulder Width": "40",
+            "Sleeve Length": "42",
+            "Cuff": "55"
+          },
+          "XL": {
+            "Garment Length": "46-111",
+            "Bust": "112",
+            "Shoulder Width": "41",
+            "Sleeve Length": "43",
+            "Cuff": "56"
+          },
+          "2XL": {
+            "Garment Length": "47-113",
+            "Bust": "116",
+            "Shoulder Width": "42",
+            "Sleeve Length": "44",
+            "Cuff": "57"
+          }
+        },
+        "Shorts": {
+          "S": {
+            "Trouser Length": "45",
+            "Waist": "66-76",
+            "Hips": "92",
+            "Leg Opening": "67"
+          },
+          "M": {
+            "Trouser Length": "46",
+            "Waist": "70-80",
+            "Hips": "96",
+            "Leg Opening": "69"
+          },
+          "L": {
+            "Trouser Length": "47",
+            "Waist": "74-84",
+            "Hips": "100",
+            "Leg Opening": "71"
+          },
+          "XL": {
+            "Trouser Length": "48",
+            "Waist": "78-88",
+            "Hips": "104",
+            "Leg Opening": "73"
+          },
+          "2XL": {
+            "Trouser Length": "49",
+            "Waist": "82-92",
+            "Hips": "108",
+            "Leg Opening": "75"
+          }
+        },
+        "Top": {
+          "S": {
+            "Garment Length": "48-62",
+            "Bust": "89",
+            "Waist": "72",
+            "Shoulder Width": "36",
+            "Sleeve Length": "64",
+            "Cuff": "19"
+          },
+          "M": {
+            "Garment Length": "49-63",
+            "Bust": "93",
+            "Waist": "76",
+            "Shoulder Width": "37",
+            "Sleeve Length": "65",
+            "Cuff": "20"
+          },
+          "XL": {
+            "Garment Length": "51-65",
+            "Bust": "101",
+            "Waist": "84",
+            "Shoulder Width": "39",
+            "Sleeve Length": "67",
+            "Cuff": "22"
+          },
+          "2XL": {
+            "Garment Length": "52-66",
+            "Bust": "105",
+            "Waist": "88",
+            "Shoulder Width": "40",
+            "Sleeve Length": "68",
+            "Cuff": "23"
+          }
+        }
+      },
+      "options": [
+        {
+          "style": "Jacket + Top + Shorts",
+          "size": "S",
+          "url": "https://lolitafetch.com/products/letters-from-unknown-star-heir-military-ouji-lolita-blouse-coat-shorts-set?variant=46885056577697",
+          "usd": 91
+        },
+        {
+          "style": "Jacket + Top + Shorts",
+          "size": "M",
+          "url": "https://lolitafetch.com/products/letters-from-unknown-star-heir-military-ouji-lolita-blouse-coat-shorts-set?variant=46885056610465",
+          "usd": 91
+        },
+        {
+          "style": "Jacket + Top + Shorts",
+          "size": "XL",
+          "url": "https://lolitafetch.com/products/letters-from-unknown-star-heir-military-ouji-lolita-blouse-coat-shorts-set?variant=48546166800545",
+          "usd": 91
+        },
+        {
+          "style": "Jacket + Top + Shorts",
+          "size": "2XL",
+          "url": "https://lolitafetch.com/products/letters-from-unknown-star-heir-military-ouji-lolita-blouse-coat-shorts-set?variant=48546166833313",
+          "usd": 91
+        },
+        {
+          "style": "Jacket",
+          "size": "S",
+          "url": "https://lolitafetch.com/products/letters-from-unknown-star-heir-military-ouji-lolita-blouse-coat-shorts-set?variant=48546166866081",
+          "usd": 46
+        },
+        {
+          "style": "Jacket",
+          "size": "M",
+          "url": "https://lolitafetch.com/products/letters-from-unknown-star-heir-military-ouji-lolita-blouse-coat-shorts-set?variant=48546166898849",
+          "usd": 46
+        },
+        {
+          "style": "Jacket",
+          "size": "L",
+          "url": "https://lolitafetch.com/products/letters-from-unknown-star-heir-military-ouji-lolita-blouse-coat-shorts-set?variant=48546166931617",
+          "usd": 46
+        },
+        {
+          "style": "Jacket",
+          "size": "XL",
+          "url": "https://lolitafetch.com/products/letters-from-unknown-star-heir-military-ouji-lolita-blouse-coat-shorts-set?variant=48546166964385",
+          "usd": 46
+        },
+        {
+          "style": "Jacket",
+          "size": "2XL",
+          "url": "https://lolitafetch.com/products/letters-from-unknown-star-heir-military-ouji-lolita-blouse-coat-shorts-set?variant=48546166997153",
+          "usd": 46
+        },
+        {
+          "style": "Top",
+          "size": "S",
+          "url": "https://lolitafetch.com/products/letters-from-unknown-star-heir-military-ouji-lolita-blouse-coat-shorts-set?variant=48546167029921",
+          "usd": 26
+        },
+        {
+          "style": "Top",
+          "size": "M",
+          "url": "https://lolitafetch.com/products/letters-from-unknown-star-heir-military-ouji-lolita-blouse-coat-shorts-set?variant=48546167062689",
+          "usd": 26
+        },
+        {
+          "style": "Top",
+          "size": "XL",
+          "url": "https://lolitafetch.com/products/letters-from-unknown-star-heir-military-ouji-lolita-blouse-coat-shorts-set?variant=48546167095457",
+          "usd": 26
+        },
+        {
+          "style": "Top",
+          "size": "2XL",
+          "url": "https://lolitafetch.com/products/letters-from-unknown-star-heir-military-ouji-lolita-blouse-coat-shorts-set?variant=48546167128225",
+          "usd": 26
+        },
+        {
+          "style": "Shorts",
+          "size": "S",
+          "url": "https://lolitafetch.com/products/letters-from-unknown-star-heir-military-ouji-lolita-blouse-coat-shorts-set?variant=48546167160993",
+          "usd": 24
+        },
+        {
+          "style": "Shorts",
+          "size": "M",
+          "url": "https://lolitafetch.com/products/letters-from-unknown-star-heir-military-ouji-lolita-blouse-coat-shorts-set?variant=48546167193761",
+          "usd": 24
+        },
+        {
+          "style": "Shorts",
+          "size": "L",
+          "url": "https://lolitafetch.com/products/letters-from-unknown-star-heir-military-ouji-lolita-blouse-coat-shorts-set?variant=48546167226529",
+          "usd": 24
+        },
+        {
+          "style": "Shorts",
+          "size": "XL",
+          "url": "https://lolitafetch.com/products/letters-from-unknown-star-heir-military-ouji-lolita-blouse-coat-shorts-set?variant=48546167259297",
+          "usd": 24
+        },
+        {
+          "style": "Shorts",
+          "size": "2XL",
+          "url": "https://lolitafetch.com/products/letters-from-unknown-star-heir-military-ouji-lolita-blouse-coat-shorts-set?variant=48546167292065",
+          "usd": 24
+        }
+      ]
+    }
+  ],
+  "from_utc": "2026-12-29T19:04:56Z",
+  "to_utc": "2026-12-29T19:11:41Z"
+}

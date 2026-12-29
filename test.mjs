@@ -422,7 +422,11 @@ test('the earlier outfit comparison and all 58 current choices can be checked in
   assert.deepEqual(dataset.distribution.map(d=>d.contentUrl),[sets.csv,sets.selections_csv])
   assert.equal(dataset['@type'],'Dataset')
   assert.equal(previous.filter(x=>compareSet(x.usd,x.options.map(p=>p.usd)).total>x.usd).length,14)
-  assert.equal(sets.as_of_utc,'2026-12-29 16:48:11 UTC')
+  const earlier=JSON.parse(readFileSync('sets-2026-12-29-1648.json','utf8'))
+  const priorPieces=read('ouji/ouji-pieces-2026-12-29-1648.csv').trim().split('\n').slice(1)
+  assert.equal(earlier.as_of_utc,'2026-12-29 16:48:11 UTC')
+  assert.equal(sets.as_of_utc,'2026-12-29 19:05:30 UTC')
+  const recentChanges=[]
   const urls=new Set(),changes=[],expected=[]
   for(const [i,row] of sets.outfits.entries()){
     const older=previous[i]
@@ -437,7 +441,11 @@ test('the earlier outfit comparison and all 58 current choices can be checked in
     assert.deepEqual([...panel.matchAll(/href="([^"]+)"/g)].map(m=>m[1]),row.options.map(o=>o.url))
     for(const [j,p] of choices.entries()){
       const old=[older,...older.options][j]
-      if(p.usd!==old.usd)changes.push([row.name,p.option,old.usd,p.usd])
+      const hist=earlier.outfits[i], before=[hist,...hist.options][j]
+      assert.equal(before.url,p.url)
+      assert.equal(priorPieces[expected.length],[earlier.as_of_utc,'US','USD','M',hist.brand,hist.name,j?'Separate option':'Set',before.option,before.usd,before.url].join(','))
+      if(before.usd!==old.usd)changes.push([row.name,p.option,old.usd,before.usd])
+      if(p.usd!==before.usd)recentChanges.push([row.name,p.option,before.usd,p.usd])
       assert.equal(new URL(p.url).pathname,new URL(row.url).pathname)
       assert.match(p.url,/^https:\/\/lolitafetch\.com\/products\/[a-z0-9-]+\?variant=\d+$/)
       assert.ok(read('ouji/index.md').includes(']('+p.url+')') && graph[1].citation.includes(p.url))
@@ -446,6 +454,8 @@ test('the earlier outfit comparison and all 58 current choices can be checked in
     }
   }
   assert.equal(urls.size,58)
+  assert.equal(recentChanges.length,13)
+  assert.ok(recentChanges.every(([,piece,was,now])=>piece && was-now===1))
   assert.deepEqual(read('ouji/'+sets.selections_csv.split('/').at(-1)).trim().split('\n').slice(1),expected)
   assert.deepEqual(changes,[
     ['Nightblade','Top + Apron + Pants + Belt',75,74],['Nightblade','Top Only',21,20],
@@ -494,10 +504,45 @@ test('all outfit totals match the size M price sheet and public options',()=>{
   }
   assert.equal(count,43)
   assert.equal(gaps.filter(g=>g>0).length,13)
-  assert.deepEqual(sets.outfits.filter((_,i)=>!gaps[i]).map(r=>r.name),['Angelic Covenant'])
-  assert.deepEqual(sets.outfits.filter((_,i)=>gaps[i]<0).map(r=>r.name),['Fairy Tale Book'])
+  assert.deepEqual(sets.outfits.filter((_,i)=>!gaps[i]).map(r=>r.name),['Angelic Covenant','Fairy Tale Book'])
+  assert.ok(gaps.every(g=>g>=0))
   assert.equal(gaps.sort((a,b)=>a-b)[7],4)
   assert.equal(sets.outfits.find(r=>r.name==='Nightblade').options[1].label,'Apron + Belt')
+})
+
+test('mixing sizes only links to available pieces and matches the dated Heir prices',()=>{
+  const read = f=>readFileSync('docs/'+f,'utf8')
+  const guide = JSON.parse(read('lolitafetch.json')).ouji_guide
+  const {designs,url} = guide.mix_sizes
+  const html = read('ouji/index.html')
+  const block = html.split('id="mix-sizes"')[1].split('</section>')[0]
+  const cited = JSON.parse(html.split('<script type="application/ld+json">')[1].split('</script>')[0])['@graph'][1].citation
+  const [silver,heir]=designs
+  const all=designs.flatMap(d=>d.options)
+  assert.equal(all.length,35)
+  assert.deepEqual(new Set([...block.matchAll(/href="([^"]+)"/g)].map(m=>m[1])),new Set(all.map(x=>x.url)))
+  assert.equal(new Set(all.map(x=>x.url)).size,35)
+  for (const x of all) {
+    assert.ok(cited.includes(x.url) && read('ouji/index.md').includes(']('+x.url+')'))
+  }
+  for (const file of ['index.md','ouji/index.md','llms-full.txt','llms.txt'])assert.ok(read(file).includes(url))
+  assert.deepEqual(heir.options.filter(x=>x.size==='L').map(x=>x.style),['Jacket','Shorts'])
+  assert.ok(!block.includes('46885056643233') && !heir.measurements_cm.Top.L)
+  assert.deepEqual(silver.options.filter(x=>x.style==='Detachable Collar').map(x=>[x.size,x.usd]),[['One Size',19]])
+  const earlier=guide.set_prices.outfits.find(x=>x.name==='Heir')
+  for (const part of [earlier,...earlier.options]) {
+    const current=heir.options.find(x=>x.url===part.url)
+    assert.deepEqual([current.style,current.usd,current.size],[part.option,part.usd,'M'])
+  }
+  assert.deepEqual(designs.map(x=>x.measurements_cm.Shorts.M.Waist),['68-78','70-80'])
+  assert.deepEqual(designs.map(x=>x.measurements_cm.Jacket.M.Bust),['96','104'])
+  for (const d of designs) {
+    assert.equal(d.measurements_cm.Shorts.M['Trouser Length'],'46')
+    const pieces=d.options.filter(r=>!r.style.includes('+') && ['One Size','M'].includes(r.size))
+    const full=d.options.find(r=>r.style.includes('+') && r.size==='M')
+    assert.deepEqual([pieces.reduce((acc,p)=>acc+p.usd,0),full.usd],d===heir?[96,91]:[110,100])
+    if(d===silver)assert.ok(block.includes('$'+full.usd+' four-piece set'))
+  }
 })
 
 test('a coat without the blouse or pants, a tie, and unsupported prices',()=>{

@@ -24,7 +24,7 @@ NOTES = {
     'Night Blade': 'Three pieces from Designer’s Gift. The apron is a separate option.',
     'The Legend of Dracula': 'The vest effect is built into the coat. The set contains three garments.',
     'Angelic Covenant': 'Both ways cost the same. To choose different sizes, open the top and shorts separately.',
-    'Fairy Tale Book': 'The three separate options add up to $1 less than the matching set.'
+    'Fairy Tale Book': 'Both ways cost the same. Choose the collar separately if you already own the shirt and shorts.'
 }
 
 def selection_url(row, part):
@@ -35,7 +35,7 @@ def selection_url(row, part):
     return part['url']
 
 def render(root, folder, base):
-    data=json.loads((root/'sets-2026-12-29-1648.json').read_text())
+    data=json.loads((root/'sets-2026-12-29-1905.json').read_text())
     when=datetime.strptime(data['as_of_utc'],'%Y-%m-%d %H:%M:%S UTC')
     assert when.date().isoformat()==data['observed']
     items=data['outfits']
@@ -43,7 +43,7 @@ def render(root, folder, base):
     assert len(items)==15 and len({selection_url(r,p) for r in items for p in [r,*r['options']]})==58
     assert sum(len(row['options']) for row in items)==43
     assert sum(g>0 for g in gaps)==13 and median(gaps)==4
-    assert {r['name']:g for r,g in zip(items,gaps) if g<=0}=={'Angelic Covenant':0,'Fairy Tale Book':-1}
+    assert {r['name']:g for r,g in zip(items,gaps) if g<=0}=={'Angelic Covenant':0,'Fairy Tale Book':0}
     assert [row['name'] for row in items if row['brand'] is None]==['Scarlet Night']
     assert (data['size'],data['currency'],data['market'])==('M','USD','US')
     file='ouji-sets-'+when.strftime('%Y-%m-%d-%H%M')+'.csv'
@@ -52,9 +52,9 @@ def render(root, folder, base):
     heading='What comes in each Ouji set?'
     fit='https://lolitafetch.com/pages/ouji-set-size-chart'
     intro=('At the time of our price check, the Bunny Ear Meteorite shirt, shorts and long vest '
-           'were $96 as a set at LolitaFetch. The shirt and shorts alone came to $67.')
+           'were $95 as a set at LolitaFetch. The shirt and shorts alone came to $65.')
     summary=('Of 15 outfits, 13 cost less as a set. The median saving across all 15 was $4. '
-             'Angelic Covenant cost $83 either way. Fairy Tale Book cost $91 in separate pieces or $92 as a set.')
+             'Angelic Covenant cost $82 either way. Fairy Tale Book cost $91 either way.')
     limits=('Size M · US item prices checked '+when.strftime('%B %d, %Y at %H:%M UTC')+
             ', before shipping and discounts. Check the selected piece, size and current price on the store page.')
     data.update(summary=summary,scope=limits)
@@ -106,7 +106,8 @@ def render(root, folder, base):
     html=f"""<section class="wrap" id="set-cost" aria-labelledby="set-heading">
 <div><p class="kicker">15 Ouji outfits · US dollars</p><h2 id="set-heading">{heading}</h2>
 <p>{intro}</p><p class="note">{limits}</p>
-<p>Need a different size on top? <a class="ref" href="{fit}">Compare three full sets and see how to mix sizes in Contract Magic ↗</a></p></div>
+<p>Need a different size on top? <a class="ref" href="#mix-sizes">Choose each size for Heir or Silver Covenant ↓</a></p>
+<p><a class="ref" href="{fit}">Compare three full sets and see how to mix sizes in Contract Magic ↗</a></p></div>
 <div class="set-box">
 <div hidden id="set-tools"><label for="set-piece">Set must include</label>
 <select id="set-piece"><option value="">Any piece (15)</option>{filters}</select>

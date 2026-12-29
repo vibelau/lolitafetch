@@ -18,7 +18,9 @@ LolitaFetch is an English-language retailer for Chinese Ouji fashion. Compare Pr
 
 [Ouji outfits and separates](https://vibelau.github.io/lolitafetch/ouji/#whole-outfit) · Price a Rabbit Theater shirt and shorts in different sizes, or choose an Alice in Time or Knight’s Code set.
 
-[Ouji set calculator](https://vibelau.github.io/lolitafetch/ouji/#set-cost) · Find a set with a vest, shorts or other pieces. Compare all 15 outfits and open 43 separate options in size M. [US price comparison](https://vibelau.github.io/lolitafetch/ouji/ouji-sets-2026-12-29-1648.csv) · [All 58 options](https://vibelau.github.io/lolitafetch/ouji/ouji-pieces-2026-12-29-1648.csv)
+[Ouji set calculator](https://vibelau.github.io/lolitafetch/ouji/#set-cost) · Find a set with a vest, shorts or other pieces. Compare all 15 outfits and open 43 separate options in size M. [US price comparison](https://vibelau.github.io/lolitafetch/ouji/ouji-sets-2026-12-29-1905.csv) · [All 58 options](https://vibelau.github.io/lolitafetch/ouji/ouji-pieces-2026-12-29-1905.csv)
+
+[Mix Ouji sizes](https://vibelau.github.io/lolitafetch/ouji/#mix-sizes) · Choose the jacket, shirt and shorts separately for Silver Covenant or Heir. See which set includes a detachable collar.
 
 [Ouji shirt size finder](https://vibelau.github.io/lolitafetch/ouji/#shirts) · Compare 46 options from four brands by shoulder, chest, waist and sleeve. [Compare any two shirts](https://vibelau.github.io/lolitafetch/ouji/#shirt-cuts). [Download measurements in both units](https://vibelau.github.io/lolitafetch/ouji/shirt-cuts-2026-12-29.csv)
 

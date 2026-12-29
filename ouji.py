@@ -7,6 +7,7 @@ from ouji_sizes import CHARTS, render_chart, cape_options
 import ouji_hats
 import ouji_shirts
 import ouji_sets
+import ouji_mix
 import ouji_shorts
 import ouji_neckwear
 import ouji_outerwear
@@ -105,9 +106,10 @@ def render(root, out, site, urls, links, org, reviewed):
     notes += neck_html
     markdown.extend(neck_md)
     sets, set_html, set_md = ouji_sets.render(root, folder, base)
+    mix, mix_html, mix_md = ouji_mix.render(root, base)
     shorts, short_html, short_md = ouji_shorts.render(root, folder, base)
     layers, layer_html, layer_md = ouji_outerwear.render(root, folder, base)
-    markdown.insert(len(pieces), set_md)
+    markdown.insert(len(pieces), set_md + "\n\n" + mix_md)
     markdown.insert(len(pieces), short_md)
     markdown.insert(len(pieces), layer_md)
     outfits, outfit_html, outfit_md = ouji_outfits.render(root,base,urls["ouji_prom"])
@@ -116,6 +118,7 @@ def render(root, out, site, urls, links, org, reviewed):
     data = {"url":base, "title":title, "summary":intro, "reviewed":reviewed, "examples":entries, "cape_comparison":cape, "shirts":shirts,
             "headwear":hats,"questions":[{"question":q,"answer":a,"source":urls[k]} for q,a,k in tips]}
     data["set_prices"] = sets
+    data["mix_sizes"] = mix
     data["shorts"] = shorts
     data["neckwear"] = neckwear
     data["outerwear"] = layers
@@ -125,6 +128,7 @@ def render(root, out, site, urls, links, org, reviewed):
     sources.extend([shorts["source"], shorts["collection"]])
     sources.extend(o["url"] for o in shorts["options"] + shorts["lantern"])
     sources.append(sets["source"])
+    sources.extend(o["url"] for d in mix["designs"] for o in d["options"])
     sources.extend(o["url"] for o in sets["outfits"])
     sources.extend(p["url"] for outfit in sets["outfits"] for p in outfit["options"])
     sources.extend(o["url"] for e in entries for size in e.get("sizes", []) for o in size["options"])
@@ -183,6 +187,7 @@ def render(root, out, site, urls, links, org, reviewed):
         shirt_version=sha256((folder/"shirts.js").read_bytes()+(folder/"shirts.css").read_bytes()).hexdigest()[:12],
         schema=json.dumps(ld,ensure_ascii=False,indent=2), cards="".join(cards), notes=notes,
         collection=urls["ouji_store"], reviewed=reviewed, headwear=headwear, shirts=shirt_html, sets=set_html, shorts=short_html,
+        mix=mix_html, mix_version=sha256((folder/"mix.js").read_bytes()+(folder/"mix.css").read_bytes()).hexdigest()[:12],
         outerwear=layer_html, outfits=outfit_html)
     (folder/"index.html").write_text(page)
     md = f"# {title}\n\n> {intro}\n\n" + "\n\n".join(markdown) + f"\n\nChecked {reviewed}. [Ouji collection]({urls['ouji_store']}) · [LolitaFetch guide]({site})\n"
