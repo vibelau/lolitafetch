@@ -35,6 +35,14 @@ def render(root, folder, base):
             w.writerow([DATE,'US',r['brand'],r['style'],r['garment'],r['size'],r['cut'],r['option'],r['usd'],
                         *[r['cm'].get(k,'') for k in DIMS],r['url']])
     md = [f'## [{HEADING}]({data["url"]})',LEAD,PAIR,FIT,NOTE,f'[Download the measurements and US prices]({data["csv"]})']
+    coat=dict(profile='https://lolitafetch.com/pages/chinese-lolita-brands/pc-princess-chronicles',
+              selection='https://lolitafetch.com/products/princess-chronicles-breakwave-wool-blend-gothic-ouji-overcoat?variant=48475636301985',
+              basis='Finished coat, men’s cut',size='3XL',chest_cm=122,waist_cm=104,shoulder_cm=53,length_cm=137)
+    data['separate_coat_example']=coat
+    coat_title='How does Breakwave change from 2XL to 3XL?'
+    coat_note=('Princess Chronicles lists both overcoats in its men’s cut. Shoulder width increases from 48.5 to 53 cm and chest circumference from 116 to 122 cm. '
+               'The 3XL coat measures 104 cm around the waist and 137 cm long. For comparison, take a coat that fits over your usual layers. Button it, lay it flat and double the width just below the armholes to find its chest circumference.')
+    md.extend(['### '+coat_title,coat_note,f"[Breakwave coat · 3XL]({coat['selection']}) · [Princess Chronicles fit notes]({coat['profile']})"])
     charts=[]
     for (kind,brand,style,garment),sizes in groups.items():
         label = f'{style} · {garment}'
@@ -79,5 +87,11 @@ def render(root, folder, base):
       <details id="coat-charts"><summary>All 35 options with measurements in cm</summary>
         <div class="layer-list">{"".join(charts)}</div></details>
       <a class="ref layer-download" href="{file}" download>Download the measurements and US prices (CSV) ↓</a>
+      <div id="breakwave">
+        <h3>{coat_title}</h3>
+        <p>{coat_note}</p>
+        <a class="ref layer-download" href="{coat['selection']}">Breakwave coat · 3XL ↗</a> &nbsp;
+        <a class="ref layer-download" href="{coat['profile']}">Princess Chronicles fit notes ↗</a>
+      </div>
     </section>'''
     return data,html,'\n\n'.join(md)

@@ -58,7 +58,11 @@ For two lengths with the same bust and waist, compare Strawberry Letter. The 105
 
 ### Strawberry Witch · 1 design · $80
 
-We checked one option, the black long-sleeved Nelly 2.0. Its chart lists a 120 cm bust, 105 cm waist and 42 cm shoulders. Check the measurement type on other designs before comparing them. [Nelly 2.0 · 4XL](https://lolitafetch.com/products/strawberry-witch-nelly-2-0-cotton-lolita-dress?variant=48355935453345)
+On Nelly 2.0, 120 cm at the bust and 105 cm at the waist describe the finished black long-sleeve dress. The shoulders measure 42 cm across. [Nelly 2.0 · 4XL](https://lolitafetch.com/products/strawberry-witch-nelly-2-0-cotton-lolita-dress?variant=48355935453345)
+
+Midsummer Star uses body measurements. Both navy 4XL cuts with silver foil list a body bust of 110–115 cm and waist of 90–95 cm. Compare these with your own measurements. The table compares finished dresses only.
+
+[Midsummer Star OP · 4XL](https://lolitafetch.com/products/strawberry-witch-midsummer-star-silver-foil-lolita-op-dress?variant=46885304303777) · [Midsummer Star JSK · 4XL](https://lolitafetch.com/products/strawberry-witch-midsummer-star-silver-foil-lolita-jsk-dress?variant=46885235327137) · [Strawberry Witch · 草莓巫女](https://lolitafetch.com/pages/chinese-lolita-brands/cao-mei-wu-nu-yang-zhuang-yuan-chuang-she-ji)
 
 ## [What changes from 4XL to 5XL?](https://vibelau.github.io/lolitafetch/4xl/#extended)
 

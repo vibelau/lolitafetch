@@ -96,6 +96,8 @@ We checked all 80 listings in the LolitaFetch Affordable collection on 29 Decemb
 - **Hanguliang · Gloomy Sweet Maid** — Separate item [Petticoat · $16](https://lolitafetch.com/products/lady-han-gloomy-sweet-maid-maid-sweet-maid-dress?variant=45843506331809) · Dress option [Blue OP · $42](https://lolitafetch.com/products/lady-han-gloomy-sweet-maid-maid-sweet-maid-dress?variant=45843505545377)
 - **Hanguliang · Milk Pudding** — Separate item [Petticoat · $16](https://lolitafetch.com/products/lady-han-milk-pudding-maid-cute-maid-dress?variant=45843499155617) · Dress option [Blue OP · $42](https://lolitafetch.com/products/lady-han-milk-pudding-maid-cute-maid-dress?variant=45843498664097)
 
+[Compare 20 listings with customer ratings](https://lolitafetch.com/blogs/lolita-fashion-styles/lolita-dress-or-accessory-price-check). Eight had a lower price for a separate piece.
+
 ## [Which buying route fits my order?](https://vibelau.github.io/lolitafetch/#choose)
 
 ### I want to shop in English
@@ -681,6 +683,12 @@ US prices before shipping on 29 December 2026. Each link selects one piece. Pric
 
 [Download the measurements and US prices](https://vibelau.github.io/lolitafetch/ouji/outerwear-2026-12-29.csv)
 
+### How does Breakwave change from 2XL to 3XL?
+
+Princess Chronicles lists both overcoats in its men’s cut. Shoulder width increases from 48.5 to 53 cm and chest circumference from 116 to 122 cm. The 3XL coat measures 104 cm around the waist and 137 cm long. For comparison, take a coat that fits over your usual layers. Button it, lay it flat and double the width just below the armholes to find its chest circumference.
+
+[Breakwave coat · 3XL](https://lolitafetch.com/products/princess-chronicles-breakwave-wool-blend-gothic-ouji-overcoat?variant=48475636301985) · [Princess Chronicles fit notes](https://lolitafetch.com/pages/chinese-lolita-brands/pc-princess-chronicles)
+
 ### Princess Chronicles · Sorcerer's Law · Jacket
 
 | Selected size | USD | Garment measurements in cm |
@@ -1086,7 +1094,11 @@ For two lengths with the same bust and waist, compare Strawberry Letter. The 105
 
 ### Strawberry Witch · 1 design · $80
 
-We checked one option, the black long-sleeved Nelly 2.0. Its chart lists a 120 cm bust, 105 cm waist and 42 cm shoulders. Check the measurement type on other designs before comparing them. [Nelly 2.0 · 4XL](https://lolitafetch.com/products/strawberry-witch-nelly-2-0-cotton-lolita-dress?variant=48355935453345)
+On Nelly 2.0, 120 cm at the bust and 105 cm at the waist describe the finished black long-sleeve dress. The shoulders measure 42 cm across. [Nelly 2.0 · 4XL](https://lolitafetch.com/products/strawberry-witch-nelly-2-0-cotton-lolita-dress?variant=48355935453345)
+
+Midsummer Star uses body measurements. Both navy 4XL cuts with silver foil list a body bust of 110–115 cm and waist of 90–95 cm. Compare these with your own measurements. The table compares finished dresses only.
+
+[Midsummer Star OP · 4XL](https://lolitafetch.com/products/strawberry-witch-midsummer-star-silver-foil-lolita-op-dress?variant=46885304303777) · [Midsummer Star JSK · 4XL](https://lolitafetch.com/products/strawberry-witch-midsummer-star-silver-foil-lolita-jsk-dress?variant=46885235327137) · [Strawberry Witch · 草莓巫女](https://lolitafetch.com/pages/chinese-lolita-brands/cao-mei-wu-nu-yang-zhuang-yuan-chuang-she-ji)
 
 ## [What changes from 4XL to 5XL?](https://vibelau.github.io/lolitafetch/4xl/#extended)
 

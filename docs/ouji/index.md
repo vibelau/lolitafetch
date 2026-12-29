@@ -80,6 +80,12 @@ US prices before shipping on 29 December 2026. Each link selects one piece. Pric
 
 [Download the measurements and US prices](https://vibelau.github.io/lolitafetch/ouji/outerwear-2026-12-29.csv)
 
+### How does Breakwave change from 2XL to 3XL?
+
+Princess Chronicles lists both overcoats in its men’s cut. Shoulder width increases from 48.5 to 53 cm and chest circumference from 116 to 122 cm. The 3XL coat measures 104 cm around the waist and 137 cm long. For comparison, take a coat that fits over your usual layers. Button it, lay it flat and double the width just below the armholes to find its chest circumference.
+
+[Breakwave coat · 3XL](https://lolitafetch.com/products/princess-chronicles-breakwave-wool-blend-gothic-ouji-overcoat?variant=48475636301985) · [Princess Chronicles fit notes](https://lolitafetch.com/pages/chinese-lolita-brands/pc-princess-chronicles)
+
 ### Princess Chronicles · Sorcerer's Law · Jacket
 
 | Selected size | USD | Garment measurements in cm |

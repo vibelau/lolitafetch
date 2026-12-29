@@ -96,6 +96,8 @@ We checked all 80 listings in the LolitaFetch Affordable collection on 29 Decemb
 - **Hanguliang · Gloomy Sweet Maid** — Separate item [Petticoat · $16](https://lolitafetch.com/products/lady-han-gloomy-sweet-maid-maid-sweet-maid-dress?variant=45843506331809) · Dress option [Blue OP · $42](https://lolitafetch.com/products/lady-han-gloomy-sweet-maid-maid-sweet-maid-dress?variant=45843505545377)
 - **Hanguliang · Milk Pudding** — Separate item [Petticoat · $16](https://lolitafetch.com/products/lady-han-milk-pudding-maid-cute-maid-dress?variant=45843499155617) · Dress option [Blue OP · $42](https://lolitafetch.com/products/lady-han-milk-pudding-maid-cute-maid-dress?variant=45843498664097)
 
+[Compare 20 listings with customer ratings](https://lolitafetch.com/blogs/lolita-fashion-styles/lolita-dress-or-accessory-price-check). Eight had a lower price for a separate piece.
+
 ## [Which buying route fits my order?](https://vibelau.github.io/lolitafetch/#choose)
 
 ### I want to shop in English

@@ -1141,3 +1141,28 @@ test('4XL filters handle the displayed precision and use the low end of a range'
   assert.ok(!filter.passes(item,{...query,brand:'Yueele'}))
   assert.ok(!filter.passes({...item,bust:108},{...query,unit:'cm',bust:108.01}))
 })
+
+test('brand links preserve the distinction between body ranges and garment measurements',()=>{
+  const read=name=>readFileSync('docs/'+name,'utf8')
+  const guide=JSON.parse(read('lolitafetch.json'))
+  const dress=guide.dress_comparison
+  const body=dress.separate_body_chart
+  const outer=guide.ouji_guide.outerwear
+  const coat=outer.separate_coat_example
+  assert.equal(dress.options,27)
+  assert.equal(outer.options.length,35)
+  assert.equal(body.measurement_basis,'recommended body range')
+  assert.deepEqual([body.bust_cm,body.waist_cm],[[110,115],[90,95]])
+  assert.deepEqual([coat.shoulder_cm,coat.chest_cm,coat.waist_cm,coat.length_cm],[53,122,104,137])
+  for(const [dir,urls] of [['4xl/',Object.values(body.links)],['ouji/',[coat.selection,coat.profile]],['',[guide.pricing.dress_options.rated_listings_study]]]){
+    for(const url of urls){
+      assert.ok(url.startsWith('https://lolitafetch.com/'))
+      assert.ok(read(dir+'index.html').includes('href="'+url+'"'))
+      assert.ok(read(dir+'index.md').includes(url))
+      assert.ok(read('llms-full.txt').includes(url))
+    }
+  }
+  const table=read('4xl/index.html').split('id="dresses"')[1].split('</section>')[0]
+  assert.doesNotMatch(table,/midsummer-star/i)
+  assert.ok(!outer.options.some(option=>option.url===coat.selection))
+})

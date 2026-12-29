@@ -18,8 +18,8 @@ NOTES = {
                'Black Ribbon has 63 cm sleeves, 44 cm shoulders and 12 cm more room at the waist.', 'Crimson Nocturne'),
     'NiuNiu': ('For two lengths with the same bust and waist, compare Strawberry Letter. The 105 cm version was $43 and the 120 cm version was $46. '
                'Both list a 126 cm bust and a 122 cm waist.', 'Strawberry Letter'),
-    'Strawberry Witch': ('We checked one option, the black long-sleeved Nelly 2.0. Its chart lists a 120 cm bust, 105 cm waist and 42 cm shoulders. '
-                         'Check the measurement type on other designs before comparing them.', 'Nelly 2.0'),
+    'Strawberry Witch': ('On Nelly 2.0, 120 cm at the bust and 105 cm at the waist describe the finished black long-sleeve dress. '
+                         'The shoulders measure 42 cm across.', 'Nelly 2.0'),
 }
 METHOD = [
     'LolitaFetch sells these dresses. On 29 December 2026 we checked all 27 linked 4XL options in our size guide against the selected product pages and our US catalogue. The sample covers 20 one-piece dresses and three jumper skirts. Colours, lengths and trims count separately as options. Each design counts once, even when its options cost different amounts.',
@@ -132,6 +132,12 @@ def render(root,out,site,shop,org,review):
 <th scope="row"><small>{r['brand']} · {r['cut']}</small><a class="ref" href="{r['url']}">{r['design']} ↗<span>{option} · 4XL</span></a></th>
 {cells}<td class="amount">{price}</td></tr>""")
         md.append('| '+' | '.join([r['brand'],f"[{r['design']} · {r['option']}]({r['url']})",r['cut'],*dimensions,price])+' |')
+    fit_note='Midsummer Star uses body measurements. Both navy 4XL cuts with silver foil list a body bust of 110–115 cm and waist of 90–95 cm. Compare these with your own measurements. The filter above compares finished dresses only.'
+    fit_links={
+        'Midsummer Star OP · 4XL':'https://lolitafetch.com/products/strawberry-witch-midsummer-star-silver-foil-lolita-op-dress?variant=46885304303777',
+        'Midsummer Star JSK · 4XL':'https://lolitafetch.com/products/strawberry-witch-midsummer-star-silver-foil-lolita-jsk-dress?variant=46885235327137',
+        'Strawberry Witch · 草莓巫女':'https://lolitafetch.com/pages/chinese-lolita-brands/cao-mei-wu-nu-yang-zhuang-yuan-chuang-she-ji',
+    }
     notes=[]
     md.extend(['','## Which brand should I check first?',''])
     for brand,(text,name) in NOTES.items():
@@ -142,8 +148,13 @@ def render(root,out,site,shop,org,review):
         price_range='–'.join('$'+str(n) for n in [bounds[0],*([bounds[-1]] if len(bounds)>1 else [])])
         summary=f'{count} design'+('s' if count>1 else '')+' · '+price_range
         link=name+(' · short' if name=='Strawberry Letter' else '')+' · 4XL'
-        notes.append(f'<div><dt>{brand}<small>{summary}</small></dt><dd>{text} <a class="ref" href="{focus["url"]}">{link} ↗</a></dd></div>')
+        extra=''
+        if brand=='Strawberry Witch':
+            extra=f'<p id="strawberry-witch">{fit_note}</p>'+''.join(f'<a class="ref" href="{dest}">{label} ↗</a>' for label,dest in fit_links.items())
+        notes.append(f'<div><dt>{brand}<small>{summary}</small></dt><dd>{text} <a class="ref" href="{focus["url"]}">{link} ↗</a>{extra}</dd></div>')
         md.extend([f'### {brand} · {summary}', '',f'{text} [{link}]({focus["url"]})',''])
+        if extra:
+            md.extend([fit_note.replace('The filter above','The table'),'', ' · '.join(f'[{label}]({dest})' for label,dest in fit_links.items()),''])
     sizes,extended_html,extended_md=extended.render(root,url,DATE)
     md.extend(extended_md)
     blouses,blouse_html,blouse_md=blouse_examples(root,url,review)
@@ -158,4 +169,6 @@ def render(root,out,site,shop,org,review):
     (folder/'index.html').write_text(page)
     (folder/'index.md').write_text(text)
     return dict(url=url,checked=DATE,csv=url+csvfile,market='US',currency='USD',size='4XL',designs=23,
-                options=27,scope=METHOD[0],measurement=METHOD[1],pricing=METHOD[2]),blouses,sizes,text
+                options=27,scope=METHOD[0],measurement=METHOD[1],pricing=METHOD[2],
+                separate_body_chart=dict(brand='Strawberry Witch',design='Midsummer Star',size='4XL',bust_cm=[110,115],
+                                         waist_cm=[90,95],measurement_basis='recommended body range',links=fit_links)),blouses,sizes,text

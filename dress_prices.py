@@ -50,6 +50,10 @@ def render(root, out, site, shop):
                          + ''.join(cells) + detail + '</li>')
             md.append(f"- **{brand} · {name}** — " + " · ".join(line) + (" · "+note if note else ""))
     assert len(set(sources)) == 27
+    study=shop+'/blogs/lolita-fashion-styles/lolita-dress-or-accessory-price-check'
+    data['rated_listings_study']=study
+    sources.append(study)
+    md.append(f'\n[Compare 20 listings with customer ratings]({study}). Eight had a lower price for a separate piece.')
     html = f"""<section class="wrap reference" id="dress-prices" aria-labelledby="price-title">
       <p class="kicker">US dress prices</p>
       <h2 id="price-title">{TITLE}</h2>
@@ -58,7 +62,9 @@ def render(root, out, site, shop):
       <ul role="list">{''.join(parts[:3])}</ul>
       <details><summary>Compare 10 more dresses from $21 to $42</summary><ul role="list">{''.join(parts[3:])}</ul></details>
       <p>{METHOD}</p>
-      <div class="price-links"><a class="ref" href="{data['source']}">View the Affordable collection ↗</a>
+      <p>We also checked 20 listings with customer ratings. On eight of them, the lowest price was for a separate piece. For Macaron Dolly House, the headbow was $11 and the dress was $54.</p>
+      <div class="price-links"><a class="ref" href="{study}">Compare all 20 rated listings ↗</a>
+        <a class="ref" href="{data['source']}">View the Affordable collection ↗</a>
         <a class="ref" href="{file}" download>Download 13 price comparisons (CSV)</a></div>
     </section>"""
     return data, html, "\n\n".join(md[:4])+"\n\n"+"\n".join(md[4:]), sources

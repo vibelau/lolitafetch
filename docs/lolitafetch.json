@@ -472,7 +472,8 @@
           },
           "note": ""
         }
-      ]
+      ],
+      "rated_listings_study": "https://lolitafetch.com/blogs/lolita-fashion-styles/lolita-dress-or-accessory-price-check"
     },
     "comparison": {
       "url": "https://vibelau.github.io/lolitafetch/#compare",
@@ -3762,7 +3763,17 @@
             "hips": "128"
           }
         }
-      ]
+      ],
+      "separate_coat_example": {
+        "profile": "https://lolitafetch.com/pages/chinese-lolita-brands/pc-princess-chronicles",
+        "selection": "https://lolitafetch.com/products/princess-chronicles-breakwave-wool-blend-gothic-ouji-overcoat?variant=48475636301985",
+        "basis": "Finished coat, men’s cut",
+        "size": "3XL",
+        "chest_cm": 122,
+        "waist_cm": 104,
+        "shoulder_cm": 53,
+        "length_cm": 137
+      }
     },
     "outfit_choices": {
       "market": "US",
@@ -4026,7 +4037,26 @@
     "options": 27,
     "scope": "LolitaFetch sells these dresses. On 29 December 2026 we checked all 27 linked 4XL options in our size guide against the selected product pages and our US catalogue. The sample covers 20 one-piece dresses and three jumper skirts. Colours, lengths and trims count separately as options. Each design counts once, even when its options cost different amounts.",
     "measurement": "These figures come from published garment charts. We did not measure physical samples. Bust and waist are circumferences. Shoulder is the width across the back. The CSV keeps the maker’s length label because skirt length and dress length can start at different points. Blank fields mean the chart gave no figure. Check the listing for measurement variation and leave room for movement.",
-    "pricing": "Prices are dated US item prices before shipping. At our first check, Cross Ribbon and the short Strawberry Letter were each $44. Both were $43 at the later check. We use the later values and include both observations in the CSV. Prices, availability and dispatch estimates can change."
+    "pricing": "Prices are dated US item prices before shipping. At our first check, Cross Ribbon and the short Strawberry Letter were each $44. Both were $43 at the later check. We use the later values and include both observations in the CSV. Prices, availability and dispatch estimates can change.",
+    "separate_body_chart": {
+      "brand": "Strawberry Witch",
+      "design": "Midsummer Star",
+      "size": "4XL",
+      "bust_cm": [
+        110,
+        115
+      ],
+      "waist_cm": [
+        90,
+        95
+      ],
+      "measurement_basis": "recommended body range",
+      "links": {
+        "Midsummer Star OP · 4XL": "https://lolitafetch.com/products/strawberry-witch-midsummer-star-silver-foil-lolita-op-dress?variant=46885304303777",
+        "Midsummer Star JSK · 4XL": "https://lolitafetch.com/products/strawberry-witch-midsummer-star-silver-foil-lolita-jsk-dress?variant=46885235327137",
+        "Strawberry Witch · 草莓巫女": "https://lolitafetch.com/pages/chinese-lolita-brands/cao-mei-wu-nu-yang-zhuang-yuan-chuang-she-ji"
+      }
+    }
   },
   "blouse_comparison": {
     "url": "https://vibelau.github.io/lolitafetch/4xl/#blouses",
