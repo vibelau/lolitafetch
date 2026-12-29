@@ -15,7 +15,7 @@ RECORDS = {
 HOW = ('We matched the label and release on each listing to the Chinese name in our archive. '
        'For example, Infanta’s 马卡龙 comes as a one-piece dress (OP) and a jumper skirt (JSK). '
        'The yellow OP links to the dress. The archive link opens the OP record. '
-       'LolitaFetch is the retailer. We can identify the labels but don’t have individual designers’ names. '
+       'LolitaFetch is the retailer. These 15 selections credit the labels. We have no individual design credits for these dresses. '
        'An archive match alone cannot confirm a production run or authenticate a garment.')
 SCOPE = ('US prices before shipping on 29 December 2026. Check your size and the current price on the listing.')
 
@@ -28,7 +28,7 @@ def render(root, out, site):
     filename = f'dress-labels-{DATE}.csv'
     data = dict(url=site+'#dress-labels', retailer='LolitaFetch', market='US', currency='USD', size='M',
                 observed=DATE, current_offer=False, summary=SUMMARY, method=HOW, scope=SCOPE, csv=site+filename, options=rows)
-    md = [f"## [{TITLE}]({data['url']})", SUMMARY, HOW, SCOPE, f"[Check NyaNya and Infanta against published records]({site}#attribution)", f"[Download all 15 selections]({data['csv']})",
+    md = [f"## [{TITLE}]({data['url']})", SUMMARY, HOW, SCOPE, f"[Check NyaNya and Infanta against published records]({site}#attribution)", f"[Meet the founder of Classical Puppets and compare dress options]({site}#record-classical)", f"[Download all 15 selections]({data['csv']})",
           "| Brand and archive | Dress and archive search term | Size M option | Fit and contents |\n|---|---|---|---|"]
     cards = []
     with (out / filename).open('w', encoding='utf-8-sig', newline='') as stream:
@@ -52,7 +52,7 @@ def render(root, out, site):
     html = f'''<section class="wrap reference" id="dress-labels" aria-labelledby="labels-title">
   <p class="kicker">Dress finder</p>
   <h2 id="labels-title">{TITLE}</h2>
-  <p>{SUMMARY} <a class="ref" href="#attribution">Check NyaNya and Infanta against published records</a></p>
+  <p>{SUMMARY} <a class="ref" href="#attribution">Check NyaNya and Infanta against published records</a> <a class="ref" href="#record-classical">Meet the founder of Classical Puppets and compare dress options</a></p>
   <div id="label-tools" hidden>
     <label>Brand or dress<input type="search" id="label-query" placeholder="Try Ghost Jellyfish or 幽灵水母" autocomplete="off"></label>
     <label>Cut<select id="label-cut"><option value="">All cuts</option><option value="OP">One-piece (OP)</option><option value="JSK">Jumper skirt (JSK)</option><option>Pinafore</option></select></label>

@@ -1,5 +1,12 @@
 """Curated, source-attributed facts shared by the HTML, Markdown and JSON guide."""
 sources = {
+    "classical": ("Classical Puppets · 古典玩偶", "/pages/chinese-lolita-brands/classical-puppets"),
+    "classical_founding": ("Wenhui · 29 June 2021", "https://wenhui.whb.cn/third/jinri/202106/29/411772.html"),
+    "classical_interview": ("Hua Shan interview · 3 December 2020", "https://m.thepaper.cn/newsDetail_forward_10248548"),
+    "cake_op": ("Cream powder OP2.1 · M", "/products/classica-strawberry-cake-print-lolita-dress-selection-layere?variant=46820510040225"),
+    "cake_jsk": ("Cream Powder high-waist JSK · M", "/products/classica-strawberry-cake-print-lolita-dress-selection-layere?variant=46820510826657"),
+    "cake_combined": ("JSK with split skirt · M", "/products/classica-strawberry-cake-print-lolita-dress-selection-layere?variant=46820511613089"),
+    "cake_headband": ("Cream Pink headband · one size", "/products/classical-puppets-strawberry-cake-princess-hair-accessories?variant=46820794302625"),
     "nyanya_post": ("NyaNya_LolitaBoutique on Sina · 8 May 2024", "https://www.sina.cn/news/detail/5031806754098358.html"),
     "nyanya_fit": ("Body measurements for both sets", "/pages/nyanya-madoka-homura-size-guide"),
     "madoka_m": ("Madoka Kaname set · M", "/products/collaboration-lolita-dress-homura-akemi-madoka-kaname?variant=45167732883617"),
@@ -79,6 +86,10 @@ chapters = [
          "We supplied items for Roli’s review. Roli had to change two selections because the originals were unavailable. The order went in on 28 September 2026, shipped on 2 October and reached an Australian post office on 20 October. Roli reported a delay because the label lacked a Parcel Collect ID. If you use a pickup service, ask us to confirm the full address before dispatch.", "roli", "contact"),
     ]),
     ("attribution", "How can I check the label and the exact dress?", "Release records", [
+        ("Who founded Classical Puppets?",
+         "Designer Hua Shan (华山) founded Classical Puppets (古典玩偶). Wenhui documents her role, and a 2020 interview describes her design process. LolitaFetch sells the label’s Strawberry Cake Princess dresses. The sources confirm the founder’s name but do not say who designed this particular dress.", "classical", "classical_founding", "classical_interview"),
+        ("Strawberry Cake Princess · which piece?",
+         "Choose “Cream powder, positive waist OP2.1” for the one-piece dress. At LolitaFetch on 29 December 2026, size M cost US$328. The Cream Powder high-waist jumper skirt (JSK) in M cost US$227 alone or US$504 with the split skirt. The US$81 Cream Pink headband is sold separately. All prices exclude shipping.", "cake_op", "cake_jsk", "cake_combined", "cake_headband"),
         ("One collaboration, two outfits",
          "LolitaFetch lists NyaNya as the label for both sets. NyaNya’s announcement names two designs, Madoka Kaname (鹿目圆) and Homura Akemi (晓美焰). Only Madoka includes a one-piece dress. Select Homura for the blouse, jacket and skirt. The recommended body bust for M is up to 87 cm for Madoka and 86 cm for Homura.", "nyanya_post", "nyanya_fit"),
         ("Madoka · shoulder width",

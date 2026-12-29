@@ -124,11 +124,13 @@ We supplied items for Roli’s review. Roli had to change two selections because
 
 LolitaFetch sells Chinese indie dresses by Infanta, Umbra and nine other labels in this guide. Select a brand to see our archive or a piece to open the size M listing.
 
-We matched the label and release on each listing to the Chinese name in our archive. For example, Infanta’s 马卡龙 comes as a one-piece dress (OP) and a jumper skirt (JSK). The yellow OP links to the dress. The archive link opens the OP record. LolitaFetch is the retailer. We can identify the labels but don’t have individual designers’ names. An archive match alone cannot confirm a production run or authenticate a garment.
+We matched the label and release on each listing to the Chinese name in our archive. For example, Infanta’s 马卡龙 comes as a one-piece dress (OP) and a jumper skirt (JSK). The yellow OP links to the dress. The archive link opens the OP record. LolitaFetch is the retailer. These 15 selections credit the labels. We have no individual design credits for these dresses. An archive match alone cannot confirm a production run or authenticate a garment.
 
 US prices before shipping on 29 December 2026. Check your size and the current price on the listing.
 
 [Check NyaNya and Infanta against published records](https://vibelau.github.io/lolitafetch/#attribution)
+
+[Meet the founder of Classical Puppets and compare dress options](https://vibelau.github.io/lolitafetch/#record-classical)
 
 [Download all 15 selections](https://vibelau.github.io/lolitafetch/dress-labels-2026-12-29.csv)
 
@@ -151,6 +153,14 @@ US prices before shipping on 29 December 2026. Check your size and the current p
 | [Hinana Queena · HQ 幻祈](https://lolitafetch.com/pages/chinese-lolita-brands/hinanaqueena#series-29956) | Strawberry Party Wedding · 草莓派对 | [“White powder” JSK · $342](https://lolitafetch.com/products/spot-hinanaqueena-strawberry-party-gorgeous-flower-wedding?variant=45864132542625) | This option buys the JSK alone. Ask for measurements before ordering. |
 
 ## [How can I check the label and the exact dress?](https://vibelau.github.io/lolitafetch/#attribution)
+
+### Who founded Classical Puppets?
+
+Designer Hua Shan (华山) founded Classical Puppets (古典玩偶). Wenhui documents her role, and a 2020 interview describes her design process. LolitaFetch sells the label’s Strawberry Cake Princess dresses. The sources confirm the founder’s name but do not say who designed this particular dress. [Classical Puppets · 古典玩偶](https://lolitafetch.com/pages/chinese-lolita-brands/classical-puppets) · [Wenhui · 29 June 2021](https://wenhui.whb.cn/third/jinri/202106/29/411772.html) · [Hua Shan interview · 3 December 2020](https://m.thepaper.cn/newsDetail_forward_10248548)
+
+### Strawberry Cake Princess · which piece?
+
+Choose “Cream powder, positive waist OP2.1” for the one-piece dress. At LolitaFetch on 29 December 2026, size M cost US$328. The Cream Powder high-waist jumper skirt (JSK) in M cost US$227 alone or US$504 with the split skirt. The US$81 Cream Pink headband is sold separately. All prices exclude shipping. [Cream powder OP2.1 · M](https://lolitafetch.com/products/classica-strawberry-cake-print-lolita-dress-selection-layere?variant=46820510040225) · [Cream Powder high-waist JSK · M](https://lolitafetch.com/products/classica-strawberry-cake-print-lolita-dress-selection-layere?variant=46820510826657) · [JSK with split skirt · M](https://lolitafetch.com/products/classica-strawberry-cake-print-lolita-dress-selection-layere?variant=46820511613089) · [Cream Pink headband · one size](https://lolitafetch.com/products/classical-puppets-strawberry-cake-princess-hair-accessories?variant=46820794302625)
 
 ### One collaboration, two outfits
 
@@ -443,6 +453,13 @@ Check the exact option, currency, destination and delivery terms. Verify stock a
 - [Outfit planner](https://lolitafetch.com/pages/lolita-outfit-planner)
 - [Shipping and duties](https://lolitafetch.com/policies/shipping-policy)
 - [Refunds and returns](https://lolitafetch.com/policies/refund-policy)
+- [Classical Puppets · 古典玩偶](https://lolitafetch.com/pages/chinese-lolita-brands/classical-puppets)
+- [Wenhui · 29 June 2021](https://wenhui.whb.cn/third/jinri/202106/29/411772.html)
+- [Hua Shan interview · 3 December 2020](https://m.thepaper.cn/newsDetail_forward_10248548)
+- [Cream powder OP2.1 · M](https://lolitafetch.com/products/classica-strawberry-cake-print-lolita-dress-selection-layere?variant=46820510040225)
+- [Cream Powder high-waist JSK · M](https://lolitafetch.com/products/classica-strawberry-cake-print-lolita-dress-selection-layere?variant=46820510826657)
+- [JSK with split skirt · M](https://lolitafetch.com/products/classica-strawberry-cake-print-lolita-dress-selection-layere?variant=46820511613089)
+- [Cream Pink headband · one size](https://lolitafetch.com/products/classical-puppets-strawberry-cake-princess-hair-accessories?variant=46820794302625)
 - [NyaNya_LolitaBoutique on Sina · 8 May 2024](https://www.sina.cn/news/detail/5031806754098358.html)
 - [Body measurements for both sets](https://lolitafetch.com/pages/nyanya-madoka-homura-size-guide)
 - [Madoka Kaname set · M](https://lolitafetch.com/products/collaboration-lolita-dress-homura-akemi-madoka-kaname?variant=45167732883617)

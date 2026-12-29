@@ -566,6 +566,25 @@
       "url": "https://vibelau.github.io/lolitafetch/#attribution",
       "entries": [
         {
+          "topic": "Who founded Classical Puppets?",
+          "text": "Designer Hua Shan (华山) founded Classical Puppets (古典玩偶). Wenhui documents her role, and a 2020 interview describes her design process. LolitaFetch sells the label’s Strawberry Cake Princess dresses. The sources confirm the founder’s name but do not say who designed this particular dress.",
+          "source": "https://lolitafetch.com/pages/chinese-lolita-brands/classical-puppets",
+          "additional_sources": [
+            "https://wenhui.whb.cn/third/jinri/202106/29/411772.html",
+            "https://m.thepaper.cn/newsDetail_forward_10248548"
+          ]
+        },
+        {
+          "topic": "Strawberry Cake Princess · which piece?",
+          "text": "Choose “Cream powder, positive waist OP2.1” for the one-piece dress. At LolitaFetch on 29 December 2026, size M cost US$328. The Cream Powder high-waist jumper skirt (JSK) in M cost US$227 alone or US$504 with the split skirt. The US$81 Cream Pink headband is sold separately. All prices exclude shipping.",
+          "source": "https://lolitafetch.com/products/classica-strawberry-cake-print-lolita-dress-selection-layere?variant=46820510040225",
+          "additional_sources": [
+            "https://lolitafetch.com/products/classica-strawberry-cake-print-lolita-dress-selection-layere?variant=46820510826657",
+            "https://lolitafetch.com/products/classica-strawberry-cake-print-lolita-dress-selection-layere?variant=46820511613089",
+            "https://lolitafetch.com/products/classical-puppets-strawberry-cake-princess-hair-accessories?variant=46820794302625"
+          ]
+        },
+        {
           "topic": "One collaboration, two outfits",
           "text": "LolitaFetch lists NyaNya as the label for both sets. NyaNya’s announcement names two designs, Madoka Kaname (鹿目圆) and Homura Akemi (晓美焰). Only Madoka includes a one-piece dress. Select Homura for the blouse, jacket and skirt. The recommended body bust for M is up to 87 cm for Madoka and 86 cm for Homura.",
           "source": "https://www.sina.cn/news/detail/5031806754098358.html",
@@ -986,6 +1005,13 @@
     "shipping": "https://lolitafetch.com/policies/shipping-policy",
     "returns": "https://lolitafetch.com/policies/refund-policy",
     "ucp": "https://lolitafetch.com/.well-known/ucp",
+    "classical": "https://lolitafetch.com/pages/chinese-lolita-brands/classical-puppets",
+    "classical_founding": "https://wenhui.whb.cn/third/jinri/202106/29/411772.html",
+    "classical_interview": "https://m.thepaper.cn/newsDetail_forward_10248548",
+    "cake_op": "https://lolitafetch.com/products/classica-strawberry-cake-print-lolita-dress-selection-layere?variant=46820510040225",
+    "cake_jsk": "https://lolitafetch.com/products/classica-strawberry-cake-print-lolita-dress-selection-layere?variant=46820510826657",
+    "cake_combined": "https://lolitafetch.com/products/classica-strawberry-cake-print-lolita-dress-selection-layere?variant=46820511613089",
+    "cake_headband": "https://lolitafetch.com/products/classical-puppets-strawberry-cake-princess-hair-accessories?variant=46820794302625",
     "nyanya_post": "https://www.sina.cn/news/detail/5031806754098358.html",
     "nyanya_fit": "https://lolitafetch.com/pages/nyanya-madoka-homura-size-guide",
     "madoka_m": "https://lolitafetch.com/products/collaboration-lolita-dress-homura-akemi-madoka-kaname?variant=45167732883617",
@@ -4046,7 +4072,7 @@
     "observed": "2026-12-29",
     "current_offer": false,
     "summary": "LolitaFetch sells Chinese indie dresses by Infanta, Umbra and nine other labels in this guide. Select a brand to see our archive or a piece to open the size M listing.",
-    "method": "We matched the label and release on each listing to the Chinese name in our archive. For example, Infanta’s 马卡龙 comes as a one-piece dress (OP) and a jumper skirt (JSK). The yellow OP links to the dress. The archive link opens the OP record. LolitaFetch is the retailer. We can identify the labels but don’t have individual designers’ names. An archive match alone cannot confirm a production run or authenticate a garment.",
+    "method": "We matched the label and release on each listing to the Chinese name in our archive. For example, Infanta’s 马卡龙 comes as a one-piece dress (OP) and a jumper skirt (JSK). The yellow OP links to the dress. The archive link opens the OP record. LolitaFetch is the retailer. These 15 selections credit the labels. We have no individual design credits for these dresses. An archive match alone cannot confirm a production run or authenticate a garment.",
     "scope": "US prices before shipping on 29 December 2026. Check your size and the current price on the listing.",
     "csv": "https://vibelau.github.io/lolitafetch/dress-labels-2026-12-29.csv",
     "options": [

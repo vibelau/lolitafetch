@@ -271,9 +271,32 @@ test('release notes distinguish garment charts, label records and unresolved dat
   for (const key of ['nyanya_post','macaron_post','macaron_fabric']) assert.equal(new URL(row(key).source).hostname,'www.sina.cn')
   for (const key of ['madoka_m','homura_m','poodle_store']) assert.equal(new URL(row(key).additional_sources[0]).hostname,'lolibrary.org')
   assert.deepEqual([...new Set(entries.flatMap(e=>[e.source,...e.additional_sources]).filter(url=>url.includes('?variant=')).map(url=>new URL(url).searchParams.get('variant')))],
-    ['45167732883617','45167732916385','48166011994273','48164624072865','48164623843489','48166008881313'])
+    ['46820510040225','46820510826657','46820511613089','46820794302625',
+     '45167732883617','45167732916385','48166011994273','48164624072865','48164623843489','48166008881313'])
   const sectionOrder=reference.map(v=>new URL(v.url).hash)
   assert.ok(sectionOrder.indexOf('#designers') < sectionOrder.indexOf('#pieces'))
+})
+
+test('Classical Puppets distinguishes founder evidence from release and selection details',()=>{
+  const read = name=>readFileSync('docs/'+name,'utf8')
+  const {reference,sources,dress_labels}=JSON.parse(read('lolitafetch.json'))
+  const {entries}=reference.find(r=>r.url.endsWith('#attribution'))
+  const founder=entries.find(e=>e.source===sources.classical)
+  const pieces=entries.find(e=>e.source===sources.cake_op)
+  assert.deepEqual(founder.additional_sources,[sources.classical_founding,sources.classical_interview])
+  assert.deepEqual(founder.additional_sources.map(u=>new URL(u).hostname),['wenhui.whb.cn','m.thepaper.cn'])
+  assert.match(founder.text,/Hua Shan \(华山\) founded Classical Puppets \(古典玩偶\).*do not say who designed/)
+  assert.deepEqual(pieces.additional_sources,[sources.cake_jsk,sources.cake_combined,sources.cake_headband])
+  assert.match(pieces.text,/OP2.1.*29 December 2026.*328.*227.*504.*81.*separately/)
+  assert.ok(read('index.html').includes('href="#record-classical"'))
+  assert.equal(read('index.html').split('id="record-classical"').length,2)
+  assert.equal(dress_labels.options.length,15)
+  assert.match(dress_labels.method,/no individual design credits for these dresses/)
+  for (const name of ['index.html','index.md','llms-full.txt']) {
+    for (const entry of [founder,pieces]) {
+      for (const part of [entry.text,entry.source,...entry.additional_sources]) assert.ok(read(name).includes(part),name)
+    }
+  }
 })
 
 test('dress search combines English, Chinese, cut and an inclusive price limit',()=>{
