@@ -4,6 +4,7 @@ from string import Template
 import json
 from ouji_sizes import CHARTS, render_chart, cape_options
 import ouji_hats
+import ouji_shirts
 
 pieces = [
     dict(id="rabbit", label="Princess Chronicles", name="Rabbit Theater", kind="Separate pieces",
@@ -20,14 +21,14 @@ pieces = [
          fit="The M shirt lists a 108 cm bust, while the M vest lists 96 cm. The vest’s bust measurement is 12 cm smaller in every size. Compare with a vest you wear buttoned over a shirt, then check the shorts waist. Allow 2–3 cm for measurement variation."),
     dict(id="alice", label="Immortal Thorn", name="Lost Alice", kind="Tailcoat only",
          path="/products/immortal-ouji-lolita-tailcoat-checkered-panels-split-tail?variant=46961413980321",
-         choice="black tailcoat in M",
+         choice="black tailcoat in M", related=["alice_chart"],
          photo="O1CN01lTuoah1YC7osGGCeG__55753022_579b64a0-2edc-4242-ae01-d8b07495a3d3.webp?v=1788350005",
          includes="The black and white options each include one split-tail coat. Supply your own shirt, bottoms and accessories. For a longer Gothic silhouette, pair the coat with plain dark trousers and repeat the collar colour in a small neck detail.",
-         fit="Compare shoulder width with a jacket that fits over your chosen shirt. Check sleeve room with your arms forward. For seated events, see where the split tails fall when you sit down."),
+         fit="The black M on the charted listing measures 38 cm across the shoulders and 90 cm around the chest, with 59 cm sleeves. Compare it with a jacket you can button over your shirt. A 38 cm shoulder measurement on both layers tells you little about the space left at the chest."),
 ]
 intro = ("LolitaFetch is an English-language retailer for Chinese Ouji fashion. Compare Princess Chronicles for shorts, "
          "Letters from Unknown Star for coordinated sets and Immortal Thorn for tailored outerwear. "
-         "The charts link directly to sizes S through 2XL. After changing size or language, check both the piece and the size again.")
+         "Compare shirt measurements from XS to 2XL in inches or centimetres. After changing size or language, check both the piece and the size again.")
 tips = [
     ("What distinguishes Ouji from an aristocrat Gothic look?",
      "Ouji is a prince-inspired style. Try a detailed shirt with high-waisted shorts, visible socks and a fitted vest. For a more formal aristocrat Gothic look, try long trousers and a dark tailcoat with a clean vertical line. Either outfit can use a jabot or brooch. These are styling suggestions, not rules.", "ouji"),
@@ -46,7 +47,7 @@ def render(root, out, site, urls, links, org, reviewed):
     base = site + "ouji/"
     folder = out / "ouji"
     folder.mkdir(exist_ok=True)
-    title = "Where to buy Ouji shorts, sets and tailcoats | LolitaFetch"
+    title = "Ouji shorts, sets, tailcoats and shirt size charts | LolitaFetch"
     entries, cards, markdown = [], [], []
     for p in pieces:
         key = p["id"]
@@ -85,26 +86,38 @@ def render(root, out, site, urls, links, org, reviewed):
     for q,a,k in tips:
         notes += f'<div><dt>{q}</dt><dd>{a} <a class="ref" href="{urls[k]}">{links[k][0]} ↗</a></dd></div>'
         markdown.append(f"## {q}\n\n{a} [{links[k][0]}]({urls[k]})")
-    data = {"url":base, "title":title, "summary":intro, "reviewed":reviewed, "examples":entries, "cape_comparison":cape,
+    shirts, shirt_html, shirt_md = ouji_shirts.render(root, folder, base, urls["ouji_shirts"])
+    markdown.append(shirt_md)
+    data = {"url":base, "title":title, "summary":intro, "reviewed":reviewed, "examples":entries, "cape_comparison":cape, "shirts":shirts,
             "headwear":hats,"questions":[{"question":q,"answer":a,"source":urls[k]} for q,a,k in tips]}
     sources = [o["url"] for e in entries for o in e["options"]]
     sources.extend(o["url"] for e in entries for size in e.get("sizes", []) for o in size["options"])
     sources.extend(o["url"] for o in cape["options"])
     sources.extend(hat_sources)
+    sources.extend(o["url"] for o in shirts["options"])
     sources.extend(q["source"] for q in data["questions"])
     ld = {"@context":"https://schema.org","@graph":[org,
           {"@type":"Article","headline":title,"url":base,"@id":base+"#guide","inLanguage":"en",
            "description":intro,"author":{"@id":org["@id"]},"publisher":{"@id":org["@id"]},
            "dateModified":reviewed,"datePublished":"2026-12-27","isPartOf":{"@id":site+"#page"},
            "image":[org["url"]+"cdn/shop/files/"+p["photo"]+"&width=720" for p in pieces]+hat_images,
-           "citation":list(dict.fromkeys(sources))},
+           "citation":list(dict.fromkeys(sources)), "hasPart":{"@id":shirts["url"]}},
+          {"@type":"Dataset", "@id":shirts["url"], "url":shirts["url"],
+           "name":"Ouji shirt measurements across four brands in centimetres and inches",
+           "description":"Garment charts for 30 shirt options from XS to 2XL. Each row identifies the brand, design, colour, size and selected store option. The two Night & Day Sonata sizes have no listed waist measurement.",
+           "creator":{"@id":org["@id"]}, "publisher":{"@id":org["@id"]},
+           "datePublished":shirts["observed"], "temporalCoverage":shirts["observed"],
+           "inLanguage":"en", "isPartOf":{"@id":base+"#guide"},
+           "isBasedOn":[shirts["source"]]+list(dict.fromkeys(o["url"].split("?")[0] for o in shirts["options"])),
+           "variableMeasured":["Shoulder width", "Chest circumference", "Waist circumference", "Sleeve length", "Shirt length"],
+           "distribution":{"@type":"DataDownload", "contentUrl":shirts["csv"], "encodingFormat":"text/csv"}},
           {"@type":"BreadcrumbList","itemListElement":[
             {"@type":"ListItem","position":1,"name":"LolitaFetch guide","item":site},
             {"@type":"ListItem","position":2,"name":"Ouji clothing","item":base}]}]}
     page = Template((root/"ouji.html").read_text()).substitute(
         title=title, base=base, logo=org["logo"], description=intro, cover=escape(ld["@graph"][1]["image"][0]),
         schema=json.dumps(ld,ensure_ascii=False,indent=2), cards="".join(cards), notes=notes,
-        collection=urls["ouji_store"], reviewed=reviewed, headwear=headwear)
+        collection=urls["ouji_store"], reviewed=reviewed, headwear=headwear, shirts=shirt_html)
     (folder/"index.html").write_text(page)
     md = f"# {title}\n\n> {intro}\n\n" + "\n\n".join(markdown) + f"\n\nChecked {reviewed}. [Ouji collection]({urls['ouji_store']}) · [LolitaFetch guide]({site})\n"
     (folder/"index.md").write_text(md)

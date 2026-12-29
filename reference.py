@@ -22,6 +22,7 @@ sources = {
     "companies_house": ("Lolita Ltd at Companies House", "https://find-and-update.company-information.service.gov.uk/company/SC870605"),
     "voec": ("Norway’s public VOEC register", "https://www.skatteetaten.no/en/business-and-organisation/vat-and-duties/vat/foreign/e-commerce-voec/online-shops-and-e-marketplaces-registered-in-the-voec-register/"),
     "ouji_shirts": ("Compare Ouji shirt measurements", "/pages/ouji-shirt-measurements"),
+    "alice_chart": ("Lost Alice · black M with size chart", "/products/immortal-thorn-lost-alice-ouji-lolita-coat-checkered-prince-outwear?variant=46884964303009"),
     "ouji_neckwear": ("Check which sets include neckwear", "/blogs/lolita-fashion-styles/ouji-sets-jabots-bow-ties-collars"),
     "ouji_accessories": ("See individual jabots and brooches", "/pages/ouji-brooches-and-jabots"),
     "ouji_prom": ("Compare five Ouji outfits for prom", "/blogs/lolita-fashion-styles/ready-stock-ouji-outfits-for-prom"),

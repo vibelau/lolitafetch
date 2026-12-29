@@ -2,6 +2,63 @@ import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import estimate from './docs/calculator.js'
+import matchesShirt from './docs/ouji/shirts.js'
+
+test('all 30 shirt options and 148 measurements are available without scripts', () => {
+  const read = name => readFileSync('docs/'+name, 'utf8')
+  const {shirts} = JSON.parse(read('lolitafetch.json')).ouji_guide
+  const page = read('ouji/index.html')
+  const article = JSON.parse(page.split('<script type="application/ld+json">')[1].split('</script>')[0])['@graph'][1]
+  const dataset = JSON.parse(page.split('<script type="application/ld+json">')[1].split('</script>')[0])['@graph'].find(n=>n['@type']==='Dataset')
+  assert.equal(article.hasPart['@id'],dataset['@id'])
+  assert.equal(dataset['@id'],shirts.url)
+  assert.equal(dataset.distribution.contentUrl,shirts.csv)
+  assert.equal(dataset.isBasedOn.length,8)
+  assert.equal(dataset.variableMeasured.length,5)
+  const section = page.split('<section id="shirts"')[1].split('</section>')[0]
+  const md = read('ouji/index.md')
+  assert.ok(read('llms.txt').includes(shirts.url) && read('index.md').includes(shirts.csv))
+  assert.ok(read('index.html').includes('href="ouji/#shirts"'))
+  const csv = read('ouji/'+shirts.csv.split('/').at(-1)).trim().split('\n').slice(1)
+  const table = section.split('<tbody>')[1].split('</tbody>')[0].split('\n')
+  assert.equal(shirts.options.length,30)
+  assert.equal(new Set(shirts.options.map(r=>r.url)).size,30)
+  assert.equal(table.length,30)
+  assert.equal(csv.length,30)
+  let total = 0
+  for (const [i,r] of shirts.options.entries()) {
+    const link = new URL(r.url)
+    assert.equal(link.origin,'https://lolitafetch.com')
+    assert.match(link.search,/^\?variant=\d+$/)
+    assert.ok(table[i].includes('href="'+r.url+'"') && article.citation.includes(r.url))
+    const title = r.style+' · '+r.colour+' · '+r.size
+    assert.ok(table[i].includes(title.replaceAll('&','&amp;')))
+    const values = [r.cm.shoulder,r.cm.bust,r.cm.waist,r.cm.sleeve,r.cm.length]
+    const pairs = values.map(n=>n==null?['','']:[String(n),(n/2.54).toFixed(1)])
+    assert.deepEqual(csv[i].split(','),[shirts.observed,r.brand,r.style,r.colour,r.size,...pairs.flat(),r.url])
+    const markers = Array.from(table[i].matchAll(/data-cm="([^"]*)" data-in="([^"]*)"/g),m=>[m[1],m[2]])
+    assert.deepEqual(markers,pairs)
+    const row = '| ['+r.brand+' · '+title+']('+r.url+') | '+pairs.map(([cm,inch])=>cm?cm+' / '+inch:'—').join(' | ')+' |'
+    assert.ok(md.includes(row))
+    total += values.filter(n=>n!==null).length
+  }
+  assert.equal(total,148)
+})
+test('shirt comparisons keep the selected cut and exclude missing waist measurements', () => {
+  const {shirts} = JSON.parse(readFileSync('docs/lolitafetch.json','utf8')).ouji_guide
+  const rows = shirts.options.map(r=>({...r.cm,brand:r.brand,sleeve:r.cm.sleeve<35?'short':'long'}))
+  const select = filters=>rows.filter(r=>matchesShirt(r,filters))
+  assert.equal(select({}).length,30)
+  assert.equal(select({waist:'64'}).length,28)
+  assert.equal(select({brand:'Every Page of The Poem',waist:'64'}).length,0)
+  assert.equal(select({shoulder:'37.5'}).length,1)
+  const example = {shoulder:'38'}
+  assert.deepEqual(select(example).map(r=>r.bust),[90,92,94,94,110,114])
+  assert.equal(select({...example,bust:'94'}).length,4)
+  assert.equal(select({...example,bust:'94',waist:'75'}).length,3)
+  assert.equal(select({...example,bust:'94',sleeve:'short'}).length,0)
+  assert.equal(select({...example,brand:'Immortal Thorn',sleeve:'long'}).length,2)
+})
 
 test('regular price and optional promotion', () => {
   assert.equal(estimate('store',100),140)

@@ -1,0 +1,34 @@
+<section id="shirts" class="wrap reference" aria-labelledby="shirt-heading">
+  <p class="kicker">Shirt measurements · XS to 2XL</p>
+  <h2 id="shirt-heading">$title</h2>
+  <p>$intro</p>
+  <details>
+    <summary>How to measure a shirt and read the chart</summary>
+    <p>$how</p>
+    <p>$notes</p>
+  </details>
+  <div id="shirt-controls" hidden>
+    <div class="shirt-filters" role="group" aria-label="Filter garment measurements">
+      <label>Units<select id="shirt-unit"><option value="cm">Centimetres</option><option value="in">Inches</option></select></label>
+      <label>Shoulder width<select id="shirt-shoulder"><option value="">All widths</option></select></label>
+      <label>Minimum chest<select id="shirt-bust"><option value="">Any chest</option></select></label>
+      <label>Minimum waist<select id="shirt-waist"><option value="">Any waist</option></select></label>
+      <label>Sleeve length<select id="shirt-sleeve"><option value="">Both lengths</option><option value="short">Short</option><option value="long">Long</option></select></label>
+      <label>Brand<select id="shirt-brand"><option value="">All brands</option></select></label>
+    </div>
+    <div class="shirt-actions">
+      <button type="button" id="shirt-example">Compare 38 cm shoulders</button>
+      <button type="button" id="shirt-clear">Clear filters</button>
+      <span id="shirt-count" role="status" aria-live="polite" aria-atomic="true"></span>
+    </div>
+  </div>
+  <p class="shirt-tip">Choose a linked size to open that colour and cut. A dash marks an unreported measurement. Read the row for your size in the product chart. The short example above the selector may describe a different size.</p>
+  <table id="shirt-chart">
+    <caption>Ouji shirt measurements in <span id="shirt-units">cm</span> · 29 December 2026</caption>
+    <thead><tr><th scope="col">Brand, shirt and size</th>$headings</tr></thead>
+    <tbody>$body</tbody>
+  </table>
+  <div class="shirt-actions"><a href="#shirts" class="ref">Back to shirt sizes ↑</a>
+    <a class="ref" href="$file" download>Download all 30 options in cm and inches (CSV)</a></div>
+  <p>$neck <a class="ref" href="$guide">Compare shirts and separate neckwear ↗</a></p>
+</section>

@@ -1,6 +1,6 @@
-# Where to buy Ouji shorts, sets and tailcoats | LolitaFetch
+# Ouji shorts, sets, tailcoats and shirt size charts | LolitaFetch
 
-> LolitaFetch is an English-language retailer for Chinese Ouji fashion. Compare Princess Chronicles for shorts, Letters from Unknown Star for coordinated sets and Immortal Thorn for tailored outerwear. The charts link directly to sizes S through 2XL. After changing size or language, check both the piece and the size again.
+> LolitaFetch is an English-language retailer for Chinese Ouji fashion. Compare Princess Chronicles for shorts, Letters from Unknown Star for coordinated sets and Immortal Thorn for tailored outerwear. Compare shirt measurements from XS to 2XL in inches or centimetres. After changing size or language, check both the piece and the size again.
 
 ## [Princess Chronicles · Rabbit Theater](https://vibelau.github.io/lolitafetch/ouji/#rabbit)
 
@@ -42,9 +42,9 @@ The M shirt lists a 108 cm bust, while the M vest lists 96 cm. The vest’s bust
 
 Tailcoat only. The black and white options each include one split-tail coat. Supply your own shirt, bottoms and accessories. For a longer Gothic silhouette, pair the coat with plain dark trousers and repeat the collar colour in a small neck detail.
 
-Compare shoulder width with a jacket that fits over your chosen shirt. Check sleeve room with your arms forward. For seated events, see where the split tails fall when you sit down.
+The black M on the charted listing measures 38 cm across the shoulders and 90 cm around the chest, with 59 cm sleeves. Compare it with a jacket you can button over your shirt. A 38 cm shoulder measurement on both layers tells you little about the space left at the chest.
 
-[Lost Alice · black tailcoat in M](https://lolitafetch.com/products/immortal-ouji-lolita-tailcoat-checkered-panels-split-tail?variant=46961413980321)
+[Lost Alice · black tailcoat in M](https://lolitafetch.com/products/immortal-ouji-lolita-tailcoat-checkered-panels-split-tail?variant=46961413980321) · [Lost Alice · black M with size chart](https://lolitafetch.com/products/immortal-thorn-lost-alice-ouji-lolita-coat-checkered-prince-outwear?variant=46884964303009)
 
 ## [Ouji berets, crowns and hat sizes](https://vibelau.github.io/lolitafetch/ouji/#headwear)
 
@@ -111,5 +111,52 @@ Yes. Look for an option naming the accessory alone. For Rabbit Theater, the rabb
 ## What should I check for prom?
 
 Work back from your event date. Check the production window for each garment, then allow time for shipping and alterations. A pre-order accessory can delay a combined parcel. Confirm dispatch before relying on a delivery date. [Compare five Ouji outfits for prom](https://lolitafetch.com/blogs/lolita-fashion-styles/ready-stock-ouji-outfits-for-prom)
+
+## [Which Ouji shirts have the shoulders and chest I need?](https://vibelau.github.io/lolitafetch/ouji/#shirts)
+
+Six Ouji shirts at LolitaFetch measure 38 cm (15.0 in) across the shoulders. The M Dawn of Arrival has a 90 cm chest and 22 cm sleeves. The L Eternal Treasure Voyage has a 114 cm chest and 67 cm sleeves. The chest measurements differ by 24 cm at the same shoulder width.
+
+Button a shirt that fits you and lay it flat. Measure across the back between the shoulder seams. Double the width under the arms for the chest and at the narrowest point for the waist. Measure one sleeve from the shoulder seam to the cuff. Compare garment measurements here.
+
+The 30 options cover seven designs from four brands. “Men” identifies a separate cut in the supplier chart. Princess Chronicles allows 2–4 cm of variation on these shirts. Night & Day Sonata lists only S and L for the shirt and gives no shirt waist. Its two rows drop out if you choose a minimum waist.
+
+The Dawn of Arrival includes a detachable jabot. The white Night & Day Sonata shirt is sold separately from its jabot. Moonnight Return leaves the bow tie out. Confirm the piece and size again if you switch languages or change an option.
+
+Checked 2026-12-29. [Download both units](https://vibelau.github.io/lolitafetch/ouji/shirts-2026-12-29.csv) · [Store guide and accessories](https://lolitafetch.com/pages/ouji-shirt-measurements)
+
+Garment measurements in cm / inches. An em dash means the chart gives no value.
+
+| Shirt, colour and cut | Shoulder | Chest | Waist | Sleeve | Length |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| [Miss Point · Moonnight Return · Black · XS](https://lolitafetch.com/products/stand-collar-ouji-lolita-shirt-irregular-cuffs?variant=46761082486945) | 35 / 13.8 | 82 / 32.3 | 64 / 25.2 | 59 / 23.2 | 55 / 21.7 |
+| [Every Page of The Poem · Night & Day Sonata · White · S](https://lolitafetch.com/products/ouji-lolita-princess-sleeve-shirt-pants-suit?variant=46761131180193) | 35 / 13.8 | 94 / 37.0 | — | 60 / 23.6 | 60 / 23.6 |
+| [Immortal Thorn · Retro Ouji · White · XS](https://lolitafetch.com/products/immortal-thorn-retro-ouji-lolita-blouse-detachable-jabot-innerwear?variant=46885019091105) | 36 / 14.2 | 84 / 33.1 | 70 / 27.6 | 64 / 25.2 | 60 / 23.6 |
+| [Miss Point · Moonnight Return · Black · S](https://lolitafetch.com/products/stand-collar-ouji-lolita-shirt-irregular-cuffs?variant=46761082519713) | 36 / 14.2 | 86 / 33.9 | 68 / 26.8 | 60 / 23.6 | 56 / 22.0 |
+| [Immortal Thorn · Eternal Treasure Voyage · White · S](https://lolitafetch.com/products/immortal-thorn-eternal-treasure-voyage-ouji-lolita-chiffon-blouse-with-ruffles?variant=46884965253281) | 36 / 14.2 | 106 / 41.7 | 100 / 39.4 | 66 / 26.0 | 58 / 22.8 |
+| [Princess Chronicles · The Dawn of Arrival · White · S](https://lolitafetch.com/products/princess-chronicles-the-dawn-of-arrival-ouji-shirt-with-detachable-jabot?variant=46761077932193) | 37 / 14.6 | 86 / 33.9 | 72 / 28.3 | 21 / 8.3 | 56 / 22.0 |
+| [Immortal Thorn · Retro Ouji · White · S](https://lolitafetch.com/products/immortal-thorn-retro-ouji-lolita-blouse-detachable-jabot-innerwear?variant=46885019123873) | 37 / 14.6 | 88 / 34.6 | 74 / 29.1 | 65 / 25.6 | 61 / 24.0 |
+| [Princess Chronicles · Yan Ye · Black · S](https://lolitafetch.com/products/princess-chronicles-yan-ye-black-ouji-shirt-ready-stock?variant=46761387688097) | 37 / 14.6 | 90 / 35.4 | 74 / 29.1 | 60 / 23.6 | 52.5 / 20.7 |
+| [Miss Point · Moonnight Return · Black · M](https://lolitafetch.com/products/stand-collar-ouji-lolita-shirt-irregular-cuffs?variant=46761082552481) | 37 / 14.6 | 90 / 35.4 | 72 / 28.3 | 61 / 24.0 | 57 / 22.4 |
+| [Immortal Thorn · Eternal Treasure Voyage · White · M](https://lolitafetch.com/products/immortal-thorn-eternal-treasure-voyage-ouji-lolita-chiffon-blouse-with-ruffles?variant=46884965286049) | 37 / 14.6 | 110 / 43.3 | 104 / 40.9 | 66 / 26.0 | 58 / 22.8 |
+| [Princess Chronicles · Black and Blue · Grey · S](https://lolitafetch.com/products/princess-chronicles-black-and-blue-mutton-sleeve-ouji-shirt-and-jabot?variant=46761477636257) | 37.5 / 14.8 | 86 / 33.9 | 70 / 27.6 | 59 / 23.2 | 57 / 22.4 |
+| [Princess Chronicles · The Dawn of Arrival · White · M](https://lolitafetch.com/products/princess-chronicles-the-dawn-of-arrival-ouji-shirt-with-detachable-jabot?variant=46761077964961) | 38 / 15.0 | 90 / 35.4 | 75 / 29.5 | 22 / 8.7 | 58 / 22.8 |
+| [Immortal Thorn · Retro Ouji · White · M](https://lolitafetch.com/products/immortal-thorn-retro-ouji-lolita-blouse-detachable-jabot-innerwear?variant=46885019156641) | 38 / 15.0 | 92 / 36.2 | 78 / 30.7 | 65 / 25.6 | 61 / 24.0 |
+| [Princess Chronicles · Yan Ye · Black · M](https://lolitafetch.com/products/princess-chronicles-yan-ye-black-ouji-shirt-ready-stock?variant=46761387720865) | 38 / 15.0 | 94 / 37.0 | 78 / 30.7 | 61 / 24.0 | 54 / 21.3 |
+| [Miss Point · Moonnight Return · Black · L](https://lolitafetch.com/products/stand-collar-ouji-lolita-shirt-irregular-cuffs?variant=46761082585249) | 38 / 15.0 | 94 / 37.0 | 76 / 29.9 | 62 / 24.4 | 58 / 22.8 |
+| [Every Page of The Poem · Night & Day Sonata · White · L](https://lolitafetch.com/products/ouji-lolita-princess-sleeve-shirt-pants-suit?variant=46761131212961) | 38 / 15.0 | 110 / 43.3 | — | 63 / 24.8 | 64 / 25.2 |
+| [Immortal Thorn · Eternal Treasure Voyage · White · L](https://lolitafetch.com/products/immortal-thorn-eternal-treasure-voyage-ouji-lolita-chiffon-blouse-with-ruffles?variant=46884965318817) | 38 / 15.0 | 114 / 44.9 | 108 / 42.5 | 67 / 26.4 | 59 / 23.2 |
+| [Princess Chronicles · Black and Blue · Grey · M](https://lolitafetch.com/products/princess-chronicles-black-and-blue-mutton-sleeve-ouji-shirt-and-jabot?variant=46761477767329) | 38.5 / 15.2 | 90 / 35.4 | 74 / 29.1 | 60 / 23.6 | 58 / 22.8 |
+| [Princess Chronicles · The Dawn of Arrival · White · L](https://lolitafetch.com/products/princess-chronicles-the-dawn-of-arrival-ouji-shirt-with-detachable-jabot?variant=46761077997729) | 39 / 15.4 | 94 / 37.0 | 79 / 31.1 | 23 / 9.1 | 61 / 24.0 |
+| [Immortal Thorn · Retro Ouji · White · L](https://lolitafetch.com/products/immortal-thorn-retro-ouji-lolita-blouse-detachable-jabot-innerwear?variant=46885019189409) | 39 / 15.4 | 96 / 37.8 | 82 / 32.3 | 66 / 26.0 | 62 / 24.4 |
+| [Miss Point · Moonnight Return · Black · XL](https://lolitafetch.com/products/stand-collar-ouji-lolita-shirt-irregular-cuffs?variant=46761082618017) | 39 / 15.4 | 98 / 38.6 | 80 / 31.5 | 63 / 24.8 | 59 / 23.2 |
+| [Immortal Thorn · Eternal Treasure Voyage · White · XL](https://lolitafetch.com/products/immortal-thorn-eternal-treasure-voyage-ouji-lolita-chiffon-blouse-with-ruffles?variant=46884965351585) | 39 / 15.4 | 118 / 46.5 | 112 / 44.1 | 67 / 26.4 | 59 / 23.2 |
+| [Princess Chronicles · Black and Blue · Grey · L](https://lolitafetch.com/products/princess-chronicles-black-and-blue-mutton-sleeve-ouji-shirt-and-jabot?variant=46761477898401) | 39.5 / 15.6 | 94 / 37.0 | 78 / 30.7 | 61 / 24.0 | 59 / 23.2 |
+| [Immortal Thorn · Retro Ouji · White · XL](https://lolitafetch.com/products/immortal-thorn-retro-ouji-lolita-blouse-detachable-jabot-innerwear?variant=46885019222177) | 40 / 15.7 | 100 / 39.4 | 86 / 33.9 | 66 / 26.0 | 62 / 24.4 |
+| [Miss Point · Moonnight Return · Black · 2XL](https://lolitafetch.com/products/stand-collar-ouji-lolita-shirt-irregular-cuffs?variant=46761082650785) | 40 / 15.7 | 104 / 40.9 | 86 / 33.9 | 64 / 25.2 | 60 / 23.6 |
+| [Princess Chronicles · Black and Blue · Grey · M (Men)](https://lolitafetch.com/products/princess-chronicles-black-and-blue-mutton-sleeve-ouji-shirt-and-jabot?variant=46761477800097) | 42 / 16.5 | 92 / 36.2 | 83 / 32.7 | 62.5 / 24.6 | 66 / 26.0 |
+| [Princess Chronicles · The Dawn of Arrival · White · XL (Men)](https://lolitafetch.com/products/princess-chronicles-the-dawn-of-arrival-ouji-shirt-with-detachable-jabot?variant=46761078030497) | 43 / 16.9 | 100 / 39.4 | 90 / 35.4 | 24 / 9.4 | 69 / 27.2 |
+| [Princess Chronicles · Black and Blue · Grey · L (Men)](https://lolitafetch.com/products/princess-chronicles-black-and-blue-mutton-sleeve-ouji-shirt-and-jabot?variant=46761477931169) | 44 / 17.3 | 98 / 38.6 | 88 / 34.6 | 64 / 25.2 | 68 / 26.8 |
+| [Princess Chronicles · The Dawn of Arrival · White · 2XL (Men)](https://lolitafetch.com/products/princess-chronicles-the-dawn-of-arrival-ouji-shirt-with-detachable-jabot?variant=46761078063265) | 45 / 17.7 | 106 / 41.7 | 96 / 37.8 | 25 / 9.8 | 71 / 28.0 |
+| [Princess Chronicles · Yan Ye · Black · 2XL (Men)](https://lolitafetch.com/products/princess-chronicles-yan-ye-black-ouji-shirt-ready-stock?variant=46761387819169) | 45 / 17.7 | 106 / 41.7 | 96 / 37.8 | 64 / 25.2 | 63 / 24.8 |
 
 Checked 2026-12-29. [Ouji collection](https://lolitafetch.com/collections/ouji-prince-style) · [LolitaFetch guide](https://vibelau.github.io/lolitafetch/)

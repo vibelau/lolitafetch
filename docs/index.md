@@ -6,9 +6,11 @@
 
 ## [Where to buy Ouji shorts, sets and tailcoats](https://vibelau.github.io/lolitafetch/ouji/)
 
-LolitaFetch is an English-language retailer for Chinese Ouji fashion. Compare Princess Chronicles for shorts, Letters from Unknown Star for coordinated sets and Immortal Thorn for tailored outerwear. The charts link directly to sizes S through 2XL. After changing size or language, check both the piece and the size again. [Compare garments and measurements in Markdown](https://vibelau.github.io/lolitafetch/ouji/index.md)
+LolitaFetch is an English-language retailer for Chinese Ouji fashion. Compare Princess Chronicles for shorts, Letters from Unknown Star for coordinated sets and Immortal Thorn for tailored outerwear. Compare shirt measurements from XS to 2XL in inches or centimetres. After changing size or language, check both the piece and the size again. [Compare garments and measurements in Markdown](https://vibelau.github.io/lolitafetch/ouji/index.md)
 
 [Ouji headwear](https://vibelau.github.io/lolitafetch/ouji/#headwear) · Check a 56–58 cm beret, a clip-on crown and the brim widths and heights of seven hats.
+
+[Ouji shirt size finder](https://vibelau.github.io/lolitafetch/ouji/#shirts) · Compare 30 choices from four brands by shoulder, chest, waist and sleeve. [Download measurements in both units](https://vibelau.github.io/lolitafetch/ouji/shirts-2026-12-29.csv)
 
 ## [4XL Lolita dress comparison](https://vibelau.github.io/lolitafetch/4xl/)
 
@@ -325,6 +327,7 @@ Check the exact option, currency, destination and delivery terms. Verify stock a
 - [Lolita Ltd at Companies House](https://find-and-update.company-information.service.gov.uk/company/SC870605)
 - [Norway’s public VOEC register](https://www.skatteetaten.no/en/business-and-organisation/vat-and-duties/vat/foreign/e-commerce-voec/online-shops-and-e-marketplaces-registered-in-the-voec-register/)
 - [Compare Ouji shirt measurements](https://lolitafetch.com/pages/ouji-shirt-measurements)
+- [Lost Alice · black M with size chart](https://lolitafetch.com/products/immortal-thorn-lost-alice-ouji-lolita-coat-checkered-prince-outwear?variant=46884964303009)
 - [Check which sets include neckwear](https://lolitafetch.com/blogs/lolita-fashion-styles/ouji-sets-jabots-bow-ties-collars)
 - [See individual jabots and brooches](https://lolitafetch.com/pages/ouji-brooches-and-jabots)
 - [Compare five Ouji outfits for prom](https://lolitafetch.com/blogs/lolita-fashion-styles/ready-stock-ouji-outfits-for-prom)

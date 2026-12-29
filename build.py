@@ -141,6 +141,7 @@ def chapter(slug, heading, label, rows):
     if slug == "designers":
         items += '<div><dt>Compare Ouji options</dt><dd>See how a waist cincher and shorts can fit differently in the same size. <a class="ref" href="ouji/">Three Ouji brands and their size charts →</a></dd></div>'
     if slug == "fit":
+        items += '<div><dt>Ouji shirt sizes</dt><dd>Six shirts with 38 cm shoulders have chest measurements from 90 to 114 cm. Compare them with a buttoned shirt you wear comfortably. <a class="ref" href="ouji/#shirts">Filter 30 shirt options in inches or centimetres →</a></dd></div>'
         items += '<div><dt>Which 4XL dresses cost $40 or less?</dt><dd>Our US price check found 12 designs with at least one option within that budget. Compare the finished garment with a dress you wear comfortably. <a class="ref" href="4xl/">Filter 23 designs by brand, measurements and price →</a></dd></div>'
         items += '<div><dt>Ouji headwear</dt><dd>Measure over your wig where the band sits. Compare a 56–58 cm beret with a crown that fastens with clips. <a class="ref" href="ouji/#headwear">Check a beret size and compare seven hats →</a></dd></div>'
     return (f'<section id="{slug}" class="wrap reference"><p class="kicker">{label}</p>'
@@ -179,6 +180,8 @@ md = f"""# LolitaFetch
 {ouji.intro} [Compare garments and measurements in Markdown]({site}ouji/index.md)
 
 [Ouji headwear]({site}ouji/#headwear) · Check a 56–58 cm beret, a clip-on crown and the brim widths and heights of seven hats.
+
+[Ouji shirt size finder]({site}ouji/#shirts) · Compare 30 choices from four brands by shoulder, chest, waist and sleeve. [Download measurements in both units]({facts['ouji_guide']['shirts']['csv']})
 
 ## [4XL Lolita dress comparison]({site}4xl/)
 
@@ -236,6 +239,7 @@ This first-party guide covers catalogue shopping, external sourcing, fit, price 
 
 - [Ouji clothing comparison]({site}ouji/index.md): Two S–2XL garment charts, a tailcoat and a cape sold separately or in a set.
 - [Ouji headwear]({site}ouji/#headwear) · Beret fit in inches or cm, crown attachment and seven hats by brim width and height.
+- [Ouji shirt size finder]({site}ouji/#shirts) · Seven shirts from XS to 2XL, with 30 specific options and [measurements in cm and inches]({facts['ouji_guide']['shirts']['csv']}).
 - [4XL dress examples]({site}#4xl): Two Chinese labels with release-specific measurements.
 - [Compare 23 designs in 4XL]({site}4xl/) · US price and size filters, 27 selected options and [garment data]({facts['dress_comparison']['csv']}).
 - [Qi Lolita dresses and separates]({site}#qi): Four releases with dated US prices for dresses, layers and accessories.
