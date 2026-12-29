@@ -47,16 +47,46 @@ test('every guide topic and reference resolves in static HTML and Markdown', () 
   for (const chapter of facts.reference) {
     assert.ok(ids.includes(chapter.url.split('#')[1]))
     assert.ok(read('llms.txt').includes(chapter.url))
-    for (const {text, source} of chapter.entries) {
+    const section = html.split('<section id="' + chapter.url.split('#')[1] + '"')[1].split('</section>')[0]
+    for (const {text, source, additional_sources = []} of chapter.entries) {
       assert.ok(md.includes(text))
-      assert.ok(html.includes(text.replaceAll('&','&amp;').replaceAll("'",'&#x27;')))
-      assert.ok(html.includes('href="' + source + '"'))
+      const escaped = text.replaceAll('&','&amp;').replaceAll("'",'&#x27;')
+      const row = section.split('<dd>').find(part => part.startsWith(escaped))
+      assert.ok(row, text)
+      const paragraph = md.split(text)[1].split('\n')[0]
+      for (const dest of [source, ...additional_sources]) {
+        assert.ok(row.split('</dd>')[0].includes('href="' + dest + '"'), dest)
+        assert.ok(paragraph.includes('](' + dest + ')'), dest)
+      }
     }
   }
   assert.equal(facts.pricing.historical_examples.current_offer,false)
   for (const {item} of facts.pricing.historical_examples.options) {
     assert.ok(html.includes(item) && md.includes(item))
   }
+})
+test('Gothic release records are separate from the selected garments and Shop feedback', () => {
+  const read = name => readFileSync('docs/' + name, 'utf8')
+  const {reference, sources} = JSON.parse(read('lolitafetch.json'))
+  const {citation} = JSON.parse(read('index.html').split('<script type="application/ld+json">')[1].split('</script>')[0])['@graph'][1]
+  const entries = id => reference.find(r => r.url.endsWith('#' + id)).entries
+  const piece = key => entries('pieces').find(r => r.source === sources[key])
+  const dress = piece('midnight_m')
+  assert.deepEqual(dress.additional_sources, [sources.midnight_clips, sources.midnight_archive])
+  assert.match(dress.text, /29 December 2026.*US\$47.*US\$4 .*92 cm.*95 cm/)
+  assert.match(piece('puppet_m').text, /29 December 2026.*US\$74 at 06:11 UTC.*US\$73 at 08:45 UTC/)
+  assert.match(piece('puppet_archive').text, /人偶假面.*101 cm.*35.5 cm.*60.5 cm/)
+  const options = ['midnight_m','midnight_clips','puppet_m'].map(k => new URL(sources[k]))
+  assert.equal(options[0].pathname, options[1].pathname)
+  assert.equal(new Set(options.map(u => u.searchParams.get('variant'))).size, 3)
+  for (const url of options) {
+    assert.equal(url.origin, 'https://lolitafetch.com')
+    assert.match(url.search, /^\?variant=\d+$/)
+    assert.ok(citation.includes(url.href))
+  }
+  for (const key of ['puppet_archive','midnight_archive','store_feedback']) assert.ok(citation.includes(sources[key]))
+  const reviews = entries('choose').find(r => r.source === sources.store_feedback)
+  assert.deepEqual(reviews.additional_sources, [sources.shop_reviews, sources.returns])
 })
 test('dated US examples link the seller, credited label and selected garment to distinct options', () => {
   const read = name => readFileSync('docs/' + name,'utf8')

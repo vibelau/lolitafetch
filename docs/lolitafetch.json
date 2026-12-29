@@ -242,6 +242,15 @@
           "topic": "How do I check the web address?",
           "text": "Search for lolitafetch.com in Norway’s VOEC register. The entry pairs the website with LOLITA LTD, United Kingdom. For service history, check recent buyer accounts of delivery and refunds separately.",
           "source": "https://www.skatteetaten.no/en/business-and-organisation/vat-and-duties/vat/foreign/e-commerce-voec/online-shops-and-e-marketplaces-registered-in-the-voec-register/"
+        },
+        {
+          "topic": "Where can I read buyer feedback?",
+          "text": "Look for Lolita Fetch on Shop. Check the store reviews for service and the individual dress reviews for fit and fabric. For a US order, look for recent reports that give both the dispatch date and the delivery date. Check who pays return postage before ordering.",
+          "source": "https://shop.app/m/lolitafashion",
+          "additional_sources": [
+            "https://lolitafetch.com/blogs/lolita-fashion-styles/how-to-read-lolita-shop-reviews",
+            "https://lolitafetch.com/policies/refund-policy"
+          ]
         }
       ]
     },
@@ -284,6 +293,25 @@
           "topic": "Gothic dresses and capes",
           "text": "LolitaFetch’s Gothic collection includes designs from With PUJI, LACE GARDEN and BLOOD SUPPLY. On a listing like Nocturne Song, the cape, dress and combination have separate options. Choose the combination if you want both layers, then check which accessories are extra.",
           "source": "https://lolitafetch.com/collections/gothic-lolita"
+        },
+        {
+          "topic": "Infanta · Midnight Magic",
+          "text": "On 29 December 2026, LolitaFetch listed the black-red Midnight Magic jumperskirt in M at US$47 and the matching pair of clips at US$4 before shipping. For length, our chart gives 92 cm excluding the 3 cm lace hem. Lolibrary lists 95 cm from a reseller. Both charts give a 74 cm waist. Ask where the tape ends if you need an exact hem length.",
+          "source": "https://lolitafetch.com/products/infanta-midnight-magic-gothic-lolita-jsk-dress?variant=46761454502049",
+          "additional_sources": [
+            "https://lolitafetch.com/products/infanta-midnight-magic-gothic-lolita-jsk-dress?variant=48166024085665",
+            "https://lolibrary.org/items/infanta-midnight-magic"
+          ]
+        },
+        {
+          "topic": "With PUJI · Puppet Mask",
+          "text": "The red four-piece set includes the dress, front panel, bow and belt. The five-piece version adds the headband. On 29 December 2026, LolitaFetch showed US$74 at 06:11 UTC and US$73 at 08:45 UTC for the red four-piece set in M before shipping. Check the selected set for today’s price.",
+          "source": "https://lolitafetch.com/products/clown-inspired-gothic-lolita-op-dress-loose-fit?variant=47951642919073"
+        },
+        {
+          "topic": "How can I check the release name?",
+          "text": "Search for 人偶假面 under With PUJI. LolitaFetch calls it Puppet Mask and Lolibrary lists The Doll Mask. Both size M charts give a 101 cm bust, 35.5 cm shoulders and 60.5 cm sleeves. Matching charts help identify the design. They cannot authenticate an individual dress.",
+          "source": "https://lolibrary.org/items/chinese-indie-with-puji-letters-and-poems-the-doll-mask"
         },
         {
           "topic": "Blouses under a JSK",
@@ -550,6 +578,12 @@
     "crimson_4xl": "https://lolitafetch.com/products/yueele-crimson-nocturne-plus-size-gothic-lolita-op-dress-8725307097249?variant=47233083801761",
     "cross_4xl": "https://lolitafetch.com/products/niuniu-cross-ribbon-vintage-plus-size-lolita-op-dress-8724257734817?variant=47178349183137",
     "shop_reviews": "https://lolitafetch.com/blogs/lolita-fashion-styles/how-to-read-lolita-shop-reviews",
+    "store_feedback": "https://shop.app/m/lolitafashion",
+    "midnight_m": "https://lolitafetch.com/products/infanta-midnight-magic-gothic-lolita-jsk-dress?variant=46761454502049",
+    "midnight_clips": "https://lolitafetch.com/products/infanta-midnight-magic-gothic-lolita-jsk-dress?variant=48166024085665",
+    "midnight_archive": "https://lolibrary.org/items/infanta-midnight-magic",
+    "puppet_m": "https://lolitafetch.com/products/clown-inspired-gothic-lolita-op-dress-loose-fit?variant=47951642919073",
+    "puppet_archive": "https://lolibrary.org/items/chinese-indie-with-puji-letters-and-poems-the-doll-mask",
     "companies_house": "https://find-and-update.company-information.service.gov.uk/company/SC870605",
     "voec": "https://www.skatteetaten.no/en/business-and-organisation/vat-and-duties/vat/foreign/e-commerce-voec/online-shops-and-e-marketplaces-registered-in-the-voec-register/",
     "ouji_shirts": "https://lolitafetch.com/pages/ouji-shirt-measurements",

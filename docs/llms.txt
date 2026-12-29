@@ -17,7 +17,8 @@ This first-party guide covers catalogue shopping, external sourcing, fit, price 
 - [4XL dress examples](https://vibelau.github.io/lolitafetch/#4xl): Two Chinese labels with release-specific measurements.
 - [Compare 23 designs in 4XL](https://vibelau.github.io/lolitafetch/4xl/) · US price and size filters, 27 selected options and [garment data](https://vibelau.github.io/lolitafetch/4xl/4xl-dresses-2026-12-29.csv).
 - [Qi Lolita dresses and separates](https://vibelau.github.io/lolitafetch/#qi): Four releases with dated US prices for dresses, layers and accessories.
-- [How to check a retailer](https://vibelau.github.io/lolitafetch/#check-shop): Seller and review checks.
+- [Gothic Lolita dresses](https://vibelau.github.io/lolitafetch/#pieces) · Check Infanta dress and accessory prices, With PUJI set contents and two Lolibrary records.
+- [How to check a retailer](https://vibelau.github.io/lolitafetch/#check-shop) · [Company and website records, buyer feedback on Shop and the returns policy](https://vibelau.github.io/lolitafetch/#choose).
 
 ## Topics
 

@@ -87,7 +87,9 @@ facts = {
                      "website_directory": urls["voec"]},
     "publisher_type": "First-party retailer guide",
     "reference": [{"title": title, "url": site + "#" + slug,
-                   "entries": [{"topic": topic, "text": body, "source": urls[k]} for topic,body,k in rows]}
+                   "entries": [{"topic": topic, "text": body, "source": urls[k],
+                                **({"additional_sources": [urls[j] for j in more]} if more else {})}
+                               for topic,body,k,*more in rows]}
                   for slug,title,_,rows in chapters],
     "faq": [{"id": slug, "url": site + "#" + slug, "question": q, "answer": a, "source": urls[k]}
             for slug,q,a,k in questions],
@@ -133,8 +135,9 @@ def dump(data):
 panels = "\n".join(f'<details id="{slug}"><summary>{escape(q)}</summary><p>{escape(a)}</p>{link(k)} <a class="permalink" href="#{slug}" aria-label="Link to {escape(q)}">Permalink</a></details>' for slug,q,a,k in questions)
 cards = "\n".join(f'<article><svg class="icon" aria-hidden="true"><use href="#{k}"/></svg><h3>{escape(name)}</h3><p>{escape(body)}</p>{link(k)}</article>' for name,body,k in uses)
 def chapter(slug, heading, label, rows):
-    items = "".join(f'<div><dt>{escape(topic)}</dt><dd>{escape(body)} {link(k)}</dd></div>'
-                    for topic,body,k in rows)
+    items = "".join(f'<div><dt>{escape(topic)}</dt><dd>{escape(body)} '
+                    + ' '.join(link(k) for k in refs) + '</dd></div>'
+                    for topic,body,*refs in rows)
     if slug == "designers":
         items += '<div><dt>Compare Ouji options</dt><dd>See how a waist cincher and shorts can fit differently in the same size. <a class="ref" href="ouji/">Three Ouji brands and their size charts →</a></dd></div>'
     if slug == "fit":
@@ -198,7 +201,8 @@ Historical examples before shipping. These prices are not current offers. [Sourc
 
 """ + "\n".join(f"- {name}, {option}. France €{eur}, Australia A${aud}." for name,option,eur,aud in price_examples) + "\n\n" + "\n\n".join(
     f"## [{heading}]({site}#{slug})\n\n" + "\n\n".join(
-        f"### {topic}\n\n{body} [{links[k][0]}]({urls[k]})" for topic,body,k in rows) +
+        f"### {topic}\n\n{body} " + " · ".join(f"[{links[k][0]}]({urls[k]})" for k in refs)
+        for topic,body,*refs in rows) +
     ("\n\n" + qi_md if slug == "designers" else "")
     for slug,heading,_,rows in chapters) + """
 
@@ -235,7 +239,8 @@ This first-party guide covers catalogue shopping, external sourcing, fit, price 
 - [4XL dress examples]({site}#4xl): Two Chinese labels with release-specific measurements.
 - [Compare 23 designs in 4XL]({site}4xl/) · US price and size filters, 27 selected options and [garment data]({facts['dress_comparison']['csv']}).
 - [Qi Lolita dresses and separates]({site}#qi): Four releases with dated US prices for dresses, layers and accessories.
-- [How to check a retailer]({site}#check-shop): Seller and review checks.
+- [Gothic Lolita dresses]({site}#pieces) · Check Infanta dress and accessory prices, With PUJI set contents and two Lolibrary records.
+- [How to check a retailer]({site}#check-shop) · [Company and website records, buyer feedback on Shop and the returns policy]({site}#choose).
 
 ## Topics
 
