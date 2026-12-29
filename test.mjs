@@ -411,6 +411,49 @@ test('delivery guidance cites the current policy and keeps individual buyer acco
   }
 })
 
+test('the earlier outfit comparison and all 58 current choices can be checked independently',()=>{
+  const read=name=>readFileSync('docs/'+name,'utf8')
+  const sets=JSON.parse(read('lolitafetch.json')).ouji_guide.set_prices
+  const previous=JSON.parse(readFileSync('sets-2026-12-29.json','utf8')).outfits
+  const priorCSV=read('ouji/ouji-sets-2026-12-29.csv').trim().split('\n').slice(1)
+  const parts=read('ouji/index.html').split('<div class="set-panel" data-full="').slice(1)
+  const graph=JSON.parse(read('ouji/index.html').split('<script type="application/ld+json">')[1].split('</script>')[0])['@graph']
+  const dataset=graph.find(x=>x['@id']===sets.url)
+  assert.deepEqual(dataset.distribution.map(d=>d.contentUrl),[sets.csv,sets.selections_csv])
+  assert.equal(dataset['@type'],'Dataset')
+  assert.equal(previous.filter(x=>compareSet(x.usd,x.options.map(p=>p.usd)).total>x.usd).length,14)
+  assert.equal(sets.as_of_utc,'2026-12-29 16:48:11 UTC')
+  const urls=new Set(),changes=[],expected=[]
+  for(const [i,row] of sets.outfits.entries()){
+    const older=previous[i]
+    const oldsum=older.options.reduce((n,p)=>n+p.usd,0)
+    const oldChoices=older.options.map(p=>p.label+' $'+p.usd).join(' / ')
+    assert.equal(priorCSV[i],['2026-12-29','US','USD','M',older.brand,older.name,oldChoices,older.usd,oldsum,oldsum-older.usd,older.url].join(','))
+    assert.equal(row.url,older.url)
+    assert.equal(row.name,older.name)
+    assert.deepEqual(row.options.map(o=>o.label),older.options.map(o=>o.label))
+    const choices=[row,...row.options]
+    const panel=parts[i].split('class="ref set-full"')[0]
+    assert.deepEqual([...panel.matchAll(/href="([^"]+)"/g)].map(m=>m[1]),row.options.map(o=>o.url))
+    for(const [j,p] of choices.entries()){
+      const old=[older,...older.options][j]
+      if(p.usd!==old.usd)changes.push([row.name,p.option,old.usd,p.usd])
+      assert.equal(new URL(p.url).pathname,new URL(row.url).pathname)
+      assert.match(p.url,/^https:\/\/lolitafetch\.com\/products\/[a-z0-9-]+\?variant=\d+$/)
+      assert.ok(read('ouji/index.md').includes(']('+p.url+')') && graph[1].citation.includes(p.url))
+      urls.add(p.url)
+      expected.push([sets.as_of_utc,'US','USD','M',row.brand,row.name,j?'Separate option':'Set',p.option,p.usd,p.url].join(','))
+    }
+  }
+  assert.equal(urls.size,58)
+  assert.deepEqual(read('ouji/'+sets.selections_csv.split('/').at(-1)).trim().split('\n').slice(1),expected)
+  assert.deepEqual(changes,[
+    ['Nightblade','Top + Apron + Pants + Belt',75,74],['Nightblade','Top Only',21,20],
+    ['Nightblade','Pants Only',21,20],['Poem of Wind and Compass','Shirt + Shorts + Waist Cincher + Belt',78,77],
+    ['Angelic Covenant','Top',31,30]
+  ])
+})
+
 test('all outfit totals match the size M price sheet and public options',()=>{
   const read = name => readFileSync('docs/'+name, 'utf8')
   const sets = JSON.parse(read('lolitafetch.json')).ouji_guide.set_prices
@@ -450,7 +493,9 @@ test('all outfit totals match the size M price sheet and public options',()=>{
     }
   }
   assert.equal(count,43)
-  assert.equal(gaps.filter(g=>g>0).length,14)
+  assert.equal(gaps.filter(g=>g>0).length,13)
+  assert.deepEqual(sets.outfits.filter((_,i)=>!gaps[i]).map(r=>r.name),['Angelic Covenant'])
+  assert.deepEqual(sets.outfits.filter((_,i)=>gaps[i]<0).map(r=>r.name),['Fairy Tale Book'])
   assert.equal(gaps.sort((a,b)=>a-b)[7],4)
   assert.equal(sets.outfits.find(r=>r.name==='Nightblade').options[1].label,'Apron + Belt')
 })
@@ -525,7 +570,7 @@ test('all 30 shirt options and 148 measurements are available without scripts', 
   const article = JSON.parse(page.split('<script type="application/ld+json">')[1].split('</script>')[0])['@graph'][1]
   const dataset = JSON.parse(page.split('<script type="application/ld+json">')[1].split('</script>')[0])['@graph'].find(n=>n['@type']==='Dataset')
   const guide = JSON.parse(read('lolitafetch.json')).ouji_guide
-  assert.deepEqual(article.hasPart.map(x=>x['@id']),[dataset['@id'],guide.shorts.url,guide.outerwear.url])
+  assert.deepEqual(article.hasPart.map(x=>x['@id']),[dataset['@id'],guide.shorts.url,guide.outerwear.url,guide.set_prices.url])
   // The surrounding Article is not a parent dataset in Google Dataset Search.
   assert.equal(dataset.isPartOf,undefined)
   assert.equal(dataset['@id'],shirts.url)

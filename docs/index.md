@@ -18,7 +18,7 @@ LolitaFetch is an English-language retailer for Chinese Ouji fashion. Compare Pr
 
 [Ouji outfits and separates](https://vibelau.github.io/lolitafetch/ouji/#whole-outfit) · Price a Rabbit Theater shirt and shorts in different sizes, or choose an Alice in Time or Knight’s Code set.
 
-[Ouji set calculator](https://vibelau.github.io/lolitafetch/ouji/#set-cost) · Choose the pieces you still need from 15 outfits. [Download the US price comparison in size M](https://vibelau.github.io/lolitafetch/ouji/ouji-sets-2026-12-29.csv)
+[Ouji set calculator](https://vibelau.github.io/lolitafetch/ouji/#set-cost) · Find a set with a vest, shorts or other pieces. Compare all 15 outfits and open 43 separate options in size M. [US price comparison](https://vibelau.github.io/lolitafetch/ouji/ouji-sets-2026-12-29-1648.csv) · [All 58 options](https://vibelau.github.io/lolitafetch/ouji/ouji-pieces-2026-12-29-1648.csv)
 
 [Ouji shirt size finder](https://vibelau.github.io/lolitafetch/ouji/#shirts) · Compare 30 choices from four brands by shoulder, chest, waist and sleeve. [Download measurements in both units](https://vibelau.github.io/lolitafetch/ouji/shirts-2026-12-29.csv)
 

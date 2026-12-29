@@ -1,0 +1,403 @@
+{
+  "observed": "2026-12-29",
+  "market": "US",
+  "size": "M",
+  "currency": "USD",
+  "source": "https://lolitafetch.com/blogs/lolita-fashion-styles/ouji-sets-vs-separates-price-comparison",
+  "outfits": [
+    {
+      "name": "The Legend of Dracula",
+      "brand": "Cornfield Lolita",
+      "usd": 122,
+      "url": "https://lolitafetch.com/products/cornfield-lolita-ouji-coat-layered-vest-effect-construction?variant=46961297293473",
+      "options": [
+        {
+          "label": "Blouse",
+          "usd": 31,
+          "url": "https://lolitafetch.com/products/cornfield-lolita-ouji-coat-layered-vest-effect-construction?variant=46961297391777",
+          "option": "Blouse Only"
+        },
+        {
+          "label": "Pants",
+          "usd": 29,
+          "url": "https://lolitafetch.com/products/cornfield-lolita-ouji-coat-layered-vest-effect-construction?variant=46961297490081",
+          "option": "Pants Only"
+        },
+        {
+          "label": "Coat",
+          "usd": 77,
+          "url": "https://lolitafetch.com/products/cornfield-lolita-ouji-coat-layered-vest-effect-construction?variant=46961297588385",
+          "option": "Coat Only"
+        }
+      ],
+      "option": "Blouse + Pants + Coat"
+    },
+    {
+      "name": "Nightblade",
+      "brand": "Your Princess",
+      "usd": 74,
+      "url": "https://lolitafetch.com/products/ouji-lolita-suit-gothic-lolita-apron-pants-set?variant=46761282699425",
+      "options": [
+        {
+          "label": "Top",
+          "usd": 20,
+          "url": "https://lolitafetch.com/products/ouji-lolita-suit-gothic-lolita-apron-pants-set?variant=46761282797729",
+          "option": "Top Only"
+        },
+        {
+          "label": "Apron + Belt",
+          "usd": 42,
+          "url": "https://lolitafetch.com/products/ouji-lolita-suit-gothic-lolita-apron-pants-set?variant=46761282896033",
+          "option": "Apron + Belt Only"
+        },
+        {
+          "label": "Pants",
+          "usd": 20,
+          "url": "https://lolitafetch.com/products/ouji-lolita-suit-gothic-lolita-apron-pants-set?variant=46761282994337",
+          "option": "Pants Only"
+        }
+      ],
+      "option": "Top + Apron + Pants + Belt"
+    },
+    {
+      "name": "Oath Knight",
+      "brand": "Designer's Gift",
+      "usd": 118,
+      "url": "https://lolitafetch.com/products/designers-gift-oath-knight-aristocratic-ouji-top-shawl-and-trousers?variant=48588093161633",
+      "options": [
+        {
+          "label": "Top",
+          "usd": 54,
+          "url": "https://lolitafetch.com/products/designers-gift-oath-knight-aristocratic-ouji-top-shawl-and-trousers?variant=48588093292705",
+          "option": "Top"
+        },
+        {
+          "label": "Shawl",
+          "usd": 32,
+          "url": "https://lolitafetch.com/products/designers-gift-oath-knight-aristocratic-ouji-top-shawl-and-trousers?variant=48588093423777",
+          "option": "Shawl"
+        },
+        {
+          "label": "Trousers",
+          "usd": 40,
+          "url": "https://lolitafetch.com/products/designers-gift-oath-knight-aristocratic-ouji-top-shawl-and-trousers?variant=48588093554849",
+          "option": "Trousers"
+        }
+      ],
+      "option": "3-Piece Set Top + Shawl + Trousers"
+    },
+    {
+      "name": "Bunny Ear Meteorite",
+      "brand": "Letters from Unknown Star",
+      "usd": 96,
+      "url": "https://lolitafetch.com/products/letters-from-unknown-star-bunny-ear-meteorite-embroidered-ouji-lolita-set-hooded-vest?variant=46884975739041",
+      "options": [
+        {
+          "label": "Shirt",
+          "usd": 40,
+          "url": "https://lolitafetch.com/products/letters-from-unknown-star-bunny-ear-meteorite-embroidered-ouji-lolita-set-hooded-vest?variant=46884975870113",
+          "option": "Shirt"
+        },
+        {
+          "label": "Shorts",
+          "usd": 27,
+          "url": "https://lolitafetch.com/products/letters-from-unknown-star-bunny-ear-meteorite-embroidered-ouji-lolita-set-hooded-vest?variant=46884976001185",
+          "option": "Shorts"
+        },
+        {
+          "label": "Long Vest",
+          "usd": 36,
+          "url": "https://lolitafetch.com/products/letters-from-unknown-star-bunny-ear-meteorite-embroidered-ouji-lolita-set-hooded-vest?variant=46884976132257",
+          "option": "Long Vest"
+        }
+      ],
+      "option": "Shirt + Shorts + Long Vest"
+    },
+    {
+      "name": "Poem of Wind and Compass",
+      "brand": "Letters from Unknown Star",
+      "usd": 77,
+      "url": "https://lolitafetch.com/products/letters-from-unknown-star-poem-of-wind-and-compass-ouji-shirt-shorts-and-waist-accessories?variant=48527430484129",
+      "options": [
+        {
+          "label": "Shirt",
+          "usd": 29,
+          "url": "https://lolitafetch.com/products/letters-from-unknown-star-poem-of-wind-and-compass-ouji-shirt-shorts-and-waist-accessories?variant=48527430615201",
+          "option": "Shirt"
+        },
+        {
+          "label": "Shorts",
+          "usd": 24,
+          "url": "https://lolitafetch.com/products/letters-from-unknown-star-poem-of-wind-and-compass-ouji-shirt-shorts-and-waist-accessories?variant=48527430746273",
+          "option": "Shorts"
+        },
+        {
+          "label": "Waist Cincher",
+          "usd": 21,
+          "url": "https://lolitafetch.com/products/letters-from-unknown-star-poem-of-wind-and-compass-ouji-shirt-shorts-and-waist-accessories?variant=48527430877345",
+          "option": "Waist Cincher"
+        },
+        {
+          "label": "Belt",
+          "usd": 11,
+          "url": "https://lolitafetch.com/products/letters-from-unknown-star-poem-of-wind-and-compass-ouji-shirt-shorts-and-waist-accessories?variant=48527431008417",
+          "option": "Belt"
+        }
+      ],
+      "option": "Shirt + Shorts + Waist Cincher + Belt"
+    },
+    {
+      "name": "Woof Division",
+      "brand": "Letters from Unknown Star",
+      "usd": 92,
+      "url": "https://lolitafetch.com/products/letters-from-unknown-star-woof-division-ouji-jacket-top-and-shorts-set?variant=48527506243745",
+      "options": [
+        {
+          "label": "Top",
+          "usd": 27,
+          "url": "https://lolitafetch.com/products/letters-from-unknown-star-woof-division-ouji-jacket-top-and-shorts-set?variant=48527506374817",
+          "option": "Top"
+        },
+        {
+          "label": "Jacket",
+          "usd": 45,
+          "url": "https://lolitafetch.com/products/letters-from-unknown-star-woof-division-ouji-jacket-top-and-shorts-set?variant=48527506505889",
+          "option": "Jacket"
+        },
+        {
+          "label": "Shorts",
+          "usd": 19,
+          "url": "https://lolitafetch.com/products/letters-from-unknown-star-woof-division-ouji-jacket-top-and-shorts-set?variant=48527506636961",
+          "option": "Shorts"
+        },
+        {
+          "label": "Leg Garter",
+          "usd": 8,
+          "url": "https://lolitafetch.com/products/letters-from-unknown-star-woof-division-ouji-jacket-top-and-shorts-set?variant=48527506768033",
+          "option": "Leg Garter"
+        }
+      ],
+      "option": "Jacket + Top + Shorts + Leg Garter"
+    },
+    {
+      "name": "Heir",
+      "brand": "Letters from Unknown Star",
+      "usd": 92,
+      "url": "https://lolitafetch.com/products/letters-from-unknown-star-heir-military-ouji-lolita-blouse-coat-shorts-set?variant=46885056610465",
+      "options": [
+        {
+          "label": "Jacket",
+          "usd": 46,
+          "url": "https://lolitafetch.com/products/letters-from-unknown-star-heir-military-ouji-lolita-blouse-coat-shorts-set?variant=48546166898849",
+          "option": "Jacket"
+        },
+        {
+          "label": "Top",
+          "usd": 27,
+          "url": "https://lolitafetch.com/products/letters-from-unknown-star-heir-military-ouji-lolita-blouse-coat-shorts-set?variant=48546167062689",
+          "option": "Top"
+        },
+        {
+          "label": "Shorts",
+          "usd": 24,
+          "url": "https://lolitafetch.com/products/letters-from-unknown-star-heir-military-ouji-lolita-blouse-coat-shorts-set?variant=48546167193761",
+          "option": "Shorts"
+        }
+      ],
+      "option": "Jacket + Top + Shorts"
+    },
+    {
+      "name": "Contract Magic",
+      "brand": "Your Princess",
+      "usd": 111,
+      "url": "https://lolitafetch.com/products/your-princess-jacquard-ouji-lolita-outfit-refined-embroidery?variant=46960822091937",
+      "options": [
+        {
+          "label": "Vest",
+          "usd": 45,
+          "url": "https://lolitafetch.com/products/your-princess-jacquard-ouji-lolita-outfit-refined-embroidery?variant=46960822190241",
+          "option": "Vest Only"
+        },
+        {
+          "label": "Shirt",
+          "usd": 37,
+          "url": "https://lolitafetch.com/products/your-princess-jacquard-ouji-lolita-outfit-refined-embroidery?variant=46960822288545",
+          "option": "Shirt Only"
+        },
+        {
+          "label": "Shorts",
+          "usd": 33,
+          "url": "https://lolitafetch.com/products/your-princess-jacquard-ouji-lolita-outfit-refined-embroidery?variant=46960822386849",
+          "option": "Shorts Only"
+        }
+      ],
+      "option": "Shirt + Shorts + Vest"
+    },
+    {
+      "name": "Night Blade",
+      "brand": "Designer's Gift",
+      "usd": 80,
+      "url": "https://lolitafetch.com/products/designers-gift-night-blade-gothic-ouji-top-apron-and-trousers?variant=48588204900513",
+      "options": [
+        {
+          "label": "Top",
+          "usd": 19,
+          "url": "https://lolitafetch.com/products/designers-gift-night-blade-gothic-ouji-top-apron-and-trousers?variant=48588204834977",
+          "option": "Top"
+        },
+        {
+          "label": "Trousers",
+          "usd": 19,
+          "url": "https://lolitafetch.com/products/designers-gift-night-blade-gothic-ouji-top-apron-and-trousers?variant=48588204966049",
+          "option": "Trousers"
+        },
+        {
+          "label": "Apron",
+          "usd": 46,
+          "url": "https://lolitafetch.com/products/designers-gift-night-blade-gothic-ouji-top-apron-and-trousers?variant=48588205064353",
+          "option": "Apron"
+        }
+      ],
+      "option": "Top + Apron + Trousers"
+    },
+    {
+      "name": "Scarlet Night",
+      "brand": null,
+      "usd": 65,
+      "url": "https://lolitafetch.com/products/scarlet-night-plus-size-gothic-ouji-set?variant=47949542260897",
+      "options": [
+        {
+          "label": "Red Top",
+          "usd": 33,
+          "url": "https://lolitafetch.com/products/scarlet-night-plus-size-gothic-ouji-set?variant=47949541802145",
+          "option": "Red Top"
+        },
+        {
+          "label": "Black-red pants",
+          "usd": 34,
+          "url": "https://lolitafetch.com/products/scarlet-night-plus-size-gothic-ouji-set?variant=47949542031521",
+          "option": "Black-red pants"
+        }
+      ],
+      "option": "Red top + black-red pants"
+    },
+    {
+      "name": "Anliexia Bookshop",
+      "brand": "Letters from Unknown Star",
+      "usd": 63,
+      "url": "https://lolitafetch.com/products/letters-from-unknown-star-anliexia-bookshop-steampunk-ouji-top-and-shorts-set?variant=48526873591969",
+      "options": [
+        {
+          "label": "Top",
+          "usd": 46,
+          "url": "https://lolitafetch.com/products/letters-from-unknown-star-anliexia-bookshop-steampunk-ouji-top-and-shorts-set?variant=48526873723041",
+          "option": "Top"
+        },
+        {
+          "label": "Shorts",
+          "usd": 19,
+          "url": "https://lolitafetch.com/products/letters-from-unknown-star-anliexia-bookshop-steampunk-ouji-top-and-shorts-set?variant=48526873854113",
+          "option": "Shorts"
+        }
+      ],
+      "option": "Top + Shorts"
+    },
+    {
+      "name": "Sword of the Oath",
+      "brand": "Designer's Gift",
+      "usd": 97,
+      "url": "https://lolitafetch.com/products/designers-gift-sword-of-the-oath-gothic-ouji-top-shorts-and-sash-set?variant=48588123734177",
+      "options": [
+        {
+          "label": "Top",
+          "usd": 42,
+          "url": "https://lolitafetch.com/products/designers-gift-sword-of-the-oath-gothic-ouji-top-shorts-and-sash-set?variant=48588123898017",
+          "option": "Top"
+        },
+        {
+          "label": "Shorts",
+          "usd": 36,
+          "url": "https://lolitafetch.com/products/designers-gift-sword-of-the-oath-gothic-ouji-top-shorts-and-sash-set?variant=48588124061857",
+          "option": "Shorts"
+        },
+        {
+          "label": "Sash",
+          "usd": 21,
+          "url": "https://lolitafetch.com/products/designers-gift-sword-of-the-oath-gothic-ouji-top-shorts-and-sash-set?variant=48588124225697",
+          "option": "Sash"
+        }
+      ],
+      "option": "Top + Shorts + Sash"
+    },
+    {
+      "name": "Angelic Covenant",
+      "brand": "Letters from Unknown Star",
+      "usd": 83,
+      "url": "https://lolitafetch.com/products/letters-from-ouji-lolita-outfit-set-angel-wing-trailing?variant=46961399955617",
+      "options": [
+        {
+          "label": "Top",
+          "usd": 30,
+          "url": "https://lolitafetch.com/products/letters-from-ouji-lolita-outfit-set-angel-wing-trailing?variant=46961400119457",
+          "option": "Top"
+        },
+        {
+          "label": "Suspender Shorts",
+          "usd": 53,
+          "url": "https://lolitafetch.com/products/letters-from-ouji-lolita-outfit-set-angel-wing-trailing?variant=46961400283297",
+          "option": "Suspender Shorts"
+        }
+      ],
+      "option": "Top + Suspender Shorts"
+    },
+    {
+      "name": "Rose and Sword",
+      "brand": "Letters from Unknown Star",
+      "usd": 71,
+      "url": "https://lolitafetch.com/products/letters-from-unknown-star-rose-and-sword-ouji-lolita-jacquard-blouse-high-waist-pants-suit?variant=46884957388961",
+      "options": [
+        {
+          "label": "Top",
+          "usd": 47,
+          "url": "https://lolitafetch.com/products/letters-from-unknown-star-rose-and-sword-ouji-lolita-jacquard-blouse-high-waist-pants-suit?variant=48546146123937",
+          "option": "Top"
+        },
+        {
+          "label": "Trousers",
+          "usd": 25,
+          "url": "https://lolitafetch.com/products/letters-from-unknown-star-rose-and-sword-ouji-lolita-jacquard-blouse-high-waist-pants-suit?variant=48546146255009",
+          "option": "Trousers"
+        }
+      ],
+      "option": "Top + Trousers"
+    },
+    {
+      "name": "Fairy Tale Book",
+      "brand": "Letters from Unknown Star",
+      "usd": 92,
+      "url": "https://lolitafetch.com/products/letters-from-unknown-star-fairy-tale-book-chinese-inspired-ouji-shirt-and-shorts-set?variant=48527240593569",
+      "options": [
+        {
+          "label": "Shirt",
+          "usd": 21,
+          "url": "https://lolitafetch.com/products/letters-from-unknown-star-fairy-tale-book-chinese-inspired-ouji-shirt-and-shorts-set?variant=48527240724641",
+          "option": "Shirt"
+        },
+        {
+          "label": "Shorts",
+          "usd": 29,
+          "url": "https://lolitafetch.com/products/letters-from-unknown-star-fairy-tale-book-chinese-inspired-ouji-shirt-and-shorts-set?variant=48527240855713",
+          "option": "Shorts"
+        },
+        {
+          "label": "Detachable Collar",
+          "usd": 41,
+          "url": "https://lolitafetch.com/products/letters-from-unknown-star-fairy-tale-book-chinese-inspired-ouji-shirt-and-shorts-set?variant=48527240986785",
+          "option": "Detachable Collar"
+        }
+      ],
+      "option": "Shirt + Shorts + Detachable Collar"
+    }
+  ],
+  "as_of_utc": "2026-12-29 16:48:11 UTC"
+}

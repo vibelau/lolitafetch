@@ -14,10 +14,18 @@ if (typeof module!=='undefined') module.exports=compareSet
 if (typeof document!=='undefined' && document.querySelector('#set-tools')) {
   const root=document.getElementById('set-cost')
   const picker=root.querySelector('#set-picker')
+  const filter=root.querySelector('#set-piece')
+  const options=[...picker.options]
   const panels=[...root.querySelectorAll('.set-panel')]
+  function filterOutfits() {
+    const selected=picker.value
+    const matching=options.filter(o=>!filter.value || o.dataset.groups.split(' ').includes(filter.value))
+    picker.replaceChildren(...matching)
+    picker.value=matching.some(o=>o.value===selected) ? selected : matching[0].value
+  }
   function refresh() {
     for (const [i,part] of panels.entries()) {
-      part.hidden=i!==picker.selectedIndex
+      part.hidden=String(i)!==picker.value
       if (part.hidden) continue
       const prices=[...part.querySelectorAll('input:checked')].map(input=>Number(input.value))
       const result=compareSet(Number(part.dataset.full),prices)
@@ -29,8 +37,12 @@ if (typeof document!=='undefined' && document.querySelector('#set-tools')) {
     part.querySelector('.set-selection').firstChild.nodeValue='Selected pieces '
     for (const input of part.querySelectorAll('input')) input.hidden=false
   }
-  root.addEventListener('change',refresh)
-  window.addEventListener('pageshow',refresh)
+  root.addEventListener('change',event=>{
+    if (event.target===filter) filterOutfits()
+    refresh()
+  })
+  window.addEventListener('pageshow',()=>{filterOutfits();refresh()})
+  filterOutfits()
   refresh()
   root.querySelector('#set-tools').hidden=false
 }

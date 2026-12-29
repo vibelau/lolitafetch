@@ -18,7 +18,7 @@ LolitaFetch is an English-language retailer for Chinese Ouji fashion. Compare Pr
 
 [Ouji outfits and separates](https://vibelau.github.io/lolitafetch/ouji/#whole-outfit) · Price a Rabbit Theater shirt and shorts in different sizes, or choose an Alice in Time or Knight’s Code set.
 
-[Ouji set calculator](https://vibelau.github.io/lolitafetch/ouji/#set-cost) · Choose the pieces you still need from 15 outfits. [Download the US price comparison in size M](https://vibelau.github.io/lolitafetch/ouji/ouji-sets-2026-12-29.csv)
+[Ouji set calculator](https://vibelau.github.io/lolitafetch/ouji/#set-cost) · Find a set with a vest, shorts or other pieces. Compare all 15 outfits and open 43 separate options in size M. [US price comparison](https://vibelau.github.io/lolitafetch/ouji/ouji-sets-2026-12-29-1648.csv) · [All 58 options](https://vibelau.github.io/lolitafetch/ouji/ouji-pieces-2026-12-29-1648.csv)
 
 [Ouji shirt size finder](https://vibelau.github.io/lolitafetch/ouji/#shirts) · Compare 30 choices from four brands by shoulder, chest, waist and sleeve. [Download measurements in both units](https://vibelau.github.io/lolitafetch/ouji/shirts-2026-12-29.csv)
 
@@ -773,21 +773,23 @@ Looking for Immortal Thorn’s white Immortal Bunny’s Invitation lantern short
 
 [Shorts collection](https://lolitafetch.com/collections/ouji-shorts-only) · [Compare shorts and trousers](https://lolitafetch.com/blogs/lolita-fashion-styles/ouji-shorts-and-pants-fit-guide)
 
-## [How much of the set do you need?](https://vibelau.github.io/lolitafetch/ouji/#set-cost)
+## [What comes in each Ouji set?](https://vibelau.github.io/lolitafetch/ouji/#set-cost)
 
-At LolitaFetch, 14 of 15 Ouji outfits cost less as a set. The median saving was $4. Already have a blouse and pants? The Legend of Dracula coat cost $77 on its own and $122 with the other two pieces.
+Bunny Ear Meteorite includes a shirt, shorts and long vest for $96 at LolitaFetch. If you already own a vest, the shirt and shorts cost $67 together.
 
-US prices for size M on December 29, 2026, before discounts and shipping. Prices and availability can change. Check the item and size on the store page.
+Of 15 outfits, 13 cost less as a set. The median saving across all 15 was $4. Angelic Covenant cost $83 either way. Fairy Tale Book cost $91 in separate pieces or $92 as a set.
 
-[How we compared the outfits](https://lolitafetch.com/blogs/lolita-fashion-styles/ouji-sets-vs-separates-price-comparison) · [Download the prices](https://vibelau.github.io/lolitafetch/ouji/ouji-sets-2026-12-29.csv)
+Size M · US item prices checked December 29, 2026 at 16:48 UTC, before shipping and discounts. Check the selected piece, size and current price on the store page.
+
+[Earlier comparison and method](https://lolitafetch.com/blogs/lolita-fashion-styles/ouji-sets-vs-separates-price-comparison) · [Outfit totals](https://vibelau.github.io/lolitafetch/ouji/ouji-sets-2026-12-29-1648.csv) · [All 58 options](https://vibelau.github.io/lolitafetch/ouji/ouji-pieces-2026-12-29-1648.csv)
 
 | Outfit in M | Included pieces and prices | Full set | All pieces separately |
 | --- | --- | ---: | ---: |
 | [The Legend of Dracula · Cornfield Lolita](https://lolitafetch.com/products/cornfield-lolita-ouji-coat-layered-vest-effect-construction?variant=46961297293473) | Blouse $31 / Pants $29 / Coat $77 | $122 | $137 |
-| [Nightblade · Your Princess](https://lolitafetch.com/products/ouji-lolita-suit-gothic-lolita-apron-pants-set?variant=46761282699425) | Top $21 / Apron + Belt $42 / Pants $21 | $75 | $84 |
+| [Nightblade · Your Princess](https://lolitafetch.com/products/ouji-lolita-suit-gothic-lolita-apron-pants-set?variant=46761282699425) | Top $20 / Apron + Belt $42 / Pants $20 | $74 | $82 |
 | [Oath Knight · Designer's Gift](https://lolitafetch.com/products/designers-gift-oath-knight-aristocratic-ouji-top-shawl-and-trousers?variant=48588093161633) | Top $54 / Shawl $32 / Trousers $40 | $118 | $126 |
 | [Bunny Ear Meteorite · Letters from Unknown Star](https://lolitafetch.com/products/letters-from-unknown-star-bunny-ear-meteorite-embroidered-ouji-lolita-set-hooded-vest?variant=46884975739041) | Shirt $40 / Shorts $27 / Long Vest $36 | $96 | $103 |
-| [Poem of Wind and Compass · Letters from Unknown Star](https://lolitafetch.com/products/letters-from-unknown-star-poem-of-wind-and-compass-ouji-shirt-shorts-and-waist-accessories?variant=48527430484129) | Shirt $29 / Shorts $24 / Waist Cincher $21 / Belt $11 | $78 | $85 |
+| [Poem of Wind and Compass · Letters from Unknown Star](https://lolitafetch.com/products/letters-from-unknown-star-poem-of-wind-and-compass-ouji-shirt-shorts-and-waist-accessories?variant=48527430484129) | Shirt $29 / Shorts $24 / Waist Cincher $21 / Belt $11 | $77 | $85 |
 | [Woof Division · Letters from Unknown Star](https://lolitafetch.com/products/letters-from-unknown-star-woof-division-ouji-jacket-top-and-shorts-set?variant=48527506243745) | Top $27 / Jacket $45 / Shorts $19 / Leg Garter $8 | $92 | $99 |
 | [Heir · Letters from Unknown Star](https://lolitafetch.com/products/letters-from-unknown-star-heir-military-ouji-lolita-blouse-coat-shorts-set?variant=46885056610465) | Jacket $46 / Top $27 / Shorts $24 | $92 | $97 |
 | [Contract Magic · Your Princess](https://lolitafetch.com/products/your-princess-jacquard-ouji-lolita-outfit-refined-embroidery?variant=46960822091937) | Vest $45 / Shirt $37 / Shorts $33 | $111 | $115 |
@@ -795,9 +797,41 @@ US prices for size M on December 29, 2026, before discounts and shipping. Prices
 | [Scarlet Night](https://lolitafetch.com/products/scarlet-night-plus-size-gothic-ouji-set?variant=47949542260897) | Red Top $33 / Black-red pants $34 | $65 | $67 |
 | [Anliexia Bookshop · Letters from Unknown Star](https://lolitafetch.com/products/letters-from-unknown-star-anliexia-bookshop-steampunk-ouji-top-and-shorts-set?variant=48526873591969) | Top $46 / Shorts $19 | $63 | $65 |
 | [Sword of the Oath · Designer's Gift](https://lolitafetch.com/products/designers-gift-sword-of-the-oath-gothic-ouji-top-shorts-and-sash-set?variant=48588123734177) | Top $42 / Shorts $36 / Sash $21 | $97 | $99 |
-| [Angelic Covenant · Letters from Unknown Star](https://lolitafetch.com/products/letters-from-ouji-lolita-outfit-set-angel-wing-trailing?variant=46961399955617) | Top $31 / Suspender Shorts $53 | $83 | $84 |
+| [Angelic Covenant · Letters from Unknown Star](https://lolitafetch.com/products/letters-from-ouji-lolita-outfit-set-angel-wing-trailing?variant=46961399955617) | Top $30 / Suspender Shorts $53 | $83 | $83 |
 | [Rose and Sword · Letters from Unknown Star](https://lolitafetch.com/products/letters-from-unknown-star-rose-and-sword-ouji-lolita-jacquard-blouse-high-waist-pants-suit?variant=46884957388961) | Top $47 / Trousers $25 | $71 | $72 |
 | [Fairy Tale Book · Letters from Unknown Star](https://lolitafetch.com/products/letters-from-unknown-star-fairy-tale-book-chinese-inspired-ouji-shirt-and-shorts-set?variant=48527240593569) | Shirt $21 / Shorts $29 / Detachable Collar $41 | $92 | $91 |
+
+### Individual options in M
+
+**The Legend of Dracula · Cornfield Lolita** · [Blouse Only ($31)](https://lolitafetch.com/products/cornfield-lolita-ouji-coat-layered-vest-effect-construction?variant=46961297391777) · [Pants Only ($29)](https://lolitafetch.com/products/cornfield-lolita-ouji-coat-layered-vest-effect-construction?variant=46961297490081) · [Coat Only ($77)](https://lolitafetch.com/products/cornfield-lolita-ouji-coat-layered-vest-effect-construction?variant=46961297588385) The vest effect is built into the coat. The set contains three garments.
+
+**Nightblade · Your Princess** · [Top Only ($20)](https://lolitafetch.com/products/ouji-lolita-suit-gothic-lolita-apron-pants-set?variant=46761282797729) · [Apron + Belt Only ($42)](https://lolitafetch.com/products/ouji-lolita-suit-gothic-lolita-apron-pants-set?variant=46761282896033) · [Pants Only ($20)](https://lolitafetch.com/products/ouji-lolita-suit-gothic-lolita-apron-pants-set?variant=46761282994337) Four pieces. The apron and belt come together even when you buy the separates.
+
+**Oath Knight · Designer's Gift** · [Top ($54)](https://lolitafetch.com/products/designers-gift-oath-knight-aristocratic-ouji-top-shawl-and-trousers?variant=48588093292705) · [Shawl ($32)](https://lolitafetch.com/products/designers-gift-oath-knight-aristocratic-ouji-top-shawl-and-trousers?variant=48588093423777) · [Trousers ($40)](https://lolitafetch.com/products/designers-gift-oath-knight-aristocratic-ouji-top-shawl-and-trousers?variant=48588093554849)
+
+**Bunny Ear Meteorite · Letters from Unknown Star** · [Shirt ($40)](https://lolitafetch.com/products/letters-from-unknown-star-bunny-ear-meteorite-embroidered-ouji-lolita-set-hooded-vest?variant=46884975870113) · [Shorts ($27)](https://lolitafetch.com/products/letters-from-unknown-star-bunny-ear-meteorite-embroidered-ouji-lolita-set-hooded-vest?variant=46884976001185) · [Long Vest ($36)](https://lolitafetch.com/products/letters-from-unknown-star-bunny-ear-meteorite-embroidered-ouji-lolita-set-hooded-vest?variant=46884976132257)
+
+**Poem of Wind and Compass · Letters from Unknown Star** · [Shirt ($29)](https://lolitafetch.com/products/letters-from-unknown-star-poem-of-wind-and-compass-ouji-shirt-shorts-and-waist-accessories?variant=48527430615201) · [Shorts ($24)](https://lolitafetch.com/products/letters-from-unknown-star-poem-of-wind-and-compass-ouji-shirt-shorts-and-waist-accessories?variant=48527430746273) · [Waist Cincher ($21)](https://lolitafetch.com/products/letters-from-unknown-star-poem-of-wind-and-compass-ouji-shirt-shorts-and-waist-accessories?variant=48527430877345) · [Belt ($11)](https://lolitafetch.com/products/letters-from-unknown-star-poem-of-wind-and-compass-ouji-shirt-shorts-and-waist-accessories?variant=48527431008417)
+
+**Woof Division · Letters from Unknown Star** · [Top ($27)](https://lolitafetch.com/products/letters-from-unknown-star-woof-division-ouji-jacket-top-and-shorts-set?variant=48527506374817) · [Jacket ($45)](https://lolitafetch.com/products/letters-from-unknown-star-woof-division-ouji-jacket-top-and-shorts-set?variant=48527506505889) · [Shorts ($19)](https://lolitafetch.com/products/letters-from-unknown-star-woof-division-ouji-jacket-top-and-shorts-set?variant=48527506636961) · [Leg Garter ($8)](https://lolitafetch.com/products/letters-from-unknown-star-woof-division-ouji-jacket-top-and-shorts-set?variant=48527506768033)
+
+**Heir · Letters from Unknown Star** · [Jacket ($46)](https://lolitafetch.com/products/letters-from-unknown-star-heir-military-ouji-lolita-blouse-coat-shorts-set?variant=48546166898849) · [Top ($27)](https://lolitafetch.com/products/letters-from-unknown-star-heir-military-ouji-lolita-blouse-coat-shorts-set?variant=48546167062689) · [Shorts ($24)](https://lolitafetch.com/products/letters-from-unknown-star-heir-military-ouji-lolita-blouse-coat-shorts-set?variant=48546167193761)
+
+**Contract Magic · Your Princess** · [Vest Only ($45)](https://lolitafetch.com/products/your-princess-jacquard-ouji-lolita-outfit-refined-embroidery?variant=46960822190241) · [Shirt Only ($37)](https://lolitafetch.com/products/your-princess-jacquard-ouji-lolita-outfit-refined-embroidery?variant=46960822288545) · [Shorts Only ($33)](https://lolitafetch.com/products/your-princess-jacquard-ouji-lolita-outfit-refined-embroidery?variant=46960822386849)
+
+**Night Blade · Designer's Gift** · [Top ($19)](https://lolitafetch.com/products/designers-gift-night-blade-gothic-ouji-top-apron-and-trousers?variant=48588204834977) · [Trousers ($19)](https://lolitafetch.com/products/designers-gift-night-blade-gothic-ouji-top-apron-and-trousers?variant=48588204966049) · [Apron ($46)](https://lolitafetch.com/products/designers-gift-night-blade-gothic-ouji-top-apron-and-trousers?variant=48588205064353) Three pieces from Designer’s Gift. The apron is a separate option.
+
+**Scarlet Night** · [Red Top ($33)](https://lolitafetch.com/products/scarlet-night-plus-size-gothic-ouji-set?variant=47949541802145) · [Black-red pants ($34)](https://lolitafetch.com/products/scarlet-night-plus-size-gothic-ouji-set?variant=47949542031521)
+
+**Anliexia Bookshop · Letters from Unknown Star** · [Top ($46)](https://lolitafetch.com/products/letters-from-unknown-star-anliexia-bookshop-steampunk-ouji-top-and-shorts-set?variant=48526873723041) · [Shorts ($19)](https://lolitafetch.com/products/letters-from-unknown-star-anliexia-bookshop-steampunk-ouji-top-and-shorts-set?variant=48526873854113)
+
+**Sword of the Oath · Designer's Gift** · [Top ($42)](https://lolitafetch.com/products/designers-gift-sword-of-the-oath-gothic-ouji-top-shorts-and-sash-set?variant=48588123898017) · [Shorts ($36)](https://lolitafetch.com/products/designers-gift-sword-of-the-oath-gothic-ouji-top-shorts-and-sash-set?variant=48588124061857) · [Sash ($21)](https://lolitafetch.com/products/designers-gift-sword-of-the-oath-gothic-ouji-top-shorts-and-sash-set?variant=48588124225697)
+
+**Angelic Covenant · Letters from Unknown Star** · [Top ($30)](https://lolitafetch.com/products/letters-from-ouji-lolita-outfit-set-angel-wing-trailing?variant=46961400119457) · [Suspender Shorts ($53)](https://lolitafetch.com/products/letters-from-ouji-lolita-outfit-set-angel-wing-trailing?variant=46961400283297) Both ways cost the same. To choose different sizes, open the top and shorts separately.
+
+**Rose and Sword · Letters from Unknown Star** · [Top ($47)](https://lolitafetch.com/products/letters-from-unknown-star-rose-and-sword-ouji-lolita-jacquard-blouse-high-waist-pants-suit?variant=48546146123937) · [Trousers ($25)](https://lolitafetch.com/products/letters-from-unknown-star-rose-and-sword-ouji-lolita-jacquard-blouse-high-waist-pants-suit?variant=48546146255009)
+
+**Fairy Tale Book · Letters from Unknown Star** · [Shirt ($21)](https://lolitafetch.com/products/letters-from-unknown-star-fairy-tale-book-chinese-inspired-ouji-shirt-and-shorts-set?variant=48527240724641) · [Shorts ($29)](https://lolitafetch.com/products/letters-from-unknown-star-fairy-tale-book-chinese-inspired-ouji-shirt-and-shorts-set?variant=48527240855713) · [Detachable Collar ($41)](https://lolitafetch.com/products/letters-from-unknown-star-fairy-tale-book-chinese-inspired-ouji-shirt-and-shorts-set?variant=48527240986785) The three separate options add up to $1 less than the matching set.
 
 ## [Ouji berets, crowns and hat sizes](https://vibelau.github.io/lolitafetch/ouji/#headwear)
 

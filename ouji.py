@@ -125,6 +125,7 @@ def render(root, out, site, urls, links, org, reviewed):
     sources.extend(o["url"] for o in shorts["options"] + shorts["lantern"])
     sources.append(sets["source"])
     sources.extend(o["url"] for o in sets["outfits"])
+    sources.extend(p["url"] for outfit in sets["outfits"] for p in outfit["options"])
     sources.extend(o["url"] for e in entries for size in e.get("sizes", []) for o in size["options"])
     sources.extend(o["url"] for o in cape["options"])
     sources.extend(hat_sources)
@@ -138,7 +139,7 @@ def render(root, out, site, urls, links, org, reviewed):
            "description":intro,"author":{"@id":org["@id"]},"publisher":{"@id":org["@id"]},
            "dateModified":reviewed,"datePublished":"2026-12-27","isPartOf":{"@id":site+"#page"},
            "image":[org["url"]+"cdn/shop/files/"+p["photo"]+"&width=720" for p in pieces]+hat_images,
-           "citation":list(dict.fromkeys(sources)), "hasPart":[{"@id":part["url"]} for part in (shirts,shorts,layers)]},
+           "citation":list(dict.fromkeys(sources)), "hasPart":[{"@id":part["url"]} for part in (shirts,shorts,layers,sets)]},
           {"@type":"Dataset", "@id":shirts["url"], "url":shirts["url"],
            "name":"Ouji shirt measurements across four brands in centimetres and inches",
            "description":"Garment charts for 30 shirt options from XS to 2XL. Each row identifies the brand, design, colour, size and selected store option. The two Night & Day Sonata sizes have no listed waist measurement.",
@@ -164,6 +165,13 @@ def render(root, out, site, urls, links, org, reviewed):
            "isBasedOn":list(dict.fromkeys(o["url"].split("?")[0] for o in layers["options"])),
            "variableMeasured":["Chest","Waist","Hips","Shoulder width","Sleeve length","Garment length","US item price in USD"],
            "distribution":{"@type":"DataDownload","contentUrl":layers["csv"],"encodingFormat":"text/csv"}},
+          {"@type":"Dataset","@id":sets["url"],"url":sets["url"],"name":"Ouji outfit sets and separate pieces in size M at LolitaFetch",
+           "description":"A comparison of 15 outfits and 43 separate purchase options, including one apron and belt sold together. Prices for US shoppers exclude shipping and discounts.",
+           "creator":{"@id":org["@id"]},"publisher":{"@id":org["@id"]},"inLanguage":"en",
+           "datePublished":sets["observed"],"temporalCoverage":sets["observed"],
+           "isBasedOn":[r["url"].split("?")[0] for r in sets["outfits"]],
+           "variableMeasured":["Pieces included","Full set price in USD","Separate item prices in USD","Difference in USD"],
+           "distribution":[{"@type":"DataDownload","contentUrl":sets[field],"encodingFormat":"text/csv"} for field in ("csv","selections_csv")]},
           {"@type":"BreadcrumbList","itemListElement":[
             {"@type":"ListItem","position":1,"name":"LolitaFetch guide","item":site},
             {"@type":"ListItem","position":2,"name":"Ouji clothing","item":base}]}]}

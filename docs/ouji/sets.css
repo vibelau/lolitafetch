@@ -1,9 +1,21 @@
-#set-cost {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:7%;align-items:start;padding-block:clamp(46px,6vw,88px);border-top:1px solid var(--line)}
+#set-cost {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:7%;align-items:start;padding-block:clamp(46px,6vw,88px);border-top:1px solid var(--line)}
 #set-cost .set-box {border:1px solid var(--line);border-radius:14px;background:#fffcf8;padding:clamp(18px,3vw,36px);min-width:0;font-variant-numeric:tabular-nums}
-#set-picker {display:block;width:100%;font:inherit;color:inherit;background:white;margin-top:6px;min-height:46px;padding:7px;border:1px solid var(--muted);border-radius:5px}
+#set-tools select {display:block;width:100%;font:inherit;color:inherit;background:white;margin:6px 0 14px;min-height:46px;padding:7px;border:1px solid var(--muted);border-radius:5px}
 #set-cost label {font-weight:500}
 #set-cost h3 {font-size:clamp(24px,2.3vw,30px);margin:8px 0 16px;line-height:1.16;overflow-wrap:anywhere}
-#set-cost .set-panel label {display:flex;align-items:center;gap:10px;min-height:45px;padding:7px 0;border-top:1px solid var(--line);cursor:pointer;font-weight:400}
+#set-cost .set-item {display:flex;align-items:center;gap:16px;border-top:1px solid var(--line)}
+#set-cost .set-panel label {display:flex;align-items:center;flex:1;min-width:0;gap:10px;min-height:48px;padding:7px 0;cursor:pointer;font-weight:400;line-height:1.32;overflow-wrap:anywhere}
+#set-cost .set-panel label b {flex:none}
+#set-cost .ref {display:flex;align-items:center;min-height:44px;min-width:44px;width:fit-content;max-width:100%;line-height:1.45;padding:6px 0}
+#set-cost .set-item a {flex:none;justify-content:flex-end}
+#set-cost .set-panel:has(input[hidden]) label {cursor:auto}
+#set-cost .set-result:empty {display:none}
+#set-cost .set-downloads p{margin-top:0}
+@media(min-width:781px){
+  #set-cost {grid-template-rows:auto 1fr}
+  #set-cost .set-box {grid-row:1 / 3;grid-column:2}
+}
+@media(max-width:400px){#set-cost .set-item {gap:10px} #set-cost .set-panel label{gap:7px;font-size:16px} #set-cost .set-box{padding:14px}}
 #set-cost input {accent-color:var(--rose);width:21px;height:21px;flex:none;margin:0}
 #set-cost input:not(:checked)+span {color:var(--muted);text-decoration:line-through}
 #set-cost .set-panel label b {margin-left:auto}
