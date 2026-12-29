@@ -162,7 +162,7 @@ def chapter(slug, heading, label, rows):
         items += '<div><dt>After delivery</dt><dd><a class="ref" href="#returns">Find the return window for one or more parcels, exchange costs and refund timing →</a></dd></div>'
     if slug == "designers":
         items += '<div><dt>Gothic Aristocrat coats and trousers</dt><dd>See how a 125 cm Immortal Thorn coat compares with a short Princess Chronicles jacket. <a class="ref" href="ouji/#aristocrat">Choose two pieces and compare sizes →</a></dd></div>'
-        items += '<div><dt>Is the whole Ouji set worth it?</dt><dd>Keep just the pieces you need and compare their total with the price of the set. <a class="ref" href="ouji/#set-cost">Compare 15 outfits in size M →</a></dd></div>'
+        items += '<div><dt>Is the whole Ouji set worth it?</dt><dd>The Rabbit Theater shirt and shorts cost $55 together in S to L on December 29, 2026. The $48 waist cincher is a separate piece. <a class="ref" href="ouji/#whole-outfit">Check the pieces and sizes →</a> <a class="ref" href="ouji/#set-cost">Compare 15 outfits in size M →</a></dd></div>'
         items += '<div><dt>Compare Ouji options</dt><dd>See how a waist cincher and shorts can fit differently in the same size. <a class="ref" href="ouji/">Three Ouji brands and their size charts →</a><a class="ref" href="ouji/#neckwear">Buy a jabot or brooch separately and check which shirts include one →</a></dd></div>'
     if slug == "fit":
         items += '<div><dt>Blouses under a jumper skirt</dt><dd>Two size L blouses differ by 24 cm in length. Check where the hem will sit under your dress. <a class="ref" href="4xl/#blouses">Compare seven blouse options and a gifted review →</a></dd></div>'
@@ -214,6 +214,8 @@ md = f"""# LolitaFetch
 [Ouji headwear]({site}ouji/#headwear) · Check a 56–58 cm beret, a clip-on crown and the brim widths and heights of seven hats.
 
 [Ouji jabots and brooches]({site}ouji/#neckwear) · See which pieces you can buy separately and what a $25 shirt includes.
+
+[Ouji outfits and separates]({site}ouji/#whole-outfit) · Price a Rabbit Theater shirt and shorts in different sizes, or choose an Alice in Time or Knight’s Code set.
 
 [Ouji set calculator]({site}ouji/#set-cost) · Choose the pieces you still need from 15 outfits. [Download the US price comparison in size M]({facts['ouji_guide']['set_prices']['csv']})
 
@@ -283,6 +285,7 @@ This first-party guide covers catalogue shopping, external sourcing, fit, price 
 - [Ouji headwear]({site}ouji/#headwear) · Beret fit in inches or cm, crown attachment and seven hats by brim width and height.
 - [Gothic Aristocrat coats and trousers]({site}ouji/#aristocrat) · Choose a coat, jacket or long vest to wear with trousers. [Measurements and dated US prices for 35 options]({facts['ouji_guide']['outerwear']['csv']}).
 - [Ouji jabots and brooches]({site}ouji/#neckwear) · Compare individual pieces with a shirt that includes a detachable jabot.
+- [Ouji outfits and separates]({site}ouji/#whole-outfit) · Rabbit Theater pieces, Alice in Time and Knight’s Code sets, and a standalone white jabot.
 - [Ouji set calculator]({site}ouji/#set-cost) · Compare the parts you need against a full set. [Size M prices for 15 outfits]({facts['ouji_guide']['set_prices']['csv']}).
 - [Ouji shirt size finder]({site}ouji/#shirts) · Seven shirts from XS to 2XL, with 30 specific options and [measurements in cm and inches]({facts['ouji_guide']['shirts']['csv']}).
 - [4XL dress examples]({site}#4xl): Two Chinese labels with release-specific measurements.

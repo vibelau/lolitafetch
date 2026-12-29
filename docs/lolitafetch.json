@@ -3530,6 +3530,256 @@
           }
         }
       ]
+    },
+    "outfit_choices": {
+      "market": "US",
+      "currency": "USD",
+      "date": "2026-12-29",
+      "options": [
+        {
+          "kind": "separates",
+          "part": "Shirt",
+          "size": "S",
+          "brand": "Princess Chronicles",
+          "usd": 34,
+          "url": "https://lolitafetch.com/products/princess-chronicles-rabbit-theater-chessboard-lolita-prince-set?variant=46761395290273",
+          "cm": {
+            "BLOUSE": {
+              "SHOULDER WIDTH": "39",
+              "BUST": "95"
+            }
+          }
+        },
+        {
+          "kind": "separates",
+          "part": "Waist Cincher",
+          "size": "S",
+          "brand": "Princess Chronicles",
+          "usd": 48,
+          "url": "https://lolitafetch.com/products/princess-chronicles-rabbit-theater-chessboard-lolita-prince-set?variant=46761395257505",
+          "cm": {
+            "WAIST CINCHER": {
+              "WAIST": "62-76"
+            }
+          }
+        },
+        {
+          "kind": "separates",
+          "part": "Shorts",
+          "size": "S",
+          "brand": "Princess Chronicles",
+          "usd": 21,
+          "url": "https://lolitafetch.com/products/princess-chronicles-rabbit-theater-chessboard-lolita-prince-set?variant=46761395388577",
+          "cm": {
+            "SHORTS": {
+              "WAIST": "62-70",
+              "HIPS": "88"
+            }
+          }
+        },
+        {
+          "kind": "separates",
+          "part": "Shirt",
+          "size": "M",
+          "brand": "Princess Chronicles",
+          "usd": 34,
+          "url": "https://lolitafetch.com/products/princess-chronicles-rabbit-theater-chessboard-lolita-prince-set?variant=46761395585185",
+          "cm": {
+            "BLOUSE": {
+              "SHOULDER WIDTH": "40",
+              "BUST": "99"
+            }
+          }
+        },
+        {
+          "kind": "separates",
+          "part": "Waist Cincher",
+          "size": "M",
+          "brand": "Princess Chronicles",
+          "usd": 48,
+          "url": "https://lolitafetch.com/products/princess-chronicles-rabbit-theater-chessboard-lolita-prince-set?variant=46761395552417",
+          "cm": {
+            "WAIST CINCHER": {
+              "WAIST": "66-80"
+            }
+          }
+        },
+        {
+          "kind": "separates",
+          "part": "Shorts",
+          "size": "M",
+          "brand": "Princess Chronicles",
+          "usd": 21,
+          "url": "https://lolitafetch.com/products/princess-chronicles-rabbit-theater-chessboard-lolita-prince-set?variant=46761395683489",
+          "cm": {
+            "SHORTS": {
+              "WAIST": "66-74",
+              "HIPS": "92"
+            }
+          }
+        },
+        {
+          "kind": "separates",
+          "part": "Shirt",
+          "size": "L",
+          "brand": "Princess Chronicles",
+          "usd": 34,
+          "url": "https://lolitafetch.com/products/princess-chronicles-rabbit-theater-chessboard-lolita-prince-set?variant=46761395880097",
+          "cm": {
+            "BLOUSE": {
+              "SHOULDER WIDTH": "41",
+              "BUST": "103"
+            }
+          }
+        },
+        {
+          "kind": "separates",
+          "part": "Waist Cincher",
+          "size": "L",
+          "brand": "Princess Chronicles",
+          "usd": 48,
+          "url": "https://lolitafetch.com/products/princess-chronicles-rabbit-theater-chessboard-lolita-prince-set?variant=46761395847329",
+          "cm": {
+            "WAIST CINCHER": {
+              "WAIST": "70-84"
+            }
+          }
+        },
+        {
+          "kind": "separates",
+          "part": "Shorts",
+          "size": "L",
+          "brand": "Princess Chronicles",
+          "usd": 21,
+          "url": "https://lolitafetch.com/products/princess-chronicles-rabbit-theater-chessboard-lolita-prince-set?variant=46761395978401",
+          "cm": {
+            "SHORTS": {
+              "WAIST": "70-78",
+              "HIPS": "96"
+            }
+          }
+        },
+        {
+          "kind": "alice",
+          "part": "Blouse + Suspender Shorts + Sash + Pocket Watch",
+          "size": "S",
+          "brand": "Your Princess",
+          "usd": 81,
+          "url": "https://lolitafetch.com/products/your-princess-alice-in-time-checkered-ouji-lolita-suit-with-card-rabbit-accents?variant=46885032362145",
+          "cm": {}
+        },
+        {
+          "kind": "alice",
+          "part": "Blouse + Suspender Shorts + Sash + Pocket Watch",
+          "size": "M",
+          "brand": "Your Princess",
+          "usd": 81,
+          "url": "https://lolitafetch.com/products/your-princess-alice-in-time-checkered-ouji-lolita-suit-with-card-rabbit-accents?variant=46885032394913",
+          "cm": {}
+        },
+        {
+          "kind": "alice",
+          "part": "Blouse + Suspender Shorts + Sash + Pocket Watch",
+          "size": "L",
+          "brand": "Your Princess",
+          "usd": 81,
+          "url": "https://lolitafetch.com/products/your-princess-alice-in-time-checkered-ouji-lolita-suit-with-card-rabbit-accents?variant=46885032427681",
+          "cm": {}
+        },
+        {
+          "kind": "knight",
+          "part": "Shirt(with detachable jabot) + Vest + Shorts",
+          "size": "S",
+          "brand": "Your Princess",
+          "usd": 94,
+          "url": "https://lolitafetch.com/products/your-princess-knights-code-jacquard-ouji-fashion-vest-set-detachable-jabot?variant=46884989599905",
+          "cm": {
+            "TOP": {
+              "BUST": "90"
+            },
+            "VEST": {
+              "BUST": "88"
+            },
+            "SHORTS": {
+              "WAIST": "64-74",
+              "HIPS": "92"
+            }
+          }
+        },
+        {
+          "kind": "knight",
+          "part": "Shirt(with detachable jabot) + Vest + Shorts",
+          "size": "M",
+          "brand": "Your Princess",
+          "usd": 94,
+          "url": "https://lolitafetch.com/products/your-princess-knights-code-jacquard-ouji-fashion-vest-set-detachable-jabot?variant=46884989632673",
+          "cm": {
+            "TOP": {
+              "BUST": "94"
+            },
+            "VEST": {
+              "BUST": "92"
+            },
+            "SHORTS": {
+              "WAIST": "68-78",
+              "HIPS": "96"
+            }
+          }
+        },
+        {
+          "kind": "knight",
+          "part": "Shirt(with detachable jabot) + Vest + Shorts",
+          "size": "L",
+          "brand": "Your Princess",
+          "usd": 94,
+          "url": "https://lolitafetch.com/products/your-princess-knights-code-jacquard-ouji-fashion-vest-set-detachable-jabot?variant=46884989665441",
+          "cm": {
+            "TOP": {
+              "BUST": "98"
+            },
+            "VEST": {
+              "BUST": "96"
+            },
+            "SHORTS": {
+              "WAIST": "72-82",
+              "HIPS": "100"
+            }
+          }
+        },
+        {
+          "kind": "knight",
+          "part": "Shirt(with detachable jabot) + Vest + Shorts",
+          "size": "XL",
+          "brand": "Your Princess",
+          "usd": 94,
+          "url": "https://lolitafetch.com/products/your-princess-knights-code-jacquard-ouji-fashion-vest-set-detachable-jabot?variant=46884989698209",
+          "cm": {
+            "TOP": {
+              "BUST": "102"
+            },
+            "VEST": {
+              "BUST": "100"
+            },
+            "SHORTS": {
+              "WAIST": "76-86",
+              "HIPS": "104"
+            }
+          }
+        },
+        {
+          "kind": "jabot",
+          "part": "White Jabot Only",
+          "size": "One Size",
+          "brand": "Every Page of The Poem",
+          "usd": 14,
+          "url": "https://lolitafetch.com/products/ouji-lolita-princess-sleeve-shirt-pants-suit?variant=46761132851361",
+          "cm": {}
+        }
+      ],
+      "url": "https://vibelau.github.io/lolitafetch/ouji/#whole-outfit",
+      "summary": "At LolitaFetch, $48 buys the Rabbit Theater waist cincher alone. The Princess Chronicles shirt ($34) and shorts ($21) cost $55 together. Add the cincher for a three-piece total of $103. You can choose each size separately.",
+      "scope": "US item prices for the sizes shown on December 29, 2026, before shipping and discounts. All measurements below are for the garments, in centimetres.",
+      "current_offer": false
     }
   },
   "dress_comparison": {

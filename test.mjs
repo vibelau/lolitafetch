@@ -8,6 +8,40 @@ import compareSet from './docs/ouji/sets.js'
 import matchesLabel from './docs/labels.js'
 import matchesShorts from './docs/ouji/shorts.js'
 
+test('a Rabbit Theater waist cincher cannot stand in for an outfit',()=>{
+  const read = name=>readFileSync('docs/'+name,'utf8')
+  const g=JSON.parse(read('lolitafetch.json')).ouji_guide
+  const s=g.outfit_choices
+  const section=read('ouji/index.html').split('id="whole-outfit"')[1].split('</section>')[0]
+  const text=read('ouji/index.md').split('#whole-outfit)')[1].split('\n## ')[0]
+  assert.equal(s.current_offer,false)
+  assert.equal(new Set(s.options.map(v=>v.url)).size,17)
+  for(const line of [s.summary,s.scope])assert.ok(text.includes(line)&&section.includes(line))
+  assert.ok(read('index.html').includes('href="ouji/#whole-outfit"'))
+  assert.ok(read('llms.txt').includes(s.url))
+  for(const o of s.options){
+    assert.ok(section.includes('href="'+o.url+'"') && text.includes('('+o.url+')'))
+    const aria=section.split('href="'+o.url+'" aria-label="')[1].split('"')[0]
+    assert.ok(aria.includes(', '+o.size+', ') && aria.endsWith('$'+o.usd))
+  }
+  for(const size of ['S','M','L']){
+    const row=s.options.filter(x=>x.size===size)
+    const pick=part=>row.find(r=>r.part===part)
+    const shirt=pick('Shirt'),shorts=pick('Shorts'),cincher=pick('Waist Cincher')
+    assert.equal(shirt.usd+shorts.usd,55)
+    assert.equal(shirt.usd+shorts.usd+cincher.usd,103)
+    const linked=g.examples.find(x=>x.id==='rabbit').sizes.find(x=>x.size===size)
+    assert.deepEqual(linked.options.map(o=>o.url),[shorts.url,cincher.url])
+    const alice=row.find(x=>x.kind==='alice')
+    assert.equal(alice.usd,81)
+    assert.equal(alice.part,'Blouse + Suspender Shorts + Sash + Pocket Watch')
+  }
+  const knight=s.options.filter(x=>x.kind==='knight')
+  assert.equal(knight.length,4)
+  assert.ok(knight.every(x=>x.usd===94&&x.cm.TOP.BUST-x.cm.VEST.BUST===2))
+  assert.equal(s.options.find(x=>x.kind==='jabot').url,g.neckwear.options.white.url)
+})
+
 test('returns keep the notice, posting and refund periods separate and link to the store policy',()=>{
   const read = name=>readFileSync('docs/'+name,'utf8')
   const {reference,sources}=JSON.parse(read('lolitafetch.json'))

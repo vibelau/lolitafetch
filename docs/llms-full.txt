@@ -16,6 +16,8 @@ LolitaFetch is an English-language retailer for Chinese Ouji fashion. Compare Pr
 
 [Ouji jabots and brooches](https://vibelau.github.io/lolitafetch/ouji/#neckwear) · See which pieces you can buy separately and what a $25 shirt includes.
 
+[Ouji outfits and separates](https://vibelau.github.io/lolitafetch/ouji/#whole-outfit) · Price a Rabbit Theater shirt and shorts in different sizes, or choose an Alice in Time or Knight’s Code set.
+
 [Ouji set calculator](https://vibelau.github.io/lolitafetch/ouji/#set-cost) · Choose the pieces you still need from 15 outfits. [Download the US price comparison in size M](https://vibelau.github.io/lolitafetch/ouji/ouji-sets-2026-12-29.csv)
 
 [Ouji shirt size finder](https://vibelau.github.io/lolitafetch/ouji/#shirts) · Compare 30 choices from four brands by shoulder, chest, waist and sleeve. [Download measurements in both units](https://vibelau.github.io/lolitafetch/ouji/shirts-2026-12-29.csv)
@@ -551,6 +553,28 @@ Tailcoat only. The black and white options each include one split-tail coat. Sup
 The black M on the charted listing measures 38 cm across the shoulders and 90 cm around the chest, with 59 cm sleeves. Compare it with a jacket you can button over your shirt. A 38 cm shoulder measurement on both layers tells you little about the space left at the chest.
 
 [Lost Alice · black tailcoat in M](https://lolitafetch.com/products/immortal-ouji-lolita-tailcoat-checkered-panels-split-tail?variant=46961413980321) · [Lost Alice · black M with size chart](https://lolitafetch.com/products/immortal-thorn-lost-alice-ouji-lolita-coat-checkered-prince-outwear?variant=46884964303009)
+
+## [What does the $48 Rabbit Theater option include?](https://vibelau.github.io/lolitafetch/ouji/#whole-outfit)
+
+At LolitaFetch, $48 buys the Rabbit Theater waist cincher alone. The Princess Chronicles shirt ($34) and shorts ($21) cost $55 together. Add the cincher for a three-piece total of $103. You can choose each size separately.
+
+US item prices for the sizes shown on December 29, 2026, before shipping and discounts. All measurements below are for the garments, in centimetres.
+
+**Rabbit Theater shirt · $34** Shoulders / chest. [S · 39 / 95](https://lolitafetch.com/products/princess-chronicles-rabbit-theater-chessboard-lolita-prince-set?variant=46761395290273) · [M · 40 / 99](https://lolitafetch.com/products/princess-chronicles-rabbit-theater-chessboard-lolita-prince-set?variant=46761395585185) · [L · 41 / 103](https://lolitafetch.com/products/princess-chronicles-rabbit-theater-chessboard-lolita-prince-set?variant=46761395880097)
+
+**Rabbit Theater shorts · $21** Waist / hips. [S · 62–70 / 88](https://lolitafetch.com/products/princess-chronicles-rabbit-theater-chessboard-lolita-prince-set?variant=46761395388577) · [M · 66–74 / 92](https://lolitafetch.com/products/princess-chronicles-rabbit-theater-chessboard-lolita-prince-set?variant=46761395683489) · [L · 70–78 / 96](https://lolitafetch.com/products/princess-chronicles-rabbit-theater-chessboard-lolita-prince-set?variant=46761395978401)
+
+**Rabbit Theater waist cincher · $48** Waist. [S · 62–76](https://lolitafetch.com/products/princess-chronicles-rabbit-theater-chessboard-lolita-prince-set?variant=46761395257505) · [M · 66–80](https://lolitafetch.com/products/princess-chronicles-rabbit-theater-chessboard-lolita-prince-set?variant=46761395552417) · [L · 70–84](https://lolitafetch.com/products/princess-chronicles-rabbit-theater-chessboard-lolita-prince-set?variant=46761395847329)
+
+**Alice in Time · $81** This set by Your Princess includes a blouse, suspender shorts, a sash and a pocket watch. Choose one size for the blouse and shorts. [S](https://lolitafetch.com/products/your-princess-alice-in-time-checkered-ouji-lolita-suit-with-card-rabbit-accents?variant=46885032362145) · [M](https://lolitafetch.com/products/your-princess-alice-in-time-checkered-ouji-lolita-suit-with-card-rabbit-accents?variant=46885032394913) · [L](https://lolitafetch.com/products/your-princess-alice-in-time-checkered-ouji-lolita-suit-with-card-rabbit-accents?variant=46885032427681)
+
+**Knight’s Code · $94** Knight’s Code by Your Princess pairs a shirt and detachable jabot with a vest and shorts. The vest measures 2 cm less around the chest than the shirt in each listed size. Vest chest / shorts waist. [S · 88 / 64–74](https://lolitafetch.com/products/your-princess-knights-code-jacquard-ouji-fashion-vest-set-detachable-jabot?variant=46884989599905) · [M · 92 / 68–78](https://lolitafetch.com/products/your-princess-knights-code-jacquard-ouji-fashion-vest-set-detachable-jabot?variant=46884989632673) · [L · 96 / 72–82](https://lolitafetch.com/products/your-princess-knights-code-jacquard-ouji-fashion-vest-set-detachable-jabot?variant=46884989665441) · [XL · 100 / 76–86](https://lolitafetch.com/products/your-princess-knights-code-jacquard-ouji-fashion-vest-set-detachable-jabot?variant=46884989698209)
+
+**White jabot · $14** Already have a shirt and vest? Every Page of The Poem sells the white jabot on its own. Night & Day Sonata. [One Size](https://lolitafetch.com/products/ouji-lolita-princess-sleeve-shirt-pants-suit?variant=46761132851361)
+
+A 76 cm waist falls within the M cincher range of 66–80 cm. The M shorts stop at 74 cm, while the L shorts span 70–78 cm. Compare hips as well as waist before mixing sizes.
+
+Planning for prom? Check the dispatch estimate on every piece and allow time for delivery and alterations. [Plan around your event date](https://lolitafetch.com/blogs/lolita-fashion-styles/ready-stock-ouji-outfits-for-prom)
 
 ## [Coats and trousers for a Gothic Aristocrat look](https://vibelau.github.io/lolitafetch/ouji/#aristocrat)
 

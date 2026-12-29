@@ -9,6 +9,7 @@ import ouji_sets
 import ouji_shorts
 import ouji_neckwear
 import ouji_outerwear
+import ouji_outfits
 
 pieces = [
     dict(id="rabbit", label="Princess Chronicles", name="Rabbit Theater", kind="Separate pieces",
@@ -73,6 +74,8 @@ def render(root, out, site, urls, links, org, reviewed):
                 for piece,measure,heading in (
                     [("Shorts","Waist","Shorts waist"),("Shorts","Hips","Shorts hips"),("Waist cincher","Waist","Cincher waist")]
                     if key=="rabbit" else [("Shirt","Bust","Shirt bust"),("Long vest","Bust","Vest bust")])]
+        if key=="rabbit":
+            option_links+=' <a class="ref" href="#whole-outfit">Compare the shirt, shorts and cincher prices ↓</a>'
         cards.append(f"""<article id="{key}">
 <img src="{escape(image)}" alt="{p['name']} by {p['label']}" width="720" height="800">
 <div><p class="kicker">{p['kind']}</p><h2>{p['name']}</h2><p class="designer">{p['label']}</p>
@@ -100,6 +103,8 @@ def render(root, out, site, urls, links, org, reviewed):
     markdown.insert(len(pieces), set_md)
     markdown.insert(len(pieces), short_md)
     markdown.insert(len(pieces), layer_md)
+    outfits, outfit_html, outfit_md = ouji_outfits.render(root,base,urls["ouji_prom"])
+    markdown.insert(len(pieces),outfit_md)
     markdown.append(shirt_md)
     data = {"url":base, "title":title, "summary":intro, "reviewed":reviewed, "examples":entries, "cape_comparison":cape, "shirts":shirts,
             "headwear":hats,"questions":[{"question":q,"answer":a,"source":urls[k]} for q,a,k in tips]}
@@ -107,6 +112,7 @@ def render(root, out, site, urls, links, org, reviewed):
     data["shorts"] = shorts
     data["neckwear"] = neckwear
     data["outerwear"] = layers
+    data["outfit_choices"] = outfits
     data["questions"].extend(neck_questions)
     sources = [o["url"] for e in entries for o in e["options"]]
     sources.extend([shorts["source"], shorts["collection"]])
@@ -118,6 +124,7 @@ def render(root, out, site, urls, links, org, reviewed):
     sources.extend(hat_sources)
     sources.extend(o["url"] for o in shirts["options"])
     sources.extend(o["url"] for o in layers["options"])
+    sources.extend(o["url"] for o in outfits["options"])
     sources.extend(o["url"] for o in neckwear["options"].values())
     sources.extend(q["source"] for q in data["questions"])
     ld = {"@context":"https://schema.org","@graph":[org,
@@ -158,7 +165,7 @@ def render(root, out, site, urls, links, org, reviewed):
         title=title, base=base, logo=org["logo"], description=intro, cover=escape(ld["@graph"][1]["image"][0]),
         schema=json.dumps(ld,ensure_ascii=False,indent=2), cards="".join(cards), notes=notes,
         collection=urls["ouji_store"], reviewed=reviewed, headwear=headwear, shirts=shirt_html, sets=set_html, shorts=short_html,
-        outerwear=layer_html)
+        outerwear=layer_html, outfits=outfit_html)
     (folder/"index.html").write_text(page)
     md = f"# {title}\n\n> {intro}\n\n" + "\n\n".join(markdown) + f"\n\nChecked {reviewed}. [Ouji collection]({urls['ouji_store']}) · [LolitaFetch guide]({site})\n"
     (folder/"index.md").write_text(md)

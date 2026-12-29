@@ -12,3 +12,24 @@
 #set-cost .set-result {font-weight:500;color:var(--rose);margin:14px 0}
 #set-cost .set-panel:not([hidden])+.set-panel:not([hidden]) {padding-top:34px}
 @media(max-width:780px){#set-cost {grid-template-columns:minmax(0,1fr);gap:26px}}
+
+#whole-outfit{padding-block:clamp(36px,5vw,74px);border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums}
+#whole-outfit>p{max-width:82ch}
+#whole-outfit>p .ref,#rabbit .option-links a[href="#whole-outfit"]{display:flex;align-items:center;width:fit-content;min-height:44px;max-width:100%;line-height:1.5}
+#whole-outfit .routes{display:grid;grid-template-columns:1fr 1fr;gap:6%;margin-bottom:22px}
+#whole-outfit h3{margin:14px 0 18px;font-size:clamp(24px,2.5vw,31px)}
+#whole-outfit .choice{padding:16px 0;border-top:1px solid var(--line)}
+#whole-outfit h4{margin:0;display:flex;justify-content:space-between;gap:12px;font-size:18px;font-weight:500;line-height:1.35}
+#whole-outfit h4 b{font-weight:500;color:var(--rose)}
+#whole-outfit .choice p{margin:.35em 0 .5em}
+#whole-outfit small{display:block;margin-top:4px}
+#whole-outfit .picks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-top:10px}
+#whole-outfit .picks:has(a:nth-child(4)){grid-template-columns:repeat(4,minmax(0,1fr))}
+#whole-outfit .picks a:only-child{grid-column:1/-1}
+#whole-outfit .picks a{display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.35;min-height:46px;padding:7px 2px;border:1px solid var(--line);border-radius:6px;color:var(--rose);font-weight:500}
+#whole-outfit .picks a:is(:hover,:focus-visible){border-color:var(--rose);background:var(--soft)}
+#whole-outfit .picks b{font-weight:500}
+#whole-outfit .picks span{font-size:15px;color:var(--ink);font-weight:400}
+@media(max-width:840px){#whole-outfit .routes{grid-template-columns:1fr;gap:10px}}
+@media(max-width:480px),(min-width:841px) and (max-width:1040px){#whole-outfit .picks:has(a:nth-child(4)){grid-template-columns:repeat(2,1fr)}}
+@media(max-width:399px){#whole-outfit .picks span{font-size:14px}}
