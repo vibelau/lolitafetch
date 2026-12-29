@@ -107,7 +107,7 @@ def render(root, out, site, urls, links, org, reviewed):
            "description":"Garment charts for 30 shirt options from XS to 2XL. Each row identifies the brand, design, colour, size and selected store option. The two Night & Day Sonata sizes have no listed waist measurement.",
            "creator":{"@id":org["@id"]}, "publisher":{"@id":org["@id"]},
            "datePublished":shirts["observed"], "temporalCoverage":shirts["observed"],
-           "inLanguage":"en", "isPartOf":{"@id":base+"#guide"},
+           "inLanguage":"en",
            "isBasedOn":[shirts["source"]]+list(dict.fromkeys(o["url"].split("?")[0] for o in shirts["options"])),
            "variableMeasured":["Shoulder width", "Chest circumference", "Waist circumference", "Sleeve length", "Shirt length"],
            "distribution":{"@type":"DataDownload", "contentUrl":shirts["csv"], "encodingFormat":"text/csv"}},

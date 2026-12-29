@@ -11,6 +11,8 @@ test('all 30 shirt options and 148 measurements are available without scripts', 
   const article = JSON.parse(page.split('<script type="application/ld+json">')[1].split('</script>')[0])['@graph'][1]
   const dataset = JSON.parse(page.split('<script type="application/ld+json">')[1].split('</script>')[0])['@graph'].find(n=>n['@type']==='Dataset')
   assert.equal(article.hasPart['@id'],dataset['@id'])
+  // The surrounding Article is not a parent dataset in Google Dataset Search.
+  assert.equal(dataset.isPartOf,undefined)
   assert.equal(dataset['@id'],shirts.url)
   assert.equal(dataset.distribution.contentUrl,shirts.csv)
   assert.equal(dataset.isBasedOn.length,8)
