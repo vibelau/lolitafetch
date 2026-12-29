@@ -56,7 +56,7 @@ For a CNY 100 item, the regular price is CNY 140, or CNY 126 if a 10% store disc
 
 Compare the same design, colour, size and pieces for the same US destination. Start with each discounted item price in USD. Add delivery and any taxes, duties or fees still due. Count each charge once. Check dispatch dates separately, especially for pre-orders.
 
-LolitaFetch US item prices on 29 December 2026, before delivery. Check the selected option for today’s price.
+LolitaFetch US item prices checked on 29 December 2026 at 22:34 UTC, before delivery. Check the selected option for today’s price.
 
 - [Every Page of The Poem · Night & Day Sonata · White jabot · One size · $14](https://lolitafetch.com/products/ouji-lolita-princess-sleeve-shirt-pants-suit?variant=46761132851361) — One jabot. The shirt and chain brooch are separate. Confirm the dispatch date before ordering.
 
@@ -68,7 +68,7 @@ LolitaFetch US item prices on 29 December 2026, before delivery. Check the selec
 
 - [Yueele · Crimson Nocturne · Black OP · 4XL · $39](https://lolitafetch.com/products/yueele-crimson-nocturne-plus-size-gothic-lolita-op-dress-8725307097249?variant=47233083801761) — The 4XL one-piece dress measures 124 cm at the bust and 112 cm at the waist, with 62 cm sleeves.
 
-- [Princess Chronicles · Secret Morning News · Black beret · 56–58 cm · $14](https://lolitafetch.com/products/princess-chronicles-secret-morning-news-bow-detail-lolita-beret?variant=46761125806241) — Check the head measurement with your wig on if you plan to wear one. The listed range is 56–58 cm.
+- [Princess Chronicles · Secret Morning News · Black beret · 56–58 cm · $13](https://lolitafetch.com/products/princess-chronicles-secret-morning-news-bow-detail-lolita-beret?variant=46761125806241) — Check the head measurement with your wig on if you plan to wear one. The listed range is 56–58 cm.
 
 - [Princess Chronicles · Hare Hunter · Vintage Red crown · M · $15](https://lolitafetch.com/products/princess-chronicles-hare-hunter-vintage-red-velvet-and-alloy-ouji-crown?variant=46761270116513) — This pre-order crown attaches with clips. M is the option label. The maker gives no fixed head circumference.
 

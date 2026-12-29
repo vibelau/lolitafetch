@@ -93,7 +93,16 @@ test('delivery calculator keeps each garment and accessory tied to a dated exact
   assert.equal(facts.current_offer,false)
   assert.equal(facts.observed,'2026-12-29')
   assert.equal(facts.currency,'USD')
-  assert.deepEqual(facts.examples.map(r=>r.usd),[14,11,77,28,39,14,15])
+  assert.equal(facts.observed_utc,'2026-12-29T22:34Z')
+  assert.deepEqual(facts.examples.map(r=>r.usd),[14,11,77,28,39,13,15])
+  const items=JSON.parse(read('lolitafetch.json')).ouji_guide.crown_choices.groups.flatMap(g=>g.items)
+  const overlapping=facts.examples.filter(x=>items.some(v=>v.url===x.url))
+  assert.equal(overlapping.length,2)
+  for (const option of overlapping) {
+    const alt=items.find(v=>v.url===option.url)
+    assert.equal(alt.usd,option.usd)
+    assert.equal(alt.option,option.option)
+  }
   assert.deepEqual(facts.examples.map(r=>new URL(r.url).searchParams.get('variant')),[
     '46761132851361','46761132589217','46885118050465','46761387688097','47233083801761','46761125806241','46761270116513'])
   for (const r of facts.examples) {

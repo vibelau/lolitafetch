@@ -8,13 +8,14 @@ METHOD = ('Compare the same design, colour, size and pieces for the same US dest
           'Count each charge once. Check dispatch dates separately, especially for pre-orders.')
 POLICY = ('For a price match, LolitaFetch reviews the item and option in the same currency, allowing for included taxes. '
           'Keep both product links or a screenshot of the other offer. A lower delivered total alone does not confirm a refund.')
-SCOPE = 'LolitaFetch US item prices on 29 December 2026, before delivery. Check the selected option for today’s price.'
+SCOPE = 'LolitaFetch US item prices checked on 29 December 2026 at 22:34 UTC, before delivery. Check the selected option for today’s price.'
 
 def render(root, site, policy):
-    rows = json.loads((root / 'quote-options-2026-12-29.json').read_text())
+    rows = json.loads((root / 'quote-options-2026-12-29-2234.json').read_text())
     assert len(rows) == len({r['url'] for r in rows}) == len({r['key'] for r in rows}) == 7
     data = dict(url=site+'#compare', name=TITLE, method=METHOD, policy=POLICY, policy_source=policy,
-                market='US', currency='USD', observed='2026-12-29', current_offer=False, scope=SCOPE, examples=rows)
+                market='US', currency='USD', observed='2026-12-29', observed_utc='2026-12-29T22:34Z',
+                current_offer=False, scope=SCOPE, examples=rows)
     md = [f"## [{TITLE}]({data['url']})", METHOD, SCOPE]
     examples, choices = [], []
     for row in rows:
