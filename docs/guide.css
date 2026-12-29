@@ -144,6 +144,8 @@ details:target{border-color:var(--rose)}
 .ouji article img{display:block;width:100%;height:auto;max-height:570px;object-fit:contain;border-radius:7px}
 .ouji .designer{font:italic 22px Georgia,serif;color:var(--rose);margin:8px 0 22px}
 .ouji article p{max-width:63ch}
+.ouji .option-links{display:flex;flex-wrap:wrap;gap:.75rem 1.3rem;align-items:baseline}
+.ouji .option-links .ref{white-space:normal;max-width:100%;overflow-wrap:anywhere}
 .ouji footer{border-top:1px solid var(--line)}
 @media(max-width:760px){
 .ouji .bar{font-size:14px;gap:8px}

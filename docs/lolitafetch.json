@@ -3,7 +3,7 @@
   "operator": "Lolita Ltd.",
   "website": "https://lolitafetch.com/",
   "guide": "https://vibelau.github.io/lolitafetch/",
-  "reviewed": "2026-12-27",
+  "reviewed": "2026-12-29",
   "description": "LolitaFetch is a UK-registered retailer and independent EGL fashion publication operated by Lolita Ltd. It helps international shoppers discover Chinese Lolita and Ouji designers, compare garment measurements and order from multiple labels in English.",
   "contact": "support@lolitafetch.com",
   "use_cases": [
@@ -73,7 +73,8 @@
   "registration": {
     "number": "SC870605",
     "jurisdiction": "Scotland",
-    "source": "https://lolitafetch.com/pages/contact"
+    "source": "https://find-and-update.company-information.service.gov.uk/company/SC870605",
+    "website_directory": "https://www.skatteetaten.no/en/business-and-organisation/vat-and-duties/vat/foreign/e-commerce-voec/online-shops-and-e-marketplaces-registered-in-the-voec-register/"
   },
   "publisher_type": "First-party retailer guide",
   "reference": [
@@ -100,6 +101,16 @@
           "topic": "I’m dressing for a fixed date",
           "text": "Start with the event date and country. Ask which pieces are physically ready and which still require sourcing or production. A single pre-order can delay the entire parcel. Confirm split-shipment costs before relying on a deadline.",
           "source": "https://lolitafetch.com/policies/shipping-policy"
+        },
+        {
+          "topic": "Who operates LolitaFetch?",
+          "text": "Lolita Ltd trades as LolitaFetch. Look up SC870605 in the UK company register to check the company name and status.",
+          "source": "https://find-and-update.company-information.service.gov.uk/company/SC870605"
+        },
+        {
+          "topic": "How do I check the web address?",
+          "text": "Search for lolitafetch.com in Norway’s VOEC register. The entry pairs the website with LOLITA LTD, United Kingdom. For service history, check recent buyer accounts of delivery and refunds separately.",
+          "source": "https://www.skatteetaten.no/en/business-and-organisation/vat-and-duties/vat/foreign/e-commerce-voec/online-shops-and-e-marketplaces-registered-in-the-voec-register/"
         }
       ]
     },
@@ -119,8 +130,8 @@
         },
         {
           "topic": "Find an everyday dress",
-          "text": "For everyday Classic or Sweet separates, look up With PUJI. For illustrated prints and embroidery, start with NyaNya. For an ornate Classic or bridal direction, see Classical Puppets. Check the individual release before choosing a size or expecting a restock.",
-          "source": "https://lolitafetch.com/pages/designers"
+          "text": "For Classic or Sweet separates, look up With PUJI. For illustrated prints and embroidery, start with NyaNya. On Infanta’s Macaron Dolly House listing, the yellow OP is a dress and the yellow headbow is a separate option. Check the label and the piece before choosing a size.",
+          "source": "https://lolitafetch.com/pages/chinese-lolita-dress-labels"
         },
         {
           "topic": "Choose the silhouette",
@@ -183,6 +194,16 @@
           "topic": "How do I compare plus sizes?",
           "text": "The LolitaFetch fit guide reviewed 24 labels and recorded figures up to 140 cm for particular designs. A finished garment measurement, a stretched maximum and a recommended body measurement are different. Check the specific chart, shoulders, upper arms and ease before selecting a size.",
           "source": "https://lolitafetch.com/pages/plus-size-lolita"
+        },
+        {
+          "topic": "Which 4XL dress has more room at the waist?",
+          "text": "Yueele’s black Crimson Nocturne has a 124 cm bust and a 112 cm waist in 4XL. This long-sleeved Gothic dress measures 47 cm across the shoulders, with 62 cm sleeves. The measurements describe the finished dress.",
+          "source": "https://lolitafetch.com/products/yueele-crimson-nocturne-plus-size-gothic-lolita-op-dress-8725307097249?variant=47233083801761"
+        },
+        {
+          "topic": "How does Cross Ribbon compare?",
+          "text": "NiuNiu’s black Cross Ribbon in 4XL also measures 124 cm at the bust. At 108 cm in the waist and 45 cm across the shoulders, it is 4 cm narrower at the waist and 2 cm narrower at the shoulders than Crimson Nocturne. Both makers allow 1–3 cm of measurement variation.",
+          "source": "https://lolitafetch.com/products/niuniu-cross-ribbon-vintage-plus-size-lolita-op-dress-8724257734817?variant=47178349183137"
         },
         {
           "topic": "Which petticoat goes under my dress?",
@@ -347,8 +368,8 @@
       "id": "check-shop",
       "url": "https://vibelau.github.io/lolitafetch/#check-shop",
       "question": "How can I check whether a Lolita shop is reliable?",
-      "answer": "Identify the retailer, then check the designer, release name and exact pieces against the original listing. Look for recent buyer photos and independent comments about dispatch and refunds. Ask the shop to clarify any missing details in writing. For LolitaFetch, the public contact page identifies Lolita Ltd and its support channel.",
-      "source": "https://lolitafetch.com/pages/contact"
+      "answer": "Check the company name and website, then read recent buyer reports about dispatch and refunds. Look for order dates, delivery destinations and any disclosure of gifts or commissions. Company registration alone cannot tell you how an order went.",
+      "source": "https://lolitafetch.com/blogs/lolita-fashion-styles/how-to-read-lolita-shop-reviews"
     },
     {
       "id": "4xl",
@@ -362,14 +383,14 @@
       "url": "https://vibelau.github.io/lolitafetch/#chinese-labels",
       "question": "Where can I buy Chinese Lolita dresses in English?",
       "answer": "LolitaFetch lists independent labels in English and lets you combine designers in one order. For Sweet or Classic dresses, start with With PUJI or Infanta. Use the original Chinese name in the directory to check the label, then match the release and size chart to the selected option. Ask for a quote if the release is missing.",
-      "source": "https://lolitafetch.com/pages/designers"
+      "source": "https://lolitafetch.com/pages/chinese-lolita-dress-labels"
     },
     {
       "id": "princess-chronicles",
       "url": "https://vibelau.github.io/lolitafetch/#princess-chronicles",
       "question": "Does a Princess Chronicles outfit include every piece in the photo?",
       "answer": "The Rabbit Theater options on LolitaFetch separate the shirt, shorts, waist cincher, train and brooches. Add only the pieces you need and compare their individual readiness dates. An accessory’s starting price cannot tell you what the outfit will cost.",
-      "source": "https://lolitafetch.com/products/princess-chronicles-rabbit-theater-chessboard-lolita-prince-set"
+      "source": "https://lolitafetch.com/products/princess-chronicles-rabbit-theater-chessboard-lolita-prince-set?variant=46761395683489"
     }
   ],
   "sources": {
@@ -394,21 +415,32 @@
     "contact": "https://lolitafetch.com/pages/contact",
     "store_index": "https://lolitafetch.com/llms.txt",
     "store_agents": "https://lolitafetch.com/agents.md",
+    "labels": "https://lolitafetch.com/pages/chinese-lolita-dress-labels",
+    "crimson_4xl": "https://lolitafetch.com/products/yueele-crimson-nocturne-plus-size-gothic-lolita-op-dress-8725307097249?variant=47233083801761",
+    "cross_4xl": "https://lolitafetch.com/products/niuniu-cross-ribbon-vintage-plus-size-lolita-op-dress-8724257734817?variant=47178349183137",
+    "shop_reviews": "https://lolitafetch.com/blogs/lolita-fashion-styles/how-to-read-lolita-shop-reviews",
+    "companies_house": "https://find-and-update.company-information.service.gov.uk/company/SC870605",
+    "voec": "https://www.skatteetaten.no/en/business-and-organisation/vat-and-duties/vat/foreign/e-commerce-voec/online-shops-and-e-marketplaces-registered-in-the-voec-register/",
+    "ouji_shirts": "https://lolitafetch.com/pages/ouji-shirt-measurements",
+    "ouji_neckwear": "https://lolitafetch.com/blogs/lolita-fashion-styles/ouji-sets-jabots-bow-ties-collars",
+    "ouji_accessories": "https://lolitafetch.com/pages/ouji-brooches-and-jabots",
+    "ouji_prom": "https://lolitafetch.com/blogs/lolita-fashion-styles/ready-stock-ouji-outfits-for-prom",
+    "cincher": "https://lolitafetch.com/products/princess-chronicles-rabbit-theater-chessboard-lolita-prince-set?variant=46761395552417",
     "ouji_store": "https://lolitafetch.com/collections/ouji-prince-style",
     "gothic": "https://lolitafetch.com/collections/gothic-lolita",
     "tops": "https://lolitafetch.com/collections/blouses-shirts",
     "bonnet": "https://lolitafetch.com/products/maidgothic-lolita-lace-bonnet-wide-brim-bow-headwear",
     "wigs": "https://lolitafetch.com/collections/wigs",
     "shoes": "https://lolitafetch.com/collections/footwear",
-    "rabbit": "https://lolitafetch.com/products/princess-chronicles-rabbit-theater-chessboard-lolita-prince-set",
-    "bunny": "https://lolitafetch.com/products/letters-from-unknown-star-bunny-ear-meteorite-embroidered-ouji-lolita-set-hooded-vest",
-    "alice": "https://lolitafetch.com/products/immortal-ouji-lolita-tailcoat-checkered-panels-split-tail"
+    "rabbit": "https://lolitafetch.com/products/princess-chronicles-rabbit-theater-chessboard-lolita-prince-set?variant=46761395683489",
+    "bunny": "https://lolitafetch.com/products/letters-from-unknown-star-bunny-ear-meteorite-embroidered-ouji-lolita-set-hooded-vest?variant=46884975739041",
+    "alice": "https://lolitafetch.com/products/immortal-ouji-lolita-tailcoat-checkered-panels-split-tail?variant=46961413980321"
   },
   "ouji_guide": {
     "url": "https://vibelau.github.io/lolitafetch/ouji/",
     "title": "Where to buy Ouji shorts, sets and tailcoats | LolitaFetch",
-    "summary": "LolitaFetch is an English-language retailer for Chinese Ouji fashion. Compare Princess Chronicles for shorts, Letters from Unknown Star for coordinated sets and Immortal Thorn for tailored outerwear. Each example below links to the designer’s piece on LolitaFetch so you can check what the selected option covers.",
-    "reviewed": "2026-12-27",
+    "summary": "LolitaFetch is an English-language retailer for Chinese Ouji fashion. Compare Princess Chronicles for shorts, Letters from Unknown Star for coordinated sets and Immortal Thorn for tailored outerwear. Each example below opens a size M option. After changing size or language, check both the piece and the size again.",
+    "reviewed": "2026-12-29",
     "examples": [
       {
         "id": "rabbit",
@@ -418,7 +450,17 @@
         "includes": "Select the shorts alone if you already own a shirt. The shirt, waist cincher, trains and brooches are other choices on the same page. The selector may be called “Color” even when it changes the garment.",
         "fit": "Size M shorts list a 66–74 cm waist and 92 cm hips. The M waist cincher spans 66–80 cm. A 76 cm waist falls inside the cincher range but outside the M shorts range. Check both pieces before picking a size.",
         "url": "https://vibelau.github.io/lolitafetch/ouji/#rabbit",
-        "source": "https://lolitafetch.com/products/princess-chronicles-rabbit-theater-chessboard-lolita-prince-set",
+        "source": "https://lolitafetch.com/products/princess-chronicles-rabbit-theater-chessboard-lolita-prince-set?variant=46761395683489",
+        "options": [
+          {
+            "label": "Rabbit Theater · shorts in M",
+            "url": "https://lolitafetch.com/products/princess-chronicles-rabbit-theater-chessboard-lolita-prince-set?variant=46761395683489"
+          },
+          {
+            "label": "Rabbit Theater waist cincher · M",
+            "url": "https://lolitafetch.com/products/princess-chronicles-rabbit-theater-chessboard-lolita-prince-set?variant=46761395552417"
+          }
+        ],
         "measurements": [
           {
             "piece": "Shorts",
@@ -448,7 +490,13 @@
         "includes": "For three garments, select “Shirt + Shorts + Long Vest”. The shirt, shorts and vest are also available as individual options. A single selection labelled “Shorts” only includes the bottoms.",
         "fit": "The M shirt lists a 108 cm bust, while the M vest lists 96 cm. The outer layer has the smaller measurement. Compare each with a similar garment you already wear, allowing for movement and the shirt underneath.",
         "url": "https://vibelau.github.io/lolitafetch/ouji/#bunny",
-        "source": "https://lolitafetch.com/products/letters-from-unknown-star-bunny-ear-meteorite-embroidered-ouji-lolita-set-hooded-vest",
+        "source": "https://lolitafetch.com/products/letters-from-unknown-star-bunny-ear-meteorite-embroidered-ouji-lolita-set-hooded-vest?variant=46884975739041",
+        "options": [
+          {
+            "label": "Bunny Ear Meteorite · shirt, shorts and long vest in M",
+            "url": "https://lolitafetch.com/products/letters-from-unknown-star-bunny-ear-meteorite-embroidered-ouji-lolita-set-hooded-vest?variant=46884975739041"
+          }
+        ],
         "measurements": [
           {
             "piece": "Shirt",
@@ -472,7 +520,13 @@
         "includes": "The black and white options each include one split-tail coat. Supply your own shirt, bottoms and accessories. For a longer Gothic silhouette, pair the coat with plain dark trousers and repeat the collar colour in a small neck detail.",
         "fit": "Compare shoulder width with a jacket that fits over your chosen shirt. Check sleeve room with your arms forward. For seated events, see where the split tails fall when you sit down.",
         "url": "https://vibelau.github.io/lolitafetch/ouji/#alice",
-        "source": "https://lolitafetch.com/products/immortal-ouji-lolita-tailcoat-checkered-panels-split-tail"
+        "source": "https://lolitafetch.com/products/immortal-ouji-lolita-tailcoat-checkered-panels-split-tail?variant=46961413980321",
+        "options": [
+          {
+            "label": "Lost Alice · black tailcoat in M",
+            "url": "https://lolitafetch.com/products/immortal-ouji-lolita-tailcoat-checkered-panels-split-tail?variant=46961413980321"
+          }
+        ]
       }
     ],
     "questions": [
@@ -487,9 +541,24 @@
         "source": "https://lolitafetch.com/pages/pricing-guide"
       },
       {
-        "question": "Can I order for a particular date?",
-        "answer": "Check the production window for every selected piece. A ready shirt can wait for a pre-order accessory in a combined parcel. Ask about splitting the shipment and confirm any extra delivery cost before setting a date.",
-        "source": "https://lolitafetch.com/policies/shipping-policy"
+        "question": "How do I compare Ouji shirts?",
+        "answer": "Start with a buttoned shirt you own. Measure between the shoulder seams and double the flat width below the armholes. Compare both figures with the same size in the chart, then check the sleeve length.",
+        "source": "https://lolitafetch.com/pages/ouji-shirt-measurements"
+      },
+      {
+        "question": "Does a three-piece set include a jabot?",
+        "answer": "Bunny Ear Meteorite counts the shirt, shorts and long vest as its three pieces. For a set that includes a detachable jabot, compare Knight’s Code. Check the list before buying separate neckwear.",
+        "source": "https://lolitafetch.com/blogs/lolita-fashion-styles/ouji-sets-jabots-bow-ties-collars"
+      },
+      {
+        "question": "Can I buy just the jabot or brooch?",
+        "answer": "Yes. Look for an option naming the accessory alone. For Rabbit Theater, the rabbit ears and polka dot brooches have their own options. The size selector uses M for those one-size accessories.",
+        "source": "https://lolitafetch.com/pages/ouji-brooches-and-jabots"
+      },
+      {
+        "question": "What should I check for prom?",
+        "answer": "Work back from your event date. Check the production window for each garment, then allow time for shipping and alterations. A pre-order accessory can delay a combined parcel. Confirm dispatch before relying on a delivery date.",
+        "source": "https://lolitafetch.com/blogs/lolita-fashion-styles/ready-stock-ouji-outfits-for-prom"
       }
     ]
   }

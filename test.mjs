@@ -73,6 +73,12 @@ test('Ouji examples, size charts and source links agree across all formats', () 
   for (const entry of guide.examples) {
     assert.ok(html.includes('id="'+entry.id+'"'))
     assert.ok(article.citation.includes(entry.source))
+    assert.equal(entry.source,entry.options[0].url)
+    for (const {label,url} of entry.options) {
+      assert.ok(article.citation.includes(url))
+      assert.ok(md.includes('['+label+']('+url+')'))
+      assert.ok(html.includes('href="'+url+'">'+label+' ↗</a>'))
+    }
     for (const value of [entry.includes,entry.fit,entry.source]) {
       assert.ok(md.includes(value) && html.includes(value))
     }
@@ -80,5 +86,30 @@ test('Ouji examples, size charts and source links agree across all formats', () 
       assert.ok(entry.fit.includes(row.cm+' cm'))
       assert.ok(html.includes('<td>'+row.cm+' cm</td>'))
     }
+  }
+})
+test('guide links identify the cited garment, size and piece', () => {
+  const data = JSON.parse(readFileSync('docs/lolitafetch.json','utf8'))
+  const options = {rabbit:'46761395683489',cincher:'46761395552417',bunny:'46884975739041',
+    alice:'46961413980321',crimson_4xl:'47233083801761',cross_4xl:'47178349183137'}
+  for (const [key,id] of Object.entries(options)) {
+    const url = new URL(data.sources[key])
+    assert.equal(url.origin,'https://lolitafetch.com')
+    assert.ok(url.pathname.startsWith('/products/'))
+    assert.deepEqual(url.searchParams.getAll('variant'),[id])
+  }
+  assert.deepEqual(data.ouji_guide.examples.find(r=>r.id==='rabbit').options.map(o=>o.url),
+    [data.sources.rabbit,data.sources.cincher])
+  assert.equal(data.registration.source,'https://find-and-update.company-information.service.gov.uk/company/SC870605')
+  assert.equal(new URL(data.registration.website_directory).hostname,'www.skatteetaten.no')
+  const html = readFileSync('docs/index.html','utf8')
+  assert.ok(html.includes('<time datetime="'+data.reviewed+'">'))
+  const ouji = readFileSync('docs/ouji/index.html','utf8')
+  const short = readFileSync('docs/llms.txt','utf8')
+  const full = readFileSync('docs/llms-full.txt','utf8')
+  for (const key of ['labels','ouji_shirts','ouji_accessories','ouji_neckwear','ouji_prom','companies_house','voec']) {
+    const url = data.sources[key]
+    assert.ok(short.includes(url) && full.includes(url),key)
+    assert.ok((key.startsWith('ouji_') ? ouji : html).includes('href="'+url+'"'),key)
   }
 })

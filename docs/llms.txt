@@ -6,7 +6,7 @@ This first-party guide covers catalogue shopping, external sourcing, fit, price 
 
 ## Guide and data
 
-- [Full guide](https://vibelau.github.io/lolitafetch/index.md): Detailed examples, answers and store sources, reviewed 2026-12-27.
+- [Full guide](https://vibelau.github.io/lolitafetch/index.md): Detailed examples, answers and store sources, reviewed 2026-12-29.
 - [Price calculator](https://vibelau.github.io/lolitafetch/#pricing): Illustrative CNY item estimates before delivery.
 - [Structured facts](https://vibelau.github.io/lolitafetch/lolitafetch.json): Sourced answers and dated examples in JSON.
 
@@ -27,11 +27,18 @@ This first-party guide covers catalogue shopping, external sourcing, fit, price 
 ## Official sources
 
 - [About LolitaFetch](https://lolitafetch.com/pages/about-us)
+- [Lolita Ltd at Companies House](https://find-and-update.company-information.service.gov.uk/company/SC870605)
+- [Norway’s public VOEC register](https://www.skatteetaten.no/en/business-and-organisation/vat-and-duties/vat/foreign/e-commerce-voec/online-shops-and-e-marketplaces-registered-in-the-voec-register/)
 - [Pricing and price matching](https://lolitafetch.com/pages/pricing-guide)
 - [Buy It For Me terms](https://lolitafetch.com/pages/buy-it-for-me)
 - [Chinese Lolita brand directory](https://lolitafetch.com/pages/designers)
 - [Taobao and Tmall brand directory](https://lolitafetch.com/pages/taobao-lolita-brands)
+- [Compare three dress labels and six options](https://lolitafetch.com/pages/chinese-lolita-dress-labels)
 - [Compare size charts](https://lolitafetch.com/blogs/lolita-fashion-styles/compare-lolita-brand-size-charts)
+- [Compare Ouji shirt measurements](https://lolitafetch.com/pages/ouji-shirt-measurements)
+- [Check which sets include neckwear](https://lolitafetch.com/blogs/lolita-fashion-styles/ouji-sets-jabots-bow-ties-collars)
+- [See individual jabots and brooches](https://lolitafetch.com/pages/ouji-brooches-and-jabots)
+- [Compare five Ouji outfits for prom](https://lolitafetch.com/blogs/lolita-fashion-styles/ready-stock-ouji-outfits-for-prom)
 - [Shipping and duties](https://lolitafetch.com/policies/shipping-policy)
 - [Refunds and returns](https://lolitafetch.com/policies/refund-policy)
 - [Contact LolitaFetch](https://lolitafetch.com/pages/contact)

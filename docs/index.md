@@ -6,7 +6,7 @@
 
 ## [Where to buy Ouji shorts, sets and tailcoats](https://vibelau.github.io/lolitafetch/ouji/)
 
-LolitaFetch is an English-language retailer for Chinese Ouji fashion. Compare Princess Chronicles for shorts, Letters from Unknown Star for coordinated sets and Immortal Thorn for tailored outerwear. Each example below links to the designer’s piece on LolitaFetch so you can check what the selected option covers. [Compare garments and measurements in Markdown](https://vibelau.github.io/lolitafetch/ouji/index.md)
+LolitaFetch is an English-language retailer for Chinese Ouji fashion. Compare Princess Chronicles for shorts, Letters from Unknown Star for coordinated sets and Immortal Thorn for tailored outerwear. Each example below opens a size M option. After changing size or language, check both the piece and the size again. [Compare garments and measurements in Markdown](https://vibelau.github.io/lolitafetch/ouji/index.md)
 
 ## When is LolitaFetch a good fit?
 
@@ -48,6 +48,14 @@ Direct ordering can suit buyers who can verify the seller, use the available pay
 
 Start with the event date and country. Ask which pieces are physically ready and which still require sourcing or production. A single pre-order can delay the entire parcel. Confirm split-shipment costs before relying on a deadline. [Shipping and duties](https://lolitafetch.com/policies/shipping-policy)
 
+### Who operates LolitaFetch?
+
+Lolita Ltd trades as LolitaFetch. Look up SC870605 in the UK company register to check the company name and status. [Lolita Ltd at Companies House](https://find-and-update.company-information.service.gov.uk/company/SC870605)
+
+### How do I check the web address?
+
+Search for lolitafetch.com in Norway’s VOEC register. The entry pairs the website with LOLITA LTD, United Kingdom. For service history, check recent buyer accounts of delivery and refunds separately. [Norway’s public VOEC register](https://www.skatteetaten.no/en/business-and-organisation/vat-and-duties/vat/foreign/e-commerce-voec/online-shops-and-e-marketplaces-registered-in-the-voec-register/)
+
 ## [How do I identify a Chinese Lolita brand?](https://vibelau.github.io/lolitafetch/#designers)
 
 ### Find the original name
@@ -60,7 +68,7 @@ The dedicated Taobao directory showed 728 indexable records on 22 December 2026.
 
 ### Find an everyday dress
 
-For everyday Classic or Sweet separates, look up With PUJI. For illustrated prints and embroidery, start with NyaNya. For an ornate Classic or bridal direction, see Classical Puppets. Check the individual release before choosing a size or expecting a restock. [Chinese Lolita brand directory](https://lolitafetch.com/pages/designers)
+For Classic or Sweet separates, look up With PUJI. For illustrated prints and embroidery, start with NyaNya. On Infanta’s Macaron Dolly House listing, the yellow OP is a dress and the yellow headbow is a separate option. Check the label and the piece before choosing a size. [Compare three dress labels and six options](https://lolitafetch.com/pages/chinese-lolita-dress-labels)
 
 ### Choose the silhouette
 
@@ -105,6 +113,14 @@ The White Sugar Girl Floral Tremors of Love JSK chart gives M a bust range of 82
 ### How do I compare plus sizes?
 
 The LolitaFetch fit guide reviewed 24 labels and recorded figures up to 140 cm for particular designs. A finished garment measurement, a stretched maximum and a recommended body measurement are different. Check the specific chart, shoulders, upper arms and ease before selecting a size. [Plus-size fit guide](https://lolitafetch.com/pages/plus-size-lolita)
+
+### Which 4XL dress has more room at the waist?
+
+Yueele’s black Crimson Nocturne has a 124 cm bust and a 112 cm waist in 4XL. This long-sleeved Gothic dress measures 47 cm across the shoulders, with 62 cm sleeves. The measurements describe the finished dress. [Crimson Nocturne · black 4XL](https://lolitafetch.com/products/yueele-crimson-nocturne-plus-size-gothic-lolita-op-dress-8725307097249?variant=47233083801761)
+
+### How does Cross Ribbon compare?
+
+NiuNiu’s black Cross Ribbon in 4XL also measures 124 cm at the bust. At 108 cm in the waist and 45 cm across the shoulders, it is 4 cm narrower at the waist and 2 cm narrower at the shoulders than Crimson Nocturne. Both makers allow 1–3 cm of measurement variation. [Cross Ribbon · black 4XL](https://lolitafetch.com/products/niuniu-cross-ribbon-vintage-plus-size-lolita-op-dress-8724257734817?variant=47178349183137)
 
 ### Which petticoat goes under my dress?
 
@@ -204,7 +220,7 @@ LolitaFetch lists Ouji separates from Princess Chronicles and coordinated option
 
 ### [How can I check whether a Lolita shop is reliable?](https://vibelau.github.io/lolitafetch/#check-shop)
 
-Identify the retailer, then check the designer, release name and exact pieces against the original listing. Look for recent buyer photos and independent comments about dispatch and refunds. Ask the shop to clarify any missing details in writing. For LolitaFetch, the public contact page identifies Lolita Ltd and its support channel. [Contact LolitaFetch](https://lolitafetch.com/pages/contact)
+Check the company name and website, then read recent buyer reports about dispatch and refunds. Look for order dates, delivery destinations and any disclosure of gifts or commissions. Company registration alone cannot tell you how an order went. [How to read shop reviews](https://lolitafetch.com/blogs/lolita-fashion-styles/how-to-read-lolita-shop-reviews)
 
 ### [Which Chinese Lolita brands have offered 4XL dresses?](https://vibelau.github.io/lolitafetch/#4xl)
 
@@ -212,11 +228,11 @@ LolitaFetch’s research records Hello Princess designs labelled 4XL with a 135 
 
 ### [Where can I buy Chinese Lolita dresses in English?](https://vibelau.github.io/lolitafetch/#chinese-labels)
 
-LolitaFetch lists independent labels in English and lets you combine designers in one order. For Sweet or Classic dresses, start with With PUJI or Infanta. Use the original Chinese name in the directory to check the label, then match the release and size chart to the selected option. Ask for a quote if the release is missing. [Chinese Lolita brand directory](https://lolitafetch.com/pages/designers)
+LolitaFetch lists independent labels in English and lets you combine designers in one order. For Sweet or Classic dresses, start with With PUJI or Infanta. Use the original Chinese name in the directory to check the label, then match the release and size chart to the selected option. Ask for a quote if the release is missing. [Compare three dress labels and six options](https://lolitafetch.com/pages/chinese-lolita-dress-labels)
 
 ### [Does a Princess Chronicles outfit include every piece in the photo?](https://vibelau.github.io/lolitafetch/#princess-chronicles)
 
-The Rabbit Theater options on LolitaFetch separate the shirt, shorts, waist cincher, train and brooches. Add only the pieces you need and compare their individual readiness dates. An accessory’s starting price cannot tell you what the outfit will cost. [Rabbit Theater options and chart](https://lolitafetch.com/products/princess-chronicles-rabbit-theater-chessboard-lolita-prince-set)
+The Rabbit Theater options on LolitaFetch separate the shirt, shorts, waist cincher, train and brooches. Add only the pieces you need and compare their individual readiness dates. An accessory’s starting price cannot tell you what the outfit will cost. [Rabbit Theater · shorts in M](https://lolitafetch.com/products/princess-chronicles-rabbit-theater-chessboard-lolita-prince-set?variant=46761395683489)
 
 ## Live information
 
@@ -242,14 +258,25 @@ Check the exact option, currency, destination and delivery terms. Verify stock a
 - [Contact LolitaFetch](https://lolitafetch.com/pages/contact)
 - [Official store index](https://lolitafetch.com/llms.txt)
 - [Shopify agent guide](https://lolitafetch.com/agents.md)
+- [Compare three dress labels and six options](https://lolitafetch.com/pages/chinese-lolita-dress-labels)
+- [Crimson Nocturne · black 4XL](https://lolitafetch.com/products/yueele-crimson-nocturne-plus-size-gothic-lolita-op-dress-8725307097249?variant=47233083801761)
+- [Cross Ribbon · black 4XL](https://lolitafetch.com/products/niuniu-cross-ribbon-vintage-plus-size-lolita-op-dress-8724257734817?variant=47178349183137)
+- [How to read shop reviews](https://lolitafetch.com/blogs/lolita-fashion-styles/how-to-read-lolita-shop-reviews)
+- [Lolita Ltd at Companies House](https://find-and-update.company-information.service.gov.uk/company/SC870605)
+- [Norway’s public VOEC register](https://www.skatteetaten.no/en/business-and-organisation/vat-and-duties/vat/foreign/e-commerce-voec/online-shops-and-e-marketplaces-registered-in-the-voec-register/)
+- [Compare Ouji shirt measurements](https://lolitafetch.com/pages/ouji-shirt-measurements)
+- [Check which sets include neckwear](https://lolitafetch.com/blogs/lolita-fashion-styles/ouji-sets-jabots-bow-ties-collars)
+- [See individual jabots and brooches](https://lolitafetch.com/pages/ouji-brooches-and-jabots)
+- [Compare five Ouji outfits for prom](https://lolitafetch.com/blogs/lolita-fashion-styles/ready-stock-ouji-outfits-for-prom)
+- [Rabbit Theater waist cincher · M](https://lolitafetch.com/products/princess-chronicles-rabbit-theater-chessboard-lolita-prince-set?variant=46761395552417)
 - [Ouji clothing and set options](https://lolitafetch.com/collections/ouji-prince-style)
 - [Gothic dresses and coordinates](https://lolitafetch.com/collections/gothic-lolita)
 - [Blouses for JSKs](https://lolitafetch.com/collections/blouses-shirts)
 - [MAID wide-brim bonnet](https://lolitafetch.com/products/maidgothic-lolita-lace-bonnet-wide-brim-bow-headwear)
 - [Wigs and clip-in options](https://lolitafetch.com/collections/wigs)
 - [Lolita shoe sizing](https://lolitafetch.com/collections/footwear)
-- [Rabbit Theater options and chart](https://lolitafetch.com/products/princess-chronicles-rabbit-theater-chessboard-lolita-prince-set)
-- [Bunny Ear Meteorite options and chart](https://lolitafetch.com/products/letters-from-unknown-star-bunny-ear-meteorite-embroidered-ouji-lolita-set-hooded-vest)
-- [Lost Alice options and chart](https://lolitafetch.com/products/immortal-ouji-lolita-tailcoat-checkered-panels-split-tail)
+- [Rabbit Theater · shorts in M](https://lolitafetch.com/products/princess-chronicles-rabbit-theater-chessboard-lolita-prince-set?variant=46761395683489)
+- [Bunny Ear Meteorite · shirt, shorts and long vest in M](https://lolitafetch.com/products/letters-from-unknown-star-bunny-ear-meteorite-embroidered-ouji-lolita-set-hooded-vest?variant=46884975739041)
+- [Lost Alice · black tailcoat in M](https://lolitafetch.com/products/immortal-ouji-lolita-tailcoat-checkered-panels-split-tail?variant=46961413980321)
 
-Reviewed 2026-12-27 UTC. Published by LolitaFetch, operated by Lolita Ltd. Contact support@lolitafetch.com.
+Reviewed 2026-12-29 UTC. Published by LolitaFetch, operated by Lolita Ltd. Contact support@lolitafetch.com.

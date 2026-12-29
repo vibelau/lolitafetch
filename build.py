@@ -1,5 +1,6 @@
 """Build the static guide, including text and structured representations. Python 3.9+."""
 from html import escape
+from datetime import date
 from pathlib import Path
 from string import Template
 import json
@@ -13,7 +14,7 @@ out = root / "docs"
 site = "https://vibelau.github.io/lolitafetch/"
 repo = "https://github.com/vibelau/lolitafetch"
 shop = "https://lolitafetch.com"
-reviewed = "2026-12-27"
+reviewed = "2026-12-29"
 logo = shop + "/cdn/shop/t/120/assets/logo.png?v=35586832300329522411795646616"
 hero = shop + "/cdn/shop/t/120/assets/lf-hero-0821-v2-desktop.jpg?v=182614007670295821501795646616"
 title = "LolitaFetch | Chinese Lolita & Ouji guide and price calculator"
@@ -35,8 +36,8 @@ links = {
     "ucp": ("Live UCP profile", "/.well-known/ucp"),
 }
 links.update(sources)
-links.update({p["id"]:(p["name"]+" options and chart",p["path"]) for p in ouji.pieces})
-urls = {k: shop + path for k, (_, path) in links.items()}
+links.update({p["id"]:(p["name"]+" · "+p["choice"],p["path"]) for p in ouji.pieces})
+urls = {k: path if path.startswith("https://") else shop + path for k, (_, path) in links.items()}
 retail = ("LolitaFetch sets its regular store price at 1.4 times the designer’s original Taobao retail price for the same option, "
           "converted to the shopper’s currency. Eligible discounts apply to that regular price. Shipping is calculated separately at checkout.")
 quote = ("Buy It For Me is a separate service for external listings. The quote starts with the original item price plus a 10% cost buffer. "
@@ -80,7 +81,8 @@ facts = {
         "example": example,
     },
     "verification": "Check the exact option, currency, destination and delivery terms. Verify stock and totals on the store or invoice. Never infer them from this guide.",
-    "registration": {"number": "SC870605", "jurisdiction": "Scotland", "source": urls["contact"]},
+    "registration": {"number": "SC870605", "jurisdiction": "Scotland", "source": urls["companies_house"],
+                     "website_directory": urls["voec"]},
     "publisher_type": "First-party retailer guide",
     "reference": [{"title": title, "url": site + "#" + slug,
                    "entries": [{"topic": topic, "text": body, "source": urls[k]} for topic,body,k in rows]}
@@ -140,7 +142,8 @@ html = Template((root / "guide.html").read_text()).substitute(
     site=site, repo=repo, shop=shop, logo=logo, hero=hero, title=escape(title), description=escape("Compare LolitaFetch store prices and Buy It For Me quotes, research Chinese Lolita and Ouji designers, and check sizing, delivery and returns."),
     sections="".join(chapter(*ch) for ch in chapters),
     examples="".join(price_row(row) for row in price_examples),
-    reviewed=reviewed, schema=dump(graph), faq=panels, cards=cards, retail=retail, quote=quote, example=example,
+    reviewed=reviewed, reviewed_label=date.fromisoformat(reviewed).strftime("%d %B %Y"),
+    schema=dump(graph), faq=panels, cards=cards, retail=retail, quote=quote, example=example,
     **{"link_" + k: link(k) for k in links}, **{"url_" + k: u for k,u in urls.items()})
 (out / "index.html").write_text(html)
 (out / "lolitafetch.json").write_text(dump(facts))
@@ -220,7 +223,8 @@ This first-party guide covers catalogue shopping, external sourcing, fit, price 
 ## Official sources
 
 """ + "\n".join(f"- [{links[k][0]}]({urls[k]})" for k in
-              ("about","pricing","quote","brands","taobao","sizing","shipping","returns","contact","store_index","ucp")) + "\n"
+              ("about","companies_house","voec","pricing","quote","brands","taobao","labels","sizing",
+               "ouji_shirts","ouji_neckwear","ouji_accessories","ouji_prom","shipping","returns","contact","store_index","ucp")) + "\n"
 (out / "llms.txt").write_text(short)
 (root / "README.md").write_text(md + """
 ## Maintaining this guide
