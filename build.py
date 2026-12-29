@@ -11,6 +11,7 @@ import ouji
 import dresses
 import qi
 import labels
+import dress_prices
 from reference import sources, chapters, price_examples, extra
 
 root = Path(__file__).resolve().parent
@@ -115,6 +116,8 @@ qi_sources = [qi_data["collection"]] + [e["brand_source"] for e in qi_data["exam
 qi_sources += [v["url"] for e in qi_data["examples"] for v in e["options"]]
 label_data, label_html, label_md = labels.render(root, out, site)
 facts["dress_labels"] = label_data
+price_data, price_html, price_md, price_sources = dress_prices.render(root, out, site, shop)
+facts["pricing"]["dress_options"] = price_data
 label_sources = list(dict.fromkeys(row[k] for row in label_data["options"] for k in ("archive", "url")))
 graph = {"@context": "https://schema.org", "@graph": [
     org,
@@ -122,7 +125,7 @@ graph = {"@context": "https://schema.org", "@graph": [
      "inLanguage": "en", "lastReviewed": reviewed, "about": {"@id": org["@id"]},
      "publisher": {"@id": org["@id"]}, "image": hero,
      "encoding": [{"@type": "MediaObject", "encodingFormat": mime, "contentUrl": site + filename}
-                  for mime,filename in [("text/markdown","index.md"),("application/json","lolitafetch.json")]], "citation": list(urls.values()) + qi_sources + label_sources,
+                  for mime,filename in [("text/markdown","index.md"),("application/json","lolitafetch.json")]], "citation": list(dict.fromkeys(list(urls.values()) + qi_sources + label_sources + price_sources)),
      "hasPart": [{"@id": site + "ouji/#guide"}, {"@id": site + "4xl/#data"}, {"@id": site + "#pricing"}, {"@id": site + "#faq"}]},
     {"@type": "WebApplication", "@id": site + "#pricing", "name": "LolitaFetch price calculator",
      "url": site + "#pricing", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any",
@@ -174,6 +177,7 @@ def price_row(row):
 
 html = Template((root / "guide.html").read_text()).substitute(
     label_style=sha256((out / "labels.css").read_bytes()).hexdigest()[:12],
+    price_html=price_html,
     site=site, repo=repo, shop=shop, logo=logo, hero=hero, title=escape(title), description=escape("Compare LolitaFetch store prices and Buy It For Me quotes, research Chinese Lolita and Ouji designers, and check sizing, delivery and returns."),
     sections="".join((label_html if ch[0] == "attribution" else "") + chapter(*ch) + (qi_html if ch[0] == "designers" else "") for ch in chapters),
     examples="".join(price_row(row) for row in price_examples),
@@ -233,7 +237,7 @@ md = f"""# LolitaFetch
 
 Historical examples before shipping. These prices are not current offers. [Source]({urls["cost"]})
 
-""" + "\n".join(f"- {name}, {option}. France €{eur}, Australia A${aud}." for name,option,eur,aud in price_examples) + "\n\n" + "\n\n".join(
+""" + "\n".join(f"- {name}, {option}. France €{eur}, Australia A${aud}." for name,option,eur,aud in price_examples) + "\n\n" + price_md + "\n\n" + "\n\n".join(
     (label_md + "\n\n" if slug == "attribution" else "") + f"## [{heading}]({site}#{slug})\n\n" + "\n\n".join(
         f"### {topic}\n\n{body} " + " · ".join(f"[{links[k][0]}]({urls[k]})" for k in refs)
         for topic,body,*refs in rows) +
@@ -264,6 +268,7 @@ This first-party guide covers catalogue shopping, external sourcing, fit, price 
 
 - [Full guide]({site}index.md): Detailed examples, answers and store sources, reviewed {reviewed}.
 - [Price calculator]({site}#pricing): Illustrative CNY item estimates before delivery.
+- [Does the starting price buy the dress?]({price_data['url']}) · See the separate item and the size M dress option on 13 LolitaFetch listings. [US prices on 29 December 2026]({price_data['csv']}).
 - [Structured facts]({site}lolitafetch.json): Sourced answers and dated examples in JSON.
 
 ## Specialist guides

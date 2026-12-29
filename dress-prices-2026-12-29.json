@@ -1,0 +1,236 @@
+[
+  {
+    "name": "Silent Night Church",
+    "brand": "Sugar Girl",
+    "url": "https://lolitafetch.com/products/white-sugar-girl-black-gothic-jsk-dress-tiered-ruffle-hem",
+    "separate": {
+      "label": "Black shawl",
+      "option": "Black shawl / M",
+      "usd": 14,
+      "variant": "46423551115425"
+    },
+    "dress": {
+      "label": "Black JSK",
+      "option": "Black / M",
+      "usd": 29,
+      "variant": "46423551082657"
+    },
+    "note": "Select “Black” for the dress."
+  },
+  {
+    "name": "Cat Ear Story",
+    "brand": "Sugar Girl",
+    "url": "https://lolitafetch.com/products/sugar-girl-cat-ear-story-cat-themed-jsk-dress-apron-options",
+    "separate": {
+      "label": "Packaging box",
+      "option": "Aircraft box / M",
+      "usd": 5,
+      "variant": "46423531978913"
+    },
+    "dress": {
+      "label": "Blue JSK and apron",
+      "option": "Blue jsk+Apron / M",
+      "usd": 27,
+      "variant": "46423531847841"
+    },
+    "note": "“Aircraft box” is packaging."
+  },
+  {
+    "name": "Lolita Tower",
+    "brand": "Hanguliang",
+    "url": "https://lolitafetch.com/products/lady-han-lolita-tower-cute-op-dress",
+    "separate": {
+      "label": "Veil",
+      "option": "Veil Only / M",
+      "usd": 20,
+      "variant": "45843505447073"
+    },
+    "dress": {
+      "label": "Green OP",
+      "option": "Green Dress (OP) / M",
+      "usd": 46,
+      "variant": "45843505152161"
+    },
+    "note": "The other dress colours were unavailable at this check."
+  },
+  {
+    "name": "Floral Tremors of Love",
+    "brand": "Sugar Girl",
+    "url": "https://lolitafetch.com/products/white-sugar-girl-chinese-ballet-sling-jsk-dress-floral-motif",
+    "separate": {
+      "label": "Blue hair accessory",
+      "option": "Blue Hair Accessory / M",
+      "usd": 9,
+      "variant": "46423530766497"
+    },
+    "dress": {
+      "label": "Blue JSK",
+      "option": "Blue JSK / M",
+      "usd": 36,
+      "variant": "46423530471585"
+    },
+    "note": ""
+  },
+  {
+    "name": "Sweet Cute",
+    "brand": "Hanguliang",
+    "url": "https://lolitafetch.com/products/lady-han-original-design-sweet-cute-op-dress",
+    "separate": {
+      "label": "White blouse",
+      "option": "White Blouse / M",
+      "usd": 20,
+      "variant": "45843531563169"
+    },
+    "dress": {
+      "label": "Red JSK",
+      "option": "Red JSK Dress / M",
+      "usd": 21,
+      "variant": "45843531694241"
+    },
+    "note": "The title says OP. The option says “Red JSK Dress”. Confirm the cut and dress measurements before ordering."
+  },
+  {
+    "name": "Chocolate Cake with Thousand Layers",
+    "brand": "Sugar Girl",
+    "url": "https://lolitafetch.com/products/white-sugar-girl-chocolate-jsk-dress-layered-ruffle-tiers",
+    "separate": {
+      "label": "40 cm skirt support",
+      "option": "40Centimeter skirt support / M",
+      "usd": 13,
+      "variant": "46423534305441"
+    },
+    "dress": {
+      "label": "Mint JSK and apron",
+      "option": "Mint chocolate color jsk+Apron / M",
+      "usd": 36,
+      "variant": "46423534141601"
+    },
+    "note": ""
+  },
+  {
+    "name": "Sweetheart Is You",
+    "brand": "Hanguliang",
+    "url": "https://lolitafetch.com/products/lady-han-sweetheart-is-you-sweet-jsk-dress",
+    "separate": {
+      "label": "Petticoat",
+      "option": "CloudPetticoat / M",
+      "usd": 16,
+      "variant": "45843495321761"
+    },
+    "dress": {
+      "label": "Blue JSK",
+      "option": "BlueJSK / M",
+      "usd": 38,
+      "variant": "45843494928545"
+    },
+    "note": ""
+  },
+  {
+    "name": "Three-Year Anniversary",
+    "brand": "Sugar Girl",
+    "url": "https://lolitafetch.com/products/sugar-girl-three-chinese-camisole-jsk-dress-floral-motifs",
+    "separate": {
+      "label": "White sleeves and inner layer",
+      "option": "White princess sleeves with matching inner layer / M",
+      "usd": 13,
+      "variant": "46423521886369"
+    },
+    "dress": {
+      "label": "Pink JSK",
+      "option": "Pink jsk Suspender / M",
+      "usd": 38,
+      "variant": "46423521755297"
+    },
+    "note": ""
+  },
+  {
+    "name": "Sweet Chef Maid",
+    "brand": "Hanguliang",
+    "url": "https://lolitafetch.com/products/lady-han-sweet-chef-maid-maid-sweet-jsk-dress",
+    "separate": {
+      "label": "Petticoat",
+      "option": "Cloud Petticoat / M",
+      "usd": 16,
+      "variant": "45843496009889"
+    },
+    "dress": {
+      "label": "Blue maid JSK",
+      "option": "Blue Maid JSK / M",
+      "usd": 38,
+      "variant": "45843495420065"
+    },
+    "note": ""
+  },
+  {
+    "name": "Antique Cat Gothic",
+    "brand": "Hanguliang",
+    "url": "https://lolitafetch.com/products/lady-han-antique-cat-gothic-gothic-op-dress",
+    "separate": {
+      "label": "Petticoat",
+      "option": "CloudPetticoat / M",
+      "usd": 17,
+      "variant": "45843516457121"
+    },
+    "dress": {
+      "label": "Black OP",
+      "option": "BlackOP / M",
+      "usd": 42,
+      "variant": "45843516358817"
+    },
+    "note": ""
+  },
+  {
+    "name": "Bear Sweetheart",
+    "brand": "Hanguliang",
+    "url": "https://lolitafetch.com/products/lady-han-bear-sweetheart-sweet-cute-jsk-dress",
+    "separate": {
+      "label": "Petticoat",
+      "option": "CloudPetticoat / M",
+      "usd": 16,
+      "variant": "45843500695713"
+    },
+    "dress": {
+      "label": "Blue JSK",
+      "option": "BlueJSK / M",
+      "usd": 42,
+      "variant": "45843500105889"
+    },
+    "note": ""
+  },
+  {
+    "name": "Gloomy Sweet Maid",
+    "brand": "Hanguliang",
+    "url": "https://lolitafetch.com/products/lady-han-gloomy-sweet-maid-maid-sweet-maid-dress",
+    "separate": {
+      "label": "Petticoat",
+      "option": "CloudPetticoat / M",
+      "usd": 16,
+      "variant": "45843506331809"
+    },
+    "dress": {
+      "label": "Blue OP",
+      "option": "Blue / M",
+      "usd": 42,
+      "variant": "45843505545377"
+    },
+    "note": ""
+  },
+  {
+    "name": "Milk Pudding",
+    "brand": "Hanguliang",
+    "url": "https://lolitafetch.com/products/lady-han-milk-pudding-maid-cute-maid-dress",
+    "separate": {
+      "label": "Petticoat",
+      "option": "CloudPetticoat / M",
+      "usd": 16,
+      "variant": "45843499155617"
+    },
+    "dress": {
+      "label": "Blue OP",
+      "option": "Blue / M",
+      "usd": 42,
+      "variant": "45843498664097"
+    },
+    "note": ""
+  }
+]

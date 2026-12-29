@@ -148,6 +148,42 @@ test('shorts filters handle exact waists, ranges, cuts, length and price inclusi
   }
 })
 
+test('starting prices stay separate from dresses in all 13 paired US listings',()=>{
+  const read = name=>readFileSync('docs/'+name,'utf8')
+  const {pricing:{dress_options: data}}=JSON.parse(read('lolitafetch.json'))
+  const html=read('index.html')
+  const block=html.split('id="dress-prices"')[1].split('</section>')[0]
+  const md=read('index.md')
+  const csv=read(data.csv.split('/').at(-1)).trim().split('\n').slice(1)
+  const citations=JSON.parse(html.split('<script type="application/ld+json">')[1].split('</script>')[0])['@graph'][1].citation
+  assert.equal(data.observed,'2026-12-29')
+  assert.equal(data.current_offer,false)
+  assert.equal(data.comparisons.length,13)
+  assert.equal(csv.length,26)
+  assert.equal(block.split('<details>')[0].split('<li>').length-1,3)
+  assert.ok(html.includes('href="#dress-prices"') && read('llms.txt').includes(data.url))
+  for(const k of ['lead','scope','method','source'])assert.ok(block.includes(data[k]) && md.includes(data[k]))
+  assert.match(data.method,/80 listings.*16 listings.*78 listings.*51/)
+  assert.deepEqual(data.comparisons.slice(0,3).map(r=>[r.name,r.separate.usd,r.dress.usd]),[
+    ['Silent Night Church',14,29],['Cat Ear Story',5,27],['Lolita Tower',20,46]])
+  assert.match(data.comparisons.find(r=>r.name==='Sweet Cute').note,/OP.*Red JSK Dress/)
+  const ids=new Set()
+  for(const [i,r] of data.comparisons.entries()){
+    const row=block.split('<li>')[i+1].split('</li>')[0]
+    assert.ok(row.includes(r.name) && row.includes(r.note))
+    assert.ok(r.separate.usd<r.dress.usd&&r.dress.usd<50)
+    for (const [n,key] of ['separate','dress'].entries()){
+      const v=r[key], cell=row.split('<a ')[n+1].split('</a>')[0]
+      ids.add(v.variant)
+      assert.equal(v.url,r.url+'?variant='+v.variant)
+      assert.ok(citations.includes(v.url) && v.option.endsWith(' / M'))
+      for(const part of [v.url,v.label,'$'+v.usd]) assert.ok(cell.includes(part) && md.includes(part))
+      for(const part of [key,r.name,v.option,v.url,','+v.usd+',']) assert.ok(csv[i*2+n].includes(part))
+    }
+  }
+  assert.equal(ids.size,26)
+})
+
 test('each dress links to an archive record and an exact, dated size M option',()=>{
   const read = name => readFileSync('docs/'+name,'utf8')
   const labels = JSON.parse(read('lolitafetch.json')).dress_labels

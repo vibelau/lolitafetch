@@ -1,4 +1,28 @@
 #dress-labels>p:not(.kicker){max-width:85ch}
+.price-links{display:flex;align-items:center;flex-wrap:wrap;gap:0 32px}
+.price-links .ref{display:block;padding:10px 0}
+#dress-prices{border-top:1px solid var(--line);font-variant-numeric:tabular-nums}
+#dress-prices>p{max-width:78ch}
+#dress-prices ul{list-style:none;margin:0;padding:0}
+.price-head,#dress-prices li{display:grid;grid-template-columns:1fr 1fr 1fr;column-gap:4%;align-items:center}
+.price-head{font-weight:500;color:var(--muted);font-size:15px;margin:30px 0 10px}
+#dress-prices li{padding:12px 0;border-top:1px solid var(--line)}
+#dress-prices strong{font-weight:500}
+#dress-prices li .ref{display:grid;grid-template-columns:3.5ch 1fr;align-items:center;gap:0 14px;padding:10px 0;min-height:46px;text-decoration:none}
+#dress-prices li .ref span{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
+#dress-prices li .ref strong{font-size:19px;grid-area:1/1}
+#dress-prices li small{display:block}
+#dress-prices li .ref small{display:none}
+#dress-prices li .note{grid-column:1/-1;margin:6px 0 0}
+#dress-prices details{margin-bottom:22px;border-bottom:1px solid var(--line)}
+@media(max-width:760px){
+  #dress-prices li{grid-template-columns:1fr 1fr;gap:6px 20px;padding:17px 0}
+  #dress-prices li>div{grid-column:1/-1}
+  #dress-prices li .ref{display:flex;align-items:flex-start;flex-direction:column;padding:4px 0;gap:5px}
+  #dress-prices li .ref strong{order:-1}
+  #dress-prices li .ref small{display:block;order:-2}
+  .price-head{display:none}
+}
 #label-tools{display:grid;grid-template-columns:minmax(0,1fr) minmax(190px,23%) minmax(92px,13%) auto;gap:16px;align-items:end;background:var(--soft);border-radius:9px;padding:18px 22px;margin-top:26px}
 #label-tools label{font-size:16px;font-weight:500;min-width:0}
 #label-tools :is(input,select,button){font:400 16px/1.35 Jost,Arial,sans-serif;color:inherit;background:#fff;border:1px solid var(--muted);border-radius:5px;height:46px;width:100%;min-width:0;padding-inline:10px;display:block;margin-top:6px}
