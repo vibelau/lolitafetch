@@ -14,6 +14,10 @@ These three one-piece dresses measure 124 cm at the bust. Their waists differ by
 
 Fasten a dress that fits, lay it flat and double the widths at the bust and waist. Use those garment measurements here. For a jumper skirt (JSK), compare one you wear over a blouse. For a one-piece dress (OP), check the shoulder seams too.
 
+[Compare NiuNiu dresses in 3XL and 4XL](https://lolitafetch.com/collections/niuniu). From 3XL to 4XL, Cross Ribbon gains 6 cm at the waist and Easter Vintage gains 8 cm. The chart links to each size, including both lengths of Strawberry Letter.
+
+At 22:05 UTC on 29 December 2026, the 4XL Sweet Dream Bunny with a plain hem was $39 before shipping. The table, price filter and CSV retain the earlier $40 observation.
+
 All measurements in cm. A dash means the chart gives no figure.
 
 | Brand | Design and 4XL option | Cut | Bust | Waist | Shoulder | Sleeve | USD |

@@ -11,6 +11,12 @@ SUMMARY = ('Compare 23 Lolita dress designs from Yueele, NiuNiu and Strawberry W
 LEAD = ('At LolitaFetch, 12 of the 23 designs we checked had a 4XL option at $40 or less before shipping. '
         'Compare Yueele, NiuNiu and Strawberry Witch by bust, waist and sleeve measurements.')
 EXAMPLE = 'These three one-piece dresses measure 124 cm at the bust. Their waists differ by up to 16 cm.'
+NIUNIU = 'https://lolitafetch.com/collections/niuniu'
+FIT_LINK = 'Compare NiuNiu dresses in 3XL and 4XL'
+SIZE_CHANGE = ('From 3XL to 4XL, Cross Ribbon gains 6 cm at the waist and Easter Vintage gains 8 cm. '
+               'The chart links to each size, including both lengths of Strawberry Letter.')
+PRICE_CHECK = ('At 22:05 UTC on 29 December 2026, the 4XL Sweet Dream Bunny with a plain hem was $39 before shipping. '
+               'The table, price filter and CSV retain the earlier $40 observation.')
 HELP = ('Fasten a dress that fits, lay it flat and double the widths at the bust and waist. Use those garment measurements here. '
         'For a jumper skirt (JSK), compare one you wear over a blouse. For a one-piece dress (OP), check the shoulder seams too.')
 NOTES = {
@@ -119,7 +125,8 @@ def render(root,out,site,shop,org,review):
         plot.append(f'<a href="{item["url"]}" aria-label="{name}, 4XL waist {waist} cm"><span>{name} ↗</span>'
                     f'<i aria-hidden="true" style="--position:{100*(waist-104)/24:.4f}%"></i><b>{waist} cm</b></a>')
         md.append(f'- [{name}]({item["url"]}) · {waist} cm waist')
-    md.extend(['','## Compare a dress you own','',HELP,'','All measurements in cm. A dash means the chart gives no figure.','',
+    md.extend(['','## Compare a dress you own','',HELP,'',f'[{FIT_LINK}]({NIUNIU}). {SIZE_CHANGE}','',PRICE_CHECK,'',
+               'All measurements in cm. A dash means the chart gives no figure.','',
                '| Brand | Design and 4XL option | Cut | Bust | Waist | Shoulder | Sleeve | USD |','| --- | --- | --- | ---: | ---: | ---: | ---: | ---: |'])
     rendered=[]
     for r,vid in zip(rows,ids):
@@ -163,6 +170,7 @@ def render(root,out,site,shop,org,review):
     text='\n'.join(md)
     page=Template((root/'dresses.html').read_text()).substitute(
         base=url,title=TITLE,logo=org['logo'],date=DATE,summary=SUMMARY,lead=LEAD,example=EXAMPLE,help=HELP,csvfile=csvfile,
+        niuniu=NIUNIU,fit_link=FIT_LINK,size_change=SIZE_CHANGE,price_check=PRICE_CHECK,
         schema=json.dumps(graph,ensure_ascii=False,indent=2),plot=''.join(plot),storeguide=guide,rows='\n'.join(rendered),
         brands=''.join(f'<option>{b}</option>' for b in NOTES),count='23 designs · 27 options',notes=''.join(notes),
         method=''.join(f'<p>{p}</p>' for p in METHOD),blouses=blouse_html,extended=extended_html)
