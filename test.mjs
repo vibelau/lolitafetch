@@ -16,6 +16,9 @@ test('dated listing averages link to 63 products, with the same rows in text, CS
   const read = name => readFileSync('docs/'+name,'utf8')
   const {url,csv,listings} = JSON.parse(read('lolitafetch.json')).review_sample
   const html = read('reviews/index.html')
+  const summary = html.match(/<meta name="description" content="([^"]+)">/)[1]
+  assert.ok(summary.length >= 25 && summary.length <= 160)
+  assert.match(summary,/63 LolitaFetch products/)
   const md = read('reviews/index.md')
   const rows = read('reviews/'+csv.split('/').pop()).trimEnd().split('\n')
   assert.equal(new Set(listings.map(r=>r.url)).size,63)

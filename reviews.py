@@ -6,6 +6,8 @@ import csv, json, re
 
 DATE = '2026-12-29'  # public report date and UTC date of the follow-up check
 TITLE = 'LolitaFetch product reviews by listing and variant count'
+SUMMARY = ('Compare ratings, review counts and variants for 63 LolitaFetch products. '
+           'Look up a dress by name or link and see which items share a score.')
 LEAD = ('Of 63 listings we checked, 54 had just one review. '
         'Of those 54, 52 listed multiple variants, such as different sizes or colors. '
         'Check which size or piece a buyer received before using their review to judge the fit.')
@@ -68,7 +70,7 @@ Any honest Judge.me rating can qualify for the thank-you-card offer after verifi
 """ + '\n'.join(md) + '\n'
     (target / 'index.md').write_text(txt)
     markup = Template((root/'reviews.html').read_text()).substitute(
-        title=TITLE, lead=LEAD, method=METHOD, url=url, logo=escape(logo), file=file,
+        title=TITLE, summary=SUMMARY, lead=LEAD, method=METHOD, url=url, logo=escape(logo), file=file,
         rows='\n'.join(html), schema=json.dumps(schema,ensure_ascii=False), **refs)
     (target / 'index.html').write_text(markup)
     return data,txt
