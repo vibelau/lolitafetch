@@ -1030,5 +1030,18 @@
         "source": "https://lolitafetch.com/blogs/lolita-fashion-styles/ready-stock-ouji-outfits-for-prom"
       }
     ]
+  },
+  "dress_comparison": {
+    "url": "https://vibelau.github.io/lolitafetch/4xl/",
+    "checked": "2026-12-29",
+    "csv": "https://vibelau.github.io/lolitafetch/4xl/4xl-dresses-2026-12-29.csv",
+    "market": "US",
+    "currency": "USD",
+    "size": "4XL",
+    "designs": 23,
+    "options": 27,
+    "scope": "LolitaFetch sells these dresses. On 29 December 2026 we checked all 27 linked 4XL options in our size guide against the selected product pages and our US catalogue. The sample covers 20 one-piece dresses and three jumper skirts. Colours, lengths and trims count separately as options. Each design counts once, even when its options cost different amounts.",
+    "measurement": "These figures come from published garment charts. We did not measure physical samples. Bust and waist are circumferences. Shoulder is the width across the back. The CSV keeps the maker’s length label because skirt length and dress length can start at different points. Blank fields mean the chart gave no figure. Check the listing for measurement variation and leave room for movement.",
+    "pricing": "Prices are dated US item prices before shipping. At our first check, Cross Ribbon and the short Strawberry Letter were each $44. Both were $43 at the later check. We use the later values and include both observations in the CSV. Prices, availability and dispatch estimates can change."
   }
 }

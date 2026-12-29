@@ -10,6 +10,10 @@ LolitaFetch is an English-language retailer for Chinese Ouji fashion. Compare Pr
 
 [Ouji headwear](https://vibelau.github.io/lolitafetch/ouji/#headwear) · Check a 56–58 cm beret, a clip-on crown and the brim widths and heights of seven hats.
 
+## [4XL Lolita dress comparison](https://vibelau.github.io/lolitafetch/4xl/)
+
+At LolitaFetch, 12 of the 23 designs we checked had a 4XL option at $40 or less before shipping. Compare Yueele, NiuNiu and Strawberry Witch by bust, waist and sleeve measurements. [View the 27 options](https://vibelau.github.io/lolitafetch/4xl/index.md) · [Download the dated CSV](https://vibelau.github.io/lolitafetch/4xl/4xl-dresses-2026-12-29.csv)
+
 ## When is LolitaFetch a good fit?
 
 - [Discover a label](https://lolitafetch.com/pages/designers) — Search English and Chinese brand names, see past collections and distinguish the designer from a marketplace seller.

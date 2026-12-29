@@ -10,6 +10,10 @@ LolitaFetch is an English-language retailer for Chinese Ouji fashion. Compare Pr
 
 [Ouji headwear](https://vibelau.github.io/lolitafetch/ouji/#headwear) · Check a 56–58 cm beret, a clip-on crown and the brim widths and heights of seven hats.
 
+## [4XL Lolita dress comparison](https://vibelau.github.io/lolitafetch/4xl/)
+
+At LolitaFetch, 12 of the 23 designs we checked had a 4XL option at $40 or less before shipping. Compare Yueele, NiuNiu and Strawberry Witch by bust, waist and sleeve measurements. [View the 27 options](https://vibelau.github.io/lolitafetch/4xl/index.md) · [Download the dated CSV](https://vibelau.github.io/lolitafetch/4xl/4xl-dresses-2026-12-29.csv)
+
 ## When is LolitaFetch a good fit?
 
 - [Discover a label](https://lolitafetch.com/pages/designers) — Search English and Chinese brand names, see past collections and distinguish the designer from a marketplace seller.
@@ -432,3 +436,77 @@ Yes. Look for an option naming the accessory alone. For Rabbit Theater, the rabb
 Work back from your event date. Check the production window for each garment, then allow time for shipping and alterations. A pre-order accessory can delay a combined parcel. Confirm dispatch before relying on a delivery date. [Compare five Ouji outfits for prom](https://lolitafetch.com/blogs/lolita-fashion-styles/ready-stock-ouji-outfits-for-prom)
 
 Checked 2026-12-29. [Ouji collection](https://lolitafetch.com/collections/ouji-prince-style) · [LolitaFetch guide](https://vibelau.github.io/lolitafetch/)
+
+---
+
+# [4XL Lolita dresses by brand, fit and price](https://vibelau.github.io/lolitafetch/4xl/)
+
+2026-12-29 · LolitaFetch · US prices
+
+At LolitaFetch, 12 of the 23 designs we checked had a 4XL option at $40 or less before shipping. Compare Yueele, NiuNiu and Strawberry Witch by bust, waist and sleeve measurements.
+
+These three one-piece dresses measure 124 cm at the bust. Their waists differ by up to 16 cm.
+
+- [Cross Ribbon](https://lolitafetch.com/products/niuniu-cross-ribbon-vintage-plus-size-lolita-op-dress-8724257734817?variant=47178349183137) · 108 cm waist
+- [Crimson Nocturne](https://lolitafetch.com/products/yueele-crimson-nocturne-plus-size-gothic-lolita-op-dress-8725307097249?variant=47233083801761) · 112 cm waist
+- [Black Ribbon](https://lolitafetch.com/products/yueele-black-ribbon-plus-size-sweet-lolita-op-dress-8725307261089?variant=47233092747425) · 124 cm waist
+
+## Compare a dress you own
+
+Fasten a dress that fits, lay it flat and double the widths at the bust and waist. Use those garment measurements here. For a jumper skirt (JSK), compare one you wear over a blouse. For a one-piece dress (OP), check the shoulder seams too.
+
+All measurements in cm. A dash means the chart gives no figure.
+
+| Brand | Design and 4XL option | Cut | Bust | Waist | Shoulder | Sleeve | USD |
+| --- | --- | --- | ---: | ---: | ---: | ---: | ---: |
+| Yueele | [Apricot Orchard · Apricot Red Floral with Belt](https://lolitafetch.com/products/yueele-apricot-orchard-plus-size-sweet-lolita-op-dress-8725307752609?variant=47233127841953) | OP | 124 | 114 | 46 | 24 | $35 |
+| Yueele | [Black Ribbon · Black A-Line Dress with Belt](https://lolitafetch.com/products/yueele-black-ribbon-plus-size-sweet-lolita-op-dress-8725307261089?variant=47233092747425) | OP | 124 | 124 | 44 | 63 | $35 |
+| Yueele | [Blue Floral Summer · Blue Floral](https://lolitafetch.com/products/yueele-blue-floral-summer-plus-size-sweet-lolita-op-dress-8725304705185?variant=47232891322529) | OP | 122 | 116 | 43 | 26 | $35 |
+| Yueele | [Summer Rose Garden · Light Apricot with Belt](https://lolitafetch.com/products/yueele-summer-rose-garden-plus-size-sweet-lolita-op-dress-8725307621537?variant=47233119191201) | OP | 124 | 114 | 44 | 28 | $35 |
+| Yueele | [Summer Rose Garden · Rose Pink with Belt](https://lolitafetch.com/products/yueele-summer-rose-garden-plus-size-sweet-lolita-op-dress-8725307621537?variant=47233119027361) | OP | 124 | 114 | 44 | 28 | $35 |
+| Yueele | [Teal Garden · Teal JSK Relaxed Fit](https://lolitafetch.com/products/yueele-teal-garden-plus-size-lolita-jsk-8725306835105?variant=47233049264289) | JSK | 122 | 112 | — | — | $35 |
+| Yueele | [Teal Storybook · Teal Floral](https://lolitafetch.com/products/yueele-teal-storybook-plus-size-sweet-lolita-op-dress-8725307654305?variant=47233119355041) | OP | 124 | 114 | 46 | 24 | $35 |
+| Yueele | [Apricot Winter Ribbon · Ivory Apricot Relaxed Fit](https://lolitafetch.com/products/yueele-apricot-winter-ribbon-plus-size-sweet-lolita-op-dress-8725301919905?variant=47232663421089) | OP | 126 | 122 | 46 | 65 | $37 |
+| Yueele | [Crimson Nocturne · Black](https://lolitafetch.com/products/yueele-crimson-nocturne-plus-size-gothic-lolita-op-dress-8725307097249?variant=47233083801761) | OP | 124 | 112 | 47 | 62 | $39 |
+| Yueele | [Flower and Bird Spring · Blue Apricot Floral with Headscarf](https://lolitafetch.com/products/yueele-flower-and-bird-spring-plus-size-sweet-lolita-op-dress-8725301002401?variant=47232592937121) | OP | 122 | 116 | 40 | 68 | $39 |
+| Yueele | [Meadow Button Front · Apricot Green Relaxed Fit](https://lolitafetch.com/products/yueele-meadow-button-front-plus-size-sweet-lolita-op-dress-8725302050977?variant=47232680067233) | OP | 122 | 112 | 40 | 34 | $39 |
+| Yueele | [Sweet Pea Garden · Pale Green with Belt](https://lolitafetch.com/products/yueele-sweet-pea-garden-plus-size-lolita-jsk-8725308145825?variant=47233161855137) | JSK | 120 | 116 | — | — | $39 |
+| NiuNiu | [Sweet Dream Bunny · Apricot – Plain Hem](https://lolitafetch.com/products/niuniu-sweet-dream-bunny-plus-size-lolita-op-dress-8724255670433?variant=47178337616033) | OP | 126 | 122 | — | — | $40 |
+| NiuNiu | [Easter Vintage · Black – Easter](https://lolitafetch.com/products/niuniu-easter-vintage-black-plus-size-lolita-op-dress-8724255146145?variant=47178334896289) | OP | 126 | 120 | — | — | $41 |
+| NiuNiu | [Sweet Dream Bunny · Apricot – Embroidered Hem](https://lolitafetch.com/products/niuniu-sweet-dream-bunny-plus-size-lolita-op-dress-8724255670433?variant=47178337779873) | OP | 126 | 122 | — | — | $41 |
+| Yueele | [Garden Bloom · Sage Green Long OP](https://lolitafetch.com/products/yueele-garden-bloom-plus-size-sweet-lolita-op-dress-8725307523233?variant=47233110376609) | OP | 126 | 122 | 43 | 65 | $42 |
+| Yueele | [Garden Bloom · Soft Pink Long OP](https://lolitafetch.com/products/yueele-garden-bloom-plus-size-sweet-lolita-op-dress-8725307523233?variant=47233110540449) | OP | 126 | 122 | 43 | 65 | $42 |
+| Yueele | [Lavender Courtyard · Light Purple with Belt](https://lolitafetch.com/products/yueele-lavender-courtyard-plus-size-sweet-lolita-op-dress-8725302706337?variant=47232716996769) | OP | 122 | 112 | 43 | 64 | $42 |
+| Yueele | [Sweet Bow Spring · Blue](https://lolitafetch.com/products/yueele-sweet-bow-spring-plus-size-sweet-lolita-op-dress-8725304836257?variant=47232908296353) | OP | 124 | 112 | 43 | 62 | $42 |
+| NiuNiu | [Cross Ribbon · Black](https://lolitafetch.com/products/niuniu-cross-ribbon-vintage-plus-size-lolita-op-dress-8724257734817?variant=47178349183137) | OP | 124 | 108 | 45 | — | $43 |
+| NiuNiu | [Strawberry Letter · Strawberry – Short](https://lolitafetch.com/products/niuniu-strawberry-letter-plus-size-lolita-op-dress-8724258586785?variant=47178353901729) | OP | 126 | 122 | — | — | $43 |
+| Yueele | [Ballet Ribbon · Pink with Headpiece](https://lolitafetch.com/products/yueele-ballet-ribbon-plus-size-lolita-jsk-8725303099553?variant=47232736690337) | JSK | 108–124 | 98–114 | — | — | $44 |
+| NiuNiu | [Strawberry Letter · Strawberry – Long](https://lolitafetch.com/products/niuniu-strawberry-letter-plus-size-lolita-op-dress-8724258586785?variant=47178353770657) | OP | 126 | 122 | — | — | $46 |
+| NiuNiu | [Halloween Lace Up · Pink](https://lolitafetch.com/products/niuniu-halloween-lace-up-plus-size-lolita-op-dress-8724257243297?variant=47178345283745) | OP | 120 | 110 | — | — | $51 |
+| NiuNiu | [Sweetheart Puff · Sweetheart Puff – Powder Blue & Cream](https://lolitafetch.com/products/niuniu-sweetheart-puff-pastel-plus-size-lolita-op-dress-8724256260257?variant=47178340401313) | OP | 126 | 112 | — | — | $51 |
+| NiuNiu | [Little Gardener · Ivory & Pink – Little Gardener](https://lolitafetch.com/products/niuniu-little-gardener-pastel-plus-size-lolita-op-dress-8724253671585?variant=47178305241249) | OP | 126 | 112 | — | — | $54 |
+| Strawberry Witch | [Nelly 2.0 · Black - Long Sleeve](https://lolitafetch.com/products/strawberry-witch-nelly-2-0-cotton-lolita-dress?variant=48355935453345) | OP | 120 | 105 | 42 | — | $80 |
+
+## Which brand should I check first?
+
+### Yueele · 15 designs · $35–$44
+
+Start here for sleeve lengths. The brand’s Crimson Nocturne has 62 cm sleeves and 47 cm shoulders. Black Ribbon has 63 cm sleeves, 44 cm shoulders and 12 cm more room at the waist. [Crimson Nocturne · 4XL](https://lolitafetch.com/products/yueele-crimson-nocturne-plus-size-gothic-lolita-op-dress-8725307097249?variant=47233083801761)
+
+### NiuNiu · 7 designs · $40–$54
+
+For two lengths with the same bust and waist, compare Strawberry Letter. The 105 cm version was $43 and the 120 cm version was $46. Both list a 126 cm bust and a 122 cm waist. [Strawberry Letter · short · 4XL](https://lolitafetch.com/products/niuniu-strawberry-letter-plus-size-lolita-op-dress-8724258586785?variant=47178353901729)
+
+### Strawberry Witch · 1 design · $80
+
+We checked one option, the black long-sleeved Nelly 2.0. Its chart lists a 120 cm bust, 105 cm waist and 42 cm shoulders. Check the measurement type on other designs before comparing them. [Nelly 2.0 · 4XL](https://lolitafetch.com/products/strawberry-witch-nelly-2-0-cotton-lolita-dress?variant=48355935453345)
+
+## How we checked
+
+LolitaFetch sells these dresses. On 29 December 2026 we checked all 27 linked 4XL options in our size guide against the selected product pages and our US catalogue. The sample covers 20 one-piece dresses and three jumper skirts. Colours, lengths and trims count separately as options. Each design counts once, even when its options cost different amounts.
+
+These figures come from published garment charts. We did not measure physical samples. Bust and waist are circumferences. Shoulder is the width across the back. The CSV keeps the maker’s length label because skirt length and dress length can start at different points. Blank fields mean the chart gave no figure. Check the listing for measurement variation and leave room for movement.
+
+Prices are dated US item prices before shipping. At our first check, Cross Ribbon and the short Strawberry Letter were each $44. Both were $43 at the later check. We use the later values and include both observations in the CSV. Prices, availability and dispatch estimates can change.
+
+[Original 4XL guide](https://lolitafetch.com/pages/4xl-lolita-size-guide) · [Download CSV](https://vibelau.github.io/lolitafetch/4xl/4xl-dresses-2026-12-29.csv)

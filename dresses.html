@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>4XL Lolita dresses by brand, fit and price | LolitaFetch</title>
+<meta name="description" content="$summary">
+<link rel="canonical" href="$base">
+<link rel="icon" href="$logo">
+<link rel="stylesheet" href="../guide.css">
+<link rel="stylesheet" href="dresses.css">
+<link rel="alternate" type="text/markdown" href="${base}index.md" title="Read as Markdown">
+<link rel="alternate" type="text/csv" href="${base}$csvfile" title="Download the 4XL data">
+<meta property="og:type" content="article">
+<meta property="og:title" content="$title">
+<meta property="og:url" content="$base">
+<meta property="og:description" content="$summary">
+<script type="application/ld+json">$schema</script>
+<script defer src="filter.js"></script>
+</head>
+<body class="dresses">
+<a class="skip" href="#compare">Skip to the dresses</a>
+<header class="wrap bar">
+<a class="logo" href="../" aria-label="LolitaFetch guide"><svg viewBox="70 142 300 217" aria-hidden="true"><image href="$logo" width="500" height="500"/></svg></a>
+<a href="../#fit">← Fit guide</a>
+<a class="ref" href="$csvfile" download>Download CSV ↓</a>
+</header>
+<main>
+<section class="band"><div class="wrap overview">
+<div><p class="kicker"><span>US prices · <time datetime="$date">29 Dec 2026</time></span></p>
+<h1>4XL Lolita dresses <em>by fit and price</em></h1>
+<p>$lead</p>
+<div class="actions"><a class="button" href="#compare">Compare dresses ↓</a><a class="under" href="#method">How we checked</a></div>
+</div>
+<figure><figcaption>Same bust, different waist</figcaption>
+<p>$example</p>
+<div class="plot">$plot</div>
+<small>4XL waist · Scale from 104 to 128 cm</small>
+</figure>
+</div></section>
+<section class="wrap browse" id="compare" aria-labelledby="compare-title">
+<h2 id="compare-title">Compare a dress you own</h2>
+<p id="measure-help">$help</p>
+<div id="controls" hidden>
+<div class="filters">
+<label>Brand<select id="brand"><option value="">All brands</option>$brands</select></label>
+<label>Cut<select id="cut"><option value="">All dresses</option><option value="OP">One-piece (OP)</option><option value="JSK">Jumper skirt (JSK)</option></select></label>
+<label>Max price (USD)<input type="text" inputmode="decimal" autocomplete="off" id="price" placeholder="Any" aria-describedby="measure-help"></label>
+<label>Units<select id="units"><option value="cm">cm</option><option value="in">inches</option></select></label>
+<label>Min bust (<span class="unit">cm</span>)<input type="text" inputmode="decimal" autocomplete="off" id="bust" placeholder="Any" aria-describedby="measure-help"></label>
+<label>Min waist (<span class="unit">cm</span>)<input type="text" inputmode="decimal" autocomplete="off" id="waist" placeholder="Any" aria-describedby="measure-help"></label>
+</div>
+<p class="note">Filters use the displayed figures and the lower end of each range. Inches are rounded to two decimals. Your measurements stay in your browser.</p>
+</div>
+<div class="summary"><strong id="found" role="status">$count</strong><button hidden type="button" id="clear">Reset filters</button></div>
+<p id="advice" hidden></p>
+<table id="dresses">
+<caption>Lowest item price first · Measurements in <span class="unit">cm</span> · A dash means the chart gives no figure. Choose a listing to check current terms.</caption>
+<thead><tr><th scope="col">Brand and dress</th><th scope="col">Bust</th><th scope="col">Waist</th><th scope="col">Shoulder</th><th scope="col">Sleeve</th><th scope="col">USD</th></tr></thead>
+<tbody>$rows</tbody></table>
+</section>
+<section class="wrap reference" id="brands"><h2>Which brand should I check first?</h2><dl>$notes</dl></section>
+<section class="wrap method" id="method">
+<h2>How we checked</h2>
+$method
+<div class="files">
+<a href="$csvfile" download>All 27 options <span>CSV ↓</span></a>
+<a href="index.md">Text and sources <span>Markdown ↗</span></a>
+<a href="$storeguide">Original 4XL size guide <span>Shop ↗</span></a>
+</div>
+</section>
+</main>
+<footer class="wrap"><span>LolitaFetch · Lolita Ltd.</span><a href="../">Main guide</a><a href="#compare">Back to dresses ↑</a></footer>
+</body>
+</html>

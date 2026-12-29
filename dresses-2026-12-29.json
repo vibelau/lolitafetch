@@ -1,0 +1,643 @@
+[
+  {
+    "design": "Apricot Orchard",
+    "brand": "Yueele",
+    "cut": "OP",
+    "option": "Apricot Red Floral with Belt",
+    "usd": 35,
+    "bust_cm": [
+      124,
+      124
+    ],
+    "waist_cm": [
+      114,
+      114
+    ],
+    "shoulder_cm": 46,
+    "sleeve_cm": 24,
+    "length_field": "length",
+    "length_cm": [
+      105,
+      105
+    ],
+    "url": "https://lolitafetch.com/products/yueele-apricot-orchard-plus-size-sweet-lolita-op-dress-8725307752609?variant=47233127841953"
+  },
+  {
+    "design": "Black Ribbon",
+    "brand": "Yueele",
+    "cut": "OP",
+    "option": "Black A-Line Dress with Belt",
+    "usd": 35,
+    "bust_cm": [
+      124,
+      124
+    ],
+    "waist_cm": [
+      124,
+      124
+    ],
+    "shoulder_cm": 44,
+    "sleeve_cm": 63,
+    "length_field": "length",
+    "length_cm": [
+      100,
+      100
+    ],
+    "url": "https://lolitafetch.com/products/yueele-black-ribbon-plus-size-sweet-lolita-op-dress-8725307261089?variant=47233092747425"
+  },
+  {
+    "design": "Blue Floral Summer",
+    "brand": "Yueele",
+    "cut": "OP",
+    "option": "Blue Floral",
+    "usd": 35,
+    "bust_cm": [
+      122,
+      122
+    ],
+    "waist_cm": [
+      116,
+      116
+    ],
+    "shoulder_cm": 43,
+    "sleeve_cm": 26,
+    "length_field": "skirt length",
+    "length_cm": [
+      95,
+      95
+    ],
+    "url": "https://lolitafetch.com/products/yueele-blue-floral-summer-plus-size-sweet-lolita-op-dress-8725304705185?variant=47232891322529"
+  },
+  {
+    "design": "Summer Rose Garden",
+    "brand": "Yueele",
+    "cut": "OP",
+    "option": "Light Apricot with Belt",
+    "usd": 35,
+    "bust_cm": [
+      124,
+      124
+    ],
+    "waist_cm": [
+      114,
+      114
+    ],
+    "shoulder_cm": 44,
+    "sleeve_cm": 28,
+    "length_field": "length",
+    "length_cm": [
+      114,
+      114
+    ],
+    "url": "https://lolitafetch.com/products/yueele-summer-rose-garden-plus-size-sweet-lolita-op-dress-8725307621537?variant=47233119191201"
+  },
+  {
+    "design": "Summer Rose Garden",
+    "brand": "Yueele",
+    "cut": "OP",
+    "option": "Rose Pink with Belt",
+    "usd": 35,
+    "bust_cm": [
+      124,
+      124
+    ],
+    "waist_cm": [
+      114,
+      114
+    ],
+    "shoulder_cm": 44,
+    "sleeve_cm": 28,
+    "length_field": "length",
+    "length_cm": [
+      114,
+      114
+    ],
+    "url": "https://lolitafetch.com/products/yueele-summer-rose-garden-plus-size-sweet-lolita-op-dress-8725307621537?variant=47233119027361"
+  },
+  {
+    "design": "Teal Garden",
+    "brand": "Yueele",
+    "cut": "JSK",
+    "option": "Teal JSK Relaxed Fit",
+    "usd": 35,
+    "bust_cm": [
+      122,
+      122
+    ],
+    "waist_cm": [
+      112,
+      112
+    ],
+    "shoulder_cm": null,
+    "sleeve_cm": null,
+    "length_field": null,
+    "length_cm": [
+      null,
+      null
+    ],
+    "url": "https://lolitafetch.com/products/yueele-teal-garden-plus-size-lolita-jsk-8725306835105?variant=47233049264289"
+  },
+  {
+    "design": "Teal Storybook",
+    "brand": "Yueele",
+    "cut": "OP",
+    "option": "Teal Floral",
+    "usd": 35,
+    "bust_cm": [
+      124,
+      124
+    ],
+    "waist_cm": [
+      114,
+      114
+    ],
+    "shoulder_cm": 46,
+    "sleeve_cm": 24,
+    "length_field": "length",
+    "length_cm": [
+      105,
+      105
+    ],
+    "url": "https://lolitafetch.com/products/yueele-teal-storybook-plus-size-sweet-lolita-op-dress-8725307654305?variant=47233119355041"
+  },
+  {
+    "design": "Apricot Winter Ribbon",
+    "brand": "Yueele",
+    "cut": "OP",
+    "option": "Ivory Apricot Relaxed Fit",
+    "usd": 37,
+    "bust_cm": [
+      126,
+      126
+    ],
+    "waist_cm": [
+      122,
+      122
+    ],
+    "shoulder_cm": 46,
+    "sleeve_cm": 65,
+    "length_field": "length",
+    "length_cm": [
+      102,
+      102
+    ],
+    "url": "https://lolitafetch.com/products/yueele-apricot-winter-ribbon-plus-size-sweet-lolita-op-dress-8725301919905?variant=47232663421089"
+  },
+  {
+    "design": "Crimson Nocturne",
+    "brand": "Yueele",
+    "cut": "OP",
+    "option": "Black",
+    "usd": 39,
+    "bust_cm": [
+      124,
+      124
+    ],
+    "waist_cm": [
+      112,
+      112
+    ],
+    "shoulder_cm": 47,
+    "sleeve_cm": 62,
+    "length_field": "length",
+    "length_cm": [
+      110,
+      110
+    ],
+    "url": "https://lolitafetch.com/products/yueele-crimson-nocturne-plus-size-gothic-lolita-op-dress-8725307097249?variant=47233083801761"
+  },
+  {
+    "design": "Flower and Bird Spring",
+    "brand": "Yueele",
+    "cut": "OP",
+    "option": "Blue Apricot Floral with Headscarf",
+    "usd": 39,
+    "bust_cm": [
+      122,
+      122
+    ],
+    "waist_cm": [
+      116,
+      116
+    ],
+    "shoulder_cm": 40,
+    "sleeve_cm": 68,
+    "length_field": "length",
+    "length_cm": [
+      121,
+      121
+    ],
+    "url": "https://lolitafetch.com/products/yueele-flower-and-bird-spring-plus-size-sweet-lolita-op-dress-8725301002401?variant=47232592937121"
+  },
+  {
+    "design": "Meadow Button Front",
+    "brand": "Yueele",
+    "cut": "OP",
+    "option": "Apricot Green Relaxed Fit",
+    "usd": 39,
+    "bust_cm": [
+      122,
+      122
+    ],
+    "waist_cm": [
+      112,
+      112
+    ],
+    "shoulder_cm": 40,
+    "sleeve_cm": 34,
+    "length_field": "length",
+    "length_cm": [
+      116,
+      116
+    ],
+    "url": "https://lolitafetch.com/products/yueele-meadow-button-front-plus-size-sweet-lolita-op-dress-8725302050977?variant=47232680067233"
+  },
+  {
+    "design": "Sweet Pea Garden",
+    "brand": "Yueele",
+    "cut": "JSK",
+    "option": "Pale Green with Belt",
+    "usd": 39,
+    "bust_cm": [
+      120,
+      120
+    ],
+    "waist_cm": [
+      116,
+      116
+    ],
+    "shoulder_cm": null,
+    "sleeve_cm": null,
+    "length_field": "skirt length",
+    "length_cm": [
+      116,
+      116
+    ],
+    "url": "https://lolitafetch.com/products/yueele-sweet-pea-garden-plus-size-lolita-jsk-8725308145825?variant=47233161855137"
+  },
+  {
+    "design": "Sweet Dream Bunny",
+    "brand": "NiuNiu",
+    "cut": "OP",
+    "option": "Apricot – Plain Hem",
+    "usd": 40,
+    "bust_cm": [
+      126,
+      126
+    ],
+    "waist_cm": [
+      122,
+      122
+    ],
+    "shoulder_cm": null,
+    "sleeve_cm": null,
+    "length_field": "dress length",
+    "length_cm": [
+      91,
+      91
+    ],
+    "url": "https://lolitafetch.com/products/niuniu-sweet-dream-bunny-plus-size-lolita-op-dress-8724255670433?variant=47178337616033"
+  },
+  {
+    "design": "Easter Vintage",
+    "brand": "NiuNiu",
+    "cut": "OP",
+    "option": "Black – Easter",
+    "usd": 41,
+    "bust_cm": [
+      126,
+      126
+    ],
+    "waist_cm": [
+      120,
+      120
+    ],
+    "shoulder_cm": null,
+    "sleeve_cm": null,
+    "length_field": "dress length",
+    "length_cm": [
+      102,
+      102
+    ],
+    "url": "https://lolitafetch.com/products/niuniu-easter-vintage-black-plus-size-lolita-op-dress-8724255146145?variant=47178334896289"
+  },
+  {
+    "design": "Sweet Dream Bunny",
+    "brand": "NiuNiu",
+    "cut": "OP",
+    "option": "Apricot – Embroidered Hem",
+    "usd": 41,
+    "bust_cm": [
+      126,
+      126
+    ],
+    "waist_cm": [
+      122,
+      122
+    ],
+    "shoulder_cm": null,
+    "sleeve_cm": null,
+    "length_field": "dress length",
+    "length_cm": [
+      91,
+      91
+    ],
+    "url": "https://lolitafetch.com/products/niuniu-sweet-dream-bunny-plus-size-lolita-op-dress-8724255670433?variant=47178337779873"
+  },
+  {
+    "design": "Garden Bloom",
+    "brand": "Yueele",
+    "cut": "OP",
+    "option": "Sage Green Long OP",
+    "usd": 42,
+    "bust_cm": [
+      126,
+      126
+    ],
+    "waist_cm": [
+      122,
+      122
+    ],
+    "shoulder_cm": 43,
+    "sleeve_cm": 65,
+    "length_field": "length",
+    "length_cm": [
+      118,
+      118
+    ],
+    "url": "https://lolitafetch.com/products/yueele-garden-bloom-plus-size-sweet-lolita-op-dress-8725307523233?variant=47233110376609"
+  },
+  {
+    "design": "Garden Bloom",
+    "brand": "Yueele",
+    "cut": "OP",
+    "option": "Soft Pink Long OP",
+    "usd": 42,
+    "bust_cm": [
+      126,
+      126
+    ],
+    "waist_cm": [
+      122,
+      122
+    ],
+    "shoulder_cm": 43,
+    "sleeve_cm": 65,
+    "length_field": "length",
+    "length_cm": [
+      118,
+      118
+    ],
+    "url": "https://lolitafetch.com/products/yueele-garden-bloom-plus-size-sweet-lolita-op-dress-8725307523233?variant=47233110540449"
+  },
+  {
+    "design": "Lavender Courtyard",
+    "brand": "Yueele",
+    "cut": "OP",
+    "option": "Light Purple with Belt",
+    "usd": 42,
+    "bust_cm": [
+      122,
+      122
+    ],
+    "waist_cm": [
+      112,
+      112
+    ],
+    "shoulder_cm": 43,
+    "sleeve_cm": 64,
+    "length_field": "skirt length",
+    "length_cm": [
+      110,
+      110
+    ],
+    "url": "https://lolitafetch.com/products/yueele-lavender-courtyard-plus-size-sweet-lolita-op-dress-8725302706337?variant=47232716996769"
+  },
+  {
+    "design": "Sweet Bow Spring",
+    "brand": "Yueele",
+    "cut": "OP",
+    "option": "Blue",
+    "usd": 42,
+    "bust_cm": [
+      124,
+      124
+    ],
+    "waist_cm": [
+      112,
+      112
+    ],
+    "shoulder_cm": 43,
+    "sleeve_cm": 62,
+    "length_field": "length",
+    "length_cm": [
+      109,
+      109
+    ],
+    "url": "https://lolitafetch.com/products/yueele-sweet-bow-spring-plus-size-sweet-lolita-op-dress-8725304836257?variant=47232908296353"
+  },
+  {
+    "design": "Cross Ribbon",
+    "brand": "NiuNiu",
+    "cut": "OP",
+    "option": "Black",
+    "usd": 43,
+    "bust_cm": [
+      124,
+      124
+    ],
+    "waist_cm": [
+      108,
+      108
+    ],
+    "shoulder_cm": 45,
+    "sleeve_cm": null,
+    "length_field": "dress length",
+    "length_cm": [
+      100,
+      100
+    ],
+    "url": "https://lolitafetch.com/products/niuniu-cross-ribbon-vintage-plus-size-lolita-op-dress-8724257734817?variant=47178349183137",
+    "price_history": [
+      {
+        "observed_at": "2026-12-29T03:45:55Z",
+        "usd": 44
+      },
+      {
+        "observed_at": "2026-12-29T08:18:59Z",
+        "usd": 43
+      }
+    ]
+  },
+  {
+    "design": "Strawberry Letter",
+    "brand": "NiuNiu",
+    "cut": "OP",
+    "option": "Strawberry – Short",
+    "usd": 43,
+    "bust_cm": [
+      126,
+      126
+    ],
+    "waist_cm": [
+      122,
+      122
+    ],
+    "shoulder_cm": null,
+    "sleeve_cm": null,
+    "length_field": "short length",
+    "length_cm": [
+      105,
+      105
+    ],
+    "url": "https://lolitafetch.com/products/niuniu-strawberry-letter-plus-size-lolita-op-dress-8724258586785?variant=47178353901729",
+    "price_history": [
+      {
+        "observed_at": "2026-12-29T03:47:05Z",
+        "usd": 44
+      },
+      {
+        "observed_at": "2026-12-29T08:19:07Z",
+        "usd": 43
+      }
+    ]
+  },
+  {
+    "design": "Ballet Ribbon",
+    "brand": "Yueele",
+    "cut": "JSK",
+    "option": "Pink with Headpiece",
+    "usd": 44,
+    "bust_cm": [
+      108,
+      124
+    ],
+    "waist_cm": [
+      98,
+      114
+    ],
+    "shoulder_cm": null,
+    "sleeve_cm": null,
+    "length_field": "length",
+    "length_cm": [
+      80,
+      98
+    ],
+    "url": "https://lolitafetch.com/products/yueele-ballet-ribbon-plus-size-lolita-jsk-8725303099553?variant=47232736690337"
+  },
+  {
+    "design": "Strawberry Letter",
+    "brand": "NiuNiu",
+    "cut": "OP",
+    "option": "Strawberry – Long",
+    "usd": 46,
+    "bust_cm": [
+      126,
+      126
+    ],
+    "waist_cm": [
+      122,
+      122
+    ],
+    "shoulder_cm": null,
+    "sleeve_cm": null,
+    "length_field": "long length",
+    "length_cm": [
+      120,
+      120
+    ],
+    "url": "https://lolitafetch.com/products/niuniu-strawberry-letter-plus-size-lolita-op-dress-8724258586785?variant=47178353770657"
+  },
+  {
+    "design": "Halloween Lace Up",
+    "brand": "NiuNiu",
+    "cut": "OP",
+    "option": "Pink",
+    "usd": 51,
+    "bust_cm": [
+      120,
+      120
+    ],
+    "waist_cm": [
+      110,
+      110
+    ],
+    "shoulder_cm": null,
+    "sleeve_cm": null,
+    "length_field": "dress length",
+    "length_cm": [
+      108,
+      108
+    ],
+    "url": "https://lolitafetch.com/products/niuniu-halloween-lace-up-plus-size-lolita-op-dress-8724257243297?variant=47178345283745"
+  },
+  {
+    "design": "Sweetheart Puff",
+    "brand": "NiuNiu",
+    "cut": "OP",
+    "option": "Sweetheart Puff – Powder Blue & Cream",
+    "usd": 51,
+    "bust_cm": [
+      126,
+      126
+    ],
+    "waist_cm": [
+      112,
+      112
+    ],
+    "shoulder_cm": null,
+    "sleeve_cm": null,
+    "length_field": "dress length",
+    "length_cm": [
+      103,
+      103
+    ],
+    "url": "https://lolitafetch.com/products/niuniu-sweetheart-puff-pastel-plus-size-lolita-op-dress-8724256260257?variant=47178340401313"
+  },
+  {
+    "design": "Little Gardener",
+    "brand": "NiuNiu",
+    "cut": "OP",
+    "option": "Ivory & Pink – Little Gardener",
+    "usd": 54,
+    "bust_cm": [
+      126,
+      126
+    ],
+    "waist_cm": [
+      112,
+      112
+    ],
+    "shoulder_cm": null,
+    "sleeve_cm": null,
+    "length_field": "dress length",
+    "length_cm": [
+      97,
+      97
+    ],
+    "url": "https://lolitafetch.com/products/niuniu-little-gardener-pastel-plus-size-lolita-op-dress-8724253671585?variant=47178305241249"
+  },
+  {
+    "design": "Nelly 2.0",
+    "brand": "Strawberry Witch",
+    "cut": "OP",
+    "option": "Black - Long Sleeve",
+    "usd": 80,
+    "bust_cm": [
+      120,
+      120
+    ],
+    "waist_cm": [
+      105,
+      105
+    ],
+    "shoulder_cm": 42,
+    "sleeve_cm": null,
+    "length_field": "dress length",
+    "length_cm": [
+      114,
+      114
+    ],
+    "url": "https://lolitafetch.com/products/strawberry-witch-nelly-2-0-cotton-lolita-dress?variant=48355935453345"
+  }
+]

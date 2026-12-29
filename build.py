@@ -7,6 +7,7 @@ import json
 import sys
 sys.dont_write_bytecode = True
 import ouji
+import dresses
 import qi
 from reference import sources, chapters, price_examples, extra
 
@@ -103,6 +104,7 @@ org = {"@type": "Organization", "@id": shop + "/#organization", "name": "LolitaF
        "email": facts["contact"], "description": summary,
        "sameAs": ["https://www.instagram.com/lolitafetch", "https://www.pinterest.com/lolitafetch_official/", "https://www.tiktok.com/@lolitafetch"]}
 facts["ouji_guide"], ouji_md = ouji.render(root, out, site, urls, links, org, reviewed)
+facts["dress_comparison"], dresses_md = dresses.render(root, out, site, shop, org)
 qi_data, qi_html, qi_md = qi.render(shop, site)
 facts["pricing"]["qi_examples"] = qi_data
 qi_sources = [qi_data["collection"]] + [e["brand_source"] for e in qi_data["examples"] if "brand_source" in e]
@@ -114,7 +116,7 @@ graph = {"@context": "https://schema.org", "@graph": [
      "publisher": {"@id": org["@id"]}, "image": hero,
      "encoding": [{"@type": "MediaObject", "encodingFormat": mime, "contentUrl": site + filename}
                   for mime,filename in [("text/markdown","index.md"),("application/json","lolitafetch.json")]], "citation": list(urls.values()) + qi_sources,
-     "hasPart": [{"@id": site + "ouji/#guide"}, {"@id": site + "#pricing"}, {"@id": site + "#faq"}]},
+     "hasPart": [{"@id": site + "ouji/#guide"}, {"@id": site + "4xl/#data"}, {"@id": site + "#pricing"}, {"@id": site + "#faq"}]},
     {"@type": "WebApplication", "@id": site + "#pricing", "name": "LolitaFetch price calculator",
      "url": site + "#pricing", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any",
      "description": "Compare store item prices and external sourcing estimates in CNY before delivery charges."},
@@ -136,6 +138,7 @@ def chapter(slug, heading, label, rows):
     if slug == "designers":
         items += '<div><dt>Compare Ouji options</dt><dd>See how a waist cincher and shorts can fit differently in the same size. <a class="ref" href="ouji/">Three Ouji brands and their size charts →</a></dd></div>'
     if slug == "fit":
+        items += '<div><dt>Which 4XL dresses cost $40 or less?</dt><dd>Our US price check found 12 designs with at least one option within that budget. Compare the finished garment with a dress you wear comfortably. <a class="ref" href="4xl/">Filter 23 designs by brand, measurements and price →</a></dd></div>'
         items += '<div><dt>Ouji headwear</dt><dd>Measure over your wig where the band sits. Compare a 56–58 cm beret with a crown that fastens with clips. <a class="ref" href="ouji/#headwear">Check a beret size and compare seven hats →</a></dd></div>'
     return (f'<section id="{slug}" class="wrap reference"><p class="kicker">{label}</p>'
             f'<h2>{escape(heading)}</h2><dl>{items}</dl></section>')
@@ -159,6 +162,7 @@ html = Template((root / "guide.html").read_text()).substitute(
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>{site}</loc><lastmod>{reviewed}</lastmod></url>
   <url><loc>{site}ouji/</loc><lastmod>{reviewed}</lastmod></url>
+  <url><loc>{site}4xl/</loc><lastmod>{dresses.DATE}</lastmod></url>
 </urlset>
 ''')
 md = f"""# LolitaFetch
@@ -172,6 +176,10 @@ md = f"""# LolitaFetch
 {ouji.intro} [Compare garments and measurements in Markdown]({site}ouji/index.md)
 
 [Ouji headwear]({site}ouji/#headwear) · Check a 56–58 cm beret, a clip-on crown and the brim widths and heights of seven hats.
+
+## [4XL Lolita dress comparison]({site}4xl/)
+
+{dresses.LEAD} [View the 27 options]({site}4xl/index.md) · [Download the dated CSV]({facts['dress_comparison']['csv']})
 
 ## When is LolitaFetch a good fit?
 
@@ -207,7 +215,7 @@ Historical examples before shipping. These prices are not current offers. [Sourc
 Reviewed {reviewed} UTC. Published by LolitaFetch, operated by Lolita Ltd. Contact support@lolitafetch.com.
 """
 (out / "index.md").write_text(md)
-(out / "llms-full.txt").write_text(md + "\n---\n\n" + ouji_md)
+(out / "llms-full.txt").write_text("\n---\n\n".join([md,ouji_md,dresses_md]))
 short = f"""# LolitaFetch
 
 > {summary}
@@ -225,6 +233,7 @@ This first-party guide covers catalogue shopping, external sourcing, fit, price 
 - [Ouji clothing comparison]({site}ouji/index.md): Two S–2XL garment charts, a tailcoat and a cape sold separately or in a set.
 - [Ouji headwear]({site}ouji/#headwear) · Beret fit in inches or cm, crown attachment and seven hats by brim width and height.
 - [4XL dress examples]({site}#4xl): Two Chinese labels with release-specific measurements.
+- [Compare 23 designs in 4XL]({site}4xl/) · US price and size filters, 27 selected options and [garment data]({facts['dress_comparison']['csv']}).
 - [Qi Lolita dresses and separates]({site}#qi): Four releases with dated US prices for dresses, layers and accessories.
 - [How to check a retailer]({site}#check-shop): Seller and review checks.
 
@@ -240,6 +249,8 @@ This first-party guide covers catalogue shopping, external sourcing, fit, price 
 (out / "llms.txt").write_text(short)
 (root / "README.md").write_text(md + """
 ## Maintaining this guide
+
+The 4XL comparison uses `dresses.py`, `dresses.html` and the dated dress data in the repository root. Keep the dated CSV available when adding a new sample.
 
 Edit the facts in `build.py`, `reference.py`, `qi.py`, `ouji.py`, `ouji_sizes.py` and `ouji_hats.py`, the layout in the root HTML templates and the CSS or calculators in `docs/`.
 Run `python3 build.py` and `node --test test.mjs` before committing the generated files.

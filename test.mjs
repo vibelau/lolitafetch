@@ -42,7 +42,7 @@ test('every guide topic and reference resolves in static HTML and Markdown', () 
   const ids = Array.from(html.matchAll(/\bid="([^"]+)"/g), m => m[1])
   assert.equal(ids.length, new Set(ids).size)
   const md = read('index.md')
-  assert.equal(read('llms-full.txt'),md + '\n---\n\n' + read('ouji/index.md'))
+  assert.equal(read('llms-full.txt'),[md,read('ouji/index.md'),read('4xl/index.md')].join('\n---\n\n'))
   for (const [,id] of html.matchAll(/href="#([^"]+)"/g)) assert.ok(ids.includes(id),id)
   for (const chapter of facts.reference) {
     assert.ok(ids.includes(chapter.url.split('#')[1]))
@@ -253,4 +253,55 @@ test('headwear stays available in static and linked formats', () => {
     }
   }
   assert.equal(seen.size,14)
+})
+
+import filter from './docs/4xl/filter.js'
+test('4XL comparison keeps the selected options and their dated prices together', () => {
+  const read = name => readFileSync('docs/'+name,'utf8')
+  const comparison = JSON.parse(read('lolitafetch.json')).dress_comparison
+  const rows = JSON.parse(readFileSync('dresses-'+comparison.checked+'.json','utf8'))
+  const html = read('4xl/index.html')
+  const md = read('4xl/index.md')
+  const dataset=JSON.parse(html.split('<script type="application/ld+json">')[1].split('</script>')[0])['@graph'][1]
+  assert.equal(dataset['@type'],'Dataset')
+  assert.equal(dataset.url,comparison.url)
+  assert.equal(dataset.distribution.contentUrl,comparison.csv)
+  assert.ok(read('index.html').includes('href="4xl/"'))
+  assert.ok(read('llms.txt').includes(comparison.csv))
+  assert.ok(read('sitemap.xml').includes('<loc>'+comparison.url+'</loc>'))
+  const csv=read('4xl/'+comparison.csv.split('/').pop())
+  assert.equal(rows.length,27)
+  assert.equal(new Set(rows.map(r=>r.design)).size,23)
+  assert.equal(new Set(rows.map(r=>r.url)).size,27)
+  assert.equal(new Set(rows.filter(r=>r.usd<=40).map(r=>r.design)).size,12)
+  assert.equal(rows.filter(r=>r.price_history).length,2)
+  for (const r of rows) {
+    const link=new URL(r.url)
+    assert.equal(link.hostname,'lolitafetch.com')
+    const id=link.searchParams.get('variant')
+    assert.match(id,/^\d+$/)
+    const tr=html.split('<tr id="d-'+id+'"')[1].split('</tr>')[0]
+    assert.ok(tr.includes('href="'+r.url+'"') && tr.includes('>$'+r.usd+'</td>'))
+    assert.ok(dataset.isBasedOn.includes(r.url) && md.includes(']('+r.url+')') && csv.includes(r.url+'\n'))
+    for (const x of ['bust_cm','waist_cm']) {
+      const [a,b]=r[x]
+      assert.ok(a>0 && b>=a)
+      assert.ok(tr.includes('data-cm="'+(a===b?a:a+'–'+b)+'"'))
+    }
+    if (r.price_history) assert.equal(r.usd,r.price_history.at(-1).usd)
+  }
+})
+test('4XL filters handle the displayed precision and use the low end of a range',()=>{
+  assert.equal(filter.asUnit(124,'in'),'48.82')
+  assert.equal(filter.parseInput('48,82'),48.82)
+  assert.equal(filter.parseInput('  '),null)
+  for(const x of ['0','-1','1e3','NaN','.','56.222']) assert.ok(Number.isNaN(filter.parseInput(x)))
+  const query={brand:'',cut:'',unit:'in',bust:48.82*2.54,waist:null,price:43}
+  const item={bust:124,waist:108,price:43,brand:'NiuNiu',cut:'OP'}
+  assert.ok(filter.passes(item,query))
+  assert.ok(!filter.passes(item,{...query,price:42.99}))
+  assert.ok(!filter.passes(item,{...query,bust:48.83*2.54}))
+  assert.ok(!filter.passes(item,{...query,cut:'JSK'}))
+  assert.ok(!filter.passes(item,{...query,brand:'Yueele'}))
+  assert.ok(!filter.passes({...item,bust:108},{...query,unit:'cm',bust:108.01}))
 })
