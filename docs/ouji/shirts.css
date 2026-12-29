@@ -54,3 +54,28 @@
   .shirt-filters label{font-size:14px}
   :is(#shirt-chart,#short-chart) td span{font-size:13px}
 }
+
+#shirt-cuts p{max-width:78ch}
+#cut-controls{background:var(--soft);border-radius:8px;padding:clamp(14px,2vw,24px)}
+#cut-controls .cut-help{font-size:16px;margin:0 0 14px}
+#cut-controls .shirt-filters{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 24px}
+#cut-controls .shirt-filters+.shirt-filters{margin-top:16px}
+#cut-controls select{text-overflow:ellipsis}
+.cut-results{display:grid;grid-template-columns:1.1fr 1fr;gap:6%;align-items:center;margin:24px 0}
+#cut-table{width:100%;font-variant-numeric:tabular-nums;margin:0}
+#cut-table :is(td,th){padding:9px 6px;white-space:nowrap}
+#cut-table :is(td,th):not(:first-child){text-align:right}
+#cut-table tr>:first-child{padding-left:0}
+#cut-table tr>:last-child{padding-right:6px;background:var(--soft);color:var(--rose);font-weight:500}
+#cut-table tfoot th,#cut-table thead th{font-weight:500}
+.cut-links .ref{display:flex;align-items:center;min-height:46px;padding:8px 0;width:fit-content}
+#shirt-cuts .shirt-tip,#cut-summary{font-size:16px;color:var(--muted)}
+@media(max-width:800px){
+  .cut-results{grid-template-columns:minmax(0,1fr);gap:16px}
+  #cut-summary{margin:8px 0}
+  #cut-controls .shirt-filters{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:420px){
+  #cut-table{font-size:14px}
+  #cut-table :is(td,th){padding-inline:2px}
+}

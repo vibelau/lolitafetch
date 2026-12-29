@@ -180,7 +180,7 @@ def chapter(slug, heading, label, rows):
         items += '<div><dt>Compare Ouji options</dt><dd>See how a waist cincher and shorts can fit differently in the same size. <a class="ref" href="ouji/">Three Ouji brands and their size charts →</a><a class="ref" href="ouji/#neckwear">Buy a jabot or brooch separately and check which shirts include one →</a></dd></div>'
     if slug == "fit":
         items += '<div><dt>Blouses under a jumper skirt</dt><dd>Two size L blouses differ by 24 cm in length. Check where the hem will sit under your dress. <a class="ref" href="4xl/#blouses">Compare seven blouse options and a gifted review →</a></dd></div>'
-        items += '<div><dt>Ouji shirt sizes</dt><dd>Six shirts with 38 cm shoulders have chest measurements from 90 to 114 cm. Compare them with a buttoned shirt you wear comfortably. <a class="ref" href="ouji/#shirts">Filter 30 shirt options in inches or centimetres →</a></dd></div>'
+        items += '<div><dt>Ouji shirt sizes</dt><dd>Eight options with 38 cm shoulders range from 90 to 114 cm around the chest. <a class="ref" href="ouji/#shirts">Filter 46 shirt options →</a> <a class="ref" href="ouji/#shirt-cuts">Compare two shirts side by side →</a></dd></div>'
         items += '<div><dt>Which 4XL dresses cost $40 or less?</dt><dd>Our US price check found 12 designs with at least one option within that budget. Compare the finished garment with a dress you wear comfortably. <a class="ref" href="4xl/">Filter 23 designs by brand, measurements and price →</a></dd></div>'
         items += '<div><dt>Ouji headwear</dt><dd>Measure over your wig where the band sits. Compare a 56–58 cm beret with a crown that fastens with clips. <a class="ref" href="ouji/#headwear">Check a beret size and compare seven hats →</a></dd></div>'
         items += '<div><dt>What if I need a larger size?</dt><dd>Two 5XL dresses with a 110 cm waist differ by 10 cm at the bust. <a class="ref" href="4xl/#extended">Compare 4XL and 5XL charts →</a><a class="ref" href="4xl/#six-xl">Check four 6XL options and what to ask before ordering →</a></dd></div>'
@@ -234,7 +234,7 @@ md = f"""# LolitaFetch
 
 [Ouji set calculator]({site}ouji/#set-cost) · Find a set with a vest, shorts or other pieces. Compare all 15 outfits and open 43 separate options in size M. [US price comparison]({facts['ouji_guide']['set_prices']['csv']}) · [All 58 options]({facts['ouji_guide']['set_prices']['selections_csv']})
 
-[Ouji shirt size finder]({site}ouji/#shirts) · Compare 30 choices from four brands by shoulder, chest, waist and sleeve. [Download measurements in both units]({facts['ouji_guide']['shirts']['csv']})
+[Ouji shirt size finder]({site}ouji/#shirts) · Compare 46 options from four brands by shoulder, chest, waist and sleeve. [Compare any two shirts]({site}ouji/#shirt-cuts). [Download measurements in both units]({facts['ouji_guide']['shirts']['csv']})
 
 ## [4XL Lolita dress comparison]({site}4xl/)
 
@@ -306,7 +306,7 @@ This first-party guide covers catalogue shopping, external sourcing, fit, price 
 - [Ouji jabots and brooches]({site}ouji/#neckwear) · Compare individual pieces with a shirt that includes a detachable jabot.
 - [Ouji outfits and separates]({site}ouji/#whole-outfit) · Rabbit Theater pieces, Alice in Time and Knight’s Code sets, and a standalone white jabot.
 - [Ouji set calculator]({site}ouji/#set-cost) · [15 outfit comparisons]({facts['ouji_guide']['set_prices']['csv']}) and [58 exact set and piece options]({facts['ouji_guide']['set_prices']['selections_csv']}) with size M prices in US dollars.
-- [Ouji shirt size finder]({site}ouji/#shirts) · Seven shirts from XS to 2XL, with 30 specific options and [measurements in cm and inches]({facts['ouji_guide']['shirts']['csv']}).
+- [Ouji shirt size finder]({site}ouji/#shirts) · Ten designs from XS to 2XL, with [46 options to compare side by side]({site}ouji/#shirt-cuts) and [measurements in cm and inches]({facts['ouji_guide']['shirts']['csv']}).
 - [4XL dress examples]({site}#4xl): Two Chinese labels with release-specific measurements.
 - [Compare 23 designs in 4XL]({site}4xl/) · US price and size filters, 27 selected options and [garment data]({facts['dress_comparison']['csv']}).
 - [4XL and 5XL size charts]({site}4xl/#extended) · Three designs with garment measurements, plus [four 6XL options]({site}4xl/#six-xl) with incomplete fit data.

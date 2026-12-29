@@ -45,7 +45,7 @@ def render(root, base, source, shirts):
             options.append(('See 14 jabots and brooches in photos',source))
             options.append(('Compare a jabot or brooch with delivery',base.removesuffix('ouji/')+'#compare'))
         if anchor == 'long-sleeves':
-            options.append(('Compare 30 shirt sizes',shirts['url']))
+            options.append(('Compare 46 shirt options',shirts['url']))
         questions.append(dict(question=title,answer=answer,source=source,options=keys))
         links = ''.join(f'<a class="ref" href="{escape(url.removeprefix(base))}">{escape(label)} {"↓" if url.startswith(base) else "↗"}</a>' for label,url in options)
         text = ' · '.join(f'[{label}]({url})' for label,url in options)

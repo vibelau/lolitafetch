@@ -2,6 +2,7 @@
   <p class="kicker">Shirt measurements · XS to 2XL</p>
   <h2 id="shirt-heading">$title</h2>
   <p>$intro</p>
+  <div class="shirt-actions"><a class="ref" href="#shirt-cuts">Compare two shirts side by side ↓</a></div>
   <details>
     <summary>How to measure a shirt and read the chart</summary>
     <p>$how</p>
@@ -22,15 +23,49 @@
       <span id="shirt-count" role="status" aria-live="polite" aria-atomic="true"></span>
     </div>
   </div>
-  <p class="shirt-tip">Choose a linked size to open that colour and cut. A dash marks an unreported measurement. Read the row for your size in the product chart. The short example above the selector may describe a different size.</p>
+  <p class="shirt-tip">Each link opens the selected shirt. The store can show an S example above the size selector even when you choose M or L. Open Size &amp; fit and read your row. A dash marks a missing measurement.</p>
+  <p class="shirt-tip">$prices</p>
   <table id="shirt-chart">
     <caption>Ouji shirt measurements in <span id="shirt-units">cm</span> · 29 December 2026</caption>
     <thead><tr><th scope="col">Brand, shirt and size</th>$headings</tr></thead>
     <tbody>$body</tbody>
   </table>
   <div class="shirt-actions"><a href="#shirts" class="ref">Back to shirt sizes ↑</a>
-    <a class="ref" href="$file" download>Download all 30 options in cm and inches (CSV)</a></div>
+    <a class="ref" href="$file" download>Download all 46 options with prices, cm and inches (CSV)</a></div>
   <p>$neck <a class="ref" href="$guide">Compare shirts and separate neckwear ↗</a></p>
   <p>In Bunny Ear Meteorite M, the 108 cm shirt goes under a 96 cm vest. <a class="ref" href="https://lolitafetch.com/pages/ouji-set-size-chart">Check the vest chest and shorts waist by size ↗</a></p>
   <div class="shirt-actions"><a class="ref" href="#neckwear">Check which price includes a jabot ↑</a></div>
+</section>
+<section id="shirt-cuts" class="wrap reference" aria-labelledby="cut-heading">
+  <p class="kicker">Ouji shirt comparison</p>
+  <h2 id="cut-heading">How do the two shirt cuts compare?</h2>
+  <p>$pair_note</p>
+  <div id="cut-controls" hidden>
+    <p class="cut-help">Choose a matched pair or pick any two shirts below. For a matched pair, A opens the women’s cut and B opens the men’s cut.</p>
+    <div class="shirt-filters">
+      <label>Compare women’s and men’s cuts
+        <select id="cut-pair"><option value="" disabled>Custom comparison</option>$pair_choices</select>
+      </label>
+      <label>Units<select id="cut-unit"><option value="cm">Centimetres</option><option value="in">Inches</option></select></label>
+    </div>
+    <div class="shirt-filters">
+      <label>Shirt A<select id="cut-a"></select></label>
+      <label>Shirt B<select id="cut-b"></select></label>
+    </div>
+  </div>
+  <div class="cut-results">
+    <table id="cut-table">
+      <caption id="cut-caption">Garment measurements in cm · B minus A</caption>
+      <thead><tr><th scope="col">Measure</th><th scope="col">A</th><th scope="col">B</th><th scope="col">Change</th></tr></thead>
+      <tbody>$comparison</tbody>
+      <tfoot><tr><th scope="row">US price</th><td>$$25</td><td>$$25</td><td>$$0</td></tr></tfoot>
+    </table>
+    <div class="cut-links">
+      <a class="ref" id="cut-open-a" href="$link_a">A · Black Dragon · Red · L ↗</a>
+      <a class="ref" id="cut-open-b" href="$link_b">B · Black Dragon · Red · L (Men) ↗</a>
+      <p id="cut-summary" role="status" aria-live="polite" aria-atomic="true">Shirt B measures 3.5 cm more across the shoulders and 2 cm more around the chest.</p>
+    </div>
+  </div>
+  <p class="shirt-tip">Compare with a buttoned shirt laid flat. Double the flat chest and waist widths. Keep the shoulder width as measured. Princess Chronicles allows 2–4 cm of variation. A dash means the chart omits a value. $prices</p>
+  <div class="shirt-actions"><a class="ref" href="#shirts">All 46 options ↑</a><a class="ref" href="$pair_source">Read the size M guide ↗</a></div>
 </section>

@@ -563,7 +563,7 @@ test('coats and trousers stay independent when the matching size is absent', () 
   assert.deepEqual(m.map(r=>r.cm.chest),['91','99'])
   assert.deepEqual(rows.filter(r=>r.style==='Lost Alice').map(r=>r.usd),Array(8).fill(108))
 })
-test('all 30 shirt options and 148 measurements are available without scripts', () => {
+test('all 46 shirts, 220 garment measurements and US prices are available without scripts', () => {
   const read = name => readFileSync('docs/'+name, 'utf8')
   const {shirts} = JSON.parse(read('lolitafetch.json')).ouji_guide
   const page = read('ouji/index.html')
@@ -575,36 +575,50 @@ test('all 30 shirt options and 148 measurements are available without scripts', 
   assert.equal(dataset.isPartOf,undefined)
   assert.equal(dataset['@id'],shirts.url)
   assert.equal(dataset.distribution.contentUrl,shirts.csv)
-  assert.equal(dataset.isBasedOn.length,8)
-  assert.equal(dataset.variableMeasured.length,5)
+  assert.equal(dataset.isBasedOn.length,11)
+  assert.equal(dataset.variableMeasured.length,6)
   const section = page.split('<section id="shirts"')[1].split('</section>')[0]
   const md = read('ouji/index.md')
   assert.ok(read('llms.txt').includes(shirts.url) && read('index.md').includes(shirts.csv))
   assert.ok(read('index.html').includes('href="ouji/#shirts"'))
   const csv = read('ouji/'+shirts.csv.split('/').at(-1)).trim().split('\n').slice(1)
   const table = section.split('<tbody>')[1].split('</tbody>')[0].split('\n')
-  assert.equal(shirts.options.length,30)
-  assert.equal(new Set(shirts.options.map(r=>r.url)).size,30)
-  assert.equal(table.length,30)
-  assert.equal(csv.length,30)
+  assert.equal(shirts.options.length,46)
+  assert.equal(new Set(shirts.options.map(r=>r.url)).size,46)
+  assert.equal(table.length,46)
+  assert.equal(csv.length,46)
   let total = 0
   for (const [i,r] of shirts.options.entries()) {
     const link = new URL(r.url)
     assert.equal(link.origin,'https://lolitafetch.com')
     assert.match(link.search,/^\?variant=\d+$/)
     assert.ok(table[i].includes('href="'+r.url+'"') && article.citation.includes(r.url))
-    const title = r.style+' · '+r.colour+' · '+r.size
+    const title = [r.style,r.colour,r.size].filter(Boolean).join(' · ')
     assert.ok(table[i].includes(title.replaceAll('&','&amp;')))
     const values = [r.cm.shoulder,r.cm.bust,r.cm.waist,r.cm.sleeve,r.cm.length]
     const pairs = values.map(n=>n==null?['','']:[String(n),(n/2.54).toFixed(1)])
-    assert.deepEqual(csv[i].split(','),[shirts.observed,r.brand,r.style,r.colour,r.size,...pairs.flat(),r.url])
+    assert.deepEqual(csv[i].split(','),[shirts.observed,r.brand,r.style,r.colour,r.size,...pairs.flat(),String(r.usd),r.url])
+    assert.ok(table[i].includes('data-usd="'+r.usd+'"') && table[i].includes(' · $'+r.usd+'</small>'))
     const markers = Array.from(table[i].matchAll(/data-cm="([^"]*)" data-in="([^"]*)"/g),m=>[m[1],m[2]])
     assert.deepEqual(markers,pairs)
-    const row = '| ['+r.brand+' · '+title+']('+r.url+') | '+pairs.map(([cm,inch])=>cm?cm+' / '+inch:'—').join(' | ')+' |'
+    const row = '| ['+r.brand+' · '+title+']('+r.url+') | '+pairs.map(([cm,inch])=>cm?cm+' / '+inch:'—').join(' | ')+' | $'+r.usd+' |'
     assert.ok(md.includes(row))
     total += values.filter(n=>n!==null).length
   }
-  assert.equal(total,148)
+  assert.equal(total,220)
+  const archive=JSON.parse(readFileSync('shirts-2026-12-29.json','utf8'))
+  assert.equal(archive.length,30)
+  const first=read('ouji/shirts-2026-12-29.csv').trim().split('\n').slice(1)
+  assert.equal(first.length,30)
+  let originalCount=0
+  for(const [i,item] of archive.entries()){
+    const idx=shirts.options.findIndex(r=>r.url===item.url)
+    const {usd,...same}=shirts.options[idx]
+    assert.deepEqual(same,item)
+    assert.equal(csv[idx].replace(','+usd+','+item.url,','+item.url),first[i])
+    originalCount+=Object.values(same.cm).filter(v=>v!=null).length
+  }
+  assert.equal(originalCount,148)
 })
 test('set and shirt comparisons each link to the complete size chart outside the price calculator',()=>{
   const url='https://lolitafetch.com/pages/ouji-set-size-chart'
@@ -619,14 +633,14 @@ test('shirt comparisons keep the selected cut and exclude missing waist measurem
   const {shirts} = JSON.parse(readFileSync('docs/lolitafetch.json','utf8')).ouji_guide
   const rows = shirts.options.map(r=>({...r.cm,brand:r.brand,sleeve:r.cm.sleeve<35?'short':'long'}))
   const select = filters=>rows.filter(r=>matchesShirt(r,filters))
-  assert.equal(select({}).length,30)
-  assert.equal(select({waist:'64'}).length,28)
+  assert.equal(select({}).length,46)
+  assert.equal(select({waist:'64'}).length,36)
   assert.equal(select({brand:'Every Page of The Poem',waist:'64'}).length,0)
   assert.equal(select({shoulder:'37.5'}).length,1)
   const example = {shoulder:'38'}
-  assert.deepEqual(select(example).map(r=>r.bust),[90,92,94,94,110,114])
-  assert.equal(select({...example,bust:'94'}).length,4)
-  assert.equal(select({...example,bust:'94',waist:'75'}).length,3)
+  assert.deepEqual(select(example).map(r=>r.bust),[90,92,94,94,96,100,110,114])
+  assert.equal(select({...example,bust:'94'}).length,6)
+  assert.equal(select({...example,bust:'94',waist:'75'}).length,4)
   assert.equal(select({...example,bust:'94',sleeve:'short'}).length,0)
   assert.equal(select({...example,brand:'Immortal Thorn',sleeve:'long'}).length,2)
 })
@@ -1165,4 +1179,56 @@ test('brand links preserve the distinction between body ranges and garment measu
   const table=read('4xl/index.html').split('id="dresses"')[1].split('</section>')[0]
   assert.doesNotMatch(table,/midsummer-star/i)
   assert.ok(!outer.options.some(option=>option.url===coat.selection))
+})
+
+test('same-size comparisons select the correct cut, price and listing',()=>{
+  const {shirts}=JSON.parse(readFileSync('docs/lolitafetch.json','utf8')).ouji_guide
+  const article=readFileSync('docs/ouji/index.html','utf8')
+  const md=readFileSync('docs/ouji/index.md','utf8')
+  const examples=shirts.comparison.pairs
+  assert.equal(examples.length,10)
+  assert.equal(new Set(examples.flatMap(p=>[p.a,p.b])).size,20)
+  for(const pair of examples){
+    const [a,b]=[pair.a,pair.b].map(u=>shirts.options.find(r=>r.url===u))
+    assert.deepEqual([a.brand,a.style,a.colour,a.size],['Princess Chronicles',pair.style,pair.colour,pair.size])
+    assert.deepEqual([b.brand,b.style,b.colour,b.size],[a.brand,a.style,a.colour,a.size+' (Men)'])
+    assert.ok(b.cm.shoulder>a.cm.shoulder)
+    assert.ok(article.includes('value="'+a.url.split('=')[1]+','+b.url.split('=')[1]+'"'))
+    assert.ok(md.includes('[Women]('+a.url+') · [Men]('+b.url+')'))
+  }
+  assert.ok(article.includes('href="'+shirts.comparison.source+'"'))
+  const pick=s=>shirts.options.find(r=>r.style==='Black Dragon'&&r.size===s)
+  const a=pick('L'), b=pick('L (Men)')
+  assert.deepEqual(['shoulder','bust','waist','sleeve','length'].map(k=>b.cm[k]-a.cm[k]),[3.5,2,10,3.5,6])
+  assert.deepEqual([a.usd,b.usd],[25,25])
+  assert.equal(pick('M').cm.bust,pick('M (Men)').cm.bust)
+  assert.equal(pick('M').cm.bust,92)
+})
+test('shirt differences keep a real zero, exclude unknowns and convert before rounding',()=>{
+  const diff=matchesShirt.difference
+  assert.equal(diff(96,98,'cm'),'+2')
+  assert.equal(diff(39.5,44,'in'),'+1.8')
+  assert.equal(diff(44,39.5,'cm'),'−4.5')
+  assert.equal(diff(40,40,'in'),'0.0')
+  assert.equal(diff(24,24,'usd'),'$0')
+  assert.equal(diff(32,30,'usd'),'−$2')
+  for(const [a,b] of [[null,76],[76,null],[null,null]])assert.equal(diff(a,b,'cm'),'—')
+})
+
+test('the L comparison counts each design once across colours',()=>{
+  const guide=JSON.parse(readFileSync('docs/lolitafetch.json','utf8')).ouji_guide.shirts
+  const options=new Map(guide.options.map(o=>[o.url,o]))
+  const unique=new Map()
+  for(const p of guide.comparison.pairs.filter(p=>p.size==='L')){
+    const a=options.get(p.a), b=options.get(p.b)
+    const delta=[b.cm.shoulder-a.cm.shoulder,b.cm.bust-a.cm.bust]
+    if(unique.has(p.style)) assert.deepEqual(delta,unique.get(p.style))
+    unique.set(p.style,delta)
+  }
+  assert.equal(unique.size,4)
+  for(const [index,lo,hi] of [[0,3.5,6],[1,2,6]]){
+    const values=[...unique.values()].map(v=>v[index])
+    assert.deepEqual([Math.min(...values),Math.max(...values)],[lo,hi])
+  }
+  assert.match(guide.comparison.example,/3.5–6 cm.*2–6 cm/)
 })

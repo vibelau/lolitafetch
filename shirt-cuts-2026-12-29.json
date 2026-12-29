@@ -1,0 +1,278 @@
+{
+  "market": "US",
+  "checked": "2026-12-29",
+  "existing_usd": {
+    "46761082486945": 45,
+    "46761131180193": 65,
+    "46885019091105": 55,
+    "46761082519713": 45,
+    "46884965253281": 56,
+    "46761077932193": 25,
+    "46885019123873": 55,
+    "46761387688097": 28,
+    "46761082552481": 45,
+    "46884965286049": 56,
+    "46761477636257": 29,
+    "46761077964961": 25,
+    "46885019156641": 55,
+    "46761387720865": 28,
+    "46761082585249": 45,
+    "46761131212961": 65,
+    "46884965318817": 56,
+    "46761477767329": 29,
+    "46761077997729": 25,
+    "46885019189409": 55,
+    "46761082618017": 45,
+    "46884965351585": 56,
+    "46761477898401": 29,
+    "46885019222177": 55,
+    "46761082650785": 45,
+    "46761477800097": 29,
+    "46761078030497": 25,
+    "46761477931169": 29,
+    "46761078063265": 25,
+    "46761387819169": 28
+  },
+  "extra": [
+    {
+      "brand": "Princess Chronicles",
+      "style": "Black Dragon",
+      "colour": "Red",
+      "size": "M",
+      "cm": {
+        "shoulder": 37,
+        "bust": 92,
+        "waist": 74,
+        "length": 58,
+        "sleeve": 59
+      },
+      "url": "https://lolitafetch.com/products/princess-chronicles-black-dragon-multicolour-long-sleeve-ouji-shirt?variant=46761445654689",
+      "usd": 25
+    },
+    {
+      "brand": "Princess Chronicles",
+      "style": "Black Dragon",
+      "colour": "Red",
+      "size": "M (Men)",
+      "cm": {
+        "shoulder": 40,
+        "bust": 92,
+        "waist": 83,
+        "length": 59,
+        "sleeve": 60
+      },
+      "url": "https://lolitafetch.com/products/princess-chronicles-black-dragon-multicolour-long-sleeve-ouji-shirt?variant=46761445163169",
+      "usd": 25
+    },
+    {
+      "brand": "Princess Chronicles",
+      "style": "Black Dragon",
+      "colour": "Red",
+      "size": "L",
+      "cm": {
+        "shoulder": 38,
+        "bust": 96,
+        "waist": 78,
+        "length": 60,
+        "sleeve": 60.5
+      },
+      "url": "https://lolitafetch.com/products/princess-chronicles-black-dragon-multicolour-long-sleeve-ouji-shirt?variant=46761445720225",
+      "usd": 25
+    },
+    {
+      "brand": "Princess Chronicles",
+      "style": "Black Dragon",
+      "colour": "Red",
+      "size": "L (Men)",
+      "cm": {
+        "shoulder": 41.5,
+        "bust": 98,
+        "waist": 88,
+        "length": 66,
+        "sleeve": 64
+      },
+      "url": "https://lolitafetch.com/products/princess-chronicles-black-dragon-multicolour-long-sleeve-ouji-shirt?variant=46761445359777",
+      "usd": 25
+    },
+    {
+      "brand": "Princess Chronicles",
+      "style": "The Stars Change",
+      "colour": "",
+      "size": "M",
+      "cm": {
+        "shoulder": 39,
+        "bust": 104,
+        "waist": null,
+        "length": 66,
+        "sleeve": 62
+      },
+      "url": "https://lolitafetch.com/products/princess-chronicles-the-stars-change-stand-collar-long-sleeve-ouji-shirt?variant=48475391754401",
+      "usd": 24
+    },
+    {
+      "brand": "Princess Chronicles",
+      "style": "The Stars Change",
+      "colour": "",
+      "size": "M (Men)",
+      "cm": {
+        "shoulder": 43,
+        "bust": 104,
+        "waist": null,
+        "length": 69,
+        "sleeve": 63.5
+      },
+      "url": "https://lolitafetch.com/products/princess-chronicles-the-stars-change-stand-collar-long-sleeve-ouji-shirt?variant=48475391819937",
+      "usd": 24
+    },
+    {
+      "brand": "Princess Chronicles",
+      "style": "The Stars Change",
+      "colour": "",
+      "size": "L",
+      "cm": {
+        "shoulder": 40,
+        "bust": 108,
+        "waist": null,
+        "length": 67.5,
+        "sleeve": 63
+      },
+      "url": "https://lolitafetch.com/products/princess-chronicles-the-stars-change-stand-collar-long-sleeve-ouji-shirt?variant=48475391787169",
+      "usd": 24
+    },
+    {
+      "brand": "Princess Chronicles",
+      "style": "The Stars Change",
+      "colour": "",
+      "size": "L (Men)",
+      "cm": {
+        "shoulder": 45,
+        "bust": 110,
+        "waist": null,
+        "length": 72,
+        "sleeve": 64.5
+      },
+      "url": "https://lolitafetch.com/products/princess-chronicles-the-stars-change-stand-collar-long-sleeve-ouji-shirt?variant=48475391852705",
+      "usd": 24
+    },
+    {
+      "brand": "Princess Chronicles",
+      "style": "Floating Phantom",
+      "colour": "Black",
+      "size": "M",
+      "cm": {
+        "shoulder": 38,
+        "bust": 100,
+        "waist": null,
+        "length": 64,
+        "sleeve": 60
+      },
+      "url": "https://lolitafetch.com/products/princess-chronicles-floating-phantom-long-sleeve-ouji-shirt-and-bow-ties?variant=46761435758753",
+      "usd": 30
+    },
+    {
+      "brand": "Princess Chronicles",
+      "style": "Floating Phantom",
+      "colour": "Black",
+      "size": "M (Men)",
+      "cm": {
+        "shoulder": 43,
+        "bust": 104,
+        "waist": null,
+        "length": 70,
+        "sleeve": 62
+      },
+      "url": "https://lolitafetch.com/products/princess-chronicles-floating-phantom-long-sleeve-ouji-shirt-and-bow-ties?variant=46761435791521",
+      "usd": 32
+    },
+    {
+      "brand": "Princess Chronicles",
+      "style": "Floating Phantom",
+      "colour": "Black",
+      "size": "L",
+      "cm": {
+        "shoulder": 39,
+        "bust": 104,
+        "waist": null,
+        "length": 66,
+        "sleeve": 61
+      },
+      "url": "https://lolitafetch.com/products/princess-chronicles-floating-phantom-long-sleeve-ouji-shirt-and-bow-ties?variant=46761436053665",
+      "usd": 30
+    },
+    {
+      "brand": "Princess Chronicles",
+      "style": "Floating Phantom",
+      "colour": "Black",
+      "size": "L (Men)",
+      "cm": {
+        "shoulder": 45,
+        "bust": 110,
+        "waist": null,
+        "length": 73,
+        "sleeve": 63
+      },
+      "url": "https://lolitafetch.com/products/princess-chronicles-floating-phantom-long-sleeve-ouji-shirt-and-bow-ties?variant=46761436086433",
+      "usd": 32
+    },
+    {
+      "brand": "Princess Chronicles",
+      "style": "Black and Blue",
+      "colour": "Blue",
+      "size": "M",
+      "cm": {
+        "shoulder": 38.5,
+        "bust": 90,
+        "waist": 74,
+        "length": 58,
+        "sleeve": 60
+      },
+      "url": "https://lolitafetch.com/products/princess-chronicles-black-and-blue-mutton-sleeve-ouji-shirt-and-jabot?variant=46761477505185",
+      "usd": 29
+    },
+    {
+      "brand": "Princess Chronicles",
+      "style": "Black and Blue",
+      "colour": "Blue",
+      "size": "M (Men)",
+      "cm": {
+        "shoulder": 42,
+        "bust": 92,
+        "waist": 83,
+        "length": 66,
+        "sleeve": 62.5
+      },
+      "url": "https://lolitafetch.com/products/princess-chronicles-black-and-blue-mutton-sleeve-ouji-shirt-and-jabot?variant=46761477537953",
+      "usd": 29
+    },
+    {
+      "brand": "Princess Chronicles",
+      "style": "Black and Blue",
+      "colour": "Blue",
+      "size": "L",
+      "cm": {
+        "shoulder": 39.5,
+        "bust": 94,
+        "waist": 78,
+        "length": 59,
+        "sleeve": 61
+      },
+      "url": "https://lolitafetch.com/products/princess-chronicles-black-and-blue-mutton-sleeve-ouji-shirt-and-jabot?variant=46761477570721",
+      "usd": 29
+    },
+    {
+      "brand": "Princess Chronicles",
+      "style": "Black and Blue",
+      "colour": "Blue",
+      "size": "L (Men)",
+      "cm": {
+        "shoulder": 44,
+        "bust": 98,
+        "waist": 88,
+        "length": 68,
+        "sleeve": 64
+      },
+      "url": "https://lolitafetch.com/products/princess-chronicles-black-and-blue-mutton-sleeve-ouji-shirt-and-jabot?variant=46761477603489",
+      "usd": 29
+    }
+  ]
+}

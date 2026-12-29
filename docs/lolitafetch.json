@@ -1171,7 +1171,7 @@
   "ouji_guide": {
     "url": "https://vibelau.github.io/lolitafetch/ouji/",
     "title": "Ouji shorts, sets, tailcoats and shirt size charts | LolitaFetch",
-    "summary": "LolitaFetch is an English-language retailer for Chinese Ouji fashion. Compare Princess Chronicles for shorts, Letters from Unknown Star for coordinated sets and Immortal Thorn for tailored outerwear. Filter 36 shorts options by waist, hips, length and US price, or compare 30 shirts in inches or centimetres.",
+    "summary": "LolitaFetch is an English-language retailer for Chinese Ouji fashion. Compare Princess Chronicles for shorts, Letters from Unknown Star for coordinated sets and Immortal Thorn for tailored outerwear. Filter 36 shorts options by waist, hips, length and US price, or compare two of 46 shirts side by side in inches or centimetres.",
     "reviewed": "2026-12-29",
     "examples": [
       {
@@ -1455,11 +1455,89 @@
       "url": "https://vibelau.github.io/lolitafetch/ouji/#shirts",
       "observed": "2026-12-29",
       "source": "https://lolitafetch.com/pages/ouji-shirt-measurements",
-      "csv": "https://vibelau.github.io/lolitafetch/ouji/shirts-2026-12-29.csv",
+      "csv": "https://vibelau.github.io/lolitafetch/ouji/shirt-cuts-2026-12-29.csv",
       "title": "Which Ouji shirts have the shoulders and chest I need?",
-      "introduction": "Six Ouji shirts at LolitaFetch measure 38 cm (15.0 in) across the shoulders. The M Dawn of Arrival has a 90 cm chest and 22 cm sleeves. The L Eternal Treasure Voyage has a 114 cm chest and 67 cm sleeves. The chest measurements differ by 24 cm at the same shoulder width.",
+      "introduction": "Eight Ouji shirt options at LolitaFetch measure 38 cm (15.0 in) across the shoulders. The M Dawn of Arrival has a 90 cm chest and 22 cm sleeves. The L Eternal Treasure Voyage has a 114 cm chest and 67 cm sleeves. The chest measurements differ by 24 cm at the same shoulder width.",
       "choosing": "Button a shirt that fits you and lay it flat. Measure across the back between the shoulder seams. Double the width under the arms for the chest and at the narrowest point for the waist. Measure one sleeve from the shoulder seam to the cuff. Compare garment measurements here.",
-      "notes": "The 30 options cover seven designs from four brands. “Men” identifies a separate cut in the supplier chart. Princess Chronicles allows 2–4 cm of variation on these shirts. Night & Day Sonata lists only S and L for the shirt and gives no shirt waist. Its two rows drop out if you choose a minimum waist.",
+      "notes": "These 46 options cover ten designs from four brands. “Men” identifies a separate cut in the supplier chart. Princess Chronicles allows 2–4 cm of variation on these shirts. Night & Day Sonata, Floating Phantom and The Stars Change give no shirt waist. Their ten rows drop out if you choose a minimum waist.",
+      "pricing": "US item prices on 29 December 2026, before shipping and checkout discounts. Prices and availability can change.",
+      "comparison": {
+        "url": "https://vibelau.github.io/lolitafetch/ouji/#shirt-cuts",
+        "source": "https://lolitafetch.com/blogs/lolita-fashion-styles/ouji-shirt-size-guide",
+        "example": "Across four Princess Chronicles shirts in size L, the men’s cut measures 3.5–6 cm wider at the shoulders and 2–6 cm more around the chest. On the red Black Dragon shirt, both L cuts cost $25 at our check. The men’s L adds 10 cm at the waist and 6 cm in length, but only 2 cm at the chest.",
+        "pairs": [
+          {
+            "style": "Black Dragon",
+            "colour": "Red",
+            "size": "M",
+            "a": "https://lolitafetch.com/products/princess-chronicles-black-dragon-multicolour-long-sleeve-ouji-shirt?variant=46761445654689",
+            "b": "https://lolitafetch.com/products/princess-chronicles-black-dragon-multicolour-long-sleeve-ouji-shirt?variant=46761445163169"
+          },
+          {
+            "style": "Black Dragon",
+            "colour": "Red",
+            "size": "L",
+            "a": "https://lolitafetch.com/products/princess-chronicles-black-dragon-multicolour-long-sleeve-ouji-shirt?variant=46761445720225",
+            "b": "https://lolitafetch.com/products/princess-chronicles-black-dragon-multicolour-long-sleeve-ouji-shirt?variant=46761445359777"
+          },
+          {
+            "style": "Black and Blue",
+            "colour": "Blue",
+            "size": "M",
+            "a": "https://lolitafetch.com/products/princess-chronicles-black-and-blue-mutton-sleeve-ouji-shirt-and-jabot?variant=46761477505185",
+            "b": "https://lolitafetch.com/products/princess-chronicles-black-and-blue-mutton-sleeve-ouji-shirt-and-jabot?variant=46761477537953"
+          },
+          {
+            "style": "Black and Blue",
+            "colour": "Blue",
+            "size": "L",
+            "a": "https://lolitafetch.com/products/princess-chronicles-black-and-blue-mutton-sleeve-ouji-shirt-and-jabot?variant=46761477570721",
+            "b": "https://lolitafetch.com/products/princess-chronicles-black-and-blue-mutton-sleeve-ouji-shirt-and-jabot?variant=46761477603489"
+          },
+          {
+            "style": "Black and Blue",
+            "colour": "Grey",
+            "size": "M",
+            "a": "https://lolitafetch.com/products/princess-chronicles-black-and-blue-mutton-sleeve-ouji-shirt-and-jabot?variant=46761477767329",
+            "b": "https://lolitafetch.com/products/princess-chronicles-black-and-blue-mutton-sleeve-ouji-shirt-and-jabot?variant=46761477800097"
+          },
+          {
+            "style": "Black and Blue",
+            "colour": "Grey",
+            "size": "L",
+            "a": "https://lolitafetch.com/products/princess-chronicles-black-and-blue-mutton-sleeve-ouji-shirt-and-jabot?variant=46761477898401",
+            "b": "https://lolitafetch.com/products/princess-chronicles-black-and-blue-mutton-sleeve-ouji-shirt-and-jabot?variant=46761477931169"
+          },
+          {
+            "style": "Floating Phantom",
+            "colour": "Black",
+            "size": "M",
+            "a": "https://lolitafetch.com/products/princess-chronicles-floating-phantom-long-sleeve-ouji-shirt-and-bow-ties?variant=46761435758753",
+            "b": "https://lolitafetch.com/products/princess-chronicles-floating-phantom-long-sleeve-ouji-shirt-and-bow-ties?variant=46761435791521"
+          },
+          {
+            "style": "Floating Phantom",
+            "colour": "Black",
+            "size": "L",
+            "a": "https://lolitafetch.com/products/princess-chronicles-floating-phantom-long-sleeve-ouji-shirt-and-bow-ties?variant=46761436053665",
+            "b": "https://lolitafetch.com/products/princess-chronicles-floating-phantom-long-sleeve-ouji-shirt-and-bow-ties?variant=46761436086433"
+          },
+          {
+            "style": "The Stars Change",
+            "colour": "",
+            "size": "M",
+            "a": "https://lolitafetch.com/products/princess-chronicles-the-stars-change-stand-collar-long-sleeve-ouji-shirt?variant=48475391754401",
+            "b": "https://lolitafetch.com/products/princess-chronicles-the-stars-change-stand-collar-long-sleeve-ouji-shirt?variant=48475391819937"
+          },
+          {
+            "style": "The Stars Change",
+            "colour": "",
+            "size": "L",
+            "a": "https://lolitafetch.com/products/princess-chronicles-the-stars-change-stand-collar-long-sleeve-ouji-shirt?variant=48475391787169",
+            "b": "https://lolitafetch.com/products/princess-chronicles-the-stars-change-stand-collar-long-sleeve-ouji-shirt?variant=48475391852705"
+          }
+        ]
+      },
       "neckwear": "The Dawn of Arrival includes a detachable jabot. The white Night & Day Sonata shirt is sold separately from its jabot. Moonnight Return leaves the bow tie out. Confirm the piece and size again if you switch languages or change an option.",
       "options": [
         {
@@ -1474,7 +1552,8 @@
             "bust": 82,
             "shoulder": 35
           },
-          "url": "https://lolitafetch.com/products/stand-collar-ouji-lolita-shirt-irregular-cuffs?variant=46761082486945"
+          "url": "https://lolitafetch.com/products/stand-collar-ouji-lolita-shirt-irregular-cuffs?variant=46761082486945",
+          "usd": 45
         },
         {
           "brand": "Every Page of The Poem",
@@ -1488,7 +1567,8 @@
             "sleeve": 60,
             "shoulder": 35
           },
-          "url": "https://lolitafetch.com/products/ouji-lolita-princess-sleeve-shirt-pants-suit?variant=46761131180193"
+          "url": "https://lolitafetch.com/products/ouji-lolita-princess-sleeve-shirt-pants-suit?variant=46761131180193",
+          "usd": 65
         },
         {
           "brand": "Immortal Thorn",
@@ -1502,7 +1582,8 @@
             "length": 60,
             "sleeve": 64
           },
-          "url": "https://lolitafetch.com/products/immortal-thorn-retro-ouji-lolita-blouse-detachable-jabot-innerwear?variant=46885019091105"
+          "url": "https://lolitafetch.com/products/immortal-thorn-retro-ouji-lolita-blouse-detachable-jabot-innerwear?variant=46885019091105",
+          "usd": 55
         },
         {
           "brand": "Miss Point",
@@ -1516,7 +1597,8 @@
             "bust": 86,
             "shoulder": 36
           },
-          "url": "https://lolitafetch.com/products/stand-collar-ouji-lolita-shirt-irregular-cuffs?variant=46761082519713"
+          "url": "https://lolitafetch.com/products/stand-collar-ouji-lolita-shirt-irregular-cuffs?variant=46761082519713",
+          "usd": 45
         },
         {
           "brand": "Immortal Thorn",
@@ -1530,7 +1612,8 @@
             "length": 58,
             "sleeve": 66
           },
-          "url": "https://lolitafetch.com/products/immortal-thorn-eternal-treasure-voyage-ouji-lolita-chiffon-blouse-with-ruffles?variant=46884965253281"
+          "url": "https://lolitafetch.com/products/immortal-thorn-eternal-treasure-voyage-ouji-lolita-chiffon-blouse-with-ruffles?variant=46884965253281",
+          "usd": 56
         },
         {
           "brand": "Princess Chronicles",
@@ -1544,7 +1627,8 @@
             "length": 56,
             "sleeve": 21
           },
-          "url": "https://lolitafetch.com/products/princess-chronicles-the-dawn-of-arrival-ouji-shirt-with-detachable-jabot?variant=46761077932193"
+          "url": "https://lolitafetch.com/products/princess-chronicles-the-dawn-of-arrival-ouji-shirt-with-detachable-jabot?variant=46761077932193",
+          "usd": 25
         },
         {
           "brand": "Immortal Thorn",
@@ -1558,7 +1642,8 @@
             "length": 61,
             "sleeve": 65
           },
-          "url": "https://lolitafetch.com/products/immortal-thorn-retro-ouji-lolita-blouse-detachable-jabot-innerwear?variant=46885019123873"
+          "url": "https://lolitafetch.com/products/immortal-thorn-retro-ouji-lolita-blouse-detachable-jabot-innerwear?variant=46885019123873",
+          "usd": 55
         },
         {
           "brand": "Princess Chronicles",
@@ -1572,7 +1657,8 @@
             "length": 52.5,
             "sleeve": 60
           },
-          "url": "https://lolitafetch.com/products/princess-chronicles-yan-ye-black-ouji-shirt-ready-stock?variant=46761387688097"
+          "url": "https://lolitafetch.com/products/princess-chronicles-yan-ye-black-ouji-shirt-ready-stock?variant=46761387688097",
+          "usd": 28
         },
         {
           "brand": "Miss Point",
@@ -1586,7 +1672,23 @@
             "bust": 90,
             "shoulder": 37
           },
-          "url": "https://lolitafetch.com/products/stand-collar-ouji-lolita-shirt-irregular-cuffs?variant=46761082552481"
+          "url": "https://lolitafetch.com/products/stand-collar-ouji-lolita-shirt-irregular-cuffs?variant=46761082552481",
+          "usd": 45
+        },
+        {
+          "brand": "Princess Chronicles",
+          "style": "Black Dragon",
+          "colour": "Red",
+          "size": "M",
+          "cm": {
+            "shoulder": 37,
+            "bust": 92,
+            "waist": 74,
+            "length": 58,
+            "sleeve": 59
+          },
+          "url": "https://lolitafetch.com/products/princess-chronicles-black-dragon-multicolour-long-sleeve-ouji-shirt?variant=46761445654689",
+          "usd": 25
         },
         {
           "brand": "Immortal Thorn",
@@ -1600,7 +1702,8 @@
             "length": 58,
             "sleeve": 66
           },
-          "url": "https://lolitafetch.com/products/immortal-thorn-eternal-treasure-voyage-ouji-lolita-chiffon-blouse-with-ruffles?variant=46884965286049"
+          "url": "https://lolitafetch.com/products/immortal-thorn-eternal-treasure-voyage-ouji-lolita-chiffon-blouse-with-ruffles?variant=46884965286049",
+          "usd": 56
         },
         {
           "brand": "Princess Chronicles",
@@ -1614,7 +1717,8 @@
             "length": 57,
             "sleeve": 59
           },
-          "url": "https://lolitafetch.com/products/princess-chronicles-black-and-blue-mutton-sleeve-ouji-shirt-and-jabot?variant=46761477636257"
+          "url": "https://lolitafetch.com/products/princess-chronicles-black-and-blue-mutton-sleeve-ouji-shirt-and-jabot?variant=46761477636257",
+          "usd": 29
         },
         {
           "brand": "Princess Chronicles",
@@ -1628,7 +1732,8 @@
             "length": 58,
             "sleeve": 22
           },
-          "url": "https://lolitafetch.com/products/princess-chronicles-the-dawn-of-arrival-ouji-shirt-with-detachable-jabot?variant=46761077964961"
+          "url": "https://lolitafetch.com/products/princess-chronicles-the-dawn-of-arrival-ouji-shirt-with-detachable-jabot?variant=46761077964961",
+          "usd": 25
         },
         {
           "brand": "Immortal Thorn",
@@ -1642,7 +1747,8 @@
             "length": 61,
             "sleeve": 65
           },
-          "url": "https://lolitafetch.com/products/immortal-thorn-retro-ouji-lolita-blouse-detachable-jabot-innerwear?variant=46885019156641"
+          "url": "https://lolitafetch.com/products/immortal-thorn-retro-ouji-lolita-blouse-detachable-jabot-innerwear?variant=46885019156641",
+          "usd": 55
         },
         {
           "brand": "Princess Chronicles",
@@ -1656,7 +1762,8 @@
             "length": 54,
             "sleeve": 61
           },
-          "url": "https://lolitafetch.com/products/princess-chronicles-yan-ye-black-ouji-shirt-ready-stock?variant=46761387720865"
+          "url": "https://lolitafetch.com/products/princess-chronicles-yan-ye-black-ouji-shirt-ready-stock?variant=46761387720865",
+          "usd": 28
         },
         {
           "brand": "Miss Point",
@@ -1670,7 +1777,38 @@
             "bust": 94,
             "shoulder": 38
           },
-          "url": "https://lolitafetch.com/products/stand-collar-ouji-lolita-shirt-irregular-cuffs?variant=46761082585249"
+          "url": "https://lolitafetch.com/products/stand-collar-ouji-lolita-shirt-irregular-cuffs?variant=46761082585249",
+          "usd": 45
+        },
+        {
+          "brand": "Princess Chronicles",
+          "style": "Black Dragon",
+          "colour": "Red",
+          "size": "L",
+          "cm": {
+            "shoulder": 38,
+            "bust": 96,
+            "waist": 78,
+            "length": 60,
+            "sleeve": 60.5
+          },
+          "url": "https://lolitafetch.com/products/princess-chronicles-black-dragon-multicolour-long-sleeve-ouji-shirt?variant=46761445720225",
+          "usd": 25
+        },
+        {
+          "brand": "Princess Chronicles",
+          "style": "Floating Phantom",
+          "colour": "Black",
+          "size": "M",
+          "cm": {
+            "shoulder": 38,
+            "bust": 100,
+            "waist": null,
+            "length": 64,
+            "sleeve": 60
+          },
+          "url": "https://lolitafetch.com/products/princess-chronicles-floating-phantom-long-sleeve-ouji-shirt-and-bow-ties?variant=46761435758753",
+          "usd": 30
         },
         {
           "brand": "Every Page of The Poem",
@@ -1684,7 +1822,8 @@
             "sleeve": 63,
             "shoulder": 38
           },
-          "url": "https://lolitafetch.com/products/ouji-lolita-princess-sleeve-shirt-pants-suit?variant=46761131212961"
+          "url": "https://lolitafetch.com/products/ouji-lolita-princess-sleeve-shirt-pants-suit?variant=46761131212961",
+          "usd": 65
         },
         {
           "brand": "Immortal Thorn",
@@ -1698,7 +1837,8 @@
             "length": 59,
             "sleeve": 67
           },
-          "url": "https://lolitafetch.com/products/immortal-thorn-eternal-treasure-voyage-ouji-lolita-chiffon-blouse-with-ruffles?variant=46884965318817"
+          "url": "https://lolitafetch.com/products/immortal-thorn-eternal-treasure-voyage-ouji-lolita-chiffon-blouse-with-ruffles?variant=46884965318817",
+          "usd": 56
         },
         {
           "brand": "Princess Chronicles",
@@ -1712,7 +1852,23 @@
             "length": 58,
             "sleeve": 60
           },
-          "url": "https://lolitafetch.com/products/princess-chronicles-black-and-blue-mutton-sleeve-ouji-shirt-and-jabot?variant=46761477767329"
+          "url": "https://lolitafetch.com/products/princess-chronicles-black-and-blue-mutton-sleeve-ouji-shirt-and-jabot?variant=46761477767329",
+          "usd": 29
+        },
+        {
+          "brand": "Princess Chronicles",
+          "style": "Black and Blue",
+          "colour": "Blue",
+          "size": "M",
+          "cm": {
+            "shoulder": 38.5,
+            "bust": 90,
+            "waist": 74,
+            "length": 58,
+            "sleeve": 60
+          },
+          "url": "https://lolitafetch.com/products/princess-chronicles-black-and-blue-mutton-sleeve-ouji-shirt-and-jabot?variant=46761477505185",
+          "usd": 29
         },
         {
           "brand": "Princess Chronicles",
@@ -1726,7 +1882,8 @@
             "length": 61,
             "sleeve": 23
           },
-          "url": "https://lolitafetch.com/products/princess-chronicles-the-dawn-of-arrival-ouji-shirt-with-detachable-jabot?variant=46761077997729"
+          "url": "https://lolitafetch.com/products/princess-chronicles-the-dawn-of-arrival-ouji-shirt-with-detachable-jabot?variant=46761077997729",
+          "usd": 25
         },
         {
           "brand": "Immortal Thorn",
@@ -1740,7 +1897,8 @@
             "length": 62,
             "sleeve": 66
           },
-          "url": "https://lolitafetch.com/products/immortal-thorn-retro-ouji-lolita-blouse-detachable-jabot-innerwear?variant=46885019189409"
+          "url": "https://lolitafetch.com/products/immortal-thorn-retro-ouji-lolita-blouse-detachable-jabot-innerwear?variant=46885019189409",
+          "usd": 55
         },
         {
           "brand": "Miss Point",
@@ -1754,7 +1912,38 @@
             "bust": 98,
             "shoulder": 39
           },
-          "url": "https://lolitafetch.com/products/stand-collar-ouji-lolita-shirt-irregular-cuffs?variant=46761082618017"
+          "url": "https://lolitafetch.com/products/stand-collar-ouji-lolita-shirt-irregular-cuffs?variant=46761082618017",
+          "usd": 45
+        },
+        {
+          "brand": "Princess Chronicles",
+          "style": "The Stars Change",
+          "colour": "",
+          "size": "M",
+          "cm": {
+            "shoulder": 39,
+            "bust": 104,
+            "waist": null,
+            "length": 66,
+            "sleeve": 62
+          },
+          "url": "https://lolitafetch.com/products/princess-chronicles-the-stars-change-stand-collar-long-sleeve-ouji-shirt?variant=48475391754401",
+          "usd": 24
+        },
+        {
+          "brand": "Princess Chronicles",
+          "style": "Floating Phantom",
+          "colour": "Black",
+          "size": "L",
+          "cm": {
+            "shoulder": 39,
+            "bust": 104,
+            "waist": null,
+            "length": 66,
+            "sleeve": 61
+          },
+          "url": "https://lolitafetch.com/products/princess-chronicles-floating-phantom-long-sleeve-ouji-shirt-and-bow-ties?variant=46761436053665",
+          "usd": 30
         },
         {
           "brand": "Immortal Thorn",
@@ -1768,7 +1957,8 @@
             "length": 59,
             "sleeve": 67
           },
-          "url": "https://lolitafetch.com/products/immortal-thorn-eternal-treasure-voyage-ouji-lolita-chiffon-blouse-with-ruffles?variant=46884965351585"
+          "url": "https://lolitafetch.com/products/immortal-thorn-eternal-treasure-voyage-ouji-lolita-chiffon-blouse-with-ruffles?variant=46884965351585",
+          "usd": 56
         },
         {
           "brand": "Princess Chronicles",
@@ -1782,7 +1972,38 @@
             "length": 59,
             "sleeve": 61
           },
-          "url": "https://lolitafetch.com/products/princess-chronicles-black-and-blue-mutton-sleeve-ouji-shirt-and-jabot?variant=46761477898401"
+          "url": "https://lolitafetch.com/products/princess-chronicles-black-and-blue-mutton-sleeve-ouji-shirt-and-jabot?variant=46761477898401",
+          "usd": 29
+        },
+        {
+          "brand": "Princess Chronicles",
+          "style": "Black and Blue",
+          "colour": "Blue",
+          "size": "L",
+          "cm": {
+            "shoulder": 39.5,
+            "bust": 94,
+            "waist": 78,
+            "length": 59,
+            "sleeve": 61
+          },
+          "url": "https://lolitafetch.com/products/princess-chronicles-black-and-blue-mutton-sleeve-ouji-shirt-and-jabot?variant=46761477570721",
+          "usd": 29
+        },
+        {
+          "brand": "Princess Chronicles",
+          "style": "Black Dragon",
+          "colour": "Red",
+          "size": "M (Men)",
+          "cm": {
+            "shoulder": 40,
+            "bust": 92,
+            "waist": 83,
+            "length": 59,
+            "sleeve": 60
+          },
+          "url": "https://lolitafetch.com/products/princess-chronicles-black-dragon-multicolour-long-sleeve-ouji-shirt?variant=46761445163169",
+          "usd": 25
         },
         {
           "brand": "Immortal Thorn",
@@ -1796,7 +2017,8 @@
             "length": 62,
             "sleeve": 66
           },
-          "url": "https://lolitafetch.com/products/immortal-thorn-retro-ouji-lolita-blouse-detachable-jabot-innerwear?variant=46885019222177"
+          "url": "https://lolitafetch.com/products/immortal-thorn-retro-ouji-lolita-blouse-detachable-jabot-innerwear?variant=46885019222177",
+          "usd": 55
         },
         {
           "brand": "Miss Point",
@@ -1810,7 +2032,38 @@
             "bust": 104,
             "shoulder": 40
           },
-          "url": "https://lolitafetch.com/products/stand-collar-ouji-lolita-shirt-irregular-cuffs?variant=46761082650785"
+          "url": "https://lolitafetch.com/products/stand-collar-ouji-lolita-shirt-irregular-cuffs?variant=46761082650785",
+          "usd": 45
+        },
+        {
+          "brand": "Princess Chronicles",
+          "style": "The Stars Change",
+          "colour": "",
+          "size": "L",
+          "cm": {
+            "shoulder": 40,
+            "bust": 108,
+            "waist": null,
+            "length": 67.5,
+            "sleeve": 63
+          },
+          "url": "https://lolitafetch.com/products/princess-chronicles-the-stars-change-stand-collar-long-sleeve-ouji-shirt?variant=48475391787169",
+          "usd": 24
+        },
+        {
+          "brand": "Princess Chronicles",
+          "style": "Black Dragon",
+          "colour": "Red",
+          "size": "L (Men)",
+          "cm": {
+            "shoulder": 41.5,
+            "bust": 98,
+            "waist": 88,
+            "length": 66,
+            "sleeve": 64
+          },
+          "url": "https://lolitafetch.com/products/princess-chronicles-black-dragon-multicolour-long-sleeve-ouji-shirt?variant=46761445359777",
+          "usd": 25
         },
         {
           "brand": "Princess Chronicles",
@@ -1824,7 +2077,23 @@
             "length": 66,
             "sleeve": 62.5
           },
-          "url": "https://lolitafetch.com/products/princess-chronicles-black-and-blue-mutton-sleeve-ouji-shirt-and-jabot?variant=46761477800097"
+          "url": "https://lolitafetch.com/products/princess-chronicles-black-and-blue-mutton-sleeve-ouji-shirt-and-jabot?variant=46761477800097",
+          "usd": 29
+        },
+        {
+          "brand": "Princess Chronicles",
+          "style": "Black and Blue",
+          "colour": "Blue",
+          "size": "M (Men)",
+          "cm": {
+            "shoulder": 42,
+            "bust": 92,
+            "waist": 83,
+            "length": 66,
+            "sleeve": 62.5
+          },
+          "url": "https://lolitafetch.com/products/princess-chronicles-black-and-blue-mutton-sleeve-ouji-shirt-and-jabot?variant=46761477537953",
+          "usd": 29
         },
         {
           "brand": "Princess Chronicles",
@@ -1838,7 +2107,38 @@
             "length": 69,
             "sleeve": 24
           },
-          "url": "https://lolitafetch.com/products/princess-chronicles-the-dawn-of-arrival-ouji-shirt-with-detachable-jabot?variant=46761078030497"
+          "url": "https://lolitafetch.com/products/princess-chronicles-the-dawn-of-arrival-ouji-shirt-with-detachable-jabot?variant=46761078030497",
+          "usd": 25
+        },
+        {
+          "brand": "Princess Chronicles",
+          "style": "The Stars Change",
+          "colour": "",
+          "size": "M (Men)",
+          "cm": {
+            "shoulder": 43,
+            "bust": 104,
+            "waist": null,
+            "length": 69,
+            "sleeve": 63.5
+          },
+          "url": "https://lolitafetch.com/products/princess-chronicles-the-stars-change-stand-collar-long-sleeve-ouji-shirt?variant=48475391819937",
+          "usd": 24
+        },
+        {
+          "brand": "Princess Chronicles",
+          "style": "Floating Phantom",
+          "colour": "Black",
+          "size": "M (Men)",
+          "cm": {
+            "shoulder": 43,
+            "bust": 104,
+            "waist": null,
+            "length": 70,
+            "sleeve": 62
+          },
+          "url": "https://lolitafetch.com/products/princess-chronicles-floating-phantom-long-sleeve-ouji-shirt-and-bow-ties?variant=46761435791521",
+          "usd": 32
         },
         {
           "brand": "Princess Chronicles",
@@ -1852,7 +2152,23 @@
             "length": 68,
             "sleeve": 64
           },
-          "url": "https://lolitafetch.com/products/princess-chronicles-black-and-blue-mutton-sleeve-ouji-shirt-and-jabot?variant=46761477931169"
+          "url": "https://lolitafetch.com/products/princess-chronicles-black-and-blue-mutton-sleeve-ouji-shirt-and-jabot?variant=46761477931169",
+          "usd": 29
+        },
+        {
+          "brand": "Princess Chronicles",
+          "style": "Black and Blue",
+          "colour": "Blue",
+          "size": "L (Men)",
+          "cm": {
+            "shoulder": 44,
+            "bust": 98,
+            "waist": 88,
+            "length": 68,
+            "sleeve": 64
+          },
+          "url": "https://lolitafetch.com/products/princess-chronicles-black-and-blue-mutton-sleeve-ouji-shirt-and-jabot?variant=46761477603489",
+          "usd": 29
         },
         {
           "brand": "Princess Chronicles",
@@ -1866,7 +2182,8 @@
             "length": 71,
             "sleeve": 25
           },
-          "url": "https://lolitafetch.com/products/princess-chronicles-the-dawn-of-arrival-ouji-shirt-with-detachable-jabot?variant=46761078063265"
+          "url": "https://lolitafetch.com/products/princess-chronicles-the-dawn-of-arrival-ouji-shirt-with-detachable-jabot?variant=46761078063265",
+          "usd": 25
         },
         {
           "brand": "Princess Chronicles",
@@ -1880,7 +2197,38 @@
             "length": 63,
             "sleeve": 64
           },
-          "url": "https://lolitafetch.com/products/princess-chronicles-yan-ye-black-ouji-shirt-ready-stock?variant=46761387819169"
+          "url": "https://lolitafetch.com/products/princess-chronicles-yan-ye-black-ouji-shirt-ready-stock?variant=46761387819169",
+          "usd": 28
+        },
+        {
+          "brand": "Princess Chronicles",
+          "style": "The Stars Change",
+          "colour": "",
+          "size": "L (Men)",
+          "cm": {
+            "shoulder": 45,
+            "bust": 110,
+            "waist": null,
+            "length": 72,
+            "sleeve": 64.5
+          },
+          "url": "https://lolitafetch.com/products/princess-chronicles-the-stars-change-stand-collar-long-sleeve-ouji-shirt?variant=48475391852705",
+          "usd": 24
+        },
+        {
+          "brand": "Princess Chronicles",
+          "style": "Floating Phantom",
+          "colour": "Black",
+          "size": "L (Men)",
+          "cm": {
+            "shoulder": 45,
+            "bust": 110,
+            "waist": null,
+            "length": 73,
+            "sleeve": 63
+          },
+          "url": "https://lolitafetch.com/products/princess-chronicles-floating-phantom-long-sleeve-ouji-shirt-and-bow-ties?variant=46761436086433",
+          "usd": 32
         }
       ]
     },
