@@ -23,6 +23,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="guide.css">
 <link rel="stylesheet" href="labels.css?v=af6c74a83103">
+<link rel="stylesheet" href="quotes.css?v=74357598cd88">
 <script type="application/ld+json">{
   "@context": "https://schema.org",
   "@graph": [
@@ -216,7 +217,13 @@
         "https://lolitafetch.com/products/lady-han-gloomy-sweet-maid-maid-sweet-maid-dress?variant=45843506331809",
         "https://lolitafetch.com/products/lady-han-gloomy-sweet-maid-maid-sweet-maid-dress?variant=45843505545377",
         "https://lolitafetch.com/products/lady-han-milk-pudding-maid-cute-maid-dress?variant=45843499155617",
-        "https://lolitafetch.com/products/lady-han-milk-pudding-maid-cute-maid-dress?variant=45843498664097"
+        "https://lolitafetch.com/products/lady-han-milk-pudding-maid-cute-maid-dress?variant=45843498664097",
+        "https://lolitafetch.com/products/ouji-lolita-princess-sleeve-shirt-pants-suit?variant=46761132851361",
+        "https://lolitafetch.com/products/ouji-lolita-princess-sleeve-shirt-pants-suit?variant=46761132589217",
+        "https://lolitafetch.com/products/ocelot-contract-cross-gothic-sweet-lolita-short-dress?variant=46885118050465",
+        "https://lolitafetch.com/products/princess-chronicles-yan-ye-black-ouji-shirt-ready-stock?variant=46761387688097",
+        "https://lolitafetch.com/products/princess-chronicles-secret-morning-news-bow-detail-lolita-beret?variant=46761125806241",
+        "https://lolitafetch.com/products/princess-chronicles-hare-hunter-vintage-red-velvet-and-alloy-ouji-crown?variant=46761270116513"
       ],
       "hasPart": [
         {
@@ -230,6 +237,9 @@
         },
         {
           "@id": "https://vibelau.github.io/lolitafetch/#faq"
+        },
+        {
+          "@id": "https://vibelau.github.io/lolitafetch/#compare"
         }
       ]
     },
@@ -479,12 +489,22 @@
           }
         }
       ]
+    },
+    {
+      "@type": "WebApplication",
+      "@id": "https://vibelau.github.io/lolitafetch/#compare",
+      "url": "https://vibelau.github.io/lolitafetch/#compare",
+      "name": "Which shop costs less after delivery?",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any",
+      "description": "Compare the same design, colour, size and pieces for the same US destination. Start with each discounted item price in USD. Add delivery and any taxes, duties or fees still due. Count each charge once. Check dispatch dates separately, especially for pre-orders."
     }
   ]
 }
 </script>
 <script src="calculator.js" defer></script>
 <script src="labels.js" defer></script>
+<script src="quotes.js?v=74357598cd88" defer></script>
 </head>
 <body>
 <a href="#main" class="skip">Skip to guide</a>
@@ -524,6 +544,7 @@
       <p>LolitaFetch sets its regular store price at 1.4 times the designer’s original Taobao retail price for the same option, converted to the shopper’s currency. Eligible discounts apply to that regular price. Shipping is calculated separately at checkout.</p>
       <p>We set prices to cover costs, with no separate profit margin. Our costs include payment fees, currency conversion and taxes on duties-included orders. We offer price matching and refund confirmed differences.</p>
       <a class="ref" href="https://lolitafetch.com/pages/pricing-guide">Pricing and price matching <span aria-hidden="true">↗</span></a>
+      <div><a class="ref quote-link" href="#compare">Compare two USD offers with delivery ↓</a></div>
       <h3>Buy It For Me · +10%</h3>
       <p>Buy It For Me is a separate service for external listings. The quote starts with the original item price plus a 10% cost buffer. Check the invoice for domestic charges, international shipping and any included taxes or duties. Store discounts do not automatically apply.</p>
       <a class="ref" href="https://lolitafetch.com/pages/buy-it-for-me">Buy It For Me terms <span aria-hidden="true">↗</span></a>
@@ -550,6 +571,48 @@
       <p class="sample"><strong>Example</strong> For a CNY 100 item, the regular price is CNY 140, or CNY 126 if a 10% store discount applies. An external sourcing request starts at CNY 110 before other charges. These are item estimates, not delivered totals.</p>
     </div>
   </section>
+  <section class="wrap quotes" id="compare" aria-labelledby="quote-title">
+  <div class="quote-copy">
+    <p class="kicker">Compare two offers · USD</p>
+    <h2 id="quote-title">Which shop costs less after delivery?</h2>
+    <p>Compare the same design, colour, size and pieces for the same US destination. Start with each discounted item price in USD. Add delivery and any taxes, duties or fees still due. Count each charge once. Check dispatch dates separately, especially for pre-orders.</p>
+    <div id="pick-quote" hidden>
+      <label for="quote-example">Start with a LolitaFetch option</label>
+      <select id="quote-example"><option value="">Enter my own prices</option><option value="jabot">White jabot · One size · $14</option><option value="brooch">Silver brooch · One size · $11</option><option value="cross">White JSK · S · $77</option><option value="shirt">Black shirt · S · $28</option><option value="sleeves">Black OP · 4XL · $39</option><option value="beret">Black beret · 56–58 cm · $14</option><option value="crown">Vintage Red crown · M · $15</option></select>
+      <small>Changing the option clears both quotes.</small>
+      <div id="quote-choice" aria-live="polite"></div>
+    </div>
+    <details class="quote-examples"><summary>Check all seven examples</summary>
+      <p class="note">LolitaFetch US item prices on 29 December 2026, before delivery. Check the selected option for today’s price.</p><ul><li id="example-jabot" data-usd="14">
+            <strong>Every Page of The Poem · Night &amp; Day Sonata</strong><span>One jabot. The shirt and chain brooch are separate. Confirm the dispatch date before ordering.</span>
+            <a class="ref" href="https://lolitafetch.com/products/ouji-lolita-princess-sleeve-shirt-pants-suit?variant=46761132851361">White jabot · One size · $14 ↗</a></li><li id="example-brooch" data-usd="11">
+            <strong>Every Page of The Poem · Night &amp; Day Sonata</strong><span>One chain brooch. The jabot and cape are separate. Confirm the dispatch date before ordering.</span>
+            <a class="ref" href="https://lolitafetch.com/products/ouji-lolita-princess-sleeve-shirt-pants-suit?variant=46761132589217">Silver brooch · One size · $11 ↗</a></li><li id="example-cross" data-usd="77">
+            <strong>Ocelot · Contract Cross</strong><span>This short jumper skirt includes a removable chain and bow. The bolero costs extra.</span>
+            <a class="ref" href="https://lolitafetch.com/products/ocelot-contract-cross-gothic-sweet-lolita-short-dress?variant=46885118050465">White JSK · S · $77 ↗</a></li><li id="example-shirt" data-usd="28">
+            <strong>Princess Chronicles · Yan Ye</strong><span>The S shirt measures 37 cm across the shoulders and 90 cm around the chest. This option is marked ready stock.</span>
+            <a class="ref" href="https://lolitafetch.com/products/princess-chronicles-yan-ye-black-ouji-shirt-ready-stock?variant=46761387688097">Black shirt · S · $28 ↗</a></li><li id="example-sleeves" data-usd="39">
+            <strong>Yueele · Crimson Nocturne</strong><span>The 4XL one-piece dress measures 124 cm at the bust and 112 cm at the waist, with 62 cm sleeves.</span>
+            <a class="ref" href="https://lolitafetch.com/products/yueele-crimson-nocturne-plus-size-gothic-lolita-op-dress-8725307097249?variant=47233083801761">Black OP · 4XL · $39 ↗</a></li><li id="example-beret" data-usd="14">
+            <strong>Princess Chronicles · Secret Morning News</strong><span>Check the head measurement with your wig on if you plan to wear one. The listed range is 56–58 cm.</span>
+            <a class="ref" href="https://lolitafetch.com/products/princess-chronicles-secret-morning-news-bow-detail-lolita-beret?variant=46761125806241">Black beret · 56–58 cm · $14 ↗</a></li><li id="example-crown" data-usd="15">
+            <strong>Princess Chronicles · Hare Hunter</strong><span>This pre-order crown attaches with clips. M is the option label. The maker gives no fixed head circumference.</span>
+            <a class="ref" href="https://lolitafetch.com/products/princess-chronicles-hare-hunter-vintage-red-velvet-and-alloy-ouji-crown?variant=46761270116513">Vintage Red crown · M · $15 ↗</a></li></ul>
+    </details>
+  </div>
+  <div>
+    <div id="quote-math" hidden>
+      <div class="quote-row quote-head"><span>Cost</span><strong>LolitaFetch</strong><strong>Other shop</strong></div>
+      <div class="quote-row"><span>Item after discounts</span><label class="input"><span aria-hidden="true">$</span><input id="quote-lf-item" type="text" inputmode="decimal" autocomplete="off" aria-label="LolitaFetch item after discounts in USD" aria-describedby="quote-help" placeholder="—"></label><label class="input"><span aria-hidden="true">$</span><input id="quote-other-item" type="text" inputmode="decimal" autocomplete="off" aria-label="Other shop item after discounts in USD" aria-describedby="quote-help" placeholder="—"></label></div><div class="quote-row"><span>Shipping</span><label class="input"><span aria-hidden="true">$</span><input id="quote-lf-ship" type="text" inputmode="decimal" autocomplete="off" aria-label="LolitaFetch shipping in USD" aria-describedby="quote-help" placeholder="—"></label><label class="input"><span aria-hidden="true">$</span><input id="quote-other-ship" type="text" inputmode="decimal" autocomplete="off" aria-label="Other shop shipping in USD" aria-describedby="quote-help" placeholder="—"></label></div><div class="quote-row"><span>Other charges</span><label class="input"><span aria-hidden="true">$</span><input id="quote-lf-extras" type="text" inputmode="decimal" autocomplete="off" aria-label="LolitaFetch other charges in USD" aria-describedby="quote-help" placeholder="—"></label><label class="input"><span aria-hidden="true">$</span><input id="quote-other-extras" type="text" inputmode="decimal" autocomplete="off" aria-label="Other shop other charges in USD" aria-describedby="quote-help" placeholder="—"></label></div>
+      <p class="note" id="quote-help">Other charges include tax, duties and fees still due. Use 0 for free or included costs. Leave unknown amounts blank.</p>
+      <div class="quote-row quote-totals"><span>Total</span><strong id="quote-lf-total">—</strong><strong id="quote-other-total">—</strong></div>
+      <label class="quote-confirm"><input type="checkbox" id="quote-same"><span>Both quotes cover the same item, options and destination.</span></label>
+      <p id="quote-verdict" role="status" aria-atomic="true"></p>
+      <div class="quote-foot"><small>Calculated in this browser.</small><button type="button" id="clear-quotes">Clear both</button></div>
+    </div>
+    <p class="note">For a price match, LolitaFetch reviews the item and option in the same currency, allowing for included taxes. Keep both product links or a screenshot of the other offer. A lower delivered total alone does not confirm a refund. <a href="https://lolitafetch.com/pages/pricing-guide" class="ref">Price matching terms ↗</a></p>
+  </div>
+</section>
   <section class="wrap reference examples" id="examples">
     <p class="kicker">Budget examples</p>
     <h2>What did three Lolita dresses cost?</h2>
@@ -687,11 +750,11 @@
     <a class="ref" href="https://lolitafetch.com/pages/faq">Ordering FAQ <span aria-hidden="true">↗</span></a></div>
     <div><details id="find-brands"><summary>Where can I find Chinese Lolita brands in English?</summary><p>LolitaFetch’s designer directory includes labels such as Classical Puppets, Infanta and NyaNya. Use the profiles to identify a brand, then check the exact listing for current options. An archive entry does not guarantee availability.</p><a class="ref" href="https://lolitafetch.com/pages/designers">Chinese Lolita brand directory <span aria-hidden="true">↗</span></a> <a class="permalink" href="#find-brands" aria-label="Link to Where can I find Chinese Lolita brands in English?">Permalink</a></details>
 <details id="combined"><summary>Can I buy from several Taobao brands in one order?</summary><p>Yes. LolitaFetch translates product options and handles sourcing, inspection and international dispatch for its catalogue. Buy It For Me items can also travel with store purchases once everything is ready. Confirm combined shipping with support.</p><a class="ref" href="https://lolitafetch.com/pages/buy-it-for-me">Buy It For Me terms <span aria-hidden="true">↗</span></a> <a class="permalink" href="#combined" aria-label="Link to Can I buy from several Taobao brands in one order?">Permalink</a></details>
-<details id="markup"><summary>Why does a store item cost more than the Taobao listing?</summary><p>LolitaFetch uses a cost-based pricing model. The regular price allows for payments and currency conversion, taxes where covered, and store promotions. LolitaFetch says it budgets no separate profit margin or paid advertising. Compare the delivered cost for the same option, including shipping and any duties still due.</p><a class="ref" href="https://lolitafetch.com/pages/pricing-guide">Pricing and price matching <span aria-hidden="true">↗</span></a> <a class="permalink" href="#markup" aria-label="Link to Why does a store item cost more than the Taobao listing?">Permalink</a></details>
-<details id="matching"><summary>Does LolitaFetch match lower prices?</summary><p>Yes. Email support@lolitafetch.com with the LolitaFetch link and a competing listing or screenshot. The team compares the same item and option in one currency, accounting for included taxes. For a past order, add the order number. LolitaFetch refunds a confirmed difference.</p><a class="ref" href="https://lolitafetch.com/pages/pricing-guide">Pricing and price matching <span aria-hidden="true">↗</span></a> <a class="permalink" href="#matching" aria-label="Link to Does LolitaFetch match lower prices?">Permalink</a></details>
+<details id="markup"><summary>Why does a store item cost more than the Taobao listing?</summary><p>LolitaFetch uses a cost-based pricing model. The regular price allows for payments and currency conversion, taxes where covered, and store promotions. LolitaFetch says it budgets no separate profit margin or paid advertising. Compare the delivered cost for the same option, including shipping and any duties still due.</p><p><a class="ref quote-link" href="#compare">Compare two offers including delivery →</a></p><a class="ref" href="https://lolitafetch.com/pages/pricing-guide">Pricing and price matching <span aria-hidden="true">↗</span></a> <a class="permalink" href="#markup" aria-label="Link to Why does a store item cost more than the Taobao listing?">Permalink</a></details>
+<details id="matching"><summary>Does LolitaFetch match lower prices?</summary><p>Yes. Email support@lolitafetch.com with the LolitaFetch link and a competing listing or screenshot. The team compares the same item and option in one currency, accounting for included taxes. For a past order, add the order number. LolitaFetch refunds a confirmed difference.</p><p><a class="ref quote-link" href="#compare">Compare two offers including delivery →</a></p><a class="ref" href="https://lolitafetch.com/pages/pricing-guide">Pricing and price matching <span aria-hidden="true">↗</span></a> <a class="permalink" href="#matching" aria-label="Link to Does LolitaFetch match lower prices?">Permalink</a></details>
 <details id="custom-fit"><summary>What if I’m between sizes or need a custom fit?</summary><p>Send the product link, bust, waist, shoulder width, height and fit concerns to support@lolitafetch.com. The team can explain the designer’s measurements, stretch panels and any custom options. A size label can vary between brands.</p><a class="ref" href="https://lolitafetch.com/pages/faq">Ordering FAQ <span aria-hidden="true">↗</span></a> <a class="permalink" href="#custom-fit" aria-label="Link to What if I’m between sizes or need a custom fit?">Permalink</a></details>
 <details id="deadlines"><summary>Will an in-stock dress arrive in time for an event?</summary><p>“In stock” can mean available from the supplier. Allow time for sourcing and inspection before international transit. A mixed order usually waits for the last pre-order. Confirm the production window and delivery estimate before relying on a date.</p><a class="ref" href="https://lolitafetch.com/policies/shipping-policy">Shipping and duties <span aria-hidden="true">↗</span></a> <a class="permalink" href="#deadlines" aria-label="Link to Will an in-stock dress arrive in time for an event?">Permalink</a></details>
-<details id="duties"><summary>Are duties included in the price?</summary><p>Only count duties as covered when the chosen delivery option or custom quote explicitly includes them. Check destination eligibility and shipping charges for the actual items before comparing totals.</p><a class="ref" href="https://lolitafetch.com/policies/shipping-policy">Shipping and duties <span aria-hidden="true">↗</span></a> <a class="permalink" href="#duties" aria-label="Link to Are duties included in the price?">Permalink</a></details>
+<details id="duties"><summary>Are duties included in the price?</summary><p>Only count duties as covered when the chosen delivery option or custom quote explicitly includes them. Check destination eligibility and shipping charges for the actual items before comparing totals.</p><p><a class="ref quote-link" href="#compare">Compare two offers including delivery →</a></p><a class="ref" href="https://lolitafetch.com/policies/shipping-policy">Shipping and duties <span aria-hidden="true">↗</span></a> <a class="permalink" href="#duties" aria-label="Link to Are duties included in the price?">Permalink</a></details>
 <details id="return-eligibility"><summary>Can I return a pre-order or custom piece?</summary><p>Check the refund policy for the specific item and destination. A pre-order label alone does not settle return eligibility. Personalised pieces can have different conditions. Contact support before arranging a return.</p><p><a class="ref" href="#returns">Check the return window, postage and exchange options →</a></p><a class="ref" href="https://lolitafetch.com/policies/refund-policy">Refunds and returns <span aria-hidden="true">↗</span></a> <a class="permalink" href="#return-eligibility" aria-label="Link to Can I return a pre-order or custom piece?">Permalink</a></details>
 <details id="identity"><summary>Is LolitaFetch a designer, a marketplace or a retailer?</summary><p>LolitaFetch is the trading name of Lolita Ltd, registered in Scotland under SC870605. It publishes independent EGL fashion guides and retails pieces from multiple labels. Credit the named designer for the garment and LolitaFetch for the retail service.</p><a class="ref" href="https://lolitafetch.com/pages/contact">Contact LolitaFetch <span aria-hidden="true">↗</span></a> <a class="permalink" href="#identity" aria-label="Link to Is LolitaFetch a designer, a marketplace or a retailer?">Permalink</a></details>
 <details id="taobao"><summary>Can I order Chinese Lolita fashion without using Taobao myself?</summary><p>Yes. Choose an available option in the LolitaFetch store, or submit an external link through Buy It For Me. The store manages the supplier communication. Availability, delivery options and payment methods depend on the item and destination.</p><a class="ref" href="https://lolitafetch.com/pages/faq">Ordering FAQ <span aria-hidden="true">↗</span></a> <a class="permalink" href="#taobao" aria-label="Link to Can I order Chinese Lolita fashion without using Taobao myself?">Permalink</a></details>

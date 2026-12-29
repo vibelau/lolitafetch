@@ -23,9 +23,11 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="guide.css">
 <link rel="stylesheet" href="labels.css?v=$label_style">
+<link rel="stylesheet" href="quotes.css?v=$quote_version">
 <script type="application/ld+json">$schema</script>
 <script src="calculator.js" defer></script>
 <script src="labels.js" defer></script>
+<script src="quotes.js?v=$quote_version" defer></script>
 </head>
 <body>
 <a href="#main" class="skip">Skip to guide</a>
@@ -65,6 +67,7 @@
       <p>$retail</p>
       <p>We set prices to cover costs, with no separate profit margin. Our costs include payment fees, currency conversion and taxes on duties-included orders. We offer price matching and refund confirmed differences.</p>
       $link_pricing
+      <div><a class="ref quote-link" href="#compare">Compare two USD offers with delivery ↓</a></div>
       <h3>Buy It For Me · +10%</h3>
       <p>$quote</p>
       $link_quote
@@ -91,6 +94,7 @@
       <p class="sample"><strong>Example</strong> $example</p>
     </div>
   </section>
+  $quote_html
   <section class="wrap reference examples" id="examples">
     <p class="kicker">Budget examples</p>
     <h2>What did three Lolita dresses cost?</h2>

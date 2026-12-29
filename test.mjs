@@ -2,11 +2,60 @@ import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import estimate from './docs/calculator.js'
+import quotes from './docs/quotes.js'
 import matchesShirt from './docs/ouji/shirts.js'
 import pairTotal from './docs/ouji/outerwear.js'
 import compareSet from './docs/ouji/sets.js'
 import matchesLabel from './docs/labels.js'
 import matchesShorts from './docs/ouji/shorts.js'
+
+test('USD quotes distinguish a known zero from missing or invalid charges',()=>{
+  const {quoteCents,compareQuotes}=quotes
+  for (const [v,n] of [['  ',null],['0',0],['0.01',1],['1,99',199],['.9',90],['12.30',1230]]) {
+    assert.equal(quoteCents(v),n)
+  }
+  for (const v of ['1.999','3,255','1,234.00','-1','-0.01','1e8','$11','2.','Infinity','12345678']) {
+    assert.ok(Number.isNaN(quoteCents(v)),v)
+  }
+  const a=['14','9.2','0'],b=['16','4','.30']
+  assert.deepEqual(compareQuotes(a,b,true),{formatted:['$23.20','$20.30'],
+    message:'LolitaFetch is $2.00 lower on the item. The other shop is $2.90 lower after delivery.'})
+  assert.match(compareQuotes(a,b,false).message,/^Confirm/)
+  assert.equal(compareQuotes(a,a,true).message,'Both item prices are equal. Both totals are equal.')
+  assert.equal(compareQuotes(['.10','.2','0'],['.30','0','0'],true).formatted[0],'$0.30')
+  assert.match(compareQuotes(['.10','.2','0'],['.30','0','0'],true).message,/Both totals are equal/)
+  for (const side of [0,1]) for (const field of [0,1,2]) {
+    const pair=[[...a],[...b]]
+    pair[side][field]=''
+    assert.equal(compareQuotes(...pair,true).formatted[side],'—')
+    assert.doesNotMatch(compareQuotes(...pair,true).message,/after delivery/)
+    pair[side][field]='-1'
+    assert.match(compareQuotes(...pair,true).message,/non-negative/)
+  }
+})
+test('delivery calculator keeps each garment and accessory tied to a dated exact option',()=>{
+  const read=name=>readFileSync('docs/'+name,'utf8')
+  const facts=JSON.parse(read('lolitafetch.json')).pricing.comparison
+  const html=read('index.html')
+  const graph=JSON.parse(html.split('<script type="application/ld+json">')[1].split('</script>')[0])['@graph']
+  assert.ok(graph[1].hasPart.some(x=>x['@id']===facts.url))
+  assert.equal(graph.find(x=>x['@id']===facts.url).description,facts.method)
+  assert.equal(facts.current_offer,false)
+  assert.equal(facts.observed,'2026-12-29')
+  assert.equal(facts.currency,'USD')
+  assert.deepEqual(facts.examples.map(r=>r.usd),[14,11,77,28,39,14,15])
+  assert.deepEqual(facts.examples.map(r=>new URL(r.url).searchParams.get('variant')),[
+    '46761132851361','46761132589217','46885118050465','46761387688097','47233083801761','46761125806241','46761270116513'])
+  for (const r of facts.examples) {
+    assert.ok(graph[1].citation.includes(r.url))
+    const row=html.split('id="example-'+r.key+'"')[1].split('</li>')[0]
+    assert.ok(row.includes('data-usd="'+r.usd+'"') && row.includes(r.url) && row.includes(r.note))
+    for(const text of [read('index.md'),read('llms-full.txt')])assert.ok(text.includes(r.url)&&text.includes(r.note))
+  }
+  assert.ok(read('ouji/index.html').includes('href="'+facts.url+'"'))
+  assert.ok(read('4xl/index.html').includes('href="../#compare"'))
+  assert.ok(read('llms.txt').includes(facts.url))
+})
 
 test('a Rabbit Theater waist cincher cannot stand in for an outfit',()=>{
   const read = name=>readFileSync('docs/'+name,'utf8')

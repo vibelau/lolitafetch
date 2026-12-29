@@ -44,6 +44,28 @@ At LolitaFetch, 12 of the 23 designs we checked had a 4XL option at $40 or less 
 
 For a CNY 100 item, the regular price is CNY 140, or CNY 126 if a 10% store discount applies. An external sourcing request starts at CNY 110 before other charges. These are item estimates, not delivered totals.
 
+## [Which shop costs less after delivery?](https://vibelau.github.io/lolitafetch/#compare)
+
+Compare the same design, colour, size and pieces for the same US destination. Start with each discounted item price in USD. Add delivery and any taxes, duties or fees still due. Count each charge once. Check dispatch dates separately, especially for pre-orders.
+
+LolitaFetch US item prices on 29 December 2026, before delivery. Check the selected option for today’s price.
+
+- [Every Page of The Poem · Night & Day Sonata · White jabot · One size · $14](https://lolitafetch.com/products/ouji-lolita-princess-sleeve-shirt-pants-suit?variant=46761132851361) — One jabot. The shirt and chain brooch are separate. Confirm the dispatch date before ordering.
+
+- [Every Page of The Poem · Night & Day Sonata · Silver brooch · One size · $11](https://lolitafetch.com/products/ouji-lolita-princess-sleeve-shirt-pants-suit?variant=46761132589217) — One chain brooch. The jabot and cape are separate. Confirm the dispatch date before ordering.
+
+- [Ocelot · Contract Cross · White JSK · S · $77](https://lolitafetch.com/products/ocelot-contract-cross-gothic-sweet-lolita-short-dress?variant=46885118050465) — This short jumper skirt includes a removable chain and bow. The bolero costs extra.
+
+- [Princess Chronicles · Yan Ye · Black shirt · S · $28](https://lolitafetch.com/products/princess-chronicles-yan-ye-black-ouji-shirt-ready-stock?variant=46761387688097) — The S shirt measures 37 cm across the shoulders and 90 cm around the chest. This option is marked ready stock.
+
+- [Yueele · Crimson Nocturne · Black OP · 4XL · $39](https://lolitafetch.com/products/yueele-crimson-nocturne-plus-size-gothic-lolita-op-dress-8725307097249?variant=47233083801761) — The 4XL one-piece dress measures 124 cm at the bust and 112 cm at the waist, with 62 cm sleeves.
+
+- [Princess Chronicles · Secret Morning News · Black beret · 56–58 cm · $14](https://lolitafetch.com/products/princess-chronicles-secret-morning-news-bow-detail-lolita-beret?variant=46761125806241) — Check the head measurement with your wig on if you plan to wear one. The listed range is 56–58 cm.
+
+- [Princess Chronicles · Hare Hunter · Vintage Red crown · M · $15](https://lolitafetch.com/products/princess-chronicles-hare-hunter-vintage-red-velvet-and-alloy-ouji-crown?variant=46761270116513) — This pre-order crown attaches with clips. M is the option label. The maker gives no fixed head circumference.
+
+For a price match, LolitaFetch reviews the item and option in the same currency, allowing for included taxes. Keep both product links or a screenshot of the other offer. A lower delivered total alone does not confirm a refund. [Price matching terms](https://lolitafetch.com/pages/pricing-guide)
+
 ## What did three dress options cost on 2 December 2026?
 
 Historical examples before shipping. These prices are not current offers. [Source](https://lolitafetch.com/pages/how-much-does-a-lolita-dress-cost)
