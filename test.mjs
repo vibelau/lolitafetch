@@ -693,6 +693,42 @@ test('every guide topic and reference resolves in static HTML and Markdown', () 
     assert.ok(html.includes(item) && md.includes(item))
   }
 })
+test('Ocelot shoppers can distinguish the JSKs, boleros and label records without JavaScript',()=>{
+  const read = name => readFileSync('docs/'+name,'utf8')
+  const section = read('index.html').split('id="contract-cross"')[1].split('</section>')[0]
+  const md = read('index.md')
+  const cross = JSON.parse(read('lolitafetch.json')).contract_cross
+  const citations = JSON.parse(read('index.html').split('<script type="application/ld+json">')[1].split('</script>')[0])['@graph'][1].citation
+  assert.equal(cross.current_offer,false)
+  assert.match(cross.scope,/29 December 2026.*17:23–17:26 UTC/)
+  assert.equal(cross.options.length,36)
+  assert.equal(new Set(cross.options.map(x=>x.url)).size,36)
+  assert.equal((section.match(/<img /g) || []).length,4)
+  assert.equal((section.match(/<table /g) || []).length,3)
+  assert.equal((section.match(/<a /g) || []).length,39)
+  for (const x of [...cross.options,...cross.sources]) {
+    assert.equal(section.split('href="'+x.url+'"').length,2)
+    assert.ok(citations.includes(x.url) && md.includes(']('+x.url+')'))
+  }
+  const amounts={'short':77,'bubble':27,'colour':61,'sleeve':27,'prior-colour':151,'prior-short':151}
+  const lengths={S:76,M:78,XL:81,'2XL':82}
+  for (const x of cross.options) {
+    const url=new URL(x.url)
+    assert.equal(url.host,'lolitafetch.com')
+    assert.match(url.search,/^\?variant=\d+$/)
+    assert.equal(x.usd,amounts[x.group])
+    assert.ok(x.option.split(' / ').includes(x.size) && x.option.toLowerCase().includes(x.colour))
+    if(x.group==='short'){
+      assert.equal(+x.cm.length,lengths[x.size])
+      for (const v of Object.values(x.cm)) assert.ok(section.includes('>'+v.replace('-','–')+'</td>'))
+    } else assert.equal(x.cm,undefined)
+  }
+  assert.ok(!section.includes('45854237884577') && section.includes('46885157666977'))
+  assert.ok(!cross.options.some(x=>['short','bubble'].includes(x.group) && x.size==='L'))
+  assert.deepEqual(cross.options.filter(x=>x.group==='short' && x.size==='M').map(x=>x.cm.waist),['72-82','72-82'])
+  assert.match(section,/豹了个猫.*契约十字2022.*Leopard Cat.*OCELOT/)
+  assert.match(section,/Neither gave a dress length for L/)
+})
 test('Gothic release records are separate from the selected garments and Shop feedback', () => {
   const read = name => readFileSync('docs/' + name, 'utf8')
   const {reference, sources} = JSON.parse(read('lolitafetch.json'))

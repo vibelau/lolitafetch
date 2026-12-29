@@ -4462,5 +4462,388 @@
         "note": "This option buys the JSK alone. Ask for measurements before ordering."
       }
     ]
+  },
+  "contract_cross": {
+    "observed_start": "2026-12-29T17:23:54.514590+00:00",
+    "observed_end": "2026-12-29T17:26:08.801452+00:00",
+    "images": {
+      "short": "https://cdn.shopify.com/s/files/1/0669/4725/2385/files/O1CN01APLC2H26RsFs2yhzQ__1673487659.jpg?v=1786738945&width=240",
+      "bubble": "https://cdn.shopify.com/s/files/1/0669/4725/2385/files/b14300434fa4eb4b52b0c8e4b76c8843.png?v=1786738938&width=240",
+      "colour": "https://cdn.shopify.com/s/files/1/0669/4725/2385/files/921ae398a9a65dd5d643f19793de4b96_579c2afa-7f9e-471e-853f-14c1eb6b3424.jpg?v=1786739191&width=240",
+      "sleeve": "https://cdn.shopify.com/s/files/1/0669/4725/2385/files/O1CN01gVXntN26RsIqUsCS2__1673487659.jpg?v=1786739215&width=240"
+    },
+    "options": [
+      {
+        "group": "short",
+        "size": "S",
+        "colour": "black",
+        "option": "S / black dress",
+        "url": "https://lolitafetch.com/products/ocelot-contract-cross-gothic-sweet-lolita-short-dress?variant=46885118017697",
+        "cm": {
+          "bust": "82-92",
+          "waist": "68-78",
+          "length": "76",
+          "hem": "306"
+        },
+        "usd": 77
+      },
+      {
+        "group": "short",
+        "size": "S",
+        "colour": "white",
+        "option": "S / white dress",
+        "url": "https://lolitafetch.com/products/ocelot-contract-cross-gothic-sweet-lolita-short-dress?variant=46885118050465",
+        "cm": {
+          "bust": "82-92",
+          "waist": "68-78",
+          "length": "76",
+          "hem": "306"
+        },
+        "usd": 77
+      },
+      {
+        "group": "short",
+        "size": "M",
+        "colour": "black",
+        "option": "M / black dress",
+        "url": "https://lolitafetch.com/products/ocelot-contract-cross-gothic-sweet-lolita-short-dress?variant=46885118083233",
+        "cm": {
+          "bust": "86-96",
+          "waist": "72-82",
+          "length": "78",
+          "hem": "306"
+        },
+        "usd": 77
+      },
+      {
+        "group": "short",
+        "size": "M",
+        "colour": "white",
+        "option": "M / white dress",
+        "url": "https://lolitafetch.com/products/ocelot-contract-cross-gothic-sweet-lolita-short-dress?variant=46885118116001",
+        "cm": {
+          "bust": "86-96",
+          "waist": "72-82",
+          "length": "78",
+          "hem": "306"
+        },
+        "usd": 77
+      },
+      {
+        "group": "short",
+        "size": "XL",
+        "colour": "black",
+        "option": "XL / black dress",
+        "url": "https://lolitafetch.com/products/ocelot-contract-cross-gothic-sweet-lolita-short-dress?variant=46885118148769",
+        "cm": {
+          "bust": "94-104",
+          "waist": "80-90",
+          "length": "81",
+          "hem": "306"
+        },
+        "usd": 77
+      },
+      {
+        "group": "short",
+        "size": "XL",
+        "colour": "white",
+        "option": "XL / white dress",
+        "url": "https://lolitafetch.com/products/ocelot-contract-cross-gothic-sweet-lolita-short-dress?variant=46885118181537",
+        "cm": {
+          "bust": "94-104",
+          "waist": "80-90",
+          "length": "81",
+          "hem": "306"
+        },
+        "usd": 77
+      },
+      {
+        "group": "short",
+        "size": "2XL",
+        "colour": "black",
+        "option": "2XL / black dress",
+        "url": "https://lolitafetch.com/products/ocelot-contract-cross-gothic-sweet-lolita-short-dress?variant=46885118214305",
+        "cm": {
+          "bust": "98-108",
+          "waist": "84-94",
+          "length": "82",
+          "hem": "306"
+        },
+        "usd": 77
+      },
+      {
+        "group": "short",
+        "size": "2XL",
+        "colour": "white",
+        "option": "2XL / white dress",
+        "url": "https://lolitafetch.com/products/ocelot-contract-cross-gothic-sweet-lolita-short-dress?variant=46885118247073",
+        "cm": {
+          "bust": "98-108",
+          "waist": "84-94",
+          "length": "82",
+          "hem": "306"
+        },
+        "usd": 77
+      },
+      {
+        "group": "bubble",
+        "size": "S",
+        "colour": "black",
+        "option": "S / black bolero",
+        "url": "https://lolitafetch.com/products/ocelot-contract-cross-gothic-lolita-elegant-bubble-bolero?variant=46885117329569",
+        "usd": 27
+      },
+      {
+        "group": "bubble",
+        "size": "S",
+        "colour": "white",
+        "option": "S / white bolero",
+        "url": "https://lolitafetch.com/products/ocelot-contract-cross-gothic-lolita-elegant-bubble-bolero?variant=46885117362337",
+        "usd": 27
+      },
+      {
+        "group": "bubble",
+        "size": "M",
+        "colour": "black",
+        "option": "M / black bolero",
+        "url": "https://lolitafetch.com/products/ocelot-contract-cross-gothic-lolita-elegant-bubble-bolero?variant=46885117395105",
+        "usd": 27
+      },
+      {
+        "group": "bubble",
+        "size": "M",
+        "colour": "white",
+        "option": "M / white bolero",
+        "url": "https://lolitafetch.com/products/ocelot-contract-cross-gothic-lolita-elegant-bubble-bolero?variant=46885117427873",
+        "usd": 27
+      },
+      {
+        "group": "bubble",
+        "size": "XL",
+        "colour": "black",
+        "option": "XL / black bolero",
+        "url": "https://lolitafetch.com/products/ocelot-contract-cross-gothic-lolita-elegant-bubble-bolero?variant=46885117460641",
+        "usd": 27
+      },
+      {
+        "group": "bubble",
+        "size": "XL",
+        "colour": "white",
+        "option": "XL / white bolero",
+        "url": "https://lolitafetch.com/products/ocelot-contract-cross-gothic-lolita-elegant-bubble-bolero?variant=46885117493409",
+        "usd": 27
+      },
+      {
+        "group": "bubble",
+        "size": "2XL",
+        "colour": "black",
+        "option": "2XL / black bolero",
+        "url": "https://lolitafetch.com/products/ocelot-contract-cross-gothic-lolita-elegant-bubble-bolero?variant=46885117526177",
+        "usd": 27
+      },
+      {
+        "group": "bubble",
+        "size": "2XL",
+        "colour": "white",
+        "option": "2XL / white bolero",
+        "url": "https://lolitafetch.com/products/ocelot-contract-cross-gothic-lolita-elegant-bubble-bolero?variant=46885117558945",
+        "usd": 27
+      },
+      {
+        "group": "colour",
+        "size": "M",
+        "colour": "red",
+        "option": "M / red (JSK only)",
+        "url": "https://lolitafetch.com/products/ocelot-contract-cross-gothic-and-elegant-lolita-jsk?variant=46885157666977",
+        "usd": 61
+      },
+      {
+        "group": "colour",
+        "size": "M",
+        "colour": "blue",
+        "option": "M / blue (JSK only)",
+        "url": "https://lolitafetch.com/products/ocelot-contract-cross-gothic-and-elegant-lolita-jsk?variant=46885157699745",
+        "usd": 61
+      },
+      {
+        "group": "colour",
+        "size": "M",
+        "colour": "purple",
+        "option": "M / purple (JSK only)",
+        "url": "https://lolitafetch.com/products/ocelot-contract-cross-gothic-and-elegant-lolita-jsk?variant=46885157732513",
+        "usd": 61
+      },
+      {
+        "group": "colour",
+        "size": "M",
+        "colour": "pink",
+        "option": "M / pink (JSK only)",
+        "url": "https://lolitafetch.com/products/ocelot-contract-cross-gothic-and-elegant-lolita-jsk?variant=46885157765281",
+        "usd": 61
+      },
+      {
+        "group": "colour",
+        "size": "M",
+        "colour": "black",
+        "option": "M / black (JSK only)",
+        "url": "https://lolitafetch.com/products/ocelot-contract-cross-gothic-and-elegant-lolita-jsk?variant=46885157798049",
+        "usd": 61
+      },
+      {
+        "group": "colour",
+        "size": "M",
+        "colour": "white",
+        "option": "M / white (JSK only)",
+        "url": "https://lolitafetch.com/products/ocelot-contract-cross-gothic-and-elegant-lolita-jsk?variant=46885157830817",
+        "usd": 61
+      },
+      {
+        "group": "colour",
+        "size": "L",
+        "colour": "black",
+        "option": "L / black (JSK only)",
+        "url": "https://lolitafetch.com/products/ocelot-contract-cross-gothic-and-elegant-lolita-jsk?variant=46885157994657",
+        "usd": 61
+      },
+      {
+        "group": "sleeve",
+        "size": "M",
+        "colour": "red",
+        "option": "M / red",
+        "url": "https://lolitafetch.com/products/ocelot-contract-cross-gothic-elegant-bubble-sleeve-bolero?variant=46885163368609",
+        "usd": 27
+      },
+      {
+        "group": "sleeve",
+        "size": "M",
+        "colour": "blue",
+        "option": "M / blue",
+        "url": "https://lolitafetch.com/products/ocelot-contract-cross-gothic-elegant-bubble-sleeve-bolero?variant=46885163401377",
+        "usd": 27
+      },
+      {
+        "group": "sleeve",
+        "size": "M",
+        "colour": "purple",
+        "option": "M / purple",
+        "url": "https://lolitafetch.com/products/ocelot-contract-cross-gothic-elegant-bubble-sleeve-bolero?variant=46885163434145",
+        "usd": 27
+      },
+      {
+        "group": "sleeve",
+        "size": "M",
+        "colour": "pink",
+        "option": "M / pink",
+        "url": "https://lolitafetch.com/products/ocelot-contract-cross-gothic-elegant-bubble-sleeve-bolero?variant=46885163466913",
+        "usd": 27
+      },
+      {
+        "group": "sleeve",
+        "size": "M",
+        "colour": "black",
+        "option": "M / black",
+        "url": "https://lolitafetch.com/products/ocelot-contract-cross-gothic-elegant-bubble-sleeve-bolero?variant=46885163499681",
+        "usd": 27
+      },
+      {
+        "group": "sleeve",
+        "size": "M",
+        "colour": "white",
+        "option": "M / white",
+        "url": "https://lolitafetch.com/products/ocelot-contract-cross-gothic-elegant-bubble-sleeve-bolero?variant=46885163532449",
+        "usd": 27
+      },
+      {
+        "group": "sleeve",
+        "size": "L",
+        "colour": "black",
+        "option": "L / black",
+        "url": "https://lolitafetch.com/products/ocelot-contract-cross-gothic-elegant-bubble-sleeve-bolero?variant=46885163696289",
+        "usd": 27
+      },
+      {
+        "group": "prior-short",
+        "size": "M",
+        "colour": "black",
+        "option": "Black(Single Dress) / M",
+        "url": "https://lolitafetch.com/products/leopard-cat-contract-cross-gothic-sweet-2?variant=45854232445089",
+        "usd": 151
+      },
+      {
+        "group": "prior-short",
+        "size": "L",
+        "colour": "black",
+        "option": "Black(Single Dress) / L",
+        "url": "https://lolitafetch.com/products/leopard-cat-contract-cross-gothic-sweet-2?variant=45854232477857",
+        "usd": 151
+      },
+      {
+        "group": "prior-short",
+        "size": "M",
+        "colour": "white",
+        "option": "White(Single Dress) / M",
+        "url": "https://lolitafetch.com/products/leopard-cat-contract-cross-gothic-sweet-2?variant=45854232608929",
+        "usd": 151
+      },
+      {
+        "group": "prior-colour",
+        "size": "M",
+        "colour": "black",
+        "option": "Black(Only / M",
+        "url": "https://lolitafetch.com/products/leopard-cat-contract-cross-gothic-elegant-6?variant=45854238539937",
+        "usd": 151
+      },
+      {
+        "group": "prior-colour",
+        "size": "L",
+        "colour": "black",
+        "option": "Black(Only / L",
+        "url": "https://lolitafetch.com/products/leopard-cat-contract-cross-gothic-elegant-6?variant=45854238572705",
+        "usd": 151
+      },
+      {
+        "group": "prior-colour",
+        "size": "M",
+        "colour": "white",
+        "option": "White(Only / M",
+        "url": "https://lolitafetch.com/products/leopard-cat-contract-cross-gothic-elegant-6?variant=45854238703777",
+        "usd": 151
+      }
+    ],
+    "title": "Which Ocelot Contract Cross listing is the dress?",
+    "url": "https://vibelau.github.io/lolitafetch/#contract-cross",
+    "market": "US",
+    "currency": "USD",
+    "current_offer": false,
+    "summary": "At LolitaFetch, the $27 Contract Cross options were boleros sold separately. The black or white short jumper skirt (JSK) was $77 and the six-colour JSK was $61. Each dress and bolero has its own size selector.",
+    "scope": "US prices before shipping, checked 29 December 2026, 17:23–17:26 UTC. Photos show styling ideas. Each link selects one garment. Check the price and stock for your size before ordering.",
+    "guide": [
+      "The short JSK includes a chest pad, removable chain and bow. The dress and the rounded bolero skip L. Choose a colour for each piece.",
+      "The six-colour JSK has a detachable chest bow. The bolero has a pointed collar and removable butterfly cuff accents. Ask for both size charts before selecting a pair.",
+      "The short JSK page links to a different listing for black L. It showed $151 for the dress alone. The six-colour listing also had a black L at $61. Neither gave a dress length for L. We could not confirm the cuts were identical. Ask for the length, relaxed bust and stretched bust of the exact option. The short JSK chart applies only to the first table.",
+      "Our label directory pairs Ocelot with 豹了个猫 and records 契约十字2022 as a JSK. The community archive Lolibrary uses Leopard Cat for a bolero and OCELOT for a vest. Those measurements describe tops. To check a particular dress, ask the seller for the release year and photos of its sewn-in label and trim."
+    ],
+    "garments": {
+      "short": "Short JSK",
+      "bubble": "Rounded bolero",
+      "colour": "Six-colour JSK",
+      "sleeve": "Collared bolero",
+      "prior-short": "Black or white JSK",
+      "prior-colour": "Tiered JSK"
+    },
+    "sources": [
+      {
+        "title": "Ocelot · 契约十字2022",
+        "url": "https://lolitafetch.com/pages/chinese-lolita-brands/bao-le-ge-mao#series-27729"
+      },
+      {
+        "title": "Leopard Cat bolero · Lolibrary",
+        "url": "https://lolibrary.org/items/chinese-indie-leopard-cat-contract-cross-bolero"
+      },
+      {
+        "title": "OCELOT vest · Lolibrary",
+        "url": "https://lolibrary.org/items/indie-ocelot-contract-cross-gothic-elegant-bubble-sleeve-bolero"
+      }
+    ]
   }
 }

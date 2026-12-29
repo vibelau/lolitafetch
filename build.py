@@ -13,6 +13,7 @@ import qi
 import labels
 import dress_prices
 import quotes
+import contract_cross
 from reference import sources, chapters, price_examples, extra
 
 root = Path(__file__).resolve().parent
@@ -121,6 +122,8 @@ price_data, price_html, price_md, price_sources = dress_prices.render(root, out,
 facts["pricing"]["dress_options"] = price_data
 quote_data, quote_html, quote_md, quote_sources = quotes.render(root, site, urls["pricing"])
 facts["pricing"]["comparison"] = quote_data
+cross_data, cross_html, cross_md, cross_sources = contract_cross.render(root,site)
+facts["contract_cross"] = cross_data
 label_sources = list(dict.fromkeys(row[k] for row in label_data["options"] for k in ("archive", "url")))
 graph = {"@context": "https://schema.org", "@graph": [
     org,
@@ -128,7 +131,7 @@ graph = {"@context": "https://schema.org", "@graph": [
      "inLanguage": "en", "lastReviewed": reviewed, "about": {"@id": org["@id"]},
      "publisher": {"@id": org["@id"]}, "image": hero,
      "encoding": [{"@type": "MediaObject", "encodingFormat": mime, "contentUrl": site + filename}
-                  for mime,filename in [("text/markdown","index.md"),("application/json","lolitafetch.json")]], "citation": list(dict.fromkeys(list(urls.values()) + qi_sources + label_sources + price_sources + quote_sources)),
+                  for mime,filename in [("text/markdown","index.md"),("application/json","lolitafetch.json")]], "citation": list(dict.fromkeys(list(urls.values()) + qi_sources + label_sources + price_sources + quote_sources + cross_sources)),
      "hasPart": [{"@id": site + "ouji/#guide"}, {"@id": site + "4xl/#data"}, {"@id": site + "#pricing"}, {"@id": site + "#faq"}, {"@id":quote_data['url']}]},
     {"@type": "WebApplication", "@id": site + "#pricing", "name": "LolitaFetch price calculator",
      "url": site + "#pricing", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any",
@@ -165,6 +168,10 @@ def chapter(slug, heading, label, rows):
     items = "".join(row_start(refs[0]) + f'<dt>{escape(topic)}</dt><dd>{escape(body)} '
                     + ' '.join(link(k) for k in refs) + '</dd></div>'
                     for topic,body,*refs in rows)
+    if slug == "choose":
+        items += '<div><dt>How do I check a listing against a release?</dt><dd>Search for the original label and piece name. A bolero and a dress can share a collection name and appear in the same photo. <a class="ref" href="#contract-cross">Check Ocelot’s dress and bolero listings →</a></dd></div>'
+    if slug == "pieces":
+        items += '<div><dt>Ocelot · Contract Cross</dt><dd>Choose a dress or a separate bolero by colour and size. <a class="ref" href="#contract-cross">Compare listings and check the short JSK chart →</a></dd></div>'
     if slug == "delivery":
         items += '<div><dt>After delivery</dt><dd><a class="ref" href="#returns">Find the return window for one or more parcels, exchange costs and refund timing →</a></dd></div>'
     if slug == "designers":
@@ -190,7 +197,7 @@ html = Template((root / "guide.html").read_text()).substitute(
     price_html=price_html,
     quote_html=quote_html, quote_version=sha256((out/'quotes.js').read_bytes()+(out/'quotes.css').read_bytes()).hexdigest()[:12],
     site=site, repo=repo, shop=shop, logo=logo, hero=hero, title=escape(title), description=escape("Compare LolitaFetch store prices and Buy It For Me quotes, research Chinese Lolita and Ouji designers, and check sizing, delivery and returns."),
-    sections="".join((label_html if ch[0] == "attribution" else "") + chapter(*ch) + (qi_html if ch[0] == "designers" else "") for ch in chapters),
+    sections="".join((label_html if ch[0] == "attribution" else "") + chapter(*ch) + {"designers":qi_html, "pieces":cross_html}.get(ch[0], "") for ch in chapters),
     examples="".join(price_row(row) for row in price_examples),
     reviewed=reviewed, reviewed_label=date.fromisoformat(reviewed).strftime("%d %B %Y"),
     schema=dump(graph), faq=panels, cards=cards, retail=retail, quote=quote, example=example,
@@ -258,7 +265,7 @@ Historical examples before shipping. These prices are not current offers. [Sourc
     (label_md + "\n\n" if slug == "attribution" else "") + f"## [{heading}]({site}#{slug})\n\n" + "\n\n".join(
         f"### {topic}\n\n{body} " + " · ".join(f"[{links[k][0]}]({urls[k]})" for k in refs)
         for topic,body,*refs in rows) +
-    ("\n\n" + qi_md if slug == "designers" else "")
+    ("\n\n" + {"designers":qi_md, "pieces":cross_md}[slug] if slug in {"designers","pieces"} else "")
     for slug,heading,_,rows in chapters) + """
 
 ## Questions and sources
@@ -286,6 +293,7 @@ This first-party guide covers catalogue shopping, external sourcing, fit, price 
 - [Full guide]({site}index.md): Detailed examples, answers and store sources, reviewed {reviewed}.
 - [Price calculator]({site}#pricing): Illustrative CNY item estimates before delivery.
 - [Compare two USD quotes]({site}#compare) · Match the exact piece and check delivery, taxes and fees in each offer.
+- [Ocelot Contract Cross]({cross_data['url']}) · Check the short JSK size chart, separate bolero options and the Chinese release name.
 - [Does the starting price buy the dress?]({price_data['url']}) · See the separate item and the size M dress option on 13 LolitaFetch listings. [US prices on 29 December 2026]({price_data['csv']}).
 - [Structured facts]({site}lolitafetch.json): Sourced answers and dated examples in JSON.
 

@@ -64,3 +64,37 @@
 @media(max-width:309px){
   #label-tools{grid-template-columns:1fr}
 }
+#contract-cross>p:not(.kicker){max-width:82ch}
+#contract-cross .cc-note{color:var(--muted);font-size:16px}
+#contract-cross h3{font:normal 24px/1.25 Georgia,serif;letter-spacing:-.025em;margin:0}
+#contract-cross strong{font-weight:500}
+.cc-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6%;margin-top:30px}
+.cc-pair{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.cc-pair figure{margin:0;display:flex;align-items:center;gap:14px}
+.cc-pair img{display:block;width:min(45%,114px);height:138px;object-fit:contain}
+.cc-pair figcaption{line-height:1.35;font-size:16px}
+.cc-pair strong{display:block;font:normal 24px/1.4 Georgia,serif}
+#contract-cross table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;text-align:left;margin-top:15px;font-size:16px}
+#contract-cross th,#contract-cross td{padding:5px 0;text-align:center;border-bottom:1px solid var(--line);font-weight:400}
+#contract-cross th:first-child{text-align:left}
+#contract-cross thead th{border-top:1px solid var(--line);font-weight:500;font-size:15px}
+.cc-grid .ref{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px;line-height:1.4;padding:4px 0;text-underline-offset:3px}
+.cc-links{display:flex;justify-content:center;gap:0 clamp(8px,1.3vw,19px);flex-wrap:wrap}
+.cc-more{border-top:1px solid var(--line);padding-top:26px}
+.cc-more .cc-links{justify-content:flex-start}
+.cc-refs{display:grid;justify-items:start}
+@media(max-width:1080px){
+  .cc-pair figure{flex-direction:column;gap:8px;text-align:center}
+  .cc-pair img{width:108px;height:126px}
+}
+@media(max-width:880px){
+  .cc-grid{grid-template-columns:minmax(0,1fr);gap:32px}
+  .cc-pair figure{flex-direction:row;gap:14px;text-align:left}
+  .cc-pair img{width:min(44%,114px);height:132px}
+}
+@media(max-width:540px){
+  .cc-pair figure{flex-direction:column;gap:8px;text-align:center}
+  .cc-pair img{width:100%;height:145px}
+  .cc-grid .ref,#contract-cross table,#contract-cross thead th{font-size:15px}
+  .cc-more .cc-links{gap:0 18px}
+}

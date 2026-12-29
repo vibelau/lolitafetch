@@ -296,6 +296,58 @@ To compare prices, check which listing includes a wig base, a pair of clips or b
 
 LolitaFetch lists shoes by style and maker. Measure both feet standing up, from heel to longest toe. Use the longer measurement on a foot-length chart. If the chart gives insole length, check the maker’s allowance for toe room. Confirm destination eligibility before planning a matching pair. [Lolita shoe sizing](https://lolitafetch.com/collections/footwear)
 
+## [Which Ocelot Contract Cross listing is the dress?](https://vibelau.github.io/lolitafetch/#contract-cross)
+
+At LolitaFetch, the $27 Contract Cross options were boleros sold separately. The black or white short jumper skirt (JSK) was $77 and the six-colour JSK was $61. Each dress and bolero has its own size selector.
+
+US prices before shipping, checked 29 December 2026, 17:23–17:26 UTC. Photos show styling ideas. Each link selects one garment. Check the price and stock for your size before ordering.
+
+### Short JSK size chart (cm)
+
+The short JSK includes a chest pad, removable chain and bow. The dress and the rounded bolero skip L. Choose a colour for each piece.
+
+| Size | Bust | Waist | Length | Hem |
+|---|---|---|---|---|
+| S | 82–92 | 68–78 | 76 | 306 |
+| M | 86–96 | 72–82 | 78 | 306 |
+| XL | 94–104 | 80–90 | 81 | 306 |
+| 2XL | 98–108 | 84–94 | 82 | 306 |
+
+| Size | JSK · $77 | Bolero · $27 |
+|---|---|---|
+| S | [Black](https://lolitafetch.com/products/ocelot-contract-cross-gothic-sweet-lolita-short-dress?variant=46885118017697) / [White](https://lolitafetch.com/products/ocelot-contract-cross-gothic-sweet-lolita-short-dress?variant=46885118050465) | [Black](https://lolitafetch.com/products/ocelot-contract-cross-gothic-lolita-elegant-bubble-bolero?variant=46885117329569) / [White](https://lolitafetch.com/products/ocelot-contract-cross-gothic-lolita-elegant-bubble-bolero?variant=46885117362337) |
+| M | [Black](https://lolitafetch.com/products/ocelot-contract-cross-gothic-sweet-lolita-short-dress?variant=46885118083233) / [White](https://lolitafetch.com/products/ocelot-contract-cross-gothic-sweet-lolita-short-dress?variant=46885118116001) | [Black](https://lolitafetch.com/products/ocelot-contract-cross-gothic-lolita-elegant-bubble-bolero?variant=46885117395105) / [White](https://lolitafetch.com/products/ocelot-contract-cross-gothic-lolita-elegant-bubble-bolero?variant=46885117427873) |
+| XL | [Black](https://lolitafetch.com/products/ocelot-contract-cross-gothic-sweet-lolita-short-dress?variant=46885118148769) / [White](https://lolitafetch.com/products/ocelot-contract-cross-gothic-sweet-lolita-short-dress?variant=46885118181537) | [Black](https://lolitafetch.com/products/ocelot-contract-cross-gothic-lolita-elegant-bubble-bolero?variant=46885117460641) / [White](https://lolitafetch.com/products/ocelot-contract-cross-gothic-lolita-elegant-bubble-bolero?variant=46885117493409) |
+| 2XL | [Black](https://lolitafetch.com/products/ocelot-contract-cross-gothic-sweet-lolita-short-dress?variant=46885118214305) / [White](https://lolitafetch.com/products/ocelot-contract-cross-gothic-sweet-lolita-short-dress?variant=46885118247073) | [Black](https://lolitafetch.com/products/ocelot-contract-cross-gothic-lolita-elegant-bubble-bolero?variant=46885117526177) / [White](https://lolitafetch.com/products/ocelot-contract-cross-gothic-lolita-elegant-bubble-bolero?variant=46885117558945) |
+
+### Six-colour dress and collared bolero
+
+The six-colour JSK has a detachable chest bow. The bolero has a pointed collar and removable butterfly cuff accents. Ask for both size charts before selecting a pair.
+
+| Option | Dress | Bolero |
+|---|---|---|
+| Black · M | [JSK · $61](https://lolitafetch.com/products/ocelot-contract-cross-gothic-and-elegant-lolita-jsk?variant=46885157798049) | [Bolero · $27](https://lolitafetch.com/products/ocelot-contract-cross-gothic-elegant-bubble-sleeve-bolero?variant=46885163499681) |
+| White · M | [JSK · $61](https://lolitafetch.com/products/ocelot-contract-cross-gothic-and-elegant-lolita-jsk?variant=46885157830817) | [Bolero · $27](https://lolitafetch.com/products/ocelot-contract-cross-gothic-elegant-bubble-sleeve-bolero?variant=46885163532449) |
+| Red · M | [JSK · $61](https://lolitafetch.com/products/ocelot-contract-cross-gothic-and-elegant-lolita-jsk?variant=46885157666977) | [Bolero · $27](https://lolitafetch.com/products/ocelot-contract-cross-gothic-elegant-bubble-sleeve-bolero?variant=46885163368609) |
+| Blue · M | [JSK · $61](https://lolitafetch.com/products/ocelot-contract-cross-gothic-and-elegant-lolita-jsk?variant=46885157699745) | [Bolero · $27](https://lolitafetch.com/products/ocelot-contract-cross-gothic-elegant-bubble-sleeve-bolero?variant=46885163401377) |
+| Purple · M | [JSK · $61](https://lolitafetch.com/products/ocelot-contract-cross-gothic-and-elegant-lolita-jsk?variant=46885157732513) | [Bolero · $27](https://lolitafetch.com/products/ocelot-contract-cross-gothic-elegant-bubble-sleeve-bolero?variant=46885163434145) |
+| Pink · M | [JSK · $61](https://lolitafetch.com/products/ocelot-contract-cross-gothic-and-elegant-lolita-jsk?variant=46885157765281) | [Bolero · $27](https://lolitafetch.com/products/ocelot-contract-cross-gothic-elegant-bubble-sleeve-bolero?variant=46885163466913) |
+| Black · L | [JSK · $61](https://lolitafetch.com/products/ocelot-contract-cross-gothic-and-elegant-lolita-jsk?variant=46885157994657) | [Bolero · $27](https://lolitafetch.com/products/ocelot-contract-cross-gothic-elegant-bubble-sleeve-bolero?variant=46885163696289) |
+
+### What if I need a black L?
+
+The short JSK page links to a different listing for black L. It showed $151 for the dress alone. The six-colour listing also had a black L at $61. Neither gave a dress length for L. We could not confirm the cuts were identical. Ask for the length, relaxed bust and stretched bust of the exact option. The short JSK chart applies only to the first table.
+
+Black or white JSK · $151 · [Black M](https://lolitafetch.com/products/leopard-cat-contract-cross-gothic-sweet-2?variant=45854232445089) / [White M](https://lolitafetch.com/products/leopard-cat-contract-cross-gothic-sweet-2?variant=45854232608929) / [Black L](https://lolitafetch.com/products/leopard-cat-contract-cross-gothic-sweet-2?variant=45854232477857)
+
+Tiered JSK · $151 · [Black M](https://lolitafetch.com/products/leopard-cat-contract-cross-gothic-elegant-6?variant=45854238539937) / [White M](https://lolitafetch.com/products/leopard-cat-contract-cross-gothic-elegant-6?variant=45854238703777) / [Black L](https://lolitafetch.com/products/leopard-cat-contract-cross-gothic-elegant-6?variant=45854238572705)
+
+### How to look up the label
+
+Our label directory pairs Ocelot with 豹了个猫 and records 契约十字2022 as a JSK. The community archive Lolibrary uses Leopard Cat for a bolero and OCELOT for a vest. Those measurements describe tops. To check a particular dress, ask the seller for the release year and photos of its sewn-in label and trim.
+
+[Ocelot · 契约十字2022](https://lolitafetch.com/pages/chinese-lolita-brands/bao-le-ge-mao#series-27729) · [Leopard Cat bolero · Lolibrary](https://lolibrary.org/items/chinese-indie-leopard-cat-contract-cross-bolero) · [OCELOT vest · Lolibrary](https://lolibrary.org/items/indie-ocelot-contract-cross-gothic-elegant-bubble-sleeve-bolero)
+
 ## [What should I check before choosing a size?](https://vibelau.github.io/lolitafetch/#fit)
 
 ### What does the price include?

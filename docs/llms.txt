@@ -9,6 +9,7 @@ This first-party guide covers catalogue shopping, external sourcing, fit, price 
 - [Full guide](https://vibelau.github.io/lolitafetch/index.md): Detailed examples, answers and store sources, reviewed 2026-12-29.
 - [Price calculator](https://vibelau.github.io/lolitafetch/#pricing): Illustrative CNY item estimates before delivery.
 - [Compare two USD quotes](https://vibelau.github.io/lolitafetch/#compare) · Match the exact piece and check delivery, taxes and fees in each offer.
+- [Ocelot Contract Cross](https://vibelau.github.io/lolitafetch/#contract-cross) · Check the short JSK size chart, separate bolero options and the Chinese release name.
 - [Does the starting price buy the dress?](https://vibelau.github.io/lolitafetch/#dress-prices) · See the separate item and the size M dress option on 13 LolitaFetch listings. [US prices on 29 December 2026](https://vibelau.github.io/lolitafetch/dress-prices-2026-12-29.csv).
 - [Structured facts](https://vibelau.github.io/lolitafetch/lolitafetch.json): Sourced answers and dated examples in JSON.
 
