@@ -7,6 +7,30 @@ import compareSet from './docs/ouji/sets.js'
 import matchesLabel from './docs/labels.js'
 import matchesShorts from './docs/ouji/shorts.js'
 
+test('returns keep the notice, posting and refund periods separate and link to the store policy',()=>{
+  const read = name=>readFileSync('docs/'+name,'utf8')
+  const {reference,sources}=JSON.parse(read('lolitafetch.json'))
+  const section=reference.find(a=>a.url.endsWith('#returns'))
+  const html=read('index.html')
+  assert.equal(sources.returns,'https://lolitafetch.com/policies/refund-policy')
+  assert.equal(sources.contact,'https://lolitafetch.com/pages/contact')
+  assert.equal(section.entries.length,5)
+  for(const e of section.entries) {
+    assert.ok([e.source,...e.additional_sources||[]].includes(sources.returns))
+    assert.doesNotMatch(e.text,/7.days|24 hours|@gmail/i)
+  }
+  const [notice,split,exchange,wrong,refund]=section.entries.map(e=>e.text)
+  assert.match(notice,/14 days after the day.*support@lolitafetch\.com.*exceptions/)
+  assert.match(split,/same order.*last item.*further 14 days.*return address.*registered office/)
+  assert.match(exchange,/both directions.*voluntary exchange.*normally pay/)
+  assert.match(wrong,/XL and received M.*48 hours.*statutory rights.*required by law/)
+  assert.match(refund,/original payment method.*14 days.*proof.*whichever comes first/)
+  assert.ok(html.includes('href="#returns">Returns</a>'))
+  for(const id of ['return-eligibility','check-shop','split']) {
+    assert.ok(html.split('<details id="'+id+'">')[1].split('</details>')[0].includes('href="#returns"'))
+  }
+})
+
 test('jabots, brooches and two shirts lead to the verified US option in every format',()=>{
   const read = name=>readFileSync('docs/'+name,'utf8')
   const guide=JSON.parse(read('lolitafetch.json')).ouji_guide

@@ -258,9 +258,27 @@ The dated rate table lists the US mainland separately from Alaska, Hawaii, terri
 
 EU shipping rates already reflect applicable handling and delivery adjustments. Do not add the published fee components again. EU destinations are excluded from threshold-based free shipping. Check the selected service for duty coverage. [Shipping and duties](https://lolitafetch.com/policies/shipping-policy)
 
-### Returns and exchanges
+## [How do LolitaFetch returns work?](https://vibelau.github.io/lolitafetch/#returns)
 
-For an eligible return, contact support within 14 days after the day of receipt. Normally there are another 14 days to send the item back after notice. Ask for the return address first. Change-of-mind postage is usually the buyer’s cost. Exchanges depend on availability. Check exceptions and applicable rights in the policy. [Refunds and returns](https://lolitafetch.com/policies/refund-policy)
+### My dress doesn’t fit
+
+For most online purchases, the LolitaFetch refund policy gives you 14 days after the day you receive the goods to tell us you want to cancel. Email support@lolitafetch.com with your order number and the item. Check the exceptions for personalised pieces and unsealed hygiene items. A pre-order label alone does not exclude a return. [Refunds and returns](https://lolitafetch.com/policies/refund-policy) · [Contact LolitaFetch](https://lolitafetch.com/pages/contact)
+
+### One order, two parcels
+
+If a blouse arrives first and the dress from the same order arrives later, the notice period normally runs from receipt of the last item. After giving notice, you normally have a further 14 days to send the goods back. Ask support for the return address. Only use the registered office if the team specifically directs you there. [Refunds and returns](https://lolitafetch.com/policies/refund-policy)
+
+### I want another size
+
+Ask whether the new size is available and what shipping will cost in both directions. For a voluntary exchange, we’ll confirm any costs before arranging it. For a change of mind, you normally pay return postage. [Ordering FAQ](https://lolitafetch.com/pages/faq) · [Refunds and returns](https://lolitafetch.com/policies/refund-policy)
+
+### I received the wrong size
+
+If you ordered XL and received M, contact support promptly with your order number. A photo of the label can help. Under our policy, reporting a problem more than 48 hours later does not take away your statutory rights. We cover reasonable return costs for incorrect or faulty goods where required by law. [Refunds and returns](https://lolitafetch.com/policies/refund-policy) · [Contact LolitaFetch](https://lolitafetch.com/pages/contact)
+
+### When will I get a refund?
+
+Keep your proof of posting. For a valid cancellation, our policy specifies a refund to the original payment method within 14 days of receiving the goods back or seeing proof you sent them, whichever comes first. Check the policy for the amount covered, including standard delivery. [Refunds and returns](https://lolitafetch.com/policies/refund-policy)
 
 ## Questions and sources
 

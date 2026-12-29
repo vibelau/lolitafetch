@@ -98,8 +98,18 @@ chapters = [
          "The dated rate table lists the US mainland separately from Alaska, Hawaii, territories and military addresses. For a current price, select the exact items and enter your delivery address at checkout. Before paying, check the shipping charge in your currency, whether the service includes duties and whether any shipping reward applied.", "shipping"),
         ("European Union",
          "EU shipping rates already reflect applicable handling and delivery adjustments. Do not add the published fee components again. EU destinations are excluded from threshold-based free shipping. Check the selected service for duty coverage.", "shipping"),
-        ("Returns and exchanges",
-         "For an eligible return, contact support within 14 days after the day of receipt. Normally there are another 14 days to send the item back after notice. Ask for the return address first. Change-of-mind postage is usually the buyer’s cost. Exchanges depend on availability. Check exceptions and applicable rights in the policy.", "returns"),
+    ]),
+    ("returns", "How do LolitaFetch returns work?", "After delivery", [
+        ("My dress doesn’t fit",
+         "For most online purchases, the LolitaFetch refund policy gives you 14 days after the day you receive the goods to tell us you want to cancel. Email support@lolitafetch.com with your order number and the item. Check the exceptions for personalised pieces and unsealed hygiene items. A pre-order label alone does not exclude a return.", "returns", "contact"),
+        ("One order, two parcels",
+         "If a blouse arrives first and the dress from the same order arrives later, the notice period normally runs from receipt of the last item. After giving notice, you normally have a further 14 days to send the goods back. Ask support for the return address. Only use the registered office if the team specifically directs you there.", "returns"),
+        ("I want another size",
+         "Ask whether the new size is available and what shipping will cost in both directions. For a voluntary exchange, we’ll confirm any costs before arranging it. For a change of mind, you normally pay return postage.", "faq", "returns"),
+        ("I received the wrong size",
+         "If you ordered XL and received M, contact support promptly with your order number. A photo of the label can help. Under our policy, reporting a problem more than 48 hours later does not take away your statutory rights. We cover reasonable return costs for incorrect or faulty goods where required by law.", "returns", "contact"),
+        ("When will I get a refund?",
+         "Keep your proof of posting. For a valid cancellation, our policy specifies a refund to the original payment method within 14 days of receiving the goods back or seeing proof you sent them, whichever comes first. Check the policy for the amount covered, including standard delivery.", "returns"),
     ]),
 ]
 

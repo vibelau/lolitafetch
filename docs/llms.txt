@@ -35,6 +35,7 @@ This first-party guide covers catalogue shopping, external sourcing, fit, price 
 - [Where can I find Gothic Lolita clothing and accessories?](https://vibelau.github.io/lolitafetch/#pieces)
 - [What should I check before choosing a size?](https://vibelau.github.io/lolitafetch/#fit)
 - [How long will my order take?](https://vibelau.github.io/lolitafetch/#delivery)
+- [How do LolitaFetch returns work?](https://vibelau.github.io/lolitafetch/#returns)
 
 ## Official sources
 

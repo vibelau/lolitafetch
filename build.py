@@ -138,6 +138,8 @@ def dump(data):
     return json.dumps(data, ensure_ascii=False, indent=2) + "\n"
 
 def related_tool(slug):
+    if slug in ("return-eligibility","check-shop","split"):
+        return '<p><a class="ref" href="#returns">Check the return window, postage and exchange options →</a></p>'
     if slug == "ouji-shorts":
         return '<p><a class="ref" href="ouji/#shorts">Compare 36 shorts options by waist, hips, length and US price →</a></p>'
     return ""
@@ -148,6 +150,8 @@ def chapter(slug, heading, label, rows):
     items = "".join(f'<div><dt>{escape(topic)}</dt><dd>{escape(body)} '
                     + ' '.join(link(k) for k in refs) + '</dd></div>'
                     for topic,body,*refs in rows)
+    if slug == "delivery":
+        items += '<div><dt>After delivery</dt><dd><a class="ref" href="#returns">Find the return window for one or more parcels, exchange costs and refund timing →</a></dd></div>'
     if slug == "designers":
         items += '<div><dt>Is the whole Ouji set worth it?</dt><dd>Keep just the pieces you need and compare their total with the price of the set. <a class="ref" href="ouji/#set-cost">Compare 15 outfits in size M →</a></dd></div>'
         items += '<div><dt>Compare Ouji options</dt><dd>See how a waist cincher and shorts can fit differently in the same size. <a class="ref" href="ouji/">Three Ouji brands and their size charts →</a><a class="ref" href="ouji/#neckwear">Buy a jabot or brooch separately and check which shirts include one →</a></dd></div>'
