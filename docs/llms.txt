@@ -29,10 +29,11 @@ This first-party guide covers catalogue shopping, external sourcing, fit, price 
 - [Blouses for layering](https://vibelau.github.io/lolitafetch/4xl/#blouses) · Seven options from Yueele and Star Fantasy, plus a reviewer’s measurement of one gifted blouse.
 - [Find dresses by Chinese or English name](https://vibelau.github.io/lolitafetch/#dress-labels) · Match 15 options from 11 brands to their release records. [Names, selected pieces and dated US prices](https://vibelau.github.io/lolitafetch/dress-labels-2026-12-29.csv).
 - [Qi Lolita dresses and separates](https://vibelau.github.io/lolitafetch/#qi): Four releases with dated US prices for dresses, layers and accessories.
-- [Gothic Lolita dresses](https://vibelau.github.io/lolitafetch/#pieces) · Check Infanta dress and accessory prices, With PUJI set contents and two Lolibrary records.
+- [Gothic Lolita dresses](https://vibelau.github.io/lolitafetch/#pieces) · Check dress and accessory prices and With PUJI set contents. [Infanta Floral Canon size charts](https://lolitafetch.com/blogs/lolita-fashion-styles/infanta-floral-canon-jsk-size-chart) · Tell the 2012 print and black jacquard apart.
 - [How to check a retailer](https://vibelau.github.io/lolitafetch/#check-shop) · [Company and website records, buyer feedback on Shop and the returns policy](https://vibelau.github.io/lolitafetch/#choose).
 - [Track a pre-order](https://vibelau.github.io/lolitafetch/#tracking) · Orders placed more than 60 days ago and parcels with stalled tracking.
 - [Product ratings and review counts](https://lolitafetch.com/pages/product-review-ratings) · Scores for 63 listings on 29 December 2026, including averages below five. [Review reward terms](https://lolitafetch.com/pages/share-rewards#reward-terms).
+- [Which piece did the buyer review?](https://lolitafetch.com/blogs/lolita-fashion-styles/lolita-dress-or-accessory-price-check) · Compare prices across 20 listings and check which pieces share a rating.
 
 ## Topics
 

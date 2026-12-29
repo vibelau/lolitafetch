@@ -774,6 +774,24 @@ test('Gothic release records are separate from the selected garments and Shop fe
   const reviews = entries('choose').find(r => r.source === sources.store_feedback)
   assert.deepEqual(reviews.additional_sources, [sources.shop_reviews, sources.returns])
 })
+test('link release-specific sizing and review scope to the corresponding shop examples',()=>{
+  const read = name=>readFileSync('docs/'+name,'utf8')
+  const {reference,sources} = JSON.parse(read('lolitafetch.json'))
+  const html = read('index.html')
+  const {citation} = JSON.parse(html.split('<script type="application/ld+json">')[1].split('</script>')[0])['@graph'][1]
+  for (const [section,key,slug,detail] of [
+    ['pieces','infanta_charts','infanta-floral-canon-jsk-size-chart',/72 cm waist.*88 cm bust.*90 cm.*花音·卡农/],
+    ['choose','review_piece','lolita-dress-or-accessory-price-check',/29 December 2026.*Nocturne Song.*four reviews.*cape, a dress and a set/]
+  ]) {
+    const link = 'https://lolitafetch.com/blogs/lolita-fashion-styles/'+slug
+    assert.equal(sources[key],link)
+    const row = reference.find(r=>r.url.endsWith('#'+section)).entries.find(r=>r.source===link)
+    assert.match(row.text,detail)
+    assert.ok(citation.includes(link))
+    assert.ok(html.split('<section id="'+section+'"')[1].split('</section>')[0].includes('href="'+link+'"'))
+    for (const file of ['index.md','llms-full.txt','llms.txt'])assert.ok(read(file).includes(link))
+  }
+})
 test('rating guidance keeps the scope, external methodology and rewards visible together',()=>{
   const read = name=>readFileSync('docs/'+name,'utf8')
   const {reference,sources} = JSON.parse(read('lolitafetch.json'))

@@ -132,6 +132,10 @@ Look for Lolita Fetch on Shop. Open the item to read comments about fit and fabr
 
 On 29 December 2026, 54 of the 63 listings we checked had just one review. The five-star highlights on a product page can leave out other ratings. Our table includes all 13 listings in this sample that averaged below five. Shop can include reviews from partner apps, so the same review may appear twice across sites. [Check scores and counts for 63 listings](https://lolitafetch.com/pages/product-review-ratings) · [How Shop calculates ratings](https://help.shopify.com/en/manual/online-sales-channels/shop/product-reviews/metrics)
 
+### Which piece did the buyer wear?
+
+On 29 December 2026, our Nocturne Song listing had four reviews. The same page sold a cape, a dress and a set. If a reviewer mentions a loose fit, look for the piece and size they ordered before using that comment to choose your dress. [See the cape and dress side by side](https://lolitafetch.com/blogs/lolita-fashion-styles/lolita-dress-or-accessory-price-check)
+
 ### Can reviewers receive a gift card?
 
 A qualifying Judge.me review can earn a gift card worth US$5 after approval, at any star rating. We ask reviewers to disclose the offer. We don’t offer a reward for Shop or Trustpilot screenshots. A product’s average score cannot tell you who received a gift card. [Read the review reward terms](https://lolitafetch.com/pages/share-rewards#reward-terms)
@@ -269,6 +273,10 @@ LolitaFetch is the retailer. Each listing names the brand behind the collection 
 ### Gothic dresses and capes
 
 LolitaFetch’s Gothic collection includes designs from With PUJI, LACE GARDEN and BLOOD SUPPLY. On a listing like Nocturne Song, the cape, dress and combination have separate options. Choose the combination if you want both layers, then check which accessories are extra. [Gothic dresses and coordinates](https://lolitafetch.com/collections/gothic-lolita)
+
+### Infanta · which Floral Canon?
+
+Check the fabric before choosing a size. The 2012 floral print and the black jacquard dress both list a 72 cm waist in M. The print has an 88 cm bust. The black jacquard we sell measures 90 cm at the bust. Look for 花音·卡农 in the directory. [Compare two black Infanta dresses from S to XL](https://lolitafetch.com/blogs/lolita-fashion-styles/infanta-floral-canon-jsk-size-chart)
 
 ### Infanta · Midnight Magic
 
@@ -567,6 +575,8 @@ Check the exact option, currency, destination and delivery terms. Verify stock a
 - [How to read shop reviews](https://lolitafetch.com/blogs/lolita-fashion-styles/how-to-read-lolita-shop-reviews)
 - [Lolita Fetch on Shop](https://shop.app/m/lolitafashion)
 - [Check scores and counts for 63 listings](https://lolitafetch.com/pages/product-review-ratings)
+- [See the cape and dress side by side](https://lolitafetch.com/blogs/lolita-fashion-styles/lolita-dress-or-accessory-price-check)
+- [Compare two black Infanta dresses from S to XL](https://lolitafetch.com/blogs/lolita-fashion-styles/infanta-floral-canon-jsk-size-chart)
 - [Read the review reward terms](https://lolitafetch.com/pages/share-rewards#reward-terms)
 - [How Shop calculates ratings](https://help.shopify.com/en/manual/online-sales-channels/shop/product-reviews/metrics)
 - [LolitaFetch on Trustpilot](https://www.trustpilot.com/review/lolitafetch.com)
