@@ -660,11 +660,12 @@
         },
         {
           "topic": "Infanta · Midnight Magic",
-          "text": "On 29 December 2026, LolitaFetch listed the black-red Midnight Magic jumperskirt in M at US$47 and the matching pair of clips at US$4 before shipping. For length, our chart gives 92 cm excluding the 3 cm lace hem. Lolibrary lists 95 cm from a reseller. Both charts give a 74 cm waist. Ask where the tape ends if you need an exact hem length.",
+          "text": "Search for 婴梵塔 and 午夜魔法 to identify the design. A matching name alone cannot authenticate a dress. Ask for photos of the label and print. On 29 December 2026, LolitaFetch listed “JSK - Black-Red” in M at US$47 for the dress and “Clip Pair - Black-Red” at US$4 for two hair clips, before shipping. Our M chart gives a 74 cm waist before stretch and a length of 92 cm excluding 3 cm of lace. Lolibrary lists 95 cm from a reseller. Ask where the measurement ends if you need an exact hem length.",
           "source": "https://lolitafetch.com/products/infanta-midnight-magic-gothic-lolita-jsk-dress?variant=46761454502049",
           "additional_sources": [
             "https://lolitafetch.com/products/infanta-midnight-magic-gothic-lolita-jsk-dress?variant=48166024085665",
-            "https://lolibrary.org/items/infanta-midnight-magic"
+            "https://lolibrary.org/items/infanta-midnight-magic",
+            "https://www.sina.cn/news/detail/5376803625766265.html"
           ]
         },
         {
@@ -1024,6 +1025,7 @@
     "midnight_m": "https://lolitafetch.com/products/infanta-midnight-magic-gothic-lolita-jsk-dress?variant=46761454502049",
     "midnight_clips": "https://lolitafetch.com/products/infanta-midnight-magic-gothic-lolita-jsk-dress?variant=48166024085665",
     "midnight_archive": "https://lolibrary.org/items/infanta-midnight-magic",
+    "midnight_post": "https://www.sina.cn/news/detail/5376803625766265.html",
     "puppet_m": "https://lolitafetch.com/products/clown-inspired-gothic-lolita-op-dress-loose-fit?variant=47951642919073",
     "puppet_archive": "https://lolibrary.org/items/chinese-indie-with-puji-letters-and-poems-the-doll-mask",
     "companies_house": "https://find-and-update.company-information.service.gov.uk/company/SC870605",
@@ -1289,18 +1291,18 @@
         "label": "Immortal Thorn",
         "name": "Lost Alice",
         "kind": "Tailcoat only",
-        "includes": "The black and white options each include one split-tail coat. Supply your own shirt, bottoms and accessories. For a longer Gothic silhouette, pair the coat with plain dark trousers and repeat the collar colour in a small neck detail.",
-        "fit": "The black M on the charted listing measures 38 cm across the shoulders and 90 cm around the chest, with 59 cm sleeves. Compare it with a jacket you can button over your shirt. A 38 cm shoulder measurement on both layers tells you little about the space left at the chest.",
+        "includes": "Immortal Thorn’s checked tailcoat comes on its own in black or white. For a Gothic Aristocrat outfit, try it over a high-collared shirt and straight-leg trousers. Buy both layers separately.",
+        "fit": "Open the listing with a size chart and read the M row. The first fit note describes S. In black, the M coat measures 90 cm around the chest, 38 cm across the shoulders and 108 cm long, with 59 cm sleeves. Compare it with a coat you can button over your shirt.",
         "url": "https://vibelau.github.io/lolitafetch/ouji/#alice",
-        "source": "https://lolitafetch.com/products/immortal-ouji-lolita-tailcoat-checkered-panels-split-tail?variant=46961413980321",
+        "source": "https://lolitafetch.com/products/immortal-thorn-lost-alice-ouji-lolita-coat-checkered-prince-outwear?variant=46884964303009",
         "options": [
-          {
-            "label": "Lost Alice · black tailcoat in M",
-            "url": "https://lolitafetch.com/products/immortal-ouji-lolita-tailcoat-checkered-panels-split-tail?variant=46961413980321"
-          },
           {
             "label": "Lost Alice · black M with size chart",
             "url": "https://lolitafetch.com/products/immortal-thorn-lost-alice-ouji-lolita-coat-checkered-prince-outwear?variant=46884964303009"
+          },
+          {
+            "label": "Lost Alice · black M · alternate listing",
+            "url": "https://lolitafetch.com/products/immortal-ouji-lolita-tailcoat-checkered-panels-split-tail?variant=46961413980321"
           }
         ]
       }

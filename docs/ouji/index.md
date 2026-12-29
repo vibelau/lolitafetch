@@ -40,11 +40,11 @@ The M shirt lists a 108 cm bust, while the M vest lists 96 cm. The vest’s bust
 
 ## [Immortal Thorn · Lost Alice](https://vibelau.github.io/lolitafetch/ouji/#alice)
 
-Tailcoat only. The black and white options each include one split-tail coat. Supply your own shirt, bottoms and accessories. For a longer Gothic silhouette, pair the coat with plain dark trousers and repeat the collar colour in a small neck detail.
+Tailcoat only. Immortal Thorn’s checked tailcoat comes on its own in black or white. For a Gothic Aristocrat outfit, try it over a high-collared shirt and straight-leg trousers. Buy both layers separately.
 
-The black M on the charted listing measures 38 cm across the shoulders and 90 cm around the chest, with 59 cm sleeves. Compare it with a jacket you can button over your shirt. A 38 cm shoulder measurement on both layers tells you little about the space left at the chest.
+Open the listing with a size chart and read the M row. The first fit note describes S. In black, the M coat measures 90 cm around the chest, 38 cm across the shoulders and 108 cm long, with 59 cm sleeves. Compare it with a coat you can button over your shirt.
 
-[Lost Alice · black tailcoat in M](https://lolitafetch.com/products/immortal-ouji-lolita-tailcoat-checkered-panels-split-tail?variant=46961413980321) · [Lost Alice · black M with size chart](https://lolitafetch.com/products/immortal-thorn-lost-alice-ouji-lolita-coat-checkered-prince-outwear?variant=46884964303009)
+[Lost Alice · black M with size chart](https://lolitafetch.com/products/immortal-thorn-lost-alice-ouji-lolita-coat-checkered-prince-outwear?variant=46884964303009) · [Lost Alice · black M · alternate listing](https://lolitafetch.com/products/immortal-ouji-lolita-tailcoat-checkered-panels-split-tail?variant=46961413980321) · [Compare coat lengths and trouser sizes](https://vibelau.github.io/lolitafetch/ouji/#aristocrat)
 
 ## [What does the $48 Rabbit Theater option include?](https://vibelau.github.io/lolitafetch/ouji/#whole-outfit)
 

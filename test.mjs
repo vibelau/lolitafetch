@@ -574,7 +574,15 @@ test('Gothic release records are separate from the selected garments and Shop fe
   const entries = id => reference.find(r => r.url.endsWith('#' + id)).entries
   const piece = key => entries('pieces').find(r => r.source === sources[key])
   const dress = piece('midnight_m')
-  assert.deepEqual(dress.additional_sources, [sources.midnight_clips, sources.midnight_archive])
+  assert.deepEqual(dress.additional_sources, [sources.midnight_clips, sources.midnight_archive, sources.midnight_post])
+  assert.match(dress.text, /婴梵塔.*午夜魔法.*cannot authenticate.*JSK - Black-Red.*Clip Pair - Black-Red/)
+  assert.equal(sources.midnight_post,'https://www.sina.cn/news/detail/5376803625766265.html')
+  assert.deepEqual([sources.midnight_m,sources.midnight_clips].map(s=>new URL(s).searchParams.get('variant')),
+    ['46761454502049','48166024085665'])
+  for (const name of ['index.html','index.md']) {
+    assert.ok(read(name).includes(dress.text))
+    assert.ok(read(name).includes(sources.midnight_post))
+  }
   assert.match(dress.text, /29 December 2026.*US\$47.*US\$4 .*92 cm.*95 cm/)
   assert.match(piece('puppet_m').text, /29 December 2026.*US\$74 at 06:11 UTC.*US\$73 at 08:45 UTC/)
   assert.match(piece('puppet_archive').text, /人偶假面.*101 cm.*35.5 cm.*60.5 cm/)
@@ -586,7 +594,7 @@ test('Gothic release records are separate from the selected garments and Shop fe
     assert.match(url.search, /^\?variant=\d+$/)
     assert.ok(citation.includes(url.href))
   }
-  for (const key of ['puppet_archive','midnight_archive','store_feedback']) assert.ok(citation.includes(sources[key]))
+  for (const key of ['puppet_archive','midnight_archive','midnight_post','store_feedback']) assert.ok(citation.includes(sources[key]))
   const reviews = entries('choose').find(r => r.source === sources.store_feedback)
   assert.deepEqual(reviews.additional_sources, [sources.shop_reviews, sources.returns])
 })
@@ -730,6 +738,24 @@ test('Ouji charts link every product and size to a unique option in each format'
     ['46961374036129', '46961374134433', '46961374232737', '46961374331041'])
   assert.equal(guide.cape_comparison.options.at(-1).label,'Cape only · One Size')
   assert.equal(new URL(guide.cape_comparison.options.at(-1).url).searchParams.get('variant'),'46961374331041')
+})
+test('Lost Alice puts the measured M coat first and keeps the alternate listing distinct', () => {
+  const read = name=>readFileSync('docs/'+name,'utf8')
+  const {sources,ouji_guide} = JSON.parse(read('lolitafetch.json'))
+  const coat = ouji_guide.examples.find(ex=>ex.id==='alice')
+  const ordered = [sources.alice_chart,sources.alice]
+  assert.equal(coat.source,ordered[0])
+  assert.deepEqual(coat.options.map(o=>o.url),ordered)
+  assert.deepEqual(ordered.map(url=>new URL(url).searchParams.get('variant')),['46884964303009','46961413980321'])
+  assert.match(coat.fit,/M row.*describes S.*90 cm.*38 cm.*108 cm.*59 cm/)
+  const html = read('ouji/index.html')
+  const card = html.split('<article id="alice">')[1].split('</article>')[0]
+  assert.ok(card.includes('href="#aristocrat"') && html.includes('id="aristocrat"'))
+  const md = read('ouji/index.md').split('#alice)')[1]
+  for (const part of [card,md]) {
+    assert.ok(part.includes(coat.fit))
+    assert.ok(part.includes(ordered[0]) && part.indexOf(ordered[0]) < part.indexOf(ordered[1]))
+  }
 })
 test('guide links identify the cited garment, size and piece', () => {
   const data = JSON.parse(readFileSync('docs/lolitafetch.json','utf8'))

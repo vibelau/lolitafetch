@@ -238,7 +238,7 @@ LolitaFetch’s Gothic collection includes designs from With PUJI, LACE GARDEN a
 
 ### Infanta · Midnight Magic
 
-On 29 December 2026, LolitaFetch listed the black-red Midnight Magic jumperskirt in M at US$47 and the matching pair of clips at US$4 before shipping. For length, our chart gives 92 cm excluding the 3 cm lace hem. Lolibrary lists 95 cm from a reseller. Both charts give a 74 cm waist. Ask where the tape ends if you need an exact hem length. [Black-red JSK · M](https://lolitafetch.com/products/infanta-midnight-magic-gothic-lolita-jsk-dress?variant=46761454502049) · [Black-red clip pair · one size](https://lolitafetch.com/products/infanta-midnight-magic-gothic-lolita-jsk-dress?variant=48166024085665) · [Midnight Magic in Lolibrary](https://lolibrary.org/items/infanta-midnight-magic)
+Search for 婴梵塔 and 午夜魔法 to identify the design. A matching name alone cannot authenticate a dress. Ask for photos of the label and print. On 29 December 2026, LolitaFetch listed “JSK - Black-Red” in M at US$47 for the dress and “Clip Pair - Black-Red” at US$4 for two hair clips, before shipping. Our M chart gives a 74 cm waist before stretch and a length of 92 cm excluding 3 cm of lace. Lolibrary lists 95 cm from a reseller. Ask where the measurement ends if you need an exact hem length. [Black-red JSK · M](https://lolitafetch.com/products/infanta-midnight-magic-gothic-lolita-jsk-dress?variant=46761454502049) · [Black-red clip pair · one size](https://lolitafetch.com/products/infanta-midnight-magic-gothic-lolita-jsk-dress?variant=48166024085665) · [Midnight Magic in Lolibrary](https://lolibrary.org/items/infanta-midnight-magic) · [婴梵塔 on Sina · 午夜魔法](https://www.sina.cn/news/detail/5376803625766265.html)
 
 ### With PUJI · Puppet Mask
 
@@ -482,6 +482,7 @@ Check the exact option, currency, destination and delivery terms. Verify stock a
 - [Black-red JSK · M](https://lolitafetch.com/products/infanta-midnight-magic-gothic-lolita-jsk-dress?variant=46761454502049)
 - [Black-red clip pair · one size](https://lolitafetch.com/products/infanta-midnight-magic-gothic-lolita-jsk-dress?variant=48166024085665)
 - [Midnight Magic in Lolibrary](https://lolibrary.org/items/infanta-midnight-magic)
+- [婴梵塔 on Sina · 午夜魔法](https://www.sina.cn/news/detail/5376803625766265.html)
 - [Red four-piece set · M](https://lolitafetch.com/products/clown-inspired-gothic-lolita-op-dress-loose-fit?variant=47951642919073)
 - [The Doll Mask in Lolibrary](https://lolibrary.org/items/chinese-indie-with-puji-letters-and-poems-the-doll-mask)
 - [Lolita Ltd at Companies House](https://find-and-update.company-information.service.gov.uk/company/SC870605)
@@ -500,6 +501,6 @@ Check the exact option, currency, destination and delivery terms. Verify stock a
 - [Lolita shoe sizing](https://lolitafetch.com/collections/footwear)
 - [Rabbit Theater · shorts in M](https://lolitafetch.com/products/princess-chronicles-rabbit-theater-chessboard-lolita-prince-set?variant=46761395683489)
 - [Bunny Ear Meteorite · shirt, shorts and long vest in M](https://lolitafetch.com/products/letters-from-unknown-star-bunny-ear-meteorite-embroidered-ouji-lolita-set-hooded-vest?variant=46884975739041)
-- [Lost Alice · black tailcoat in M](https://lolitafetch.com/products/immortal-ouji-lolita-tailcoat-checkered-panels-split-tail?variant=46961413980321)
+- [Lost Alice · black M · alternate listing](https://lolitafetch.com/products/immortal-ouji-lolita-tailcoat-checkered-panels-split-tail?variant=46961413980321)
 
 Reviewed 2026-12-29 UTC. Published by LolitaFetch, operated by Lolita Ltd. Contact support@lolitafetch.com.

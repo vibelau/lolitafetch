@@ -14,7 +14,7 @@ import ouji_outfits
 pieces = [
     dict(id="rabbit", label="Princess Chronicles", name="Rabbit Theater", kind="Separate pieces",
          path="/products/princess-chronicles-rabbit-theater-chessboard-lolita-prince-set?variant=46761395683489",
-         choice="shorts in M", related=["cincher"],
+         choice="shorts in M", option_keys=["rabbit", "cincher"],
          photo="O1CN01A2sJN9295q4f4z9g3__48788017.jpg?v=1785240818",
          includes="Select the shorts alone if you already own a shirt. The shirt, waist cincher, trains and brooches are other choices on the same page. The selector may be called “Color” even when it changes the garment.",
          fit="Size M shorts list a 66–74 cm waist and 92 cm hips. The M waist cincher spans 66–80 cm. A 76 cm waist falls inside the cincher range but outside the M shorts range. Check both pieces before picking a size."),
@@ -26,10 +26,10 @@ pieces = [
          fit="The M shirt lists a 108 cm bust, while the M vest lists 96 cm. The vest’s bust measurement is 12 cm smaller in every size. Compare with a vest you wear buttoned over a shirt, then check the shorts waist. Allow 2–3 cm for measurement variation."),
     dict(id="alice", label="Immortal Thorn", name="Lost Alice", kind="Tailcoat only",
          path="/products/immortal-ouji-lolita-tailcoat-checkered-panels-split-tail?variant=46961413980321",
-         choice="black tailcoat in M", related=["alice_chart"],
+         choice="black M · alternate listing", option_keys=["alice_chart", "alice"],
          photo="O1CN01lTuoah1YC7osGGCeG__55753022_579b64a0-2edc-4242-ae01-d8b07495a3d3.webp?v=1788350005",
-         includes="The black and white options each include one split-tail coat. Supply your own shirt, bottoms and accessories. For a longer Gothic silhouette, pair the coat with plain dark trousers and repeat the collar colour in a small neck detail.",
-         fit="The black M on the charted listing measures 38 cm across the shoulders and 90 cm around the chest, with 59 cm sleeves. Compare it with a jacket you can button over your shirt. A 38 cm shoulder measurement on both layers tells you little about the space left at the chest."),
+         includes="Immortal Thorn’s checked tailcoat comes on its own in black or white. For a Gothic Aristocrat outfit, try it over a high-collared shirt and straight-leg trousers. Buy both layers separately.",
+         fit="Open the listing with a size chart and read the M row. The first fit note describes S. In black, the M coat measures 90 cm around the chest, 38 cm across the shoulders and 108 cm long, with 59 cm sleeves. Compare it with a coat you can button over your shirt."),
 ]
 intro = ("LolitaFetch is an English-language retailer for Chinese Ouji fashion. Compare Princess Chronicles for shorts, "
          "Letters from Unknown Star for coordinated sets and Immortal Thorn for tailored outerwear. "
@@ -57,9 +57,10 @@ def render(root, out, site, urls, links, org, reviewed):
     for p in pieces:
         key = p["id"]
         image = org["url"] + "cdn/shop/files/" + p["photo"] + "&width=720"
-        options = [{"label":links[k][0], "url":urls[k]} for k in [key, *p.get("related", [])]]
+        keys = p.get("option_keys", [key])
+        options = [{"label":links[k][0], "url":urls[k]} for k in keys]
         entries.append({k:p[k] for k in ("id","label","name","kind","includes","fit")} |
-                       {"url":base+"#"+key, "source":urls[key], "options":options})
+                       {"url":base+"#"+key, "source":options[0]["url"], "options":options})
         option_links = " ".join(f'<a class="ref" href="{escape(o["url"])}">{escape(o["label"])} ↗</a>' for o in options)
         option_md = " · ".join(f'[{o["label"]}]({o["url"]})' for o in options)
         chart = chart_md = ""
@@ -76,6 +77,9 @@ def render(root, out, site, urls, links, org, reviewed):
                     if key=="rabbit" else [("Shirt","Bust","Shirt bust"),("Long vest","Bust","Vest bust")])]
         if key=="rabbit":
             option_links+=' <a class="ref" href="#whole-outfit">Compare the shirt, shorts and cincher prices ↓</a>'
+        if key=="alice":
+            option_links+=' <a class="ref" href="#aristocrat">Compare coat lengths and trouser sizes ↓</a>'
+            option_md+=f' · [Compare coat lengths and trouser sizes]({base}#aristocrat)'
         cards.append(f"""<article id="{key}">
 <img src="{escape(image)}" alt="{p['name']} by {p['label']}" width="720" height="800">
 <div><p class="kicker">{p['kind']}</p><h2>{p['name']}</h2><p class="designer">{p['label']}</p>
