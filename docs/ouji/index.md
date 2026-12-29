@@ -529,6 +529,39 @@ All seven hats list a head circumference of 57.5 cm. This is a single measuremen
 
 [How to measure with a wig](https://lolitafetch.com/blogs/lolita-fashion-styles/lolita-beret-size-guide) · [More Ouji hats and crowns](https://lolitafetch.com/collections/ouji-hats-crowns)
 
+## [Which Ouji crown can I buy separately?](https://vibelau.github.io/lolitafetch/ouji/#ouji-crowns)
+
+LolitaFetch sells four Princess Chronicles crowns on their own. Both pointed black crowns were $17 when we checked. Hunting Rabbit 2.0 was listed as Ready Stock and Floating Phantom as Pre-Order. The outfits in the photos are sold separately.
+
+US options checked 2026-12-29 UTC
+
+### Four standalone crowns
+
+Clips hold the red Hare Hunter in place. The maker lists size M without a head measurement. White Moonlight is the small white crown.
+
+- [Hunting Rabbit 2.0 · Black pointed crown · $17 · Ready Stock](https://lolitafetch.com/products/princess-chronicles-hunting-rabbit-2-0-gothic-ouji-crown-accessory?variant=48475408335009)
+- [Floating Phantom · Black pointed crown · $17 · Pre-Order](https://lolitafetch.com/products/princess-chronicles-floating-phantom-gothic-ouji-crown-accessory?variant=48475393228961)
+- [Hare Hunter · Vintage red crown · M · $15 · Pre-Order](https://lolitafetch.com/products/princess-chronicles-hare-hunter-vintage-red-velvet-and-alloy-ouji-crown?variant=46761270116513)
+- [Rabbit Hunting White Moonlight · White crown · $17 · Ready Stock](https://lolitafetch.com/products/princess-chronicles-rabbit-hunting-white-moonlight-white-ouji-crown-accessory?variant=46761353478305)
+
+### A crown on a cap
+
+The $12 Chuxin Yemo option buys a black visor cap with a crown emblem. The wheel and wings are other emblem choices for that cap.
+
+- [Chuxin Yemo · Visor cap · crown emblem · $12 · Unspecified](https://lolitafetch.com/products/chuxin-yemo-army-lo-tassel-black-military-hat-braided-trim?variant=45213143236769)
+- [Chuxin Yemo · Visor cap · wheel emblem · $12 · Unspecified](https://lolitafetch.com/products/chuxin-yemo-army-lo-tassel-black-military-hat-braided-trim?variant=45213143269537)
+- [Chuxin Yemo · Visor cap · wing emblem · $12 · Unspecified](https://lolitafetch.com/products/chuxin-yemo-army-lo-tassel-black-military-hat-braided-trim?variant=45213143302305)
+
+### Two black berets and a flat hat
+
+For a 57 cm measurement over a wig, the $13 Secret Morning News beret lists 56–58 cm. The Kekejiang beret and the Yan Ye flat hat give no head circumference. The 57.5 cm measurement applies only to the seven hats in the table above.
+
+- [Kekejiang · Black heart buckle beret · $16 · Unspecified](https://lolitafetch.com/products/kekejiang-black-military-beret-heart-buckle-chain-detail?variant=45213145661601)
+- [Secret Morning News · Black bow beret · $13 · Ready Stock](https://lolitafetch.com/products/princess-chronicles-secret-morning-news-bow-detail-lolita-beret?variant=46761125806241)
+- [Yan Ye · Black bow flat hat · $17 · Ready Stock](https://lolitafetch.com/products/princess-chronicles-yan-ye-black-bow-flat-hat?variant=46761389949089)
+
+US item prices exclude shipping and tax. Each link selects the option we checked. “Unspecified” means the option gave no dispatch label. Confirm the current label and shipping date before ordering for an event.
+
 ## Does One Size include the full outfit?
 
 For Cornfield Lolita’s Cyber-Lolita Techwear, One Size buys the cape alone. The S, M and L sets each include the cape, top and shorts. Look for all three pieces in the selected option.

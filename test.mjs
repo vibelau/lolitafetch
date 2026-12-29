@@ -1162,6 +1162,34 @@ test('beret range uses the exact input before rounding or converting', () => {
     assert.equal(checkBeret(v,'in'),null)
   assert.equal(checkBeret('56','mm'),null)
 })
+test('crown and cap choices extend the headwear guide to 22 unique variants with explicit dispatch labels', () => {
+  const read = file => readFileSync('docs/'+file,'utf8')
+  const {headwear:h,crown_choices:c} = JSON.parse(read('lolitafetch.json')).ouji_guide
+  const html=read('ouji/index.html')
+  const block=html.split('id="ouji-crowns"')[1].split('</section>')[0]
+  const cited=JSON.parse(html.split('<script type="application/ld+json">')[1].split('</script>')[0])['@graph'][1].citation
+  assert.ok(html.includes('href="#ouji-crowns"') && read('index.html').includes('href="ouji/#ouji-crowns"'))
+  for (const file of ['llms.txt','index.md','ouji/index.md','llms-full.txt']) assert.ok(read(file).includes(c.url))
+  const rows=c.groups.flatMap(g=>g.items)
+  assert.deepEqual(c.groups.map(g=>g.items.length),[4,3,3])
+  assert.deepEqual(rows.map(r=>r.usd),[17,17,15,17,12,12,12,16,13,17])
+  assert.deepEqual(rows.map(r=>r.label),['Ready Stock','Pre-Order','Pre-Order','Ready Stock',null,null,null,null,'Ready Stock','Ready Stock'])
+  assert.ok(rows[4].option.includes('hat + crown') && rows[4].style.includes('emblem'))
+  assert.equal(rows[2].url,h.crown.options[0].url)
+  assert.equal(rows[8].url,h.beret.options[0].url)
+  const urls=new Set([h.beret,h.crown,...h.hats].flatMap(i=>i.options.map(o=>o.url)))
+  for(const r of rows){
+    const text=[r.name,r.style,'$'+r.usd,r.label||'Unspecified'].join(' · ')
+    assert.ok(block.includes('href="'+r.url+'"><span>'+r.name+' · '+r.style+'</span> <small>$'+r.usd+' · '+(r.label||'Unspecified')+'</small></a>'))
+    assert.ok(read('ouji/index.md').includes('['+text+']('+r.url+')'))
+    assert.equal(cited.filter(x=>x===r.url).length,1)
+    assert.match(r.url,/^https:\/\/lolitafetch\.com\/products\/[a-z0-9-]+\?variant=\d+$/)
+    assert.equal(r.label,/Ready Stock|Pre-Order/.exec(r.option)?.[0]??null)
+    urls.add(r.url)
+  }
+  assert.equal(urls.size,22)
+})
+
 test('headwear stays available in static and linked formats', () => {
   const read = name => readFileSync('docs/'+name,'utf8')
   const h = JSON.parse(read('lolitafetch.json')).ouji_guide.headwear

@@ -2877,6 +2877,123 @@
       "summary": "Of 15 outfits, 13 cost less as a set. The median saving across all 15 was $4. Angelic Covenant cost $82 either way. Fairy Tale Book cost $91 either way.",
       "scope": "Size M · US item prices checked December 29, 2026 at 19:05 UTC, before shipping and discounts. Check the selected piece, size and current price on the store page."
     },
+    "crown_choices": {
+      "url": "https://vibelau.github.io/lolitafetch/ouji/#ouji-crowns",
+      "checked_utc": "2026-12-29",
+      "heading": "Which Ouji crown can I buy separately?",
+      "answer": "LolitaFetch sells four Princess Chronicles crowns on their own. Both pointed black crowns were $17 when we checked. Hunting Rabbit 2.0 was listed as Ready Stock and Floating Phantom as Pre-Order. The outfits in the photos are sold separately.",
+      "note": "US item prices exclude shipping and tax. Each link selects the option we checked. “Unspecified” means the option gave no dispatch label. Confirm the current label and shipping date before ordering for an event.",
+      "groups": [
+        {
+          "heading": "Four standalone crowns",
+          "detail": "Clips hold the red Hare Hunter in place. The maker lists size M without a head measurement. White Moonlight is the small white crown.",
+          "items": [
+            {
+              "name": "Hunting Rabbit 2.0",
+              "style": "Black pointed crown",
+              "brand": "Princess Chronicles",
+              "option": "Crown - Ready Stock",
+              "usd": 17,
+              "label": "Ready Stock",
+              "url": "https://lolitafetch.com/products/princess-chronicles-hunting-rabbit-2-0-gothic-ouji-crown-accessory?variant=48475408335009"
+            },
+            {
+              "name": "Floating Phantom",
+              "style": "Black pointed crown",
+              "brand": "Princess Chronicles",
+              "option": "Crown - Pre-Order",
+              "usd": 17,
+              "label": "Pre-Order",
+              "url": "https://lolitafetch.com/products/princess-chronicles-floating-phantom-gothic-ouji-crown-accessory?variant=48475393228961"
+            },
+            {
+              "name": "Hare Hunter",
+              "style": "Vintage red crown · M",
+              "brand": "Princess Chronicles",
+              "option": "M / Vintage Red - Pre-Order",
+              "usd": 15,
+              "label": "Pre-Order",
+              "url": "https://lolitafetch.com/products/princess-chronicles-hare-hunter-vintage-red-velvet-and-alloy-ouji-crown?variant=46761270116513"
+            },
+            {
+              "name": "Rabbit Hunting White Moonlight",
+              "style": "White crown",
+              "brand": "Princess Chronicles",
+              "option": "White Crown - Ready Stock",
+              "usd": 17,
+              "label": "Ready Stock",
+              "url": "https://lolitafetch.com/products/princess-chronicles-rabbit-hunting-white-moonlight-white-ouji-crown-accessory?variant=46761353478305"
+            }
+          ]
+        },
+        {
+          "heading": "A crown on a cap",
+          "detail": "The $12 Chuxin Yemo option buys a black visor cap with a crown emblem. The wheel and wings are other emblem choices for that cap.",
+          "items": [
+            {
+              "name": "Chuxin Yemo",
+              "style": "Visor cap · crown emblem",
+              "brand": "Chuxin Yemo",
+              "option": "Black hat + crown / Free size",
+              "usd": 12,
+              "label": null,
+              "url": "https://lolitafetch.com/products/chuxin-yemo-army-lo-tassel-black-military-hat-braided-trim?variant=45213143236769"
+            },
+            {
+              "name": "Chuxin Yemo",
+              "style": "Visor cap · wheel emblem",
+              "brand": "Chuxin Yemo",
+              "option": "Black hat + steering wheel / Free size",
+              "usd": 12,
+              "label": null,
+              "url": "https://lolitafetch.com/products/chuxin-yemo-army-lo-tassel-black-military-hat-braided-trim?variant=45213143269537"
+            },
+            {
+              "name": "Chuxin Yemo",
+              "style": "Visor cap · wing emblem",
+              "brand": "Chuxin Yemo",
+              "option": "Black hat + wings / Free size",
+              "usd": 12,
+              "label": null,
+              "url": "https://lolitafetch.com/products/chuxin-yemo-army-lo-tassel-black-military-hat-braided-trim?variant=45213143302305"
+            }
+          ]
+        },
+        {
+          "heading": "Two black berets and a flat hat",
+          "detail": "For a 57 cm measurement over a wig, the $13 Secret Morning News beret lists 56–58 cm. The Kekejiang beret and the Yan Ye flat hat give no head circumference. The 57.5 cm measurement applies only to the seven hats in the table above.",
+          "items": [
+            {
+              "name": "Kekejiang",
+              "style": "Black heart buckle beret",
+              "brand": "Kekejiang Handmade Workshop",
+              "option": "Black heart on the forehead",
+              "usd": 16,
+              "label": null,
+              "url": "https://lolitafetch.com/products/kekejiang-black-military-beret-heart-buckle-chain-detail?variant=45213145661601"
+            },
+            {
+              "name": "Secret Morning News",
+              "style": "Black bow beret",
+              "brand": "Princess Chronicles",
+              "option": "Black - Ready Stock",
+              "usd": 13,
+              "label": "Ready Stock",
+              "url": "https://lolitafetch.com/products/princess-chronicles-secret-morning-news-bow-detail-lolita-beret?variant=46761125806241"
+            },
+            {
+              "name": "Yan Ye",
+              "style": "Black bow flat hat",
+              "brand": "Princess Chronicles",
+              "option": "Flat Hat - Ready Stock",
+              "usd": 17,
+              "label": "Ready Stock",
+              "url": "https://lolitafetch.com/products/princess-chronicles-yan-ye-black-bow-flat-hat?variant=46761389949089"
+            }
+          ]
+        }
+      ]
+    },
     "mix_sizes": {
       "brand": "Letters from Unknown Star",
       "market": "US",

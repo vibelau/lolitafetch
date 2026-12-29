@@ -199,6 +199,12 @@ details:target{border-color:var(--rose)}
 @media(max-width:480px){.ouji h1 em{display:block}.ouji table{font-size:15px}}
 
 /* Ouji headwear */
+#ouji-crowns>p:not(.kicker){max-width:80ch}
+#ouji-crowns dd>.ref{display:flex;align-items:baseline;flex-wrap:wrap;gap:3px 20px;width:100%;justify-content:space-between;line-height:1.45;text-decoration:none}
+#ouji-crowns dd>.ref:first-child{margin-top:10px}
+#ouji-crowns dd>.ref span{text-decoration:underline;text-underline-offset:4px;text-wrap:balance}
+#ouji-crowns dd>.ref small{color:var(--ink);font-size:15px;font-variant-numeric:tabular-nums;white-space:nowrap}
+@media(max-width:1100px){#ouji-crowns dd>.ref{display:grid;grid-template-columns:minmax(0,1fr)}}
 #headwear{padding-block:clamp(36px,5vw,74px);border-bottom:1px solid var(--line)}
 #headwear>p:not(.kicker){max-width:86ch}
 .headpieces,.hat-specs{display:grid;grid-template-columns:1fr 1fr;gap:4%}

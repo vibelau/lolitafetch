@@ -5,6 +5,7 @@ import json
 from hashlib import sha256
 from ouji_sizes import CHARTS, render_chart, cape_options
 import ouji_hats
+import ouji_crowns
 import ouji_shirts
 import ouji_sets
 import ouji_mix
@@ -93,6 +94,9 @@ def render(root, out, site, urls, links, org, reviewed):
         markdown.append(f"## [{p['label']} · {p['name']}]({base}#{key})\n\n{p['kind']}. {p['includes']}\n\n{comparison}{p['fit']}\n\n{option_md}")
     hats, hat_sources, hat_images, headwear, hat_md = ouji_hats.render(org["url"], base, reviewed)
     markdown.append(hat_md)
+    crowns, crown_urls, crown_html, crown_md = ouji_crowns.render(base)
+    headwear += "\n" + crown_html
+    markdown.append(crown_md)
     cape = cape_options(org["url"])
     links_html = ''.join(f'<a class="ref" href="{o["url"]}">{o["label"]} ↗</a>' for o in cape["options"])
     notes = (f'<div id="cape"><dt>{cape["question"]}</dt><dd>{cape["answer"]}'
@@ -122,6 +126,7 @@ def render(root, out, site, urls, links, org, reviewed):
     data = {"url":base, "title":title, "summary":intro, "reviewed":reviewed, "examples":entries, "cape_comparison":cape, "shirts":shirts,
             "headwear":hats,"questions":[{"question":q,"answer":a,"source":urls[k]} for q,a,k in tips]}
     data["set_prices"] = sets
+    data["crown_choices"] = crowns
     data["mix_sizes"] = mix
     data["ready_stock"] = ready
     data["shorts"] = shorts
@@ -141,6 +146,7 @@ def render(root, out, site, urls, links, org, reviewed):
     sources.extend(o["url"] for e in entries for size in e.get("sizes", []) for o in size["options"])
     sources.extend(o["url"] for o in cape["options"])
     sources.extend(hat_sources)
+    sources.extend(crown_urls)
     sources.append(shirts["comparison"]["source"])
     sources.extend(o["url"] for o in shirts["options"])
     sources.extend(o["url"] for o in layers["options"])
