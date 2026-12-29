@@ -7,6 +7,54 @@ import compareSet from './docs/ouji/sets.js'
 import matchesLabel from './docs/labels.js'
 import matchesShorts from './docs/ouji/shorts.js'
 
+test('jabots, brooches and two shirts lead to the verified US option in every format',()=>{
+  const read = name=>readFileSync('docs/'+name,'utf8')
+  const guide=JSON.parse(read('lolitafetch.json')).ouji_guide
+  const n=guide.neckwear
+  const html=read('ouji/index.html')
+  const section=html.split('id="neckwear"')[1].split('</dl>')[0]
+  const md=read('ouji/index.md').split('## [Can I buy an Ouji jabot')[1].split('## [Which Ouji shirts')[0]
+  const graph=JSON.parse(html.split('<script type="application/ld+json">')[1].split('</script>')[0])['@graph']
+  const cited=graph.find(v=>v['@type']==='Article').citation
+  assert.equal(n.url,guide.url+'#neckwear')
+  assert.equal(n.observed,'2026-12-29')
+  assert.deepEqual([n.market,n.currency,n.current_offer,n.shipping_included],['US','USD',false,false])
+  assert.ok(section.includes('href="'+n.source+'"')&&section.includes('href="#shirts"'))
+  assert.ok(html.includes('href="#neckwear"')&&read('index.html').includes('href="ouji/#neckwear"'))
+  for(const f of ['llms.txt','llms-full.txt','index.md']) assert.ok(read(f).includes(n.url))
+  const variants={gold:'46761132458145',silver:'46761132589217',red:'46761132720289',white:'46761132851361',
+    oval:'46761478062241',dawn:'46761077964961',sonata:'46761131212961'}
+  for(const [k,id] of Object.entries(variants)){
+    const {url,variant,usd}=n.options[k]
+    assert.equal(variant,id)
+    assert.equal(new URL(url).search,'?variant='+id)
+    assert.ok(cited.includes(url))
+    assert.ok(section.split('href="'+url+'">')[1].split('</a>')[0].includes('· $'+usd+' '))
+    assert.ok(md.includes('· $'+usd+']('+url+')'))
+  }
+  assert.equal(section.match(/\?variant=/g).length,7)
+  assert.ok(!section.includes('?variant=46761131180193'))
+  assert.ok(section.includes('before shipping and discounts')&&md.includes(n.scope))
+})
+
+test('two $25 choices have different contents and the same shoulder width can hide a 20 cm chest difference',()=>{
+  const guide=JSON.parse(readFileSync('docs/lolitafetch.json','utf8')).ouji_guide
+  const o=guide.neckwear.options
+  for(const jabot of [o.red,o.white]) for(const chain of [o.gold,o.silver]){
+    assert.ok(jabot.option.includes('Jabot Only')&&chain.option.includes('Brooch Only'))
+    assert.equal(jabot.usd+chain.usd,o.dawn.usd)
+  }
+  assert.equal(o.dawn.usd,25)
+  assert.equal(o.sonata.usd+o.white.usd,79)
+  assert.ok(o.sonata.option.includes('without jabot'))
+  for(const x of [o.sonata,o.dawn]){
+    assert.deepEqual(x.cm,guide.shirts.options.find(r=>r.url===x.url).cm)
+    assert.equal(x.cm.shoulder,38)
+  }
+  assert.equal(o.sonata.cm.bust-o.dawn.cm.bust,20)
+  assert.deepEqual([o.sonata.cm.sleeve,o.dawn.cm.sleeve],[63,22])
+})
+
 test('shorts data and size-specific links agree across the static table, CSV, JSON and text',()=>{
   const read = name=>readFileSync('docs/'+name,'utf8')
   const {shorts,examples} = JSON.parse(read('lolitafetch.json')).ouji_guide

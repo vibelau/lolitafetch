@@ -191,8 +191,10 @@ details:target{border-color:var(--rose)}
 .ouji .size-options th .ref{justify-content:flex-start}
 .ouji .size-options tbody tr:is(:hover,:focus-within){background:var(--paper)}
 .ouji .size-options a:focus-visible{outline:2px solid currentColor;outline-offset:1px}
-.ouji #cape .option-links{gap:0 1.25rem;margin-top:.4rem}
-.ouji #cape .option-links .ref{display:inline-flex;align-items:center;min-height:44px;margin:0}
+.ouji :is(#cape,.neck-choice) .option-links{gap:0 1.25rem;margin-top:.4rem}
+.ouji :is(#cape,.neck-choice) .option-links .ref{display:inline-flex;align-items:center;min-height:44px;margin:0}
+.ouji .neck-choice .option-links{font-variant-numeric:tabular-nums}
+.ouji .neck-choice .note{margin:.5rem 0 0}
 @media(max-width:480px){.ouji h1 em{display:block}.ouji table{font-size:15px}}
 
 /* Ouji headwear */

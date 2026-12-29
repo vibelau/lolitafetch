@@ -189,13 +189,33 @@ Start with a buttoned shirt you own. Measure between the shoulder seams and doub
 
 Bunny Ear Meteorite counts the shirt, shorts and long vest as its three pieces. For a set that includes a detachable jabot, compare Knight’s Code. Check the list before buying separate neckwear. [Check which sets include neckwear](https://lolitafetch.com/blogs/lolita-fashion-styles/ouji-sets-jabots-bow-ties-collars)
 
-## Can I buy just the jabot or brooch?
+## Which size should I choose for Rabbit Theater brooches?
 
-Yes. Look for an option naming the accessory alone. For Rabbit Theater, the rabbit ears and polka dot brooches have their own options. The size selector uses M for those one-size accessories. [See individual jabots and brooches](https://lolitafetch.com/pages/ouji-brooches-and-jabots)
+The rabbit ears and polka dot brooches have their own options. The size selector uses M for those one-size accessories. [See individual jabots and brooches](https://lolitafetch.com/pages/ouji-brooches-and-jabots)
 
 ## What should I check for prom?
 
 Work back from your event date. Check the production window for each garment, then allow time for shipping and alterations. A pre-order accessory can delay a combined parcel. Confirm dispatch before relying on a delivery date. [Compare five Ouji outfits for prom](https://lolitafetch.com/blogs/lolita-fashion-styles/ready-stock-ouji-outfits-for-prom)
+
+## [Can I buy an Ouji jabot or brooch for a vest I already own?](https://vibelau.github.io/lolitafetch/ouji/#neckwear)
+
+Yes. LolitaFetch sells the Night & Day Sonata accessories by Every Page of The Poem individually. For an open neckline, try a $14 jabot. If your vest buttons high, try an $11 chain brooch on the lapel. Choose “Jabot Only” or “Brooch Only” and “One Size”. If you see a $65 shirt, check the Category again. For a smaller accent, the oval brooch from Princess Chronicles costs $4.
+
+[White jabot · $14](https://lolitafetch.com/products/ouji-lolita-princess-sleeve-shirt-pants-suit?variant=46761132851361) · [Red jabot · $14](https://lolitafetch.com/products/ouji-lolita-princess-sleeve-shirt-pants-suit?variant=46761132720289) · [Gold chain brooch · $11](https://lolitafetch.com/products/ouji-lolita-princess-sleeve-shirt-pants-suit?variant=46761132458145) · [Silver chain brooch · $11](https://lolitafetch.com/products/ouji-lolita-princess-sleeve-shirt-pants-suit?variant=46761132589217) · [Oval brooch · $4](https://lolitafetch.com/products/princess-chronicles-black-and-blue-crystal-detail-gothic-brooch?variant=46761478062241) · [See 14 jabots and brooches in photos](https://lolitafetch.com/pages/ouji-brooches-and-jabots)
+
+US item prices at LolitaFetch on December 29, 2026, before shipping and discounts. The Night & Day Sonata options give no dispatch estimate.
+
+## [Does $25 include the shirt?](https://vibelau.github.io/lolitafetch/ouji/#shirt-and-jabot)
+
+A Night & Day Sonata jabot and chain brooch cost $25 together. You supply the shirt. The $25 Dawn of Arrival shirt from Princess Chronicles comes with a detachable jabot. The brooch is separate.
+
+[Dawn of Arrival · white M · $25](https://lolitafetch.com/products/princess-chronicles-the-dawn-of-arrival-ouji-shirt-with-detachable-jabot?variant=46761077964961)
+
+## [How much room do I need under my vest?](https://vibelau.github.io/lolitafetch/ouji/#long-sleeves)
+
+The white Night & Day Sonata shirt in L costs $65, or $79 with a jabot added separately. It has a 110 cm chest and 63 cm sleeves. The white Dawn of Arrival in M has a 90 cm chest and 22 cm sleeves. The two shirts differ by 20 cm at the chest despite the same 38 cm shoulder width. Compare with a shirt you can wear under your buttoned vest.
+
+[Night & Day Sonata · white L · $65](https://lolitafetch.com/products/ouji-lolita-princess-sleeve-shirt-pants-suit?variant=46761131212961) · [Compare 30 shirt sizes](https://vibelau.github.io/lolitafetch/ouji/#shirts)
 
 ## [Which Ouji shirts have the shoulders and chest I need?](https://vibelau.github.io/lolitafetch/ouji/#shirts)
 

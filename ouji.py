@@ -7,6 +7,7 @@ import ouji_hats
 import ouji_shirts
 import ouji_sets
 import ouji_shorts
+import ouji_neckwear
 
 pieces = [
     dict(id="rabbit", label="Princess Chronicles", name="Rabbit Theater", kind="Separate pieces",
@@ -40,8 +41,8 @@ tips = [
      "Start with a buttoned shirt you own. Measure between the shoulder seams and double the flat width below the armholes. Compare both figures with the same size in the chart, then check the sleeve length.", "ouji_shirts"),
     ("Does a three-piece set include a jabot?",
      "Bunny Ear Meteorite counts the shirt, shorts and long vest as its three pieces. For a set that includes a detachable jabot, compare Knight’s Code. Check the list before buying separate neckwear.", "ouji_neckwear"),
-    ("Can I buy just the jabot or brooch?",
-     "Yes. Look for an option naming the accessory alone. For Rabbit Theater, the rabbit ears and polka dot brooches have their own options. The size selector uses M for those one-size accessories.", "ouji_accessories"),
+    ("Which size should I choose for Rabbit Theater brooches?",
+     "The rabbit ears and polka dot brooches have their own options. The size selector uses M for those one-size accessories.", "ouji_accessories"),
     ("What should I check for prom?",
      "Work back from your event date. Check the production window for each garment, then allow time for shipping and alterations. A pre-order accessory can delay a combined parcel. Confirm dispatch before relying on a delivery date.", "ouji_prom"),
 ]
@@ -89,6 +90,9 @@ def render(root, out, site, urls, links, org, reviewed):
         notes += f'<div><dt>{q}</dt><dd>{a} <a class="ref" href="{urls[k]}">{links[k][0]} ↗</a></dd></div>'
         markdown.append(f"## {q}\n\n{a} [{links[k][0]}]({urls[k]})")
     shirts, shirt_html, shirt_md = ouji_shirts.render(root, folder, base, urls["ouji_shirts"])
+    neckwear, neck_questions, neck_html, neck_md = ouji_neckwear.render(root, base, urls["ouji_accessories"], shirts)
+    notes += neck_html
+    markdown.extend(neck_md)
     sets, set_html, set_md = ouji_sets.render(root, folder, base)
     shorts, short_html, short_md = ouji_shorts.render(root, folder, base)
     markdown.insert(len(pieces), set_md)
@@ -98,6 +102,8 @@ def render(root, out, site, urls, links, org, reviewed):
             "headwear":hats,"questions":[{"question":q,"answer":a,"source":urls[k]} for q,a,k in tips]}
     data["set_prices"] = sets
     data["shorts"] = shorts
+    data["neckwear"] = neckwear
+    data["questions"].extend(neck_questions)
     sources = [o["url"] for e in entries for o in e["options"]]
     sources.extend([shorts["source"], shorts["collection"]])
     sources.extend(o["url"] for o in shorts["options"] + shorts["lantern"])
@@ -107,6 +113,7 @@ def render(root, out, site, urls, links, org, reviewed):
     sources.extend(o["url"] for o in cape["options"])
     sources.extend(hat_sources)
     sources.extend(o["url"] for o in shirts["options"])
+    sources.extend(o["url"] for o in neckwear["options"].values())
     sources.extend(q["source"] for q in data["questions"])
     ld = {"@context":"https://schema.org","@graph":[org,
           {"@type":"Article","headline":title,"url":base,"@id":base+"#guide","inLanguage":"en",
