@@ -1,0 +1,483 @@
+{
+  "brand": "Princess Chronicles",
+  "observed": "2026-12-29",
+  "market": "US",
+  "current_offer": false,
+  "options": [
+    {
+      "series": "Black Cat",
+      "item": "shirt",
+      "cut": "S",
+      "option": "Shirt - Ready Stock / S",
+      "cm": {
+        "shoulder": "37",
+        "bust": "96",
+        "length": "62",
+        "sleeve": "61"
+      },
+      "usd": 28,
+      "url": "https://lolitafetch.com/products/princess-chronicles-black-cat-embroidered-long-sleeve-ouji-shirt?variant=46761284010145"
+    },
+    {
+      "series": "Black Cat",
+      "item": "shirt",
+      "cut": "M",
+      "option": "Shirt - Ready Stock / M",
+      "cm": {
+        "shoulder": "38",
+        "bust": "100",
+        "length": "64",
+        "sleeve": "62"
+      },
+      "usd": 28,
+      "url": "https://lolitafetch.com/products/princess-chronicles-black-cat-embroidered-long-sleeve-ouji-shirt?variant=46761284042913"
+    },
+    {
+      "series": "Black Cat",
+      "item": "shirt",
+      "cut": "L",
+      "option": "Shirt - Ready Stock / L",
+      "cm": {
+        "shoulder": "39",
+        "bust": "104",
+        "length": "66",
+        "sleeve": "63"
+      },
+      "usd": 28,
+      "url": "https://lolitafetch.com/products/princess-chronicles-black-cat-embroidered-long-sleeve-ouji-shirt?variant=46761284075681"
+    },
+    {
+      "series": "Black Cat",
+      "item": "shirt",
+      "cut": "XL (Men)",
+      "option": "Shirt - Ready Stock / XL",
+      "cm": {
+        "shoulder": "43",
+        "bust": "108",
+        "length": "70",
+        "sleeve": "64"
+      },
+      "usd": 28,
+      "url": "https://lolitafetch.com/products/princess-chronicles-black-cat-embroidered-long-sleeve-ouji-shirt?variant=46761284108449"
+    },
+    {
+      "series": "Black Cat",
+      "item": "shorts",
+      "cut": "S",
+      "option": "Shorts - Ready Stock / S",
+      "cm": {
+        "waist": "68",
+        "length": "45",
+        "hips": "92"
+      },
+      "usd": 24,
+      "url": "https://lolitafetch.com/products/princess-chronicles-black-cat-embroidered-straight-leg-ouji-shorts?variant=46761283780769"
+    },
+    {
+      "series": "Black Cat",
+      "item": "shorts",
+      "cut": "M",
+      "option": "Shorts - Ready Stock / M",
+      "cm": {
+        "waist": "72",
+        "length": "46",
+        "hips": "96"
+      },
+      "usd": 24,
+      "url": "https://lolitafetch.com/products/princess-chronicles-black-cat-embroidered-straight-leg-ouji-shorts?variant=46761283813537"
+    },
+    {
+      "series": "Black Cat",
+      "item": "shorts",
+      "cut": "L",
+      "option": "Shorts - Ready Stock / L",
+      "cm": {
+        "waist": "76",
+        "length": "47",
+        "hips": "100"
+      },
+      "usd": 24,
+      "url": "https://lolitafetch.com/products/princess-chronicles-black-cat-embroidered-straight-leg-ouji-shorts?variant=46761283846305"
+    },
+    {
+      "series": "Black Cat",
+      "item": "shorts",
+      "cut": "XL (Men)",
+      "option": "Shorts - Ready Stock / XL",
+      "cm": {
+        "waist": "80",
+        "length": "55",
+        "hips": "106"
+      },
+      "usd": 24,
+      "url": "https://lolitafetch.com/products/princess-chronicles-black-cat-embroidered-straight-leg-ouji-shorts?variant=46761283879073"
+    },
+    {
+      "series": "Night Instructions",
+      "item": "shirt",
+      "cut": "S",
+      "option": "Shirt - Ready Stock / S",
+      "cm": {
+        "shoulder": "39",
+        "bust": "99",
+        "length": "64",
+        "sleeve": "21.5"
+      },
+      "usd": 28,
+      "url": "https://lolitafetch.com/products/princess-chronicles-night-instructions-printed-short-sleeve-ouji-shirt?variant=48475394244769"
+    },
+    {
+      "series": "Night Instructions",
+      "item": "shirt",
+      "cut": "L",
+      "option": "Shirt - Ready Stock / L",
+      "cm": {
+        "shoulder": "41",
+        "bust": "107",
+        "length": "66",
+        "sleeve": "23"
+      },
+      "usd": 28,
+      "url": "https://lolitafetch.com/products/princess-chronicles-night-instructions-printed-short-sleeve-ouji-shirt?variant=48475394277537"
+    },
+    {
+      "series": "Night Instructions",
+      "item": "shorts",
+      "cut": "S",
+      "option": "S / Shorts - Ready Stock",
+      "cm": {
+        "waist": "68-72",
+        "length": "50",
+        "hips": "90"
+      },
+      "usd": 21,
+      "url": "https://lolitafetch.com/products/princess-chronicles-night-instructions-rose-and-thorn-embroidered-shorts?variant=46761436315809"
+    },
+    {
+      "series": "Night Instructions",
+      "item": "shorts",
+      "cut": "M",
+      "option": "M / Shorts - Ready Stock",
+      "cm": {
+        "waist": "72-76",
+        "length": "51",
+        "hips": "94"
+      },
+      "usd": 21,
+      "url": "https://lolitafetch.com/products/princess-chronicles-night-instructions-rose-and-thorn-embroidered-shorts?variant=46761436348577"
+    },
+    {
+      "series": "Night Instructions",
+      "item": "shorts",
+      "cut": "L",
+      "option": "L / Shorts - Ready Stock",
+      "cm": {
+        "waist": "76-80",
+        "length": "52",
+        "hips": "98"
+      },
+      "usd": 21,
+      "url": "https://lolitafetch.com/products/princess-chronicles-night-instructions-rose-and-thorn-embroidered-shorts?variant=46761436381345"
+    },
+    {
+      "series": "Night Instructions",
+      "item": "shorts",
+      "cut": "XL (Men)",
+      "option": "XL / Shorts - Ready Stock",
+      "cm": {
+        "waist": "80-84",
+        "length": "56",
+        "hips": "102"
+      },
+      "usd": 21,
+      "url": "https://lolitafetch.com/products/princess-chronicles-night-instructions-rose-and-thorn-embroidered-shorts?variant=46761436414113"
+    },
+    {
+      "series": "Night Instructions",
+      "item": "trousers",
+      "cut": "S",
+      "option": "S / Trousers - Ready Stock",
+      "cm": {
+        "waist": "64-72",
+        "length": "88",
+        "hips": "118"
+      },
+      "usd": 36,
+      "url": "https://lolitafetch.com/products/princess-chronicles-night-instructions-printed-wide-leg-trousers?variant=46761344696481"
+    },
+    {
+      "series": "Night Instructions",
+      "item": "trousers",
+      "cut": "M",
+      "option": "M / Trousers - Ready Stock",
+      "cm": {
+        "waist": "68-76",
+        "length": "90",
+        "hips": "122"
+      },
+      "usd": 36,
+      "url": "https://lolitafetch.com/products/princess-chronicles-night-instructions-printed-wide-leg-trousers?variant=46761344729249"
+    },
+    {
+      "series": "Night Instructions",
+      "item": "trousers",
+      "cut": "L",
+      "option": "L / Trousers - Ready Stock",
+      "cm": {
+        "waist": "72-80",
+        "length": "92",
+        "hips": "126"
+      },
+      "usd": 36,
+      "url": "https://lolitafetch.com/products/princess-chronicles-night-instructions-printed-wide-leg-trousers?variant=46761344762017"
+    },
+    {
+      "series": "Night Instructions",
+      "item": "trousers",
+      "cut": "XL (Men)",
+      "option": "XL / Trousers - Ready Stock",
+      "cm": {
+        "waist": "76-84",
+        "length": "97",
+        "hips": "128"
+      },
+      "usd": 36,
+      "url": "https://lolitafetch.com/products/princess-chronicles-night-instructions-printed-wide-leg-trousers?variant=46761344794785"
+    },
+    {
+      "series": "Black and Blue",
+      "item": "shirt",
+      "cut": "S (Women)",
+      "option": "Women Blue - Ready Stock / S",
+      "cm": {
+        "shoulder": "37.5",
+        "bust": "86",
+        "waist": "70",
+        "length": "57",
+        "sleeve": "59"
+      },
+      "usd": 29,
+      "url": "https://lolitafetch.com/products/princess-chronicles-black-and-blue-mutton-sleeve-ouji-shirt-and-jabot?variant=46761477439649"
+    },
+    {
+      "series": "Black and Blue",
+      "item": "shirt",
+      "cut": "M (Women)",
+      "option": "Women Blue - Ready Stock / M",
+      "cm": {
+        "shoulder": "38.5",
+        "bust": "90",
+        "waist": "74",
+        "length": "58",
+        "sleeve": "60"
+      },
+      "usd": 29,
+      "url": "https://lolitafetch.com/products/princess-chronicles-black-and-blue-mutton-sleeve-ouji-shirt-and-jabot?variant=46761477505185"
+    },
+    {
+      "series": "Black and Blue",
+      "item": "shirt",
+      "cut": "L (Women)",
+      "option": "Women Blue - Ready Stock / L",
+      "cm": {
+        "shoulder": "39.5",
+        "bust": "94",
+        "waist": "78",
+        "length": "59",
+        "sleeve": "61"
+      },
+      "usd": 29,
+      "url": "https://lolitafetch.com/products/princess-chronicles-black-and-blue-mutton-sleeve-ouji-shirt-and-jabot?variant=46761477570721"
+    },
+    {
+      "series": "Black and Blue",
+      "item": "shirt",
+      "cut": "M (Men)",
+      "option": "Men Blue - Ready Stock / M",
+      "cm": {
+        "shoulder": "42",
+        "bust": "92",
+        "waist": "83",
+        "length": "66",
+        "sleeve": "62.5"
+      },
+      "usd": 29,
+      "url": "https://lolitafetch.com/products/princess-chronicles-black-and-blue-mutton-sleeve-ouji-shirt-and-jabot?variant=46761477537953"
+    },
+    {
+      "series": "Black and Blue",
+      "item": "shirt",
+      "cut": "L (Men)",
+      "option": "Men Blue - Ready Stock / L",
+      "cm": {
+        "shoulder": "44",
+        "bust": "98",
+        "waist": "88",
+        "length": "68",
+        "sleeve": "64"
+      },
+      "usd": 29,
+      "url": "https://lolitafetch.com/products/princess-chronicles-black-and-blue-mutton-sleeve-ouji-shirt-and-jabot?variant=46761477603489"
+    },
+    {
+      "series": "Black and Blue",
+      "item": "shorts",
+      "cut": "S",
+      "option": "S / Shorts - Ready Stock",
+      "cm": {
+        "waist": "64",
+        "length": "52",
+        "hips": "90"
+      },
+      "usd": 24,
+      "url": "https://lolitafetch.com/products/princess-chronicles-black-and-blue-jacquard-ouji-shorts?variant=46761476751521"
+    },
+    {
+      "series": "Black and Blue",
+      "item": "shorts",
+      "cut": "M",
+      "option": "M / Shorts - Ready Stock",
+      "cm": {
+        "waist": "68",
+        "length": "53",
+        "hips": "94"
+      },
+      "usd": 24,
+      "url": "https://lolitafetch.com/products/princess-chronicles-black-and-blue-jacquard-ouji-shorts?variant=46761476784289"
+    },
+    {
+      "series": "Black and Blue",
+      "item": "shorts",
+      "cut": "L",
+      "option": "L / Shorts - Ready Stock",
+      "cm": {
+        "waist": "72",
+        "length": "54",
+        "hips": "98"
+      },
+      "usd": 24,
+      "url": "https://lolitafetch.com/products/princess-chronicles-black-and-blue-jacquard-ouji-shorts?variant=46761476817057"
+    },
+    {
+      "series": "Black and Blue",
+      "item": "shorts",
+      "cut": "XL (Men)",
+      "option": "XL / Shorts - Ready Stock",
+      "cm": {
+        "waist": "76",
+        "length": "57",
+        "hips": "102"
+      },
+      "usd": 24,
+      "url": "https://lolitafetch.com/products/princess-chronicles-black-and-blue-jacquard-ouji-shorts?variant=46761476849825"
+    },
+    {
+      "series": "Shadow Story",
+      "item": "shirt",
+      "cut": "S",
+      "option": "S / Top - Ready Stock",
+      "cm": {
+        "shoulder": "37.5",
+        "bust": "91",
+        "length": "62",
+        "sleeve": "23"
+      },
+      "usd": 20,
+      "url": "https://lolitafetch.com/products/princess-chronicles-shadow-story-white-embroidered-short-sleeve-shirt?variant=46761435005089"
+    },
+    {
+      "series": "Shadow Story",
+      "item": "shirt",
+      "cut": "M",
+      "option": "M / Top - Ready Stock",
+      "cm": {
+        "shoulder": "38.5",
+        "bust": "95",
+        "length": "64",
+        "sleeve": "24"
+      },
+      "usd": 20,
+      "url": "https://lolitafetch.com/products/princess-chronicles-shadow-story-white-embroidered-short-sleeve-shirt?variant=46761435037857"
+    },
+    {
+      "series": "Shadow Story",
+      "item": "shirt",
+      "cut": "L",
+      "option": "L / Top - Ready Stock",
+      "cm": {
+        "shoulder": "39.5",
+        "bust": "99",
+        "length": "66",
+        "sleeve": "25"
+      },
+      "usd": 20,
+      "url": "https://lolitafetch.com/products/princess-chronicles-shadow-story-white-embroidered-short-sleeve-shirt?variant=46761435070625"
+    },
+    {
+      "series": "Shadow Story",
+      "item": "shirt",
+      "cut": "XL (Men)",
+      "option": "XL / Top - Ready Stock",
+      "cm": {
+        "shoulder": "44",
+        "bust": "116",
+        "length": "72",
+        "sleeve": "26"
+      },
+      "usd": 20,
+      "url": "https://lolitafetch.com/products/princess-chronicles-shadow-story-white-embroidered-short-sleeve-shirt?variant=46761435103393"
+    },
+    {
+      "series": "Shadow Story",
+      "item": "shorts",
+      "cut": "S",
+      "option": "S / Shorts - Ready Stock",
+      "cm": {
+        "waist": "68",
+        "length": "52",
+        "hips": "88"
+      },
+      "usd": 25,
+      "url": "https://lolitafetch.com/products/princess-chronicles-shadow-story-irregular-hem-black-ouji-shorts?variant=46761388834977"
+    },
+    {
+      "series": "Shadow Story",
+      "item": "shorts",
+      "cut": "M",
+      "option": "M / Shorts - Ready Stock",
+      "cm": {
+        "waist": "72",
+        "length": "53",
+        "hips": "92"
+      },
+      "usd": 25,
+      "url": "https://lolitafetch.com/products/princess-chronicles-shadow-story-irregular-hem-black-ouji-shorts?variant=46761388900513"
+    },
+    {
+      "series": "Shadow Story",
+      "item": "shorts",
+      "cut": "L",
+      "option": "L / Shorts - Ready Stock",
+      "cm": {
+        "waist": "76",
+        "length": "54",
+        "hips": "96"
+      },
+      "usd": 25,
+      "url": "https://lolitafetch.com/products/princess-chronicles-shadow-story-irregular-hem-black-ouji-shorts?variant=46761388966049"
+    },
+    {
+      "series": "Shadow Story",
+      "item": "shorts",
+      "cut": "XL (Men)",
+      "option": "XL / Shorts - Ready Stock",
+      "cm": {
+        "waist": "78",
+        "length": "57",
+        "hips": "102"
+      },
+      "usd": 25,
+      "url": "https://lolitafetch.com/products/princess-chronicles-shadow-story-irregular-hem-black-ouji-shorts?variant=46761389031585"
+    }
+  ]
+}

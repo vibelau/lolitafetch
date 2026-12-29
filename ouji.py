@@ -8,6 +8,7 @@ import ouji_hats
 import ouji_shirts
 import ouji_sets
 import ouji_mix
+import ouji_ready
 import ouji_shorts
 import ouji_neckwear
 import ouji_outerwear
@@ -114,12 +115,15 @@ def render(root, out, site, urls, links, org, reviewed):
     markdown.insert(len(pieces), layer_md)
     outfits, outfit_html, outfit_md = ouji_outfits.render(root,base,urls["ouji_prom"])
     markdown.insert(len(pieces),outfit_md)
+    ready, ready_html, ready_md = ouji_ready.render(root, folder, base, urls)
+    markdown.insert(0,ready_md)
     markdown.append(shirt_md)
     markdown.append(f'## [Will my shirt fit under an Ouji jacket?]({base}layers/)\n\nCompare shoulder width and chest and waist circumferences for 49 shirt options and 56 outer layers. The comparison includes the three Cang Zhu shirts and five jackets.')
     data = {"url":base, "title":title, "summary":intro, "reviewed":reviewed, "examples":entries, "cape_comparison":cape, "shirts":shirts,
             "headwear":hats,"questions":[{"question":q,"answer":a,"source":urls[k]} for q,a,k in tips]}
     data["set_prices"] = sets
     data["mix_sizes"] = mix
+    data["ready_stock"] = ready
     data["shorts"] = shorts
     data["neckwear"] = neckwear
     data["outerwear"] = layers
@@ -129,6 +133,8 @@ def render(root, out, site, urls, links, org, reviewed):
     sources.extend([shorts["source"], shorts["collection"]])
     sources.extend(o["url"] for o in shorts["options"] + shorts["lantern"])
     sources.append(sets["source"])
+    sources.extend([ready['source'],ready['shipping']])
+    sources.extend(o['url'] for o in ready['options'])
     sources.extend(o["url"] for d in mix["designs"] for o in d["options"])
     sources.extend(o["url"] for o in sets["outfits"])
     sources.extend(p["url"] for outfit in sets["outfits"] for p in outfit["options"])
@@ -147,7 +153,7 @@ def render(root, out, site, urls, links, org, reviewed):
            "description":intro,"author":{"@id":org["@id"]},"publisher":{"@id":org["@id"]},
            "dateModified":reviewed,"datePublished":"2026-12-27","isPartOf":{"@id":site+"#page"},
            "image":[org["url"]+"cdn/shop/files/"+p["photo"]+"&width=720" for p in pieces]+hat_images,
-           "citation":list(dict.fromkeys(sources)), "hasPart":[{"@id":part["url"]} for part in (shirts,shorts,layers,sets)]},
+           "citation":list(dict.fromkeys(sources)), "hasPart":[{"@id":part["url"]} for part in (shirts,shorts,layers,sets,ready)]},
           {"@type":"Dataset", "@id":shirts["url"], "url":shirts["url"],
            "name":"Ouji shirt measurements across four brands in centimetres and inches",
            "description":"Garment measurements and US item prices for 46 Ouji shirt options from XS to 2XL. Compare shoulder width, chest, waist, sleeve and length across ten designs. Ten options have no listed waist measurement.",
@@ -180,6 +186,13 @@ def render(root, out, site, urls, links, org, reviewed):
            "isBasedOn":[r["url"].split("?")[0] for r in sets["outfits"]],
            "variableMeasured":["Pieces included","Full set price in USD","Separate item prices in USD","Difference in USD"],
            "distribution":[{"@type":"DataDownload","contentUrl":sets[field],"encodingFormat":"text/csv"} for field in ("csv","selections_csv")]},
+          {"@type":"Dataset","@id":ready["url"],"url":ready["url"],"name":"Ready-stock Princess Chronicles shirt and bottom pairings at LolitaFetch",
+           "description":"68 pairings of 35 same-series separates labelled Ready Stock on December 29, 2026. Each row has garment dimensions, two US item prices and links to the selected pieces. Shipping and discounts are excluded.",
+           "creator":{"@id":org["@id"]},"publisher":{"@id":org["@id"]},"inLanguage":"en",
+           "datePublished":ready["observed"],"temporalCoverage":ready["observed"],
+           "isBasedOn":[ready["source"]]+list(dict.fromkeys(r["url"].split("?")[0] for r in ready["options"])),
+           "variableMeasured":["Shirt shoulder width and chest circumference in cm","Bottoms waist, hips and length in cm","Combined item price in USD"],
+           "distribution":{"@type":"DataDownload","contentUrl":ready["csv"],"encodingFormat":"text/csv"}},
           {"@type":"BreadcrumbList","itemListElement":[
             {"@type":"ListItem","position":1,"name":"LolitaFetch guide","item":site},
             {"@type":"ListItem","position":2,"name":"Ouji clothing","item":base}]}]}
@@ -188,6 +201,7 @@ def render(root, out, site, urls, links, org, reviewed):
         shirt_version=sha256((folder/"shirts.js").read_bytes()+(folder/"shirts.css").read_bytes()).hexdigest()[:12],
         schema=json.dumps(ld,ensure_ascii=False,indent=2), cards="".join(cards), notes=notes,
         collection=urls["ouji_store"], reviewed=reviewed, headwear=headwear, shirts=shirt_html, sets=set_html, shorts=short_html,
+        ready=ready_html, ready_version=sha256((folder/"ready.js").read_bytes()+(folder/"ready.css").read_bytes()).hexdigest()[:12],
         mix=mix_html, mix_version=sha256((folder/"mix.js").read_bytes()+(folder/"mix.css").read_bytes()).hexdigest()[:12],
         outerwear=layer_html, outfits=outfit_html)
     (folder/"index.html").write_text(page)

@@ -1,0 +1,27 @@
+#ready-ouji{border-block:1px solid var(--line);padding-block:clamp(36px,5vw,74px);font-variant-numeric:tabular-nums}
+#ready-ouji h2{max-width:26ch}
+.rs-intro{display:grid;grid-template-columns:1fr 1fr;gap:5%;margin:12px 0 24px}
+.rs-intro p{margin:12px 0 6px}
+.rs-tool{border-radius:10px;background:var(--soft);padding:clamp(16px,2vw,28px)}
+.rs-tool p{margin:0;max-width:82ch}
+.rs-fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(155px,100%),1fr));gap:14px;margin-top:20px}
+.rs-fields label{font-weight:500}
+.rs-fields select{color:inherit;font:400 16px Jost,Arial,sans-serif;display:block;width:100%;border:1px solid var(--muted);border-radius:5px;min-height:46px;padding:6px;background:#fff;margin-top:4px}
+.rs-links,.rs-status{display:flex;align-items:center;flex-wrap:wrap;gap:0 22px}
+.rs-status{margin-top:14px}
+#rs-result{margin-right:auto;font-weight:500}
+#ready-ouji a,.rs-status button{font:500 16px/1.35 Jost,Arial,sans-serif;min-height:44px;min-width:44px;display:inline-flex;align-items:center;padding:0;background:none;color:var(--rose);text-decoration:underline;text-underline-offset:4px;cursor:pointer;border:0}
+#ready-ouji a:hover,.rs-status button:hover{color:var(--ink)}
+.rs-group{display:grid;grid-template-columns:1fr 1.55fr 1.55fr;gap:4%;align-items:start;padding:26px 0;border-top:1px solid var(--line)}
+.rs-group h3{margin:0 0 8px}
+.rs-group strong{font-weight:500;color:var(--rose)}
+.rs-group p{margin:6px 0 0;font-size:16px}
+#ready-ouji table{margin:0;width:100%;max-width:none;line-height:1.3}
+#ready-ouji :is(td,th){padding:1px 0 1px 4px;text-align:right}
+#ready-ouji thead th{padding-block:8px;font-size:15px}
+#ready-ouji th:first-child{text-align:left;padding-left:0}
+#ready-ouji caption{font-size:18px;font-weight:500}
+#ready-ouji tr:is(:hover,:focus-within){background:var(--soft)}
+@media(max-width:1130px){.rs-group{grid-template-columns:1fr 1fr;gap:16px 5%}.rs-group>div{grid-column:1/-1}.rs-group p{display:inline;margin-left:1em}}
+@media(max-width:830px){.rs-group,.rs-intro{grid-template-columns:1fr;gap:16px}.rs-group p{display:block;margin-left:0}.rs-status{gap:0 14px}#rs-result{width:100%}.rs-group{padding-block:24px}}
+@media(max-width:400px){#ready-ouji table :is(td,th),#ready-ouji table a{font-size:14px}#ready-ouji table a{max-width:80px;text-align:left}.rs-fields{grid-template-columns:1fr 1fr;gap:8px}.rs-fields select{padding-inline:1px}.rs-fields label{font-size:15px}.rs-fields label:last-child{grid-column:1/-1}.rs-status button{font-size:15px}}

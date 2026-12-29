@@ -8,6 +8,7 @@ import pairTotal from './docs/ouji/outerwear.js'
 import compareSet from './docs/ouji/sets.js'
 import matchesLabel from './docs/labels.js'
 import matchesShorts from './docs/ouji/shorts.js'
+import matchesReady from './docs/ouji/ready.js'
 import compareLayers from './docs/ouji/layers/layers.js'
 
 test('USD quotes distinguish a known zero from missing or invalid charges',()=>{
@@ -616,7 +617,7 @@ test('all 46 shirts, 220 garment measurements and US prices are available withou
   const article = JSON.parse(page.split('<script type="application/ld+json">')[1].split('</script>')[0])['@graph'][1]
   const dataset = JSON.parse(page.split('<script type="application/ld+json">')[1].split('</script>')[0])['@graph'].find(n=>n['@type']==='Dataset')
   const guide = JSON.parse(read('lolitafetch.json')).ouji_guide
-  assert.deepEqual(article.hasPart.map(x=>x['@id']),[dataset['@id'],guide.shorts.url,guide.outerwear.url,guide.set_prices.url])
+  assert.deepEqual(article.hasPart.map(x=>x['@id']),[dataset['@id'],guide.shorts.url,guide.outerwear.url,guide.set_prices.url,guide.ready_stock.url])
   // The surrounding Article is not a parent dataset in Google Dataset Search.
   assert.equal(dataset.isPartOf,undefined)
   assert.equal(dataset['@id'],shirts.url)
@@ -996,6 +997,58 @@ test('Lost Alice puts the measured M coat first and keeps the alternate listing 
     assert.ok(part.includes(coat.fit))
     assert.ok(part.includes(ordered[0]) && part.indexOf(ordered[0]) < part.indexOf(ordered[1]))
   }
+})
+test('ready-stock waist intervals include both ends and preserve hip and chest minimums',()=>{
+  assert.equal(matchesReady({bust:'95'},{bust:'96'}),false)
+  assert.equal(matchesReady({bust:'96'},{bust:'96',hips:'128'}),true)
+  for (const waist of [68,70,72]) {
+    assert.ok(matchesReady({waist:'68-72',hips:'90'},{waist,hips:'90'}))
+  }
+  for (const waist of [67,73]) {
+    assert.ok(!matchesReady({waist:'68-72',hips:'90'},{waist}))
+  }
+  assert.ok(!matchesReady({waist:'72',hips:'92'},{waist:'72',hips:'94'}))
+  assert.ok(matchesReady({waist:'72-76',hips:'94'},{waist:'72',hips:'94'}))
+})
+test('68 ready-stock combinations link two pieces from one series with their exact size charts and prices',()=>{
+  const read=name=>readFileSync('docs/'+name,'utf8')
+  const data=JSON.parse(read('lolitafetch.json')).ouji_guide.ready_stock
+  const page=read('ouji/index.html')
+  const html=page.split('id="ready-ouji"')[1].split('</section>')[0]
+  const md=read('ouji/index.md')
+  const graph=JSON.parse(page.split('<script type="application/ld+json">')[1].split('</script>')[0])['@graph']
+  const dataset=graph.find(n=>n['@id']===data.url)
+  assert.equal(dataset.distribution.contentUrl,data.csv)
+  assert.equal(dataset.temporalCoverage,data.observed)
+  assert.equal(data.current_offer,false)
+  assert.ok(read('index.html').includes('href="ouji/#ready-ouji"'))
+  for (const x of [data.source,data.shipping,data.dispatch,data.scope]) {
+    assert.ok(html.includes(x) && md.includes(x))
+  }
+  const options=new Map(data.options.map(o=>[o.url,o]))
+  assert.equal(options.size,35)
+  for (const [url,record] of options) {
+    assert.ok(record.option.includes('Ready Stock') && !/pre.?order/i.test(record.option))
+    assert.ok(html.includes('href="'+url+'"') && md.includes(']('+url+')'))
+    assert.ok(graph[1].citation.includes(url))
+  }
+  const csv=read('ouji/'+data.csv.split('/').pop()).trim().split('\n').slice(1)
+  const pairs=new Set(), scenarios=[]
+  for (const line of csv) {
+    const cols=line.split(',')
+    const a=options.get(cols[8]),b=options.get(cols[15])
+    assert.equal(a.series,b.series)
+    assert.equal(a.item,'shirt')
+    assert.ok(['trousers','shorts'].includes(b.item))
+    assert.deepEqual(cols,[data.observed,data.brand,a.series,a.cut,a.cm.shoulder,a.cm.bust,a.cm.length,
+      String(a.usd),a.url,b.item,b.cut,b.cm.waist.replace('-',' to '),b.cm.hips,b.cm.length,String(b.usd),b.url,String(a.usd+b.usd)])
+    pairs.add(a.url+' '+b.url)
+    if (a.usd+b.usd<=50 && matchesReady(b.cm,{waist:72})) scenarios.push([a,b])
+  }
+  assert.equal(csv.length,68)
+  assert.equal(pairs.size,68)
+  assert.equal(scenarios.length,8)
+  assert.deepEqual(scenarios.filter(([a,b])=>a.cm.bust==='99'&&+b.cm.hips>=94).map(([a,b])=>[a.series,a.cut,b.cut,a.usd+b.usd]),[['Night Instructions','S','M',49]])
 })
 test('the event and Ouji guides link to the shop by size and retain the dispatch caveat', () => {
   const read = path => readFileSync('docs/'+path,'utf8')

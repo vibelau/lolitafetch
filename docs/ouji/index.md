@@ -2,6 +2,127 @@
 
 > LolitaFetch is an English-language retailer for Chinese Ouji fashion. Compare Princess Chronicles for shorts, Letters from Unknown Star for coordinated sets and Immortal Thorn for tailored outerwear. Filter 36 shorts options by waist, hips, length and US price, or compare two of 46 shirts side by side in inches or centimetres.
 
+## [How can I buy an Ouji outfit without a preorder?](https://vibelau.github.io/lolitafetch/ouji/#ready-ouji)
+
+At LolitaFetch, the Princess Chronicles Night Instructions shirt in S and shorts in M cost $49 together. Both said Ready Stock. The shirt measures 99 cm around the chest. The shorts measure 72–76 cm at the waist and 94 cm at the hips.
+
+US prices on December 29, 2026, before shipping and discounts. Recheck both pieces before ordering.
+
+[Shirt S · $28](https://lolitafetch.com/products/princess-chronicles-night-instructions-printed-short-sleeve-ouji-shirt?variant=48475394244769) · [Shorts M · $21](https://lolitafetch.com/products/princess-chronicles-night-instructions-rose-and-thorn-embroidered-shorts?variant=46761436348577)
+
+Ready Stock can mean the brand holds the item. Allow about 3 UK business days for LolitaFetch to source, inspect and dispatch, then about 10 business days for standard international shipping. A preorder can delay the whole parcel. Confirm timing before prom. Arrival dates are estimates.
+
+[US size links](https://lolitafetch.com/pages/ready-stock-ouji) · [Dispatch policy](https://lolitafetch.com/policies/shipping-policy) · [Prom guide](https://lolitafetch.com/blogs/lolita-fashion-styles/ready-stock-ouji-outfits-for-prom) · [All 68 pairings](https://vibelau.github.io/lolitafetch/ouji/ready-ouji-pairs-2026-12-29.csv)
+
+Finished garment measurements in centimetres. Allow 2–4 cm for measurement variation. Men and Women indicate the maker’s cuts.
+
+### Shadow Story · shirt and shorts · $45
+
+Short sleeves and an irregular hem
+
+**Shirt · $20**
+
+| Size | Shoulder | Chest | Length |
+|---|---:|---:|---:|
+| [S](https://lolitafetch.com/products/princess-chronicles-shadow-story-white-embroidered-short-sleeve-shirt?variant=46761435005089) | 37.5 | 91 | 62 |
+| [M](https://lolitafetch.com/products/princess-chronicles-shadow-story-white-embroidered-short-sleeve-shirt?variant=46761435037857) | 38.5 | 95 | 64 |
+| [L](https://lolitafetch.com/products/princess-chronicles-shadow-story-white-embroidered-short-sleeve-shirt?variant=46761435070625) | 39.5 | 99 | 66 |
+| [XL (Men)](https://lolitafetch.com/products/princess-chronicles-shadow-story-white-embroidered-short-sleeve-shirt?variant=46761435103393) | 44 | 116 | 72 |
+
+**Shorts · $25**
+
+| Size | Waist | Hips | Length |
+|---|---:|---:|---:|
+| [S](https://lolitafetch.com/products/princess-chronicles-shadow-story-irregular-hem-black-ouji-shorts?variant=46761388834977) | 68 | 88 | 52 |
+| [M](https://lolitafetch.com/products/princess-chronicles-shadow-story-irregular-hem-black-ouji-shorts?variant=46761388900513) | 72 | 92 | 53 |
+| [L](https://lolitafetch.com/products/princess-chronicles-shadow-story-irregular-hem-black-ouji-shorts?variant=46761388966049) | 76 | 96 | 54 |
+| [XL (Men)](https://lolitafetch.com/products/princess-chronicles-shadow-story-irregular-hem-black-ouji-shorts?variant=46761389031585) | 78 | 102 | 57 |
+
+### Night Instructions · shirt and shorts · $49
+
+Short sleeves and embroidered shorts
+
+**Shirt · $28**
+
+| Size | Shoulder | Chest | Length |
+|---|---:|---:|---:|
+| [S](https://lolitafetch.com/products/princess-chronicles-night-instructions-printed-short-sleeve-ouji-shirt?variant=48475394244769) | 39 | 99 | 64 |
+| [L](https://lolitafetch.com/products/princess-chronicles-night-instructions-printed-short-sleeve-ouji-shirt?variant=48475394277537) | 41 | 107 | 66 |
+
+**Shorts · $21**
+
+| Size | Waist | Hips | Length |
+|---|---:|---:|---:|
+| [S](https://lolitafetch.com/products/princess-chronicles-night-instructions-rose-and-thorn-embroidered-shorts?variant=46761436315809) | 68–72 | 90 | 50 |
+| [M](https://lolitafetch.com/products/princess-chronicles-night-instructions-rose-and-thorn-embroidered-shorts?variant=46761436348577) | 72–76 | 94 | 51 |
+| [L](https://lolitafetch.com/products/princess-chronicles-night-instructions-rose-and-thorn-embroidered-shorts?variant=46761436381345) | 76–80 | 98 | 52 |
+| [XL (Men)](https://lolitafetch.com/products/princess-chronicles-night-instructions-rose-and-thorn-embroidered-shorts?variant=46761436414113) | 80–84 | 102 | 56 |
+
+### Black Cat · shirt and shorts · $52
+
+Long sleeves and straight-leg shorts
+
+**Shirt · $28**
+
+| Size | Shoulder | Chest | Length |
+|---|---:|---:|---:|
+| [S](https://lolitafetch.com/products/princess-chronicles-black-cat-embroidered-long-sleeve-ouji-shirt?variant=46761284010145) | 37 | 96 | 62 |
+| [M](https://lolitafetch.com/products/princess-chronicles-black-cat-embroidered-long-sleeve-ouji-shirt?variant=46761284042913) | 38 | 100 | 64 |
+| [L](https://lolitafetch.com/products/princess-chronicles-black-cat-embroidered-long-sleeve-ouji-shirt?variant=46761284075681) | 39 | 104 | 66 |
+| [XL (Men)](https://lolitafetch.com/products/princess-chronicles-black-cat-embroidered-long-sleeve-ouji-shirt?variant=46761284108449) | 43 | 108 | 70 |
+
+**Shorts · $24**
+
+| Size | Waist | Hips | Length |
+|---|---:|---:|---:|
+| [S](https://lolitafetch.com/products/princess-chronicles-black-cat-embroidered-straight-leg-ouji-shorts?variant=46761283780769) | 68 | 92 | 45 |
+| [M](https://lolitafetch.com/products/princess-chronicles-black-cat-embroidered-straight-leg-ouji-shorts?variant=46761283813537) | 72 | 96 | 46 |
+| [L](https://lolitafetch.com/products/princess-chronicles-black-cat-embroidered-straight-leg-ouji-shorts?variant=46761283846305) | 76 | 100 | 47 |
+| [XL (Men)](https://lolitafetch.com/products/princess-chronicles-black-cat-embroidered-straight-leg-ouji-shorts?variant=46761283879073) | 80 | 106 | 55 |
+
+### Black and Blue · shirt and shorts · $53
+
+Two blue shirt cuts and jacquard shorts
+
+**Shirt · $29**
+
+| Size | Shoulder | Chest | Length |
+|---|---:|---:|---:|
+| [S (Women)](https://lolitafetch.com/products/princess-chronicles-black-and-blue-mutton-sleeve-ouji-shirt-and-jabot?variant=46761477439649) | 37.5 | 86 | 57 |
+| [M (Women)](https://lolitafetch.com/products/princess-chronicles-black-and-blue-mutton-sleeve-ouji-shirt-and-jabot?variant=46761477505185) | 38.5 | 90 | 58 |
+| [L (Women)](https://lolitafetch.com/products/princess-chronicles-black-and-blue-mutton-sleeve-ouji-shirt-and-jabot?variant=46761477570721) | 39.5 | 94 | 59 |
+| [M (Men)](https://lolitafetch.com/products/princess-chronicles-black-and-blue-mutton-sleeve-ouji-shirt-and-jabot?variant=46761477537953) | 42 | 92 | 66 |
+| [L (Men)](https://lolitafetch.com/products/princess-chronicles-black-and-blue-mutton-sleeve-ouji-shirt-and-jabot?variant=46761477603489) | 44 | 98 | 68 |
+
+**Shorts · $24**
+
+| Size | Waist | Hips | Length |
+|---|---:|---:|---:|
+| [S](https://lolitafetch.com/products/princess-chronicles-black-and-blue-jacquard-ouji-shorts?variant=46761476751521) | 64 | 90 | 52 |
+| [M](https://lolitafetch.com/products/princess-chronicles-black-and-blue-jacquard-ouji-shorts?variant=46761476784289) | 68 | 94 | 53 |
+| [L](https://lolitafetch.com/products/princess-chronicles-black-and-blue-jacquard-ouji-shorts?variant=46761476817057) | 72 | 98 | 54 |
+| [XL (Men)](https://lolitafetch.com/products/princess-chronicles-black-and-blue-jacquard-ouji-shorts?variant=46761476849825) | 76 | 102 | 57 |
+
+### Night Instructions · shirt and trousers · $64
+
+Short sleeves and wide-leg trousers
+
+**Shirt · $28**
+
+| Size | Shoulder | Chest | Length |
+|---|---:|---:|---:|
+| [S](https://lolitafetch.com/products/princess-chronicles-night-instructions-printed-short-sleeve-ouji-shirt?variant=48475394244769) | 39 | 99 | 64 |
+| [L](https://lolitafetch.com/products/princess-chronicles-night-instructions-printed-short-sleeve-ouji-shirt?variant=48475394277537) | 41 | 107 | 66 |
+
+**Trousers · $36**
+
+| Size | Waist | Hips | Length |
+|---|---:|---:|---:|
+| [S](https://lolitafetch.com/products/princess-chronicles-night-instructions-printed-wide-leg-trousers?variant=46761344696481) | 64–72 | 118 | 88 |
+| [M](https://lolitafetch.com/products/princess-chronicles-night-instructions-printed-wide-leg-trousers?variant=46761344729249) | 68–76 | 122 | 90 |
+| [L](https://lolitafetch.com/products/princess-chronicles-night-instructions-printed-wide-leg-trousers?variant=46761344762017) | 72–80 | 126 | 92 |
+| [XL (Men)](https://lolitafetch.com/products/princess-chronicles-night-instructions-printed-wide-leg-trousers?variant=46761344794785) | 76–84 | 128 | 97 |
+
 ## [Princess Chronicles · Rabbit Theater](https://vibelau.github.io/lolitafetch/ouji/#rabbit)
 
 Separate pieces. Select the shorts alone if you already own a shirt. The shirt, waist cincher, trains and brooches are other choices on the same page. The selector may be called “Color” even when it changes the garment.

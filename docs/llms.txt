@@ -16,6 +16,7 @@ This first-party guide covers catalogue shopping, external sourcing, fit, price 
 ## Specialist guides
 
 - [Ouji clothing comparison](https://vibelau.github.io/lolitafetch/ouji/index.md): Two S–2XL garment charts, a tailcoat and a cape sold separately or in a set.
+- [Ready-stock Ouji outfits](https://vibelau.github.io/lolitafetch/ouji/#ready-ouji) · 68 same-series combinations. [Shirts and bottoms with dated US prices and selection links](https://vibelau.github.io/lolitafetch/ouji/ready-ouji-pairs-2026-12-29.csv)
 - [Ouji shorts size finder](https://vibelau.github.io/lolitafetch/ouji/#shorts) · Nine designs with 36 options. [Garment measurements in cm and inches and dated US prices](https://vibelau.github.io/lolitafetch/ouji/shorts-2026-12-29.csv).
 - [Ouji headwear](https://vibelau.github.io/lolitafetch/ouji/#headwear) · Beret fit in inches or cm, crown attachment and seven hats by brim width and height.
 - [Gothic Aristocrat coats and trousers](https://vibelau.github.io/lolitafetch/ouji/#aristocrat) · Choose a coat, jacket or long vest to wear with trousers. [Measurements and dated US prices for 35 options](https://vibelau.github.io/lolitafetch/ouji/outerwear-2026-12-29.csv).
