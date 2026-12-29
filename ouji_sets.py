@@ -50,15 +50,16 @@ def render(root, folder, base):
     pieces='ouji-pieces-'+when.strftime('%Y-%m-%d-%H%M')+'.csv'
     data.update(url=base+'#set-cost',csv=base+file,selections_csv=base+pieces)
     heading='What comes in each Ouji set?'
-    intro=('Bunny Ear Meteorite includes a shirt, shorts and long vest for $96 at LolitaFetch. '
-           'If you already own a vest, the shirt and shorts cost $67 together.')
+    fit='https://lolitafetch.com/pages/ouji-set-size-chart'
+    intro=('At the time of our price check, the Bunny Ear Meteorite shirt, shorts and long vest '
+           'were $96 as a set at LolitaFetch. The shirt and shorts alone came to $67.')
     summary=('Of 15 outfits, 13 cost less as a set. The median saving across all 15 was $4. '
              'Angelic Covenant cost $83 either way. Fairy Tale Book cost $91 in separate pieces or $92 as a set.')
     limits=('Size M · US item prices checked '+when.strftime('%B %d, %Y at %H:%M UTC')+
             ', before shipping and discounts. Check the selected piece, size and current price on the store page.')
     data.update(summary=summary,scope=limits)
     md=[f"## [{heading}]({data['url']})",intro,summary,limits,
-        f"[Earlier comparison and method]({data['source']}) · [Outfit totals]({data['csv']}) · [All 58 options]({data['selections_csv']})",
+        f"[Compare shirt, vest and shorts measurements by set size]({fit}) · [Earlier comparison and method]({data['source']}) · [Outfit totals]({data['csv']}) · [All 58 options]({data['selections_csv']})",
         '| Outfit in M | Included pieces and prices | Full set | All pieces separately |',
         '| --- | --- | ---: | ---: |']
     choices=[];panels=[];index=[];tags=Counter()
@@ -104,7 +105,8 @@ def render(root, folder, base):
     filters=''.join(f'<option value="{i}">{title} ({tags[str(i)]})</option>' for i,title in enumerate(FILTERS))
     html=f"""<section class="wrap" id="set-cost" aria-labelledby="set-heading">
 <div><p class="kicker">15 Ouji outfits · US dollars</p><h2 id="set-heading">{heading}</h2>
-<p>{intro}</p><p class="note">{limits}</p></div>
+<p>{intro}</p><p class="note">{limits}</p>
+<p>Need a different size on top? <a class="ref" href="{fit}">Compare three full sets and see how to mix sizes in Contract Magic ↗</a></p></div>
 <div class="set-box">
 <div hidden id="set-tools"><label for="set-piece">Set must include</label>
 <select id="set-piece"><option value="">Any piece (15)</option>{filters}</select>

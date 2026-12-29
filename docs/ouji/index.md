@@ -226,13 +226,13 @@ Looking for Immortal Thorn’s white Immortal Bunny’s Invitation lantern short
 
 ## [What comes in each Ouji set?](https://vibelau.github.io/lolitafetch/ouji/#set-cost)
 
-Bunny Ear Meteorite includes a shirt, shorts and long vest for $96 at LolitaFetch. If you already own a vest, the shirt and shorts cost $67 together.
+At the time of our price check, the Bunny Ear Meteorite shirt, shorts and long vest were $96 as a set at LolitaFetch. The shirt and shorts alone came to $67.
 
 Of 15 outfits, 13 cost less as a set. The median saving across all 15 was $4. Angelic Covenant cost $83 either way. Fairy Tale Book cost $91 in separate pieces or $92 as a set.
 
 Size M · US item prices checked December 29, 2026 at 16:48 UTC, before shipping and discounts. Check the selected piece, size and current price on the store page.
 
-[Earlier comparison and method](https://lolitafetch.com/blogs/lolita-fashion-styles/ouji-sets-vs-separates-price-comparison) · [Outfit totals](https://vibelau.github.io/lolitafetch/ouji/ouji-sets-2026-12-29-1648.csv) · [All 58 options](https://vibelau.github.io/lolitafetch/ouji/ouji-pieces-2026-12-29-1648.csv)
+[Compare shirt, vest and shorts measurements by set size](https://lolitafetch.com/pages/ouji-set-size-chart) · [Earlier comparison and method](https://lolitafetch.com/blogs/lolita-fashion-styles/ouji-sets-vs-separates-price-comparison) · [Outfit totals](https://vibelau.github.io/lolitafetch/ouji/ouji-sets-2026-12-29-1648.csv) · [All 58 options](https://vibelau.github.io/lolitafetch/ouji/ouji-pieces-2026-12-29-1648.csv)
 
 | Outfit in M | Included pieces and prices | Full set | All pieces separately |
 | --- | --- | ---: | ---: |

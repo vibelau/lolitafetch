@@ -606,6 +606,15 @@ test('all 30 shirt options and 148 measurements are available without scripts', 
   }
   assert.equal(total,148)
 })
+test('set and shirt comparisons each link to the complete size chart outside the price calculator',()=>{
+  const url='https://lolitafetch.com/pages/ouji-set-size-chart'
+  const html=readFileSync('docs/ouji/index.html','utf8')
+  for(const id of ['shirts','set-cost']){
+    const section=html.split('id="'+id+'"')[1].split('</section>')[0]
+    assert.equal(section.split('href="'+url+'"').length,2)
+  }
+  assert.ok(readFileSync('docs/ouji/index.md','utf8').includes(']('+url+')'))
+})
 test('shirt comparisons keep the selected cut and exclude missing waist measurements', () => {
   const {shirts} = JSON.parse(readFileSync('docs/lolitafetch.json','utf8')).ouji_guide
   const rows = shirts.options.map(r=>({...r.cm,brand:r.brand,sleeve:r.cm.sleeve<35?'short':'long'}))
