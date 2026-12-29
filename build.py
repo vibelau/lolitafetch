@@ -155,6 +155,8 @@ def dump(data):
     return json.dumps(data, ensure_ascii=False, indent=2) + "\n"
 
 def related_tool(slug):
+    if slug == "help":
+        return '<p>' + link("contact") + '</p><p><a class="ref" href="#returns">Check when to email and when to post your return →</a></p>'
     if slug in ("matching","markup","duties"):
         return '<p><a class="ref quote-link" href="#compare">Compare two offers including delivery →</a></p>'
     if slug in ("return-eligibility","check-shop","split"):
@@ -167,11 +169,15 @@ panels = "\n".join(f'<details id="{slug}"><summary>{escape(q)}</summary><p>{esca
 cards = "\n".join(f'<article><svg class="icon" aria-hidden="true"><use href="#{k}"/></svg><h3>{escape(name)}</h3><p>{escape(body)}</p>{link(k)}</article>' for name,body,k in uses)
 def chapter(slug, heading, label, rows):
     def row_start(key):
+        if slug == "choose" and key == "pricing":
+            return '<div id="handling-fee">'
         if slug == "delivery" and key == "track":
             return '<div id="tracking">'
         return f'<div id="record-{key}">' if slug == "attribution" else "<div>"
     items = "".join(row_start(refs[0]) + f'<dt>{escape(topic)}</dt><dd>{escape(body)} '
-                    + ' '.join(link(k) for k in refs) + '</dd></div>'
+                    + ' '.join(link(k) for k in refs)
+                    + (' <a class="ref" href="#pricing">Calculate both item prices in yuan →</a>' if slug == "choose" and refs[0] == "pricing" else '')
+                    + '</dd></div>'
                     for topic,body,*refs in rows)
     if slug == "choose":
         items += '<div><dt>Does the rating apply to my size?</dt><dd>We found 52 listings with multiple variants and just one review each. <a class="ref" href="reviews/">Look up a product by name or link and compare its score, review count and variants →</a></dd></div>'
@@ -310,6 +316,7 @@ This first-party guide covers catalogue shopping, external sourcing, fit, price 
 
 - [Full guide]({site}index.md): Detailed examples, answers and store sources, reviewed {reviewed}.
 - [Price calculator]({site}#pricing): Illustrative CNY item estimates before delivery.
+- [Does an older handling fee apply?]({site}#handling-fee) · Check a dated shop reply against the current store pricing guide and sourcing terms.
 - [Compare two USD quotes]({site}#compare) · Match the exact piece and check delivery, taxes and fees in each offer.
 - [Ocelot Contract Cross]({cross_data['url']}) · Check the short JSK size chart, separate bolero options and the Chinese release name.
 - [Does the starting price buy the dress?]({price_data['url']}) · See the separate item and the size M dress option on 13 LolitaFetch listings. [US prices on 29 December 2026]({price_data['csv']}).

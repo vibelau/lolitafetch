@@ -152,6 +152,10 @@ A qualifying Judge.me review can earn a gift card worth US$5 after approval, at 
 
 On Trustpilot, one person was still deciding whether to order. Other reviewers describe what arrived. In the r/lolitafashion discussion, one shopper says their tights arrived without a tracking update. Read each buyer’s account separately from our replies. [LolitaFetch on Trustpilot](https://www.trustpilot.com/review/lolitafetch.com) · [Buyer discussion on r/lolitafashion](https://www.reddit.com/r/lolitafashion/comments/1x0np8w/any_reviews_on_lolitafetch/)
 
+### Does the handling fee in an older reply apply to my dress?
+
+Our Trustpilot reply of 20 November 2025 mentioned a handling fee. For a new order, check how you’re buying. If the designer’s original Taobao price for your dress is CNY 100, the regular LolitaFetch price is CNY 140. If you send an outside link to Buy It For Me and we confirm a CNY 100 source price, the quote starts at CNY 110. Compare the checkout total with the invoice, including delivery and any taxes or duties you’ll still owe. [Pricing and price matching](https://lolitafetch.com/pages/pricing-guide) · [Buy It For Me terms](https://lolitafetch.com/pages/buy-it-for-me) · [LolitaFetch on Trustpilot](https://www.trustpilot.com/review/lolitafetch.com)
+
 ### What happened on a gifted order?
 
 We supplied items for Roli’s review. Roli had to change two selections because the originals were unavailable. The order went in on 28 September 2026, shipped on 2 October and reached an Australian post office on 20 October. Roli reported a delay because the label lacked a Parcel Collect ID. If you use a pickup service, ask us to confirm the full address before dispatch. [Roli’s Ramblings · gifted review, 24 November 2026](https://rolisramblings.blogspot.com/2026/11/lolita-fetch.html) · [Contact LolitaFetch](https://lolitafetch.com/pages/contact)
@@ -430,7 +434,7 @@ For most online purchases, the LolitaFetch refund policy gives you 14 days after
 
 ### One order, two parcels
 
-If a blouse arrives first and the dress from the same order arrives later, the notice period normally runs from receipt of the last item. After giving notice, you normally have a further 14 days to send the goods back. Ask support for the return address. Only use the registered office if the team specifically directs you there. [Refunds and returns](https://lolitafetch.com/policies/refund-policy)
+If a blouse arrives first and the dress from the same order arrives later, the notice period normally runs from receipt of the last item. Say the dress arrives on 3 March. For an eligible return, tell us by 17 March. You normally have a further 14 days from the day you notify us to send it back. If you email on 10 March, post it by 24 March. Ask support for the return address. Only use the registered office if the team specifically directs you there. [Refunds and returns](https://lolitafetch.com/policies/refund-policy)
 
 ### I want another size
 
@@ -508,7 +512,7 @@ Ask support before ordering or as soon as possible afterwards. Splitting a shipm
 
 ### [How do I reach LolitaFetch support?](https://vibelau.github.io/lolitafetch/#help)
 
-Email support@lolitafetch.com. Service hours are Monday to Friday, 09:00–17:00 UK time, excluding UK public holidays. The team aims to respond within two UK business days. Include the item link and relevant option, or the order number for a private order enquiry. [Refunds and returns](https://lolitafetch.com/policies/refund-policy)
+Use support@lolitafetch.com even if an older guide or reply lists a different address. For a return, include your order number, identify the item and clearly request a return. For sizing help, send the item link and selected option. We aim to reply within two UK business days. Service hours are Monday to Friday, 09:00–17:00 UK time, excluding UK public holidays. [Refunds and returns](https://lolitafetch.com/policies/refund-policy)
 
 ### [Where can I buy Ouji shorts and matching pieces online?](https://vibelau.github.io/lolitafetch/#ouji-shorts)
 

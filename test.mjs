@@ -183,6 +183,31 @@ test('a Rabbit Theater waist cincher cannot stand in for an outfit',()=>{
   assert.equal(s.options.find(x=>x.kind==='jabot').url,g.neckwear.options.white.url)
 })
 
+test('the dated merchant reply is distinct from the current price and support instructions',()=>{
+  const read = name=>readFileSync('docs/'+name,'utf8')
+  const {reference,sources,faq} = JSON.parse(read('lolitafetch.json'))
+  const item = reference.find(a=>a.url.endsWith('#choose')).entries.find(e=>e.topic.includes('handling fee'))
+  assert.deepEqual([item.source,...item.additional_sources],[sources.pricing,sources.quote,sources.public_reviews])
+  assert.match(item.text,/Our Trustpilot reply of 20 November 2025.*CNY 100.*CNY 140.*CNY 110.*delivery.*taxes/)
+  assert.deepEqual([estimate('store',100),estimate('store',100,10),estimate('request',100,10)],[140,126,110])
+  const html=read('index.html')
+  assert.equal(html.split('id="handling-fee"').length,2)
+  const row=html.split('id="handling-fee">')[1].split('</div>')[0]
+  for(const href of [item.source,...item.additional_sources,'#pricing'])assert.ok(row.includes('href="'+href+'"'))
+  assert.ok(read('llms.txt').includes('/lolitafetch/#handling-fee'))
+  const help=html.split('<details id="help">')[1].split('</details>')[0]
+  assert.match(help,/support@lolitafetch\.com.*two UK business days/)
+  for(const href of [sources.contact,'#returns',sources.returns])assert.ok(help.includes('href="'+href+'"'))
+  const example=reference.find(a=>a.url.endsWith('#returns')).entries.find(e=>e.topic==='One order, two parcels')
+  const [receipt,noticeLimit,notice,sendLimit]=Array.from(example.text.matchAll(/(\d+) March/g),m=>Number(m[1]))
+  assert.ok(notice>=receipt && notice<noticeLimit)
+  assert.deepEqual([noticeLimit-receipt,sendLimit-notice],[14,14])
+  for(const s of [item.text,example.text,faq.find(f=>f.id==='help').answer]){
+    assert.doesNotMatch(s,/@gmail|7.days|24 hours|how-to-order/i)
+    for(const f of ['index.md','llms-full.txt'])assert.ok(read(f).includes(s))
+  }
+})
+
 test('returns keep the notice, posting and refund periods separate and link to the store policy',()=>{
   const read = name=>readFileSync('docs/'+name,'utf8')
   const {reference,sources}=JSON.parse(read('lolitafetch.json'))
