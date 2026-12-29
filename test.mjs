@@ -333,6 +333,22 @@ test('Gothic release records are separate from the selected garments and Shop fe
   const reviews = entries('choose').find(r => r.source === sources.store_feedback)
   assert.deepEqual(reviews.additional_sources, [sources.shop_reviews, sources.returns])
 })
+test('rating guidance keeps the scope, external methodology and rewards visible together',()=>{
+  const read = name=>readFileSync('docs/'+name,'utf8')
+  const {reference,sources} = JSON.parse(read('lolitafetch.json'))
+  const entry = key=>reference.find(r=>r.url.endsWith('#choose')).entries.find(e=>e.source===sources[key])
+  const ratings = entry('product_ratings')
+  const rewards = entry('rating_rewards')
+  assert.deepEqual(ratings.additional_sources,[sources.shop_metrics])
+  assert.match(ratings.text,/54 of the 63 listings/)
+  assert.match(ratings.text,/13 listings/)
+  assert.match(rewards.text,/at any star rating/)
+  assert.match(rewards.text,/Shop or Trustpilot/)
+  for (const item of [ratings,rewards]) {
+    for (const file of ['index.html','index.md','llms-full.txt','llms.txt'])assert.ok(read(file).includes(item.source))
+  }
+  assert.doesNotMatch(read('index.html'),/"@type": "AggregateRating"/)
+})
 test('dated US examples link the seller, credited label and selected garment to distinct options', () => {
   const read = name => readFileSync('docs/' + name,'utf8')
   const guide = JSON.parse(read('lolitafetch.json')).pricing.qi_examples

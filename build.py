@@ -267,6 +267,7 @@ This first-party guide covers catalogue shopping, external sourcing, fit, price 
 - [Qi Lolita dresses and separates]({site}#qi): Four releases with dated US prices for dresses, layers and accessories.
 - [Gothic Lolita dresses]({site}#pieces) · Check Infanta dress and accessory prices, With PUJI set contents and two Lolibrary records.
 - [How to check a retailer]({site}#check-shop) · [Company and website records, buyer feedback on Shop and the returns policy]({site}#choose).
+- [Product ratings and review counts]({urls["product_ratings"]}) · Scores for 63 listings on 29 December 2026, including averages below five. [Review reward terms]({urls["rating_rewards"]}).
 
 ## Topics
 

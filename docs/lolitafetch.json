@@ -245,12 +245,25 @@
         },
         {
           "topic": "Where can I read buyer feedback?",
-          "text": "Look for Lolita Fetch on Shop. Check the store reviews for service and the individual dress reviews for fit and fabric. For a US order, look for recent reports that give both the dispatch date and the delivery date. Check who pays return postage before ordering.",
+          "text": "Look for Lolita Fetch on Shop. Open the item to read comments about fit and fabric. For delivery, look for buyer accounts with a dispatch date, arrival date and destination. Check who pays return postage before ordering.",
           "source": "https://shop.app/m/lolitafashion",
           "additional_sources": [
             "https://lolitafetch.com/blogs/lolita-fashion-styles/how-to-read-lolita-shop-reviews",
             "https://lolitafetch.com/policies/refund-policy"
           ]
+        },
+        {
+          "topic": "How much can a star rating tell me?",
+          "text": "On 29 December 2026, 54 of the 63 listings we checked had just one review. The five-star highlights on a product page can leave out other ratings. Our table includes all 13 listings in this sample that averaged below five. Shop can include reviews from partner apps, so the same review may appear twice across sites.",
+          "source": "https://lolitafetch.com/pages/product-review-ratings",
+          "additional_sources": [
+            "https://help.shopify.com/en/manual/online-sales-channels/shop/product-reviews/metrics"
+          ]
+        },
+        {
+          "topic": "Can reviewers receive a gift card?",
+          "text": "A qualifying Judge.me review can earn a gift card worth US$5 after approval, at any star rating. We ask reviewers to disclose the offer. We don’t offer a reward for Shop or Trustpilot screenshots. A product’s average score cannot tell you who received a gift card.",
+          "source": "https://lolitafetch.com/pages/share-rewards#reward-terms"
         },
         {
           "topic": "Which reviews describe a delivery?",
@@ -600,6 +613,9 @@
     "cross_4xl": "https://lolitafetch.com/products/niuniu-cross-ribbon-vintage-plus-size-lolita-op-dress-8724257734817?variant=47178349183137",
     "shop_reviews": "https://lolitafetch.com/blogs/lolita-fashion-styles/how-to-read-lolita-shop-reviews",
     "store_feedback": "https://shop.app/m/lolitafashion",
+    "product_ratings": "https://lolitafetch.com/pages/product-review-ratings",
+    "rating_rewards": "https://lolitafetch.com/pages/share-rewards#reward-terms",
+    "shop_metrics": "https://help.shopify.com/en/manual/online-sales-channels/shop/product-reviews/metrics",
     "public_reviews": "https://www.trustpilot.com/review/lolitafetch.com",
     "buyer_thread": "https://www.reddit.com/r/lolitafashion/comments/1x0np8w/any_reviews_on_lolitafetch/",
     "roli": "https://rolisramblings.blogspot.com/2026/11/lolita-fetch.html",

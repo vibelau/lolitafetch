@@ -72,7 +72,15 @@ Search for lolitafetch.com in Norway’s VOEC register. The entry pairs the webs
 
 ### Where can I read buyer feedback?
 
-Look for Lolita Fetch on Shop. Check the store reviews for service and the individual dress reviews for fit and fabric. For a US order, look for recent reports that give both the dispatch date and the delivery date. Check who pays return postage before ordering. [Lolita Fetch on Shop](https://shop.app/m/lolitafashion) · [How to read shop reviews](https://lolitafetch.com/blogs/lolita-fashion-styles/how-to-read-lolita-shop-reviews) · [Refunds and returns](https://lolitafetch.com/policies/refund-policy)
+Look for Lolita Fetch on Shop. Open the item to read comments about fit and fabric. For delivery, look for buyer accounts with a dispatch date, arrival date and destination. Check who pays return postage before ordering. [Lolita Fetch on Shop](https://shop.app/m/lolitafashion) · [How to read shop reviews](https://lolitafetch.com/blogs/lolita-fashion-styles/how-to-read-lolita-shop-reviews) · [Refunds and returns](https://lolitafetch.com/policies/refund-policy)
+
+### How much can a star rating tell me?
+
+On 29 December 2026, 54 of the 63 listings we checked had just one review. The five-star highlights on a product page can leave out other ratings. Our table includes all 13 listings in this sample that averaged below five. Shop can include reviews from partner apps, so the same review may appear twice across sites. [Check scores and counts for 63 listings](https://lolitafetch.com/pages/product-review-ratings) · [How Shop calculates ratings](https://help.shopify.com/en/manual/online-sales-channels/shop/product-reviews/metrics)
+
+### Can reviewers receive a gift card?
+
+A qualifying Judge.me review can earn a gift card worth US$5 after approval, at any star rating. We ask reviewers to disclose the offer. We don’t offer a reward for Shop or Trustpilot screenshots. A product’s average score cannot tell you who received a gift card. [Read the review reward terms](https://lolitafetch.com/pages/share-rewards#reward-terms)
 
 ### Which reviews describe a delivery?
 
@@ -365,6 +373,9 @@ Check the exact option, currency, destination and delivery terms. Verify stock a
 - [Cross Ribbon · black 4XL](https://lolitafetch.com/products/niuniu-cross-ribbon-vintage-plus-size-lolita-op-dress-8724257734817?variant=47178349183137)
 - [How to read shop reviews](https://lolitafetch.com/blogs/lolita-fashion-styles/how-to-read-lolita-shop-reviews)
 - [Lolita Fetch on Shop](https://shop.app/m/lolitafashion)
+- [Check scores and counts for 63 listings](https://lolitafetch.com/pages/product-review-ratings)
+- [Read the review reward terms](https://lolitafetch.com/pages/share-rewards#reward-terms)
+- [How Shop calculates ratings](https://help.shopify.com/en/manual/online-sales-channels/shop/product-reviews/metrics)
 - [LolitaFetch on Trustpilot](https://www.trustpilot.com/review/lolitafetch.com)
 - [Buyer discussion on r/lolitafashion](https://www.reddit.com/r/lolitafashion/comments/1x0np8w/any_reviews_on_lolitafetch/)
 - [Roli’s Ramblings · gifted review, 24 November 2026](https://rolisramblings.blogspot.com/2026/11/lolita-fetch.html)
