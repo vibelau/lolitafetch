@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>$title | LolitaFetch</title>
+<meta name="description" content="$description">
+<link rel="canonical" href="$base">
+<link rel="icon" href="$logo">
+<link rel="stylesheet" href="../../guide.css">
+<link rel="stylesheet" href="layers.css?v=$version">
+<link rel="alternate" type="text/markdown" href="${base}index.md" title="Layering guide in Markdown">
+<meta property="og:type" content="website">
+<meta property="og:url" content="$base">
+<meta property="og:title" content="$title | LolitaFetch">
+<meta property="og:description" content="$description">
+<script type="application/ld+json">$schema</script>
+<script defer src="layers.js?v=$version"></script>
+</head>
+<body class="layers">
+<a class="skip" href="#main">Skip to comparison</a>
+<header class="wrap bar">
+<a class="logo" href="../../" aria-label="LolitaFetch guide"><svg viewBox="70 142 300 217" aria-hidden="true"><image href="$logo" width="500" height="500"/></svg></a>
+<a href="../">← Ouji guide</a><a href="#measurements">All charts ↓</a>
+</header>
+<main id="main">
+<div class="title"><div class="wrap">
+<p class="kicker">LolitaFetch size guide</p>
+<h1>Ouji shirt and <em>jacket</em> size comparison</h1>
+<p>$lead</p>
+</div></div>
+<div class="wrap">
+<section id="compare" hidden aria-label="Compare two layers">
+<div class="choices">
+<h2>Choose your layers</h2>
+<div id="shirt"><label>Shirt<select id="shirt-design"></select></label><label>Colour, cut and size<select id="shirt-size"></select></label><a class="ref" id="shirt-link"></a></div>
+<div id="outer"><label>Jacket, coat or vest<select id="outer-design"></select></label><label>Colour, cut and size<select id="outer-size"></select></label><a class="ref" id="outer-link"></a></div>
+</div>
+<div class="comparison">
+<div class="result-head"><h2>Chart difference</h2><fieldset><legend>Units</legend>
+<input type="radio" id="cm" value="cm" name="units" checked><label for="cm">cm</label>
+<input type="radio" id="in" value="in" name="units"><label for="in">in</label></fieldset></div>
+<p id="message" role="status"></p>
+<table aria-describedby="meaning"><caption></caption>
+<thead><tr><th scope="col">Measure</th><th scope="col">Shirt</th><th scope="col" id="outer-type">Coat</th><th scope="col">Change</th></tr></thead><tbody></tbody></table>
+<p id="meaning">Change is the outer layer minus the shirt. We leave a dash for missing measurements and lengths. A larger chest alone doesn’t guarantee freedom of movement.</p>
+<div class="clip"><a class="ref" id="permalink">Link to this pair</a><button type="button" id="copy" hidden>Copy link</button><span role="status" id="copied"></span></div>
+</div>
+</section>
+<noscript><p>Read the examples below or <a class="ref" href="#measurements">open the charts for all 105 options</a>. Turn on JavaScript to combine any two layers.</p></noscript>
+<section class="cases"><h2>Three ways to check an outfit</h2><div>$examples</div></section>
+<section class="method"><h2>How to check a jacket you own</h2><div><p>$fit</p><p>$diff</p></div></section>
+<section id="measurements">
+<h2>Shirts, jackets, coats and vests</h2>
+<p>Open a row for the exact shop links. All chart measurements here are in centimetres. There are 49 shirt options and 56 outer layers.</p>
+<p>$method</p>
+<a class="ref" href="$csv">Download all measurements (CSV) ↓</a>
+<h3>Shirts</h3>$catalog
+</section>
+<section class="more"><h2>Measuring guides from LolitaFetch</h2><div>$sources<a class="ref" href="../#shirt-cuts">Compare two shirts ↗</a><a class="ref" href="../#aristocrat">Compare coats and trousers ↗</a></div></section>
+</div></main>
+<footer class="wrap"><span>LolitaFetch · Lolita Ltd.</span><a href="index.md">Markdown</a><a href="../../lolitafetch.json">JSON</a><a href="#main">Back to top ↑</a></footer>
+</body></html>

@@ -1,0 +1,79 @@
+.layers .wrap{max-width:1120px}
+.bar{gap:18px;font-size:15px}
+.logo{margin-right:auto}
+.title{border-block:1px solid var(--line);background:var(--soft);padding:clamp(24px,3.2vw,48px) 0}
+h1{font-size:clamp(36px,4.1vw,56px);text-wrap:balance}
+.title p:last-child{margin:15px 0 0;max-width:78ch;font-size:18px}
+.title .kicker{margin-bottom:11px}
+h2{font-size:clamp(30px,3.2vw,40px);text-wrap:balance}
+h3{font-size:26px;line-height:1.18}
+section{padding:clamp(32px,4vw,56px) 0;border-bottom:1px solid var(--line);scroll-margin:12px}
+#compare,.method{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,5fr);gap:6%}
+#compare h2{font-size:clamp(27px,2.6vw,35px)}
+.choices>div{margin-top:16px}
+.choices label{display:block;font-size:15px;font-weight:500;margin-bottom:9px}
+select{display:block;margin-top:4px;width:100%;font:400 16px/1.4 Jost,Arial,sans-serif;background:white;color:var(--ink);padding:10px;border:1px solid #a68476;border-radius:5px;min-height:44px;text-overflow:ellipsis}
+.choices a{display:inline-block;padding:1px 0 6px;overflow-wrap:anywhere}
+.result-head,.clip{display:flex;gap:12px;align-items:center;flex-wrap:wrap;justify-content:space-between}
+fieldset{display:flex;padding:0;margin:0;border:0}
+fieldset label,button{background:transparent;color:inherit;font:500 16px/1 Jost,Arial,sans-serif;cursor:pointer;border:1px solid #a68476;border-radius:5px;display:grid;place-items:center;padding:0 14px;min-height:44px;min-width:48px}
+fieldset label:first-of-type{border-radius:5px 0 0 5px}
+fieldset label:last-of-type{border-radius:0 5px 5px 0}
+fieldset input:focus-visible+label{outline:3px solid var(--rose);outline-offset:3px}
+fieldset input:checked+label,button:hover{background:var(--ink);color:white;border-color:var(--ink)}
+#message{font-weight:500;color:var(--rose);padding:14px 16px;background:var(--soft);border-radius:5px;margin:14px 0}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+caption{text-align:left;color:var(--muted);font-size:15px}
+th,td{text-align:right;border-bottom:1px solid var(--line);padding:8px 0}
+th{text-align:left;font-weight:400}
+thead th{font-weight:500}
+th:not(:first-child){text-align:right}
+td:last-child{font-weight:500}
+#meaning{font-size:15px;color:var(--muted)}
+.clip{justify-content:flex-start;gap:16px}
+.clip span{font-size:14px}
+.cases>div,.more>div{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
+.cases article{display:flex;flex-direction:column;align-items:flex-start}
+.cases h3{margin:24px 0 4px}
+.cases a{min-height:42px;padding:6px 0}
+.method p:first-child{margin-top:0}
+.method p:last-child{margin-bottom:0}
+#measurements p{max-width:78ch}
+details{border-top:1px solid var(--line)}
+summary{cursor:pointer;font-weight:500;padding:16px 0;min-height:48px}
+summary span{float:right;color:var(--muted);font-weight:400}
+details ul{list-style:none;padding:0;margin:0 0 22px}
+details li{padding:12px 16px;background:var(--soft);border-bottom:2px solid var(--paper)}
+.row-size{margin-left:14px;color:var(--muted);font-size:15px}
+li div{display:flex;flex-wrap:wrap;gap:2px 20px;font-size:16px;margin-top:8px;font-variant-numeric:tabular-nums}
+.more>div{margin-top:25px;gap:12px 25px}
+.more a{padding:6px 0}
+@media(max-width:900px){
+ #compare{gap:4%}
+ .cases>div,.more>div{grid-template-columns:1fr;gap:10px}
+ .cases h3{margin-top:16px}
+ .cases p{margin-bottom:6px}
+}
+@media(max-width:780px){
+ #compare,.method{grid-template-columns:minmax(0,1fr);gap:24px}
+ .choices>div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:12px}
+ .choices a{grid-column:1/-1}
+ summary span{display:block;float:none;margin-top:2px;font-size:15px}
+ .title p:last-child{font-size:16px}
+ .bar{gap:12px}
+ .result-head{gap:7px}
+}
+@media(max-width:535px){
+ .choices>div{display:block}
+ .choices label{margin-bottom:6px}
+ .choices a{padding-block:4px;min-height:35px}
+ .bar{font-size:14px}
+ #compare h2{font-size:26px}
+ .row-size{margin:6px 0 0;display:block}
+}
+@media(max-width:390px){
+ table{font-size:14px}
+ .bar{gap:8px}
+ .logo svg{width:52px}
+ .clip{gap:10px}
+}

@@ -24,6 +24,8 @@ LolitaFetch is an English-language retailer for Chinese Ouji fashion. Compare Pr
 
 [Ouji shirt size finder](https://vibelau.github.io/lolitafetch/ouji/#shirts) · Compare 46 options from four brands by shoulder, chest, waist and sleeve. [Compare any two shirts](https://vibelau.github.io/lolitafetch/ouji/#shirt-cuts). [Download measurements in both units](https://vibelau.github.io/lolitafetch/ouji/shirt-cuts-2026-12-29.csv)
 
+[Shirts with jackets, coats and vests](https://vibelau.github.io/lolitafetch/ouji/layers/) · Compare 49 Ouji shirt options with 56 jackets, coats and vests at LolitaFetch. Check chest, shoulder and waist measurements in centimetres or inches. [Download the garment charts](https://vibelau.github.io/lolitafetch/ouji/layers/ouji-layers-2026-12-29.csv)
+
 ## [4XL Lolita dress comparison](https://vibelau.github.io/lolitafetch/4xl/)
 
 At LolitaFetch, 12 of the 23 designs we checked had a 4XL option at $40 or less before shipping. Compare Yueele, NiuNiu and Strawberry Witch by bust, waist and sleeve measurements. [View the 27 options](https://vibelau.github.io/lolitafetch/4xl/index.md) · [Download the dated CSV](https://vibelau.github.io/lolitafetch/4xl/4xl-dresses-2026-12-29.csv)

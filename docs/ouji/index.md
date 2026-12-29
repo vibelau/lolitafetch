@@ -542,4 +542,8 @@ Across four Princess Chronicles shirts in size L, the men鈥檚 cut measures 3.5鈥
 - The Stars Change 路 M 路 [Women](https://lolitafetch.com/products/princess-chronicles-the-stars-change-stand-collar-long-sleeve-ouji-shirt?variant=48475391754401) 路 [Men](https://lolitafetch.com/products/princess-chronicles-the-stars-change-stand-collar-long-sleeve-ouji-shirt?variant=48475391819937)
 - The Stars Change 路 L 路 [Women](https://lolitafetch.com/products/princess-chronicles-the-stars-change-stand-collar-long-sleeve-ouji-shirt?variant=48475391787169) 路 [Men](https://lolitafetch.com/products/princess-chronicles-the-stars-change-stand-collar-long-sleeve-ouji-shirt?variant=48475391852705)
 
+## [Will my shirt fit under an Ouji jacket?](https://vibelau.github.io/lolitafetch/ouji/layers/)
+
+Compare shoulder width and chest and waist circumferences for 49 shirt options and 56 outer layers. The comparison includes the three Cang Zhu shirts and five jackets.
+
 Checked 2026-12-29. [Ouji collection](https://lolitafetch.com/collections/ouji-prince-style) 路 [LolitaFetch guide](https://vibelau.github.io/lolitafetch/)

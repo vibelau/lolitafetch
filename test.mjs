@@ -8,6 +8,7 @@ import pairTotal from './docs/ouji/outerwear.js'
 import compareSet from './docs/ouji/sets.js'
 import matchesLabel from './docs/labels.js'
 import matchesShorts from './docs/ouji/shorts.js'
+import compareLayers from './docs/ouji/layers/layers.js'
 
 test('USD quotes distinguish a known zero from missing or invalid charges',()=>{
   const {quoteCents,compareQuotes}=quotes
@@ -729,7 +730,7 @@ test('every guide topic and reference resolves in static HTML and Markdown', () 
   const ids = Array.from(html.matchAll(/\bid="([^"]+)"/g), m => m[1])
   assert.equal(ids.length, new Set(ids).size)
   const md = read('index.md')
-  assert.equal(read('llms-full.txt'),[md,read('ouji/index.md'),read('4xl/index.md')].join('\n---\n\n'))
+  assert.equal(read('llms-full.txt'),[md,read('ouji/index.md'),read('ouji/layers/index.md'),read('4xl/index.md')].join('\n---\n\n'))
   for (const [,id] of html.matchAll(/href="#([^"]+)"/g)) assert.ok(ids.includes(id),id)
   for (const chapter of facts.reference) {
     assert.ok(ids.includes(chapter.url.split('#')[1]))
@@ -1278,6 +1279,50 @@ test('shirt differences keep a real zero, exclude unknowns and convert before ro
   for(const [a,b] of [[null,76],[76,null],[null,null]])assert.equal(diff(a,b,'cm'),'—')
 })
 
+test('layer comparisons retain all selected links, cuts, source pages and public downloads',()=>{
+  const read = name => readFileSync('docs/'+name,'utf8')
+  const data = JSON.parse(read('lolitafetch.json')).ouji_layers
+  const html = read('ouji/layers/index.html')
+  const md = read('ouji/layers/index.md')
+  const graph = JSON.parse(html.split('<script type="application/ld+json">')[1].split('</script>')[0])['@graph']
+  const csv = read('ouji/layers/'+data.csv.split('/').pop()).trim().split('\n').slice(1)
+  assert.equal(graph[2]['@type'],'Dataset')
+  assert.equal(graph[2].distribution.contentUrl,data.csv)
+  assert.deepEqual(new Set(graph[2].isBasedOn),new Set(data.options.map(x=>x.url.split('?')[0])))
+  assert.equal(graph[2].isBasedOn.length,20)
+  assert.equal(new Set(data.options.map(x=>x.id)).size,105)
+  assert.equal(csv.length,105)
+  for (const [i,row] of data.options.entries()) {
+    assert.ok(html.includes('href="'+row.url+'"') && md.includes(']('+row.url+')'))
+    assert.ok(row.url.endsWith('?variant='+row.id))
+    const cols=['chest','waist','shoulder','sleeve','length','front','back'].map(k=>row.cm[k]??'')
+    assert.equal(csv[i],[data.observed,row.brand,row.design,row.kind,row.option,row.size,...cols,row.url].join(','))
+  }
+  assert.ok(read('index.html').includes('href="ouji/layers/"'))
+  assert.ok(read('ouji/index.html').includes('href="layers/"'))
+  for (const name of ['llms.txt','llms-full.txt','index.md','ouji/index.md','sitemap.xml']) assert.ok(read(name).includes(data.url))
+})
+test('each layer combination uses the two selected charts and preserves missing values',()=>{
+  const rows = JSON.parse(readFileSync('docs/lolitafetch.json','utf8')).ouji_layers.options
+  let count=0
+  for (const a of rows.filter(r=>r.role==='shirt')) for (const b of rows.filter(r=>r.role==='outer')) {
+    for (const unit of ['cm','in']) {
+      const result = compareLayers(a.cm,b.cm,unit)
+      const fmt = n => unit==='in' ? (n/2.54).toFixed(1) : String(n)
+      for (const [key,name] of [['chest','Chest'],['shoulder','Shoulders'],['waist','Waist']]) {
+        const row = result.rows.find(r=>r[0]===name)
+        const x=a.cm[key], y=b.cm[key]
+        if(x==null && y==null){assert.equal(row,undefined);continue}
+        assert.equal(row[1],x==null?'—':fmt(x))
+        assert.equal(row[2],y==null?'—':fmt(y))
+        assert.equal(row[3],x==null||y==null?'—':(x===y?'':x>y?'−':'+')+fmt(Math.abs(x-y)))
+      }
+      assert.ok(result.rows.filter(r=>/length|sleeve/i.test(r[0])).every(r=>r[3]==='—'))
+      count++
+    }
+  }
+  assert.equal(count,5488)
+})
 test('the L comparison counts each design once across colours',()=>{
   const guide=JSON.parse(readFileSync('docs/lolitafetch.json','utf8')).ouji_guide.shirts
   const options=new Map(guide.options.map(o=>[o.url,o]))

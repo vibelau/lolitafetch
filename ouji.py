@@ -115,6 +115,7 @@ def render(root, out, site, urls, links, org, reviewed):
     outfits, outfit_html, outfit_md = ouji_outfits.render(root,base,urls["ouji_prom"])
     markdown.insert(len(pieces),outfit_md)
     markdown.append(shirt_md)
+    markdown.append(f'## [Will my shirt fit under an Ouji jacket?]({base}layers/)\n\nCompare shoulder width and chest and waist circumferences for 49 shirt options and 56 outer layers. The comparison includes the three Cang Zhu shirts and five jackets.')
     data = {"url":base, "title":title, "summary":intro, "reviewed":reviewed, "examples":entries, "cape_comparison":cape, "shirts":shirts,
             "headwear":hats,"questions":[{"question":q,"answer":a,"source":urls[k]} for q,a,k in tips]}
     data["set_prices"] = sets

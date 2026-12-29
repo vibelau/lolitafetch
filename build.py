@@ -8,6 +8,7 @@ import json
 import sys
 sys.dont_write_bytecode = True
 import ouji
+import ouji_layers
 import dresses
 import qi
 import labels
@@ -111,6 +112,7 @@ org = {"@type": "Organization", "@id": shop + "/#organization", "name": "LolitaF
        "email": facts["contact"], "description": summary,
        "sameAs": ["https://www.instagram.com/lolitafetch", "https://www.pinterest.com/lolitafetch_official/", "https://www.tiktok.com/@lolitafetch"]}
 facts["ouji_guide"], ouji_md = ouji.render(root, out, site, urls, links, org, reviewed)
+facts["ouji_layers"], layers_md = ouji_layers.render(root, out, site, org, logo)
 facts["dress_comparison"], facts["blouse_comparison"], facts["extended_sizes"], dresses_md = dresses.render(root, out, site, shop, org, urls["roli"])
 qi_data, qi_html, qi_md = qi.render(shop, site)
 facts["pricing"]["qi_examples"] = qi_data
@@ -179,6 +181,7 @@ def chapter(slug, heading, label, rows):
         items += '<div><dt>Is the whole Ouji set worth it?</dt><dd>The Rabbit Theater shirt and shorts cost $55 together in S to L on December 29, 2026. The $48 waist cincher is a separate piece. <a class="ref" href="ouji/#whole-outfit">Check the pieces and sizes →</a> <a class="ref" href="ouji/#set-cost">Compare 15 outfits in size M →</a> <a class="ref" href="ouji/#mix-sizes">Mix sizes in Heir or Silver Covenant →</a></dd></div>'
         items += '<div><dt>Compare Ouji options</dt><dd>See how a waist cincher and shorts can fit differently in the same size. <a class="ref" href="ouji/">Three Ouji brands and their size charts →</a><a class="ref" href="ouji/#neckwear">Buy a jabot or brooch separately and check which shirts include one →</a></dd></div>'
     if slug == "fit":
+        items += '<div><dt>Will the jacket fit over my shirt?</dt><dd>In M, the Lost Alice coat has the same shoulder width as the Yan Ye shirt, but its chest measures 4 cm less. <a class="ref" href="ouji/layers/">Compare the measurements of two layers →</a></dd></div>'
         items += '<div><dt>Blouses under a jumper skirt</dt><dd>Two size L blouses differ by 24 cm in length. Check where the hem will sit under your dress. <a class="ref" href="4xl/#blouses">Compare seven blouse options and a gifted review →</a></dd></div>'
         items += '<div><dt>Ouji shirt sizes</dt><dd>Eight options with 38 cm shoulders range from 90 to 114 cm around the chest. <a class="ref" href="ouji/#shirts">Filter 46 shirt options →</a> <a class="ref" href="ouji/#shirt-cuts">Compare two shirts side by side →</a></dd></div>'
         items += '<div><dt>Which 4XL dresses cost $40 or less?</dt><dd>Our US price check found 12 designs with at least one option within that budget. Compare the finished garment with a dress you wear comfortably. <a class="ref" href="4xl/">Filter 23 designs by brand, measurements and price →</a></dd></div>'
@@ -209,6 +212,7 @@ html = Template((root / "guide.html").read_text()).substitute(
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>{site}</loc><lastmod>{reviewed}</lastmod></url>
   <url><loc>{site}ouji/</loc><lastmod>{reviewed}</lastmod></url>
+  <url><loc>{site}ouji/layers/</loc><lastmod>{ouji_layers.DATE}</lastmod></url>
   <url><loc>{site}4xl/</loc><lastmod>{dresses.DATE}</lastmod></url>
 </urlset>
 ''')
@@ -237,6 +241,8 @@ md = f"""# LolitaFetch
 [Mix Ouji sizes]({site}ouji/#mix-sizes) · Choose the jacket, shirt and shorts separately for Silver Covenant or Heir. See which set includes a detachable collar.
 
 [Ouji shirt size finder]({site}ouji/#shirts) · Compare 46 options from four brands by shoulder, chest, waist and sleeve. [Compare any two shirts]({site}ouji/#shirt-cuts). [Download measurements in both units]({facts['ouji_guide']['shirts']['csv']})
+
+[Shirts with jackets, coats and vests]({site}ouji/layers/) · {ouji_layers.SUMMARY} [Download the garment charts]({facts['ouji_layers']['csv']})
 
 ## [4XL Lolita dress comparison]({site}4xl/)
 
@@ -283,7 +289,7 @@ Historical examples before shipping. These prices are not current offers. [Sourc
 Reviewed {reviewed} UTC. Published by LolitaFetch, operated by Lolita Ltd. Contact support@lolitafetch.com.
 """
 (out / "index.md").write_text(md)
-(out / "llms-full.txt").write_text("\n---\n\n".join([md,ouji_md,dresses_md]))
+(out / "llms-full.txt").write_text("\n---\n\n".join([md,ouji_md,layers_md,dresses_md]))
 short = f"""# LolitaFetch
 
 > {summary}
@@ -309,6 +315,7 @@ This first-party guide covers catalogue shopping, external sourcing, fit, price 
 - [Ouji outfits and separates]({site}ouji/#whole-outfit) · Rabbit Theater pieces, Alice in Time and Knight’s Code sets, and a standalone white jabot.
 - [Ouji set calculator]({site}ouji/#set-cost) · [15 outfit comparisons]({facts['ouji_guide']['set_prices']['csv']}) and [58 exact set and piece options]({facts['ouji_guide']['set_prices']['selections_csv']}) with size M prices in US dollars.
 - [Mix Ouji sizes]({site}ouji/#mix-sizes) · Choose the jacket, shirt and shorts separately for Silver Covenant or Heir. See which set includes a detachable collar.
+- [Ouji shirt and jacket comparison]({site}ouji/layers/) · {ouji_layers.SUMMARY} [Read the charts]({site}ouji/layers/index.md) · [Download CSV]({facts['ouji_layers']['csv']}).
 - [Ouji shirt size finder]({site}ouji/#shirts) · Ten designs from XS to 2XL, with [46 options to compare side by side]({site}ouji/#shirt-cuts) and [measurements in cm and inches]({facts['ouji_guide']['shirts']['csv']}).
 - [4XL dress examples]({site}#4xl): Two Chinese labels with release-specific measurements.
 - [Compare 23 designs in 4XL]({site}4xl/) · US price and size filters, 27 selected options and [garment data]({facts['dress_comparison']['csv']}).
