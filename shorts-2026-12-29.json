@@ -1,0 +1,486 @@
+{
+  "observed": "2026-12-29",
+  "brand": "Princess Chronicles",
+  "options": [
+    {
+      "style": "Silver Edge",
+      "size": "S",
+      "option": "S / Shorts - Ready Stock",
+      "cm": {
+        "waist_min": 62,
+        "waist_max": 72,
+        "hips": 88,
+        "length": 37
+      },
+      "usd": 19,
+      "url": "https://lolitafetch.com/products/princess-chronicles-silver-edge-classic-black-ouji-shorts?variant=46761406103713"
+    },
+    {
+      "style": "Silver Edge",
+      "size": "M",
+      "option": "M / Shorts - Ready Stock",
+      "cm": {
+        "waist_min": 66,
+        "waist_max": 76,
+        "hips": 92,
+        "length": 38
+      },
+      "usd": 19,
+      "url": "https://lolitafetch.com/products/princess-chronicles-silver-edge-classic-black-ouji-shorts?variant=46761406136481"
+    },
+    {
+      "style": "Silver Edge",
+      "size": "L",
+      "option": "L / Shorts - Ready Stock",
+      "cm": {
+        "waist_min": 70,
+        "waist_max": 80,
+        "hips": 96,
+        "length": 39
+      },
+      "usd": 19,
+      "url": "https://lolitafetch.com/products/princess-chronicles-silver-edge-classic-black-ouji-shorts?variant=46761406169249"
+    },
+    {
+      "style": "Silver Edge",
+      "size": "XL (Men)",
+      "option": "XL / Shorts - Ready Stock",
+      "cm": {
+        "waist_min": 73,
+        "waist_max": 88,
+        "hips": 98,
+        "length": 43
+      },
+      "usd": 19,
+      "url": "https://lolitafetch.com/products/princess-chronicles-silver-edge-classic-black-ouji-shorts?variant=46761406202017"
+    },
+    {
+      "style": "Night Instructions",
+      "size": "S",
+      "option": "S / Shorts - Ready Stock",
+      "cm": {
+        "waist_min": 68,
+        "waist_max": 72,
+        "hips": 90,
+        "length": 50
+      },
+      "usd": 21,
+      "url": "https://lolitafetch.com/products/princess-chronicles-night-instructions-rose-and-thorn-embroidered-shorts?variant=46761436315809"
+    },
+    {
+      "style": "Night Instructions",
+      "size": "M",
+      "option": "M / Shorts - Ready Stock",
+      "cm": {
+        "waist_min": 72,
+        "waist_max": 76,
+        "hips": 94,
+        "length": 51
+      },
+      "usd": 21,
+      "url": "https://lolitafetch.com/products/princess-chronicles-night-instructions-rose-and-thorn-embroidered-shorts?variant=46761436348577"
+    },
+    {
+      "style": "Night Instructions",
+      "size": "L",
+      "option": "L / Shorts - Ready Stock",
+      "cm": {
+        "waist_min": 76,
+        "waist_max": 80,
+        "hips": 98,
+        "length": 52
+      },
+      "usd": 21,
+      "url": "https://lolitafetch.com/products/princess-chronicles-night-instructions-rose-and-thorn-embroidered-shorts?variant=46761436381345"
+    },
+    {
+      "style": "Night Instructions",
+      "size": "XL (Men)",
+      "option": "XL / Shorts - Ready Stock",
+      "cm": {
+        "waist_min": 80,
+        "waist_max": 84,
+        "hips": 102,
+        "length": 56
+      },
+      "usd": 21,
+      "url": "https://lolitafetch.com/products/princess-chronicles-night-instructions-rose-and-thorn-embroidered-shorts?variant=46761436414113"
+    },
+    {
+      "style": "Rabbit Theater",
+      "size": "S",
+      "option": "S / Shorts - in stock",
+      "cm": {
+        "waist_min": 62,
+        "waist_max": 70,
+        "hips": 88,
+        "length": 36
+      },
+      "usd": 21,
+      "url": "https://lolitafetch.com/products/princess-chronicles-rabbit-theater-chessboard-lolita-prince-set?variant=46761395388577"
+    },
+    {
+      "style": "Rabbit Theater",
+      "size": "M",
+      "option": "M / Shorts - in stock",
+      "cm": {
+        "waist_min": 66,
+        "waist_max": 74,
+        "hips": 92,
+        "length": 37
+      },
+      "usd": 21,
+      "url": "https://lolitafetch.com/products/princess-chronicles-rabbit-theater-chessboard-lolita-prince-set?variant=46761395683489"
+    },
+    {
+      "style": "Rabbit Theater",
+      "size": "L",
+      "option": "L / Shorts - in stock",
+      "cm": {
+        "waist_min": 70,
+        "waist_max": 78,
+        "hips": 96,
+        "length": 38
+      },
+      "usd": 21,
+      "url": "https://lolitafetch.com/products/princess-chronicles-rabbit-theater-chessboard-lolita-prince-set?variant=46761395978401"
+    },
+    {
+      "style": "Rabbit Theater",
+      "size": "XL",
+      "option": "XL / Shorts - in stock",
+      "cm": {
+        "waist_min": 74,
+        "waist_max": 82,
+        "hips": 100,
+        "length": 45
+      },
+      "usd": 22,
+      "url": "https://lolitafetch.com/products/princess-chronicles-rabbit-theater-chessboard-lolita-prince-set?variant=46761396273313"
+    },
+    {
+      "style": "Rabbit Theater",
+      "size": "2XL",
+      "option": "2XL / Shorts - in stock",
+      "cm": {
+        "waist_min": 78,
+        "waist_max": 86,
+        "hips": 104,
+        "length": 49
+      },
+      "usd": 22,
+      "url": "https://lolitafetch.com/products/princess-chronicles-rabbit-theater-chessboard-lolita-prince-set?variant=46761396568225"
+    },
+    {
+      "style": "Black Cat",
+      "size": "S",
+      "option": "Shorts - Ready Stock / S",
+      "cm": {
+        "waist_min": 68,
+        "waist_max": 68,
+        "hips": 92,
+        "length": 45
+      },
+      "usd": 24,
+      "url": "https://lolitafetch.com/products/princess-chronicles-black-cat-embroidered-straight-leg-ouji-shorts?variant=46761283780769"
+    },
+    {
+      "style": "Black Cat",
+      "size": "M",
+      "option": "Shorts - Ready Stock / M",
+      "cm": {
+        "waist_min": 72,
+        "waist_max": 72,
+        "hips": 96,
+        "length": 46
+      },
+      "usd": 24,
+      "url": "https://lolitafetch.com/products/princess-chronicles-black-cat-embroidered-straight-leg-ouji-shorts?variant=46761283813537"
+    },
+    {
+      "style": "Black Cat",
+      "size": "L",
+      "option": "Shorts - Ready Stock / L",
+      "cm": {
+        "waist_min": 76,
+        "waist_max": 76,
+        "hips": 100,
+        "length": 47
+      },
+      "usd": 24,
+      "url": "https://lolitafetch.com/products/princess-chronicles-black-cat-embroidered-straight-leg-ouji-shorts?variant=46761283846305"
+    },
+    {
+      "style": "Black Cat",
+      "size": "XL (Men)",
+      "option": "Shorts - Ready Stock / XL",
+      "cm": {
+        "waist_min": 80,
+        "waist_max": 80,
+        "hips": 106,
+        "length": 55
+      },
+      "usd": 24,
+      "url": "https://lolitafetch.com/products/princess-chronicles-black-cat-embroidered-straight-leg-ouji-shorts?variant=46761283879073"
+    },
+    {
+      "style": "Black and Blue",
+      "size": "S",
+      "option": "S / Shorts - Ready Stock",
+      "cm": {
+        "waist_min": 64,
+        "waist_max": 64,
+        "hips": 90,
+        "length": 52
+      },
+      "usd": 24,
+      "url": "https://lolitafetch.com/products/princess-chronicles-black-and-blue-jacquard-ouji-shorts?variant=46761476751521"
+    },
+    {
+      "style": "Black and Blue",
+      "size": "M",
+      "option": "M / Shorts - Ready Stock",
+      "cm": {
+        "waist_min": 68,
+        "waist_max": 68,
+        "hips": 94,
+        "length": 53
+      },
+      "usd": 24,
+      "url": "https://lolitafetch.com/products/princess-chronicles-black-and-blue-jacquard-ouji-shorts?variant=46761476784289"
+    },
+    {
+      "style": "Black and Blue",
+      "size": "L",
+      "option": "L / Shorts - Ready Stock",
+      "cm": {
+        "waist_min": 72,
+        "waist_max": 72,
+        "hips": 98,
+        "length": 54
+      },
+      "usd": 24,
+      "url": "https://lolitafetch.com/products/princess-chronicles-black-and-blue-jacquard-ouji-shorts?variant=46761476817057"
+    },
+    {
+      "style": "Black and Blue",
+      "size": "XL (Men)",
+      "option": "XL / Shorts - Ready Stock",
+      "cm": {
+        "waist_min": 76,
+        "waist_max": 76,
+        "hips": 102,
+        "length": 57
+      },
+      "usd": 24,
+      "url": "https://lolitafetch.com/products/princess-chronicles-black-and-blue-jacquard-ouji-shorts?variant=46761476849825"
+    },
+    {
+      "style": "Red Shadow",
+      "size": "S",
+      "option": "S / Shorts - Waist Chain Not Included Ready Stock",
+      "cm": {
+        "waist_min": 64,
+        "waist_max": 64,
+        "hips": 90,
+        "length": 45
+      },
+      "usd": 25,
+      "url": "https://lolitafetch.com/products/princess-chronicles-red-shadow-asymmetric-black-ouji-shorts?variant=46761141043361"
+    },
+    {
+      "style": "Red Shadow",
+      "size": "M",
+      "option": "M / Shorts - Waist Chain Not Included Ready Stock",
+      "cm": {
+        "waist_min": 68,
+        "waist_max": 68,
+        "hips": 94,
+        "length": 46
+      },
+      "usd": 25,
+      "url": "https://lolitafetch.com/products/princess-chronicles-red-shadow-asymmetric-black-ouji-shorts?variant=46761141076129"
+    },
+    {
+      "style": "Red Shadow",
+      "size": "L",
+      "option": "L / Shorts - Waist Chain Not Included Ready Stock",
+      "cm": {
+        "waist_min": 72,
+        "waist_max": 72,
+        "hips": 98,
+        "length": 47
+      },
+      "usd": 25,
+      "url": "https://lolitafetch.com/products/princess-chronicles-red-shadow-asymmetric-black-ouji-shorts?variant=46761141141665"
+    },
+    {
+      "style": "Red Shadow",
+      "size": "XL (Men)",
+      "option": "XL / Shorts - Waist Chain Not Included Ready Stock",
+      "cm": {
+        "waist_min": 76,
+        "waist_max": 76,
+        "hips": 102,
+        "length": 50
+      },
+      "usd": 25,
+      "url": "https://lolitafetch.com/products/princess-chronicles-red-shadow-asymmetric-black-ouji-shorts?variant=46761141108897"
+    },
+    {
+      "style": "Shadow Story",
+      "size": "S",
+      "option": "S / Shorts - Ready Stock",
+      "cm": {
+        "waist_min": 68,
+        "waist_max": 68,
+        "hips": 88,
+        "length": 52
+      },
+      "usd": 25,
+      "url": "https://lolitafetch.com/products/princess-chronicles-shadow-story-irregular-hem-black-ouji-shorts?variant=46761388834977"
+    },
+    {
+      "style": "Shadow Story",
+      "size": "M",
+      "option": "M / Shorts - Ready Stock",
+      "cm": {
+        "waist_min": 72,
+        "waist_max": 72,
+        "hips": 92,
+        "length": 53
+      },
+      "usd": 25,
+      "url": "https://lolitafetch.com/products/princess-chronicles-shadow-story-irregular-hem-black-ouji-shorts?variant=46761388900513"
+    },
+    {
+      "style": "Shadow Story",
+      "size": "L",
+      "option": "L / Shorts - Ready Stock",
+      "cm": {
+        "waist_min": 76,
+        "waist_max": 76,
+        "hips": 96,
+        "length": 54
+      },
+      "usd": 25,
+      "url": "https://lolitafetch.com/products/princess-chronicles-shadow-story-irregular-hem-black-ouji-shorts?variant=46761388966049"
+    },
+    {
+      "style": "Shadow Story",
+      "size": "XL (Men)",
+      "option": "XL / Shorts - Ready Stock",
+      "cm": {
+        "waist_min": 78,
+        "waist_max": 78,
+        "hips": 102,
+        "length": 57
+      },
+      "usd": 25,
+      "url": "https://lolitafetch.com/products/princess-chronicles-shadow-story-irregular-hem-black-ouji-shorts?variant=46761389031585"
+    },
+    {
+      "style": "White Cat Dark",
+      "size": "S",
+      "option": "Black Shorts Only / S",
+      "cm": {
+        "waist_min": 68,
+        "waist_max": 68,
+        "hips": 104,
+        "length": 37
+      },
+      "usd": 26,
+      "url": "https://lolitafetch.com/products/ouji-lolita-cat-ear-hooded-jacket-pocket-shorts?variant=46761256091809"
+    },
+    {
+      "style": "White Cat Dark",
+      "size": "M",
+      "option": "Black Shorts Only / M",
+      "cm": {
+        "waist_min": 72,
+        "waist_max": 72,
+        "hips": 108,
+        "length": 38
+      },
+      "usd": 26,
+      "url": "https://lolitafetch.com/products/ouji-lolita-cat-ear-hooded-jacket-pocket-shorts?variant=46761256124577"
+    },
+    {
+      "style": "White Cat Dark",
+      "size": "L",
+      "option": "Black Shorts Only / L",
+      "cm": {
+        "waist_min": 76,
+        "waist_max": 76,
+        "hips": 112,
+        "length": 39
+      },
+      "usd": 26,
+      "url": "https://lolitafetch.com/products/ouji-lolita-cat-ear-hooded-jacket-pocket-shorts?variant=46761256157345"
+    },
+    {
+      "style": "White Cat Dark",
+      "size": "XL",
+      "option": "Black Shorts Only / XL",
+      "cm": {
+        "waist_min": 80,
+        "waist_max": 80,
+        "hips": 116,
+        "length": 49
+      },
+      "usd": 27,
+      "url": "https://lolitafetch.com/products/ouji-lolita-cat-ear-hooded-jacket-pocket-shorts?variant=46761256190113"
+    },
+    {
+      "style": "ShenYao",
+      "size": "S",
+      "option": "Shorts - Ready Stock / S",
+      "cm": {
+        "waist_min": 62,
+        "waist_max": 72,
+        "hips": 92,
+        "length": 41
+      },
+      "usd": 28,
+      "url": "https://lolitafetch.com/products/princess-chronicles-shenyao-bow-detail-ouji-shorts?variant=46761140486305"
+    },
+    {
+      "style": "ShenYao",
+      "size": "M",
+      "option": "Shorts - Ready Stock / M",
+      "cm": {
+        "waist_min": 66,
+        "waist_max": 76,
+        "hips": 96,
+        "length": 42
+      },
+      "usd": 28,
+      "url": "https://lolitafetch.com/products/princess-chronicles-shenyao-bow-detail-ouji-shorts?variant=46761140519073"
+    },
+    {
+      "style": "ShenYao",
+      "size": "XL (Men)",
+      "option": "Shorts - Ready Stock / XL",
+      "cm": {
+        "waist_min": 78,
+        "waist_max": 88,
+        "hips": 104,
+        "length": 48
+      },
+      "usd": 28,
+      "url": "https://lolitafetch.com/products/princess-chronicles-shenyao-bow-detail-ouji-shorts?variant=46761140584609"
+    }
+  ],
+  "lantern": [
+    {
+      "size": "S",
+      "usd": 53,
+      "url": "https://lolitafetch.com/products/immortal-high-waist-ouji-lolita-lantern-shorts-detachable-st?variant=46961315807393"
+    },
+    {
+      "size": "XL",
+      "usd": 53,
+      "url": "https://lolitafetch.com/products/immortal-thorn-immortal-bunnys-invitation-high-waist-ouji-lolita-lantern-shorts-detachable-straps?variant=46884966727841"
+    }
+  ]
+}

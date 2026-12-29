@@ -5,6 +5,76 @@ import estimate from './docs/calculator.js'
 import matchesShirt from './docs/ouji/shirts.js'
 import compareSet from './docs/ouji/sets.js'
 import matchesLabel from './docs/labels.js'
+import matchesShorts from './docs/ouji/shorts.js'
+
+test('shorts data and size-specific links agree across the static table, CSV, JSON and text',()=>{
+  const read = name=>readFileSync('docs/'+name,'utf8')
+  const {shorts,examples} = JSON.parse(read('lolitafetch.json')).ouji_guide
+  const html = read('ouji/index.html')
+  const md = read('ouji/index.md')
+  const section = html.split('<section id="shorts"')[1].split('</section>')[0]
+  const table = section.split('<tbody>')[1].split('</tbody>')[0].split('\n')
+  const csv = read('ouji/'+shorts.csv.split('/').at(-1)).trim().split('\n').slice(1)
+  const graph = JSON.parse(html.split('<script type="application/ld+json">')[1].split('</script>')[0])['@graph']
+  const article = graph.find(e=>e['@type']==='Article')
+  const dataset = graph.find(e=>e['@id']===shorts.url)
+  assert.equal(dataset['@type'],'Dataset')
+  assert.equal(dataset.distribution.contentUrl,shorts.csv)
+  assert.equal(dataset.isBasedOn.length,9)
+  assert.equal(dataset.temporalCoverage,shorts.observed)
+  assert.equal(shorts.current_offer,false)
+  assert.equal(shorts.shipping_included,false)
+  assert.ok(read('index.html').includes('href="ouji/#shorts"') && read('llms.txt').includes(shorts.csv))
+  assert.equal(new Set(shorts.options.map(r=>r.url)).size,36)
+  assert.equal(csv.length,36)
+  assert.equal(table.length,36)
+  const inch = n=>(n/2.54).toFixed(1)
+  for (const [i,r] of shorts.options.entries()) {
+    assert.ok(table[i].includes('href="'+r.url+'"') && article.citation.includes(r.url))
+    assert.match(r.url,/^https:\/\/lolitafetch\.com\/products\/[\w-]+\?variant=\d+$/)
+    assert.ok(dataset.isBasedOn.includes(r.url.split('?')[0]))
+    assert.match(r.option,/Shorts/)
+    assert.doesNotMatch(r.option,/pre.order/i)
+    assert.ok(r.option.split(' / ').includes(r.size.split(' ')[0]))
+    assert.ok(table[i].includes('data-size="'+r.size+'" data-usd="'+r.usd+'"'))
+    const {waist_min:lo,waist_max:hi,hips,length} = r.cm
+    const lists = [[...new Set([lo,hi])],[hips],[length]]
+    const pairs = lists.map(nums=>[nums.join('–'),nums.map(inch).join('–')])
+    assert.ok(md.includes('['+r.style+' · '+r.size+']('+r.url+') | '+pairs.map(p=>p.join(' / ')).join(' | ')+' | $'+r.usd+' |'))
+    for(const [metric,imperial] of pairs)assert.ok(table[i].includes('data-cm="'+metric+'" data-in="'+imperial+'"'))
+    assert.deepEqual(csv[i].split(','),[shorts.observed,shorts.brand,r.style,r.size,r.option,
+      ...[lo,hi,hips,length].flatMap(n=>[String(n),inch(n)]),String(r.usd),r.url])
+    if (r.style==='Rabbit Theater') {
+      const other = examples.find(x=>x.id==='rabbit').sizes.find(s=>s.size===r.size)
+      assert.equal(other.options[0].url,r.url)
+      assert.equal(other.measurements_cm['Shorts waist'],pairs[0][0])
+      assert.equal(other.measurements_cm['Shorts hips'],String(hips))
+    }
+  }
+  for (const link of shorts.lantern) {
+    assert.ok(section.includes(link.url) && md.includes(link.url) && article.citation.includes(link.url))
+    assert.ok(!csv.some(row=>row.includes(link.url)))
+  }
+})
+
+test('shorts filters handle exact waists, ranges, cuts, length and price inclusively',()=>{
+  const {shorts} = JSON.parse(readFileSync('docs/lolitafetch.json','utf8')).ouji_guide
+  const rows = shorts.options.map(r=>({...r,...r.cm}))
+  const selected = f=>rows.filter(row=>matchesShorts(row,f))
+  assert.equal(selected({usd:'25'}).length,29)
+  assert.equal(selected({size:'M'}).length,9)
+  assert.equal(selected({size:'XL'}).length,2)
+  assert.equal(selected({size:'XL (Men)'}).length,7)
+  assert.equal(selected({size:'2XL'}).length,1)
+  assert.equal(selected({hips:'116',usd:'25'}).length,0)
+  assert.deepEqual(selected({waist:'72',hips:'96',length:'46',usd:'25'}).map(r=>[r.style,r.size,r.usd]),
+    [['Silver Edge','L',19],['Rabbit Theater','L',21],['Black Cat','M',24]])
+  for (const r of rows) {
+    for(let n=61;n<=89;n++) assert.equal(matchesShorts(r,{waist:String(n)}),n>=r.waist_min && n<=r.waist_max)
+    assert.ok(matchesShorts(r,{hips:r.hips,length:r.length,usd:r.usd}))
+    for(const f of [{hips:r.hips+1},{length:r.length-1},{usd:r.usd-1}])assert.ok(!matchesShorts(r,f))
+  }
+})
 
 test('each dress links to an archive record and an exact, dated size M option',()=>{
   const read = name => readFileSync('docs/'+name,'utf8')
@@ -126,7 +196,7 @@ test('all 30 shirt options and 148 measurements are available without scripts', 
   const page = read('ouji/index.html')
   const article = JSON.parse(page.split('<script type="application/ld+json">')[1].split('</script>')[0])['@graph'][1]
   const dataset = JSON.parse(page.split('<script type="application/ld+json">')[1].split('</script>')[0])['@graph'].find(n=>n['@type']==='Dataset')
-  assert.equal(article.hasPart['@id'],dataset['@id'])
+  assert.deepEqual(article.hasPart.map(x=>x['@id']),[dataset['@id'],JSON.parse(read('lolitafetch.json')).ouji_guide.shorts.url])
   // The surrounding Article is not a parent dataset in Google Dataset Search.
   assert.equal(dataset.isPartOf,undefined)
   assert.equal(dataset['@id'],shirts.url)

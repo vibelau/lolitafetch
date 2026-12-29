@@ -137,7 +137,12 @@ def link(k):
 def dump(data):
     return json.dumps(data, ensure_ascii=False, indent=2) + "\n"
 
-panels = "\n".join(f'<details id="{slug}"><summary>{escape(q)}</summary><p>{escape(a)}</p>{link(k)} <a class="permalink" href="#{slug}" aria-label="Link to {escape(q)}">Permalink</a></details>' for slug,q,a,k in questions)
+def related_tool(slug):
+    if slug == "ouji-shorts":
+        return '<p><a class="ref" href="ouji/#shorts">Compare 36 shorts options by waist, hips, length and US price →</a></p>'
+    return ""
+
+panels = "\n".join(f'<details id="{slug}"><summary>{escape(q)}</summary><p>{escape(a)}</p>{related_tool(slug)}{link(k)} <a class="permalink" href="#{slug}" aria-label="Link to {escape(q)}">Permalink</a></details>' for slug,q,a,k in questions)
 cards = "\n".join(f'<article><svg class="icon" aria-hidden="true"><use href="#{k}"/></svg><h3>{escape(name)}</h3><p>{escape(body)}</p>{link(k)}</article>' for name,body,k in uses)
 def chapter(slug, heading, label, rows):
     items = "".join(f'<div><dt>{escape(topic)}</dt><dd>{escape(body)} '
@@ -185,6 +190,8 @@ md = f"""# LolitaFetch
 ## [Where to buy Ouji shorts, sets and tailcoats]({site}ouji/)
 
 {ouji.intro} [Compare garments and measurements in Markdown]({site}ouji/index.md)
+
+[Ouji shorts size finder]({site}ouji/#shorts) · Compare 36 options across nine Princess Chronicles designs. [Download waist, hips, length and US prices]({facts['ouji_guide']['shorts']['csv']})
 
 [Ouji headwear]({site}ouji/#headwear) · Check a 56–58 cm beret, a clip-on crown and the brim widths and heights of seven hats.
 
@@ -249,6 +256,7 @@ This first-party guide covers catalogue shopping, external sourcing, fit, price 
 ## Specialist guides
 
 - [Ouji clothing comparison]({site}ouji/index.md): Two S–2XL garment charts, a tailcoat and a cape sold separately or in a set.
+- [Ouji shorts size finder]({site}ouji/#shorts) · Nine designs with 36 options. [Garment measurements in cm and inches and dated US prices]({facts['ouji_guide']['shorts']['csv']}).
 - [Ouji headwear]({site}ouji/#headwear) · Beret fit in inches or cm, crown attachment and seven hats by brim width and height.
 - [Ouji set calculator]({site}ouji/#set-cost) · Compare the parts you need against a full set. [Size M prices for 15 outfits]({facts['ouji_guide']['set_prices']['csv']}).
 - [Ouji shirt size finder]({site}ouji/#shirts) · Seven shirts from XS to 2XL, with 30 specific options and [measurements in cm and inches]({facts['ouji_guide']['shirts']['csv']}).

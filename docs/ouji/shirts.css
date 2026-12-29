@@ -1,50 +1,56 @@
-#shirts :is(p,details){max-width:80ch}
-#shirts p .ref{display:flex;align-items:center;min-height:44px;width:fit-content}
-#shirts .shirt-tip{font-size:16px;color:var(--muted);margin:16px 0 0}
-#shirt-controls{background:var(--soft);padding:clamp(14px,2vw,24px);border-radius:8px}
+:is(#shirts,#shorts) :is(p,details){max-width:80ch}
+:is(#shirts,#shorts) p .ref{display:flex;align-items:center;min-height:44px;width:fit-content}
+:is(#shirts,#shorts) .shirt-tip{font-size:16px;color:var(--muted);margin:16px 0 0}
+:is(#shirt-controls,#short-controls){background:var(--soft);padding:clamp(14px,2vw,24px);border-radius:8px}
 .shirt-filters{display:grid;grid-template-columns:repeat(5,minmax(0,1fr)) minmax(180px,1.3fr);gap:16px}
 .shirt-filters label{font-size:15px;font-weight:500;display:flex;flex-direction:column;justify-content:end;gap:7px;min-width:0}
 .shirt-filters select{display:block;width:100%;min-width:0;font:400 16px Jost,Arial,sans-serif;color:inherit;background:white;border:1px solid var(--muted);border-radius:5px;padding:8px 6px;min-height:46px}
 .shirt-actions{display:flex;gap:8px 20px;flex-wrap:wrap;align-items:center}
-#shirt-controls .shirt-actions{margin-top:18px}
+:is(#shirt-controls,#short-controls) .shirt-actions{margin-top:18px}
 .shirt-actions :is(button,a){display:inline-flex;align-items:center;justify-content:center;min-height:44px;cursor:pointer}
 .shirt-actions button{border:1px solid var(--ink);border-radius:6px;background:none;color:var(--ink);font:500 16px Jost,Arial,sans-serif;padding:9px 16px}
-#shirt-example{background:var(--ink);color:#fff}
-#shirt-example:hover,.shirt-actions button:hover{background:var(--rose);color:white;border-color:var(--rose)}
-#shirt-count{font-size:16px;font-weight:500;margin-left:auto}
-#shirt-chart{width:100%;font-variant-numeric:tabular-nums}
-#shirt-chart caption{font-weight:500}
-#shirt-chart thead th{font-weight:500;background:var(--soft);padding-block:12px}
-#shirt-chart tr>:first-child{width:44%;padding-left:12px}
-#shirt-chart tr>:not(:first-child){text-align:center;width:11.2%;padding-inline:2px}
-#shirt-chart tbody tr:is(:hover,:focus-within){background:#fff}
-#shirt-chart a{display:flex;min-height:48px;flex-direction:column;align-items:flex-start;justify-content:center;line-height:1.4;padding:3px 0}
-#shirt-chart small{display:block;color:var(--muted);font-size:14px}
-#shirt-chart a span{color:var(--rose);font-weight:500;text-decoration:underline;text-underline-offset:3px}
-#shirt-chart td span{display:none}
-#shirt-chart b{font-weight:400;font-size:17px}
+:is(#shirt-example,#short-budget){background:var(--ink);color:#fff}
+:is(#shirt-example,#short-budget):hover,.shirt-actions button:hover{background:var(--rose);color:white;border-color:var(--rose)}
+:is(#shirt-count,#short-count){font-size:16px;font-weight:500;margin-left:auto}
+:is(#shirt-chart,#short-chart){width:100%;font-variant-numeric:tabular-nums}
+:is(#shirt-chart,#short-chart) caption{font-weight:500}
+:is(#shirt-chart,#short-chart) thead th{font-weight:500;background:var(--soft);padding-block:12px}
+:is(#shirt-chart,#short-chart) tr>:first-child{width:44%;padding-left:12px}
+:is(#shirt-chart,#short-chart) tr>:not(:first-child){text-align:center;width:11.2%;padding-inline:2px}
+:is(#shirt-chart,#short-chart) tbody tr:is(:hover,:focus-within){background:#fff}
+:is(#shirt-chart,#short-chart) a{display:flex;min-height:48px;flex-direction:column;align-items:flex-start;justify-content:center;line-height:1.4;padding:3px 0}
+:is(#shirt-chart,#short-chart) small{display:block;color:var(--muted);font-size:14px}
+:is(#shirt-chart,#short-chart) a span{color:var(--rose);font-weight:500;text-decoration:underline;text-underline-offset:3px}
+:is(#shirt-chart,#short-chart) td span{display:none}
+:is(#shirt-chart,#short-chart) b{font-weight:400;font-size:17px}
+#short-chart tr>:first-child{width:40%}
+#short-chart tr>:not(:first-child){width:15%}
+#short-chart tr>:nth-child(2){width:19%}
+#short-chart tr>:last-child{width:11%}
+#short-controls .shirt-tip{max-width:100%}
 @media(max-width:1180px){
   .shirt-filters{grid-template-columns:repeat(3,minmax(0,1fr))}
 }
 @media(max-width:830px){
-  #shirt-chart,#shirt-chart tbody,#shirt-chart caption{display:block}
-  #shirt-chart thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
-  #shirt-chart tbody tr{display:grid;grid-template-columns:1.25fr repeat(4,1fr);border-top:1px solid var(--line);padding:10px 0}
-  #shirt-chart tbody tr:last-child{border-bottom:1px solid var(--line)}
-  #shirt-chart tbody tr>:first-child{grid-column:1/-1;width:auto;padding:0 0 6px;border:0}
-  #shirt-chart tbody tr>:not(:first-child){width:auto;border:0;padding:2px 0;text-align:left}
-  #shirt-chart td span{display:block;font-size:14px;color:var(--muted)}
-  #shirt-count{margin-left:0}
+  :is(#shirt-chart,#short-chart),:is(#shirt-chart,#short-chart) tbody,:is(#shirt-chart,#short-chart) caption{display:block}
+  :is(#shirt-chart,#short-chart) thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+  :is(#shirt-chart,#short-chart) tbody tr{display:grid;grid-template-columns:1.25fr repeat(4,1fr);border-top:1px solid var(--line);padding:10px 0}
+  :is(#shirt-chart,#short-chart) tbody tr:last-child{border-bottom:1px solid var(--line)}
+  :is(#shirt-chart,#short-chart) tbody tr>:first-child{grid-column:1/-1;width:auto;padding:0 0 6px;border:0}
+  :is(#shirt-chart,#short-chart) tbody tr>:not(:first-child){width:auto;border:0;padding:2px 0;text-align:left}
+  :is(#shirt-chart,#short-chart) td span{display:block;font-size:14px;color:var(--muted)}
+  :is(#shirt-count,#short-count){margin-left:0}
+  #short-chart tbody tr{grid-template-columns:1.7fr 1fr 1fr .8fr}
 }
 @media(max-width:640px){
   .shirt-filters{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-  #shirt-controls .shirt-actions{gap:8px}
-  #shirt-count{width:100%}
+  :is(#shirt-controls,#short-controls) .shirt-actions{gap:8px}
+  :is(#shirt-count,#short-count){width:100%}
   .shirt-filters label:first-child,.shirt-filters label:last-child{grid-column:1/-1}
 }
 @media(max-width:440px){
   .shirt-actions button{width:100%}
   .shirt-filters select{padding-inline:3px}
   .shirt-filters label{font-size:14px}
-  #shirt-chart td span{font-size:13px}
+  :is(#shirt-chart,#short-chart) td span{font-size:13px}
 }

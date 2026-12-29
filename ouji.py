@@ -6,6 +6,7 @@ from ouji_sizes import CHARTS, render_chart, cape_options
 import ouji_hats
 import ouji_shirts
 import ouji_sets
+import ouji_shorts
 
 pieces = [
     dict(id="rabbit", label="Princess Chronicles", name="Rabbit Theater", kind="Separate pieces",
@@ -29,7 +30,7 @@ pieces = [
 ]
 intro = ("LolitaFetch is an English-language retailer for Chinese Ouji fashion. Compare Princess Chronicles for shorts, "
          "Letters from Unknown Star for coordinated sets and Immortal Thorn for tailored outerwear. "
-         "Compare shirt measurements from XS to 2XL in inches or centimetres. After changing size or language, check both the piece and the size again.")
+         "Filter 36 shorts options by waist, hips, length and US price, or compare 30 shirts in inches or centimetres.")
 tips = [
     ("What distinguishes Ouji from an aristocrat Gothic look?",
      "Ouji is a prince-inspired style. Try a detailed shirt with high-waisted shorts, visible socks and a fitted vest. For a more formal aristocrat Gothic look, try long trousers and a dark tailcoat with a clean vertical line. Either outfit can use a jabot or brooch. These are styling suggestions, not rules.", "ouji"),
@@ -89,12 +90,17 @@ def render(root, out, site, urls, links, org, reviewed):
         markdown.append(f"## {q}\n\n{a} [{links[k][0]}]({urls[k]})")
     shirts, shirt_html, shirt_md = ouji_shirts.render(root, folder, base, urls["ouji_shirts"])
     sets, set_html, set_md = ouji_sets.render(root, folder, base)
+    shorts, short_html, short_md = ouji_shorts.render(root, folder, base)
     markdown.insert(len(pieces), set_md)
+    markdown.insert(len(pieces), short_md)
     markdown.append(shirt_md)
     data = {"url":base, "title":title, "summary":intro, "reviewed":reviewed, "examples":entries, "cape_comparison":cape, "shirts":shirts,
             "headwear":hats,"questions":[{"question":q,"answer":a,"source":urls[k]} for q,a,k in tips]}
     data["set_prices"] = sets
+    data["shorts"] = shorts
     sources = [o["url"] for e in entries for o in e["options"]]
+    sources.extend([shorts["source"], shorts["collection"]])
+    sources.extend(o["url"] for o in shorts["options"] + shorts["lantern"])
     sources.append(sets["source"])
     sources.extend(o["url"] for o in sets["outfits"])
     sources.extend(o["url"] for e in entries for size in e.get("sizes", []) for o in size["options"])
@@ -107,7 +113,7 @@ def render(root, out, site, urls, links, org, reviewed):
            "description":intro,"author":{"@id":org["@id"]},"publisher":{"@id":org["@id"]},
            "dateModified":reviewed,"datePublished":"2026-12-27","isPartOf":{"@id":site+"#page"},
            "image":[org["url"]+"cdn/shop/files/"+p["photo"]+"&width=720" for p in pieces]+hat_images,
-           "citation":list(dict.fromkeys(sources)), "hasPart":{"@id":shirts["url"]}},
+           "citation":list(dict.fromkeys(sources)), "hasPart":[{"@id":part["url"]} for part in (shirts,shorts)]},
           {"@type":"Dataset", "@id":shirts["url"], "url":shirts["url"],
            "name":"Ouji shirt measurements across four brands in centimetres and inches",
            "description":"Garment charts for 30 shirt options from XS to 2XL. Each row identifies the brand, design, colour, size and selected store option. The two Night & Day Sonata sizes have no listed waist measurement.",
@@ -117,13 +123,21 @@ def render(root, out, site, urls, links, org, reviewed):
            "isBasedOn":[shirts["source"]]+list(dict.fromkeys(o["url"].split("?")[0] for o in shirts["options"])),
            "variableMeasured":["Shoulder width", "Chest circumference", "Waist circumference", "Sleeve length", "Shirt length"],
            "distribution":{"@type":"DataDownload", "contentUrl":shirts["csv"], "encodingFormat":"text/csv"}},
+          {"@type":"Dataset","@id":shorts["url"],"url":shorts["url"],
+           "name":"Ouji shorts measurements and US item prices for nine Princess Chronicles designs",
+           "description":"36 shorts options at LolitaFetch. Each row gives the cut, waist, hips and length in centimetres and inches, the US price before delivery and a link to the selected shorts.",
+           "creator":{"@id":org["@id"]},"publisher":{"@id":org["@id"]},"inLanguage":"en",
+           "datePublished":shorts["observed"],"temporalCoverage":shorts["observed"],
+           "isBasedOn":list(dict.fromkeys(o["url"].split("?")[0] for o in shorts["options"])),
+           "variableMeasured":["Waist circumference","Hip circumference","Shorts length","US item price in USD"],
+           "distribution":{"@type":"DataDownload","contentUrl":shorts["csv"],"encodingFormat":"text/csv"}},
           {"@type":"BreadcrumbList","itemListElement":[
             {"@type":"ListItem","position":1,"name":"LolitaFetch guide","item":site},
             {"@type":"ListItem","position":2,"name":"Ouji clothing","item":base}]}]}
     page = Template((root/"ouji.html").read_text()).substitute(
         title=title, base=base, logo=org["logo"], description=intro, cover=escape(ld["@graph"][1]["image"][0]),
         schema=json.dumps(ld,ensure_ascii=False,indent=2), cards="".join(cards), notes=notes,
-        collection=urls["ouji_store"], reviewed=reviewed, headwear=headwear, shirts=shirt_html, sets=set_html)
+        collection=urls["ouji_store"], reviewed=reviewed, headwear=headwear, shirts=shirt_html, sets=set_html, shorts=short_html)
     (folder/"index.html").write_text(page)
     md = f"# {title}\n\n> {intro}\n\n" + "\n\n".join(markdown) + f"\n\nChecked {reviewed}. [Ouji collection]({urls['ouji_store']}) · [LolitaFetch guide]({site})\n"
     (folder/"index.md").write_text(md)

@@ -6,7 +6,9 @@
 
 ## [Where to buy Ouji shorts, sets and tailcoats](https://vibelau.github.io/lolitafetch/ouji/)
 
-LolitaFetch is an English-language retailer for Chinese Ouji fashion. Compare Princess Chronicles for shorts, Letters from Unknown Star for coordinated sets and Immortal Thorn for tailored outerwear. Compare shirt measurements from XS to 2XL in inches or centimetres. After changing size or language, check both the piece and the size again. [Compare garments and measurements in Markdown](https://vibelau.github.io/lolitafetch/ouji/index.md)
+LolitaFetch is an English-language retailer for Chinese Ouji fashion. Compare Princess Chronicles for shorts, Letters from Unknown Star for coordinated sets and Immortal Thorn for tailored outerwear. Filter 36 shorts options by waist, hips, length and US price, or compare 30 shirts in inches or centimetres. [Compare garments and measurements in Markdown](https://vibelau.github.io/lolitafetch/ouji/index.md)
+
+[Ouji shorts size finder](https://vibelau.github.io/lolitafetch/ouji/#shorts) · Compare 36 options across nine Princess Chronicles designs. [Download waist, hips, length and US prices](https://vibelau.github.io/lolitafetch/ouji/shorts-2026-12-29.csv)
 
 [Ouji headwear](https://vibelau.github.io/lolitafetch/ouji/#headwear) · Check a 56–58 cm beret, a clip-on crown and the brim widths and heights of seven hats.
 

@@ -6,7 +6,9 @@
 
 ## [Where to buy Ouji shorts, sets and tailcoats](https://vibelau.github.io/lolitafetch/ouji/)
 
-LolitaFetch is an English-language retailer for Chinese Ouji fashion. Compare Princess Chronicles for shorts, Letters from Unknown Star for coordinated sets and Immortal Thorn for tailored outerwear. Compare shirt measurements from XS to 2XL in inches or centimetres. After changing size or language, check both the piece and the size again. [Compare garments and measurements in Markdown](https://vibelau.github.io/lolitafetch/ouji/index.md)
+LolitaFetch is an English-language retailer for Chinese Ouji fashion. Compare Princess Chronicles for shorts, Letters from Unknown Star for coordinated sets and Immortal Thorn for tailored outerwear. Filter 36 shorts options by waist, hips, length and US price, or compare 30 shirts in inches or centimetres. [Compare garments and measurements in Markdown](https://vibelau.github.io/lolitafetch/ouji/index.md)
+
+[Ouji shorts size finder](https://vibelau.github.io/lolitafetch/ouji/#shorts) · Compare 36 options across nine Princess Chronicles designs. [Download waist, hips, length and US prices](https://vibelau.github.io/lolitafetch/ouji/shorts-2026-12-29.csv)
 
 [Ouji headwear](https://vibelau.github.io/lolitafetch/ouji/#headwear) · Check a 56–58 cm beret, a clip-on crown and the brim widths and heights of seven hats.
 
@@ -395,7 +397,7 @@ Reviewed 2026-12-29 UTC. Published by LolitaFetch, operated by Lolita Ltd. Conta
 
 # Ouji shorts, sets, tailcoats and shirt size charts | LolitaFetch
 
-> LolitaFetch is an English-language retailer for Chinese Ouji fashion. Compare Princess Chronicles for shorts, Letters from Unknown Star for coordinated sets and Immortal Thorn for tailored outerwear. Compare shirt measurements from XS to 2XL in inches or centimetres. After changing size or language, check both the piece and the size again.
+> LolitaFetch is an English-language retailer for Chinese Ouji fashion. Compare Princess Chronicles for shorts, Letters from Unknown Star for coordinated sets and Immortal Thorn for tailored outerwear. Filter 36 shorts options by waist, hips, length and US price, or compare 30 shirts in inches or centimetres.
 
 ## [Princess Chronicles · Rabbit Theater](https://vibelau.github.io/lolitafetch/ouji/#rabbit)
 
@@ -440,6 +442,65 @@ Tailcoat only. The black and white options each include one split-tail coat. Sup
 The black M on the charted listing measures 38 cm across the shoulders and 90 cm around the chest, with 59 cm sleeves. Compare it with a jacket you can button over your shirt. A 38 cm shoulder measurement on both layers tells you little about the space left at the chest.
 
 [Lost Alice · black tailcoat in M](https://lolitafetch.com/products/immortal-ouji-lolita-tailcoat-checkered-panels-split-tail?variant=46961413980321) · [Lost Alice · black M with size chart](https://lolitafetch.com/products/immortal-thorn-lost-alice-ouji-lolita-coat-checkered-prince-outwear?variant=46884964303009)
+
+## [Which Ouji shorts can I buy for $25 or less?](https://vibelau.github.io/lolitafetch/ouji/#shorts)
+
+At LolitaFetch, 29 of the 36 Princess Chronicles shorts options we checked cost $25 or less before shipping. Silver Edge and White Cat Dark both measure 38 cm long in M. The $19 Silver Edge measures 92 cm at the hips. The $26 White Cat Dark gives you 16 cm more room at 108 cm.
+
+For a 72 cm waistband, at least 96 cm at the hips, up to 46 cm long and a $25 limit, compare Silver Edge L ($19), Rabbit Theater L ($21) and Black Cat M ($24).
+
+Lay a comfortable pair of shorts flat. Double the width across the closed waistband and the widest part of the seat. Measure the length from the top of the waistband to the hem. Use those garment measurements here. The waist filter keeps an exact measurement or a range that contains it. It cannot predict body fit.
+
+“Men” identifies the cut in the maker’s chart. Silver Edge allows 1–3 cm of measurement variation. Black and Blue, Black Cat, Night Instructions, Red Shadow, Shadow Story and ShenYao allow 2–4 cm. White Cat Dark lists a 39 cm length in L and 49 cm in XL. Confirm the larger size with the shop if length matters.
+
+Choose the Shorts row for your size. On Rabbit Theater the first measurement above the selector describes a blouse. White Cat Dark lists the waist bag separately. Red Shadow excludes the waist chain. We left out pre-orders and sizes missing any of the three measurements.
+
+US item prices checked 2026-12-29. [Download the size chart and US prices](https://vibelau.github.io/lolitafetch/ouji/shorts-2026-12-29.csv)
+
+| Princess Chronicles shorts · size and cut | Waist cm / in | Hips cm / in | Length cm / in | USD |
+| --- | ---: | ---: | ---: | ---: |
+| [Silver Edge · S](https://lolitafetch.com/products/princess-chronicles-silver-edge-classic-black-ouji-shorts?variant=46761406103713) | 62–72 / 24.4–28.3 | 88 / 34.6 | 37 / 14.6 | $19 |
+| [Silver Edge · M](https://lolitafetch.com/products/princess-chronicles-silver-edge-classic-black-ouji-shorts?variant=46761406136481) | 66–76 / 26.0–29.9 | 92 / 36.2 | 38 / 15.0 | $19 |
+| [Silver Edge · L](https://lolitafetch.com/products/princess-chronicles-silver-edge-classic-black-ouji-shorts?variant=46761406169249) | 70–80 / 27.6–31.5 | 96 / 37.8 | 39 / 15.4 | $19 |
+| [Silver Edge · XL (Men)](https://lolitafetch.com/products/princess-chronicles-silver-edge-classic-black-ouji-shorts?variant=46761406202017) | 73–88 / 28.7–34.6 | 98 / 38.6 | 43 / 16.9 | $19 |
+| [Night Instructions · S](https://lolitafetch.com/products/princess-chronicles-night-instructions-rose-and-thorn-embroidered-shorts?variant=46761436315809) | 68–72 / 26.8–28.3 | 90 / 35.4 | 50 / 19.7 | $21 |
+| [Night Instructions · M](https://lolitafetch.com/products/princess-chronicles-night-instructions-rose-and-thorn-embroidered-shorts?variant=46761436348577) | 72–76 / 28.3–29.9 | 94 / 37.0 | 51 / 20.1 | $21 |
+| [Night Instructions · L](https://lolitafetch.com/products/princess-chronicles-night-instructions-rose-and-thorn-embroidered-shorts?variant=46761436381345) | 76–80 / 29.9–31.5 | 98 / 38.6 | 52 / 20.5 | $21 |
+| [Night Instructions · XL (Men)](https://lolitafetch.com/products/princess-chronicles-night-instructions-rose-and-thorn-embroidered-shorts?variant=46761436414113) | 80–84 / 31.5–33.1 | 102 / 40.2 | 56 / 22.0 | $21 |
+| [Rabbit Theater · S](https://lolitafetch.com/products/princess-chronicles-rabbit-theater-chessboard-lolita-prince-set?variant=46761395388577) | 62–70 / 24.4–27.6 | 88 / 34.6 | 36 / 14.2 | $21 |
+| [Rabbit Theater · M](https://lolitafetch.com/products/princess-chronicles-rabbit-theater-chessboard-lolita-prince-set?variant=46761395683489) | 66–74 / 26.0–29.1 | 92 / 36.2 | 37 / 14.6 | $21 |
+| [Rabbit Theater · L](https://lolitafetch.com/products/princess-chronicles-rabbit-theater-chessboard-lolita-prince-set?variant=46761395978401) | 70–78 / 27.6–30.7 | 96 / 37.8 | 38 / 15.0 | $21 |
+| [Rabbit Theater · XL](https://lolitafetch.com/products/princess-chronicles-rabbit-theater-chessboard-lolita-prince-set?variant=46761396273313) | 74–82 / 29.1–32.3 | 100 / 39.4 | 45 / 17.7 | $22 |
+| [Rabbit Theater · 2XL](https://lolitafetch.com/products/princess-chronicles-rabbit-theater-chessboard-lolita-prince-set?variant=46761396568225) | 78–86 / 30.7–33.9 | 104 / 40.9 | 49 / 19.3 | $22 |
+| [Black Cat · S](https://lolitafetch.com/products/princess-chronicles-black-cat-embroidered-straight-leg-ouji-shorts?variant=46761283780769) | 68 / 26.8 | 92 / 36.2 | 45 / 17.7 | $24 |
+| [Black Cat · M](https://lolitafetch.com/products/princess-chronicles-black-cat-embroidered-straight-leg-ouji-shorts?variant=46761283813537) | 72 / 28.3 | 96 / 37.8 | 46 / 18.1 | $24 |
+| [Black Cat · L](https://lolitafetch.com/products/princess-chronicles-black-cat-embroidered-straight-leg-ouji-shorts?variant=46761283846305) | 76 / 29.9 | 100 / 39.4 | 47 / 18.5 | $24 |
+| [Black Cat · XL (Men)](https://lolitafetch.com/products/princess-chronicles-black-cat-embroidered-straight-leg-ouji-shorts?variant=46761283879073) | 80 / 31.5 | 106 / 41.7 | 55 / 21.7 | $24 |
+| [Black and Blue · S](https://lolitafetch.com/products/princess-chronicles-black-and-blue-jacquard-ouji-shorts?variant=46761476751521) | 64 / 25.2 | 90 / 35.4 | 52 / 20.5 | $24 |
+| [Black and Blue · M](https://lolitafetch.com/products/princess-chronicles-black-and-blue-jacquard-ouji-shorts?variant=46761476784289) | 68 / 26.8 | 94 / 37.0 | 53 / 20.9 | $24 |
+| [Black and Blue · L](https://lolitafetch.com/products/princess-chronicles-black-and-blue-jacquard-ouji-shorts?variant=46761476817057) | 72 / 28.3 | 98 / 38.6 | 54 / 21.3 | $24 |
+| [Black and Blue · XL (Men)](https://lolitafetch.com/products/princess-chronicles-black-and-blue-jacquard-ouji-shorts?variant=46761476849825) | 76 / 29.9 | 102 / 40.2 | 57 / 22.4 | $24 |
+| [Red Shadow · S](https://lolitafetch.com/products/princess-chronicles-red-shadow-asymmetric-black-ouji-shorts?variant=46761141043361) | 64 / 25.2 | 90 / 35.4 | 45 / 17.7 | $25 |
+| [Red Shadow · M](https://lolitafetch.com/products/princess-chronicles-red-shadow-asymmetric-black-ouji-shorts?variant=46761141076129) | 68 / 26.8 | 94 / 37.0 | 46 / 18.1 | $25 |
+| [Red Shadow · L](https://lolitafetch.com/products/princess-chronicles-red-shadow-asymmetric-black-ouji-shorts?variant=46761141141665) | 72 / 28.3 | 98 / 38.6 | 47 / 18.5 | $25 |
+| [Red Shadow · XL (Men)](https://lolitafetch.com/products/princess-chronicles-red-shadow-asymmetric-black-ouji-shorts?variant=46761141108897) | 76 / 29.9 | 102 / 40.2 | 50 / 19.7 | $25 |
+| [Shadow Story · S](https://lolitafetch.com/products/princess-chronicles-shadow-story-irregular-hem-black-ouji-shorts?variant=46761388834977) | 68 / 26.8 | 88 / 34.6 | 52 / 20.5 | $25 |
+| [Shadow Story · M](https://lolitafetch.com/products/princess-chronicles-shadow-story-irregular-hem-black-ouji-shorts?variant=46761388900513) | 72 / 28.3 | 92 / 36.2 | 53 / 20.9 | $25 |
+| [Shadow Story · L](https://lolitafetch.com/products/princess-chronicles-shadow-story-irregular-hem-black-ouji-shorts?variant=46761388966049) | 76 / 29.9 | 96 / 37.8 | 54 / 21.3 | $25 |
+| [Shadow Story · XL (Men)](https://lolitafetch.com/products/princess-chronicles-shadow-story-irregular-hem-black-ouji-shorts?variant=46761389031585) | 78 / 30.7 | 102 / 40.2 | 57 / 22.4 | $25 |
+| [White Cat Dark · S](https://lolitafetch.com/products/ouji-lolita-cat-ear-hooded-jacket-pocket-shorts?variant=46761256091809) | 68 / 26.8 | 104 / 40.9 | 37 / 14.6 | $26 |
+| [White Cat Dark · M](https://lolitafetch.com/products/ouji-lolita-cat-ear-hooded-jacket-pocket-shorts?variant=46761256124577) | 72 / 28.3 | 108 / 42.5 | 38 / 15.0 | $26 |
+| [White Cat Dark · L](https://lolitafetch.com/products/ouji-lolita-cat-ear-hooded-jacket-pocket-shorts?variant=46761256157345) | 76 / 29.9 | 112 / 44.1 | 39 / 15.4 | $26 |
+| [White Cat Dark · XL](https://lolitafetch.com/products/ouji-lolita-cat-ear-hooded-jacket-pocket-shorts?variant=46761256190113) | 80 / 31.5 | 116 / 45.7 | 49 / 19.3 | $27 |
+| [ShenYao · S](https://lolitafetch.com/products/princess-chronicles-shenyao-bow-detail-ouji-shorts?variant=46761140486305) | 62–72 / 24.4–28.3 | 92 / 36.2 | 41 / 16.1 | $28 |
+| [ShenYao · M](https://lolitafetch.com/products/princess-chronicles-shenyao-bow-detail-ouji-shorts?variant=46761140519073) | 66–76 / 26.0–29.9 | 96 / 37.8 | 42 / 16.5 | $28 |
+| [ShenYao · XL (Men)](https://lolitafetch.com/products/princess-chronicles-shenyao-bow-detail-ouji-shorts?variant=46761140584609) | 78–88 / 30.7–34.6 | 104 / 40.9 | 48 / 18.9 | $28 |
+
+Looking for Immortal Thorn’s white Immortal Bunny’s Invitation lantern shorts? The S and XL options use different listings. Both cost $53 when checked. Ask for the waist, hips and length before ordering. We couldn’t verify all three on those pages.
+
+[White S](https://lolitafetch.com/products/immortal-high-waist-ouji-lolita-lantern-shorts-detachable-st?variant=46961315807393) · [White XL](https://lolitafetch.com/products/immortal-thorn-immortal-bunnys-invitation-high-waist-ouji-lolita-lantern-shorts-detachable-straps?variant=46884966727841)
+
+[Shorts collection](https://lolitafetch.com/collections/ouji-shorts-only) · [Compare shorts and trousers](https://lolitafetch.com/blogs/lolita-fashion-styles/ouji-shorts-and-pants-fit-guide)
 
 ## [How much of the set do you need?](https://vibelau.github.io/lolitafetch/ouji/#set-cost)
 

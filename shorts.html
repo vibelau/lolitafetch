@@ -1,0 +1,45 @@
+<section id="shorts" class="wrap reference" aria-labelledby="short-heading">
+  <p class="kicker">Ouji shorts · Nine designs · US prices on 29 December 2026</p>
+  <h2 id="short-heading">$title</h2>
+  <p>$lead</p>
+  <details>
+    <summary>How to measure shorts and compare sizes</summary>
+    <p>$how</p>
+    <p>$sample</p>
+    <p>$cut</p>
+  </details>
+  <p>$selection</p>
+  <div id="short-controls" hidden>
+    <div class="shirt-filters" role="group" aria-label="Compare shorts with a pair you own">
+      <label>Units<select id="short-unit"><option value="cm">Centimetres</option><option value="in">Inches</option></select></label>
+      <label>Waistband<select id="short-waist"><option value="">Any</option></select></label>
+      <label>Min. hips<select id="short-hips"><option value="">Any</option></select></label>
+      <label>Max. length<select id="short-length"><option value="">Any</option></select></label>
+      <label>Max. USD<select id="short-usd"><option value="">Any</option></select></label>
+      <label>Size &amp; cut<select id="short-size"><option value="">All sizes</option></select></label>
+    </div>
+    <div class="shirt-actions">
+      <button type="button" id="short-budget">Show all up to $$25</button>
+      <button type="button" id="short-example">Try the 72 cm example</button>
+      <button type="button" id="short-clear">Clear filters</button>
+      <span role="status" id="short-count"></span>
+    </div>
+    <p class="shirt-tip">Use the dimensions of a pair you own. A waist match includes any chart range covering that measurement.</p>
+  </div>
+  <table id="short-chart">
+    <caption>Princess Chronicles shorts in <span id="short-units">cm</span> · Lowest price first · Excludes shipping</caption>
+    <thead><tr><th scope="col">Design, size and cut</th><th scope="col">Waist</th><th scope="col">Hips</th><th scope="col">Length</th><th scope="col">USD</th></tr></thead>
+    <tbody>$chart</tbody>
+  </table>
+  <div class="shirt-actions">
+    <a class="ref" href="#shorts">Back to shorts ↑</a>
+    <a class="ref" download href="$file">Download 36 options in cm and inches (CSV)</a>
+  </div>
+  <p>$lantern</p>
+  <div class="shirt-actions">
+    <a class="ref" href="$small">White lantern shorts · S ↗</a><a class="ref" href="$xl">White lantern shorts · XL ↗</a>
+  </div>
+  <div class="shirt-actions">
+    <a class="ref" href="$collection">Browse Ouji shorts ↗</a><a class="ref" href="$source">Compare shorts and trousers ↗</a>
+  </div>
+</section>
