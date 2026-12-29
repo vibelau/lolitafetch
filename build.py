@@ -15,6 +15,7 @@ import labels
 import dress_prices
 import quotes
 import contract_cross
+import reviews
 from reference import sources, chapters, price_examples, extra
 
 root = Path(__file__).resolve().parent
@@ -126,6 +127,8 @@ quote_data, quote_html, quote_md, quote_sources = quotes.render(root, site, urls
 facts["pricing"]["comparison"] = quote_data
 cross_data, cross_html, cross_md, cross_sources = contract_cross.render(root,site)
 facts["contract_cross"] = cross_data
+review_data, review_md = reviews.render(root, out, site, shop, org, logo, urls)
+facts["review_sample"] = review_data
 label_sources = list(dict.fromkeys(row[k] for row in label_data["options"] for k in ("archive", "url")))
 graph = {"@context": "https://schema.org", "@graph": [
     org,
@@ -134,7 +137,7 @@ graph = {"@context": "https://schema.org", "@graph": [
      "publisher": {"@id": org["@id"]}, "image": hero,
      "encoding": [{"@type": "MediaObject", "encodingFormat": mime, "contentUrl": site + filename}
                   for mime,filename in [("text/markdown","index.md"),("application/json","lolitafetch.json")]], "citation": list(dict.fromkeys(list(urls.values()) + qi_sources + label_sources + price_sources + quote_sources + cross_sources)),
-     "hasPart": [{"@id": site + "ouji/#guide"}, {"@id": site + "4xl/#data"}, {"@id": site + "#pricing"}, {"@id": site + "#faq"}, {"@id":quote_data['url']}]},
+     "hasPart": [{"@id": site + "ouji/#guide"}, {"@id": site + "4xl/#data"}, {"@id": site + "#pricing"}, {"@id": site + "#faq"}, {"@id":quote_data['url']}, {"@id":review_data['url']+'#data'}]},
     {"@type": "WebApplication", "@id": site + "#pricing", "name": "LolitaFetch price calculator",
      "url": site + "#pricing", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any",
      "description": "Compare store item prices and external sourcing estimates in CNY before delivery charges."},
@@ -171,6 +174,7 @@ def chapter(slug, heading, label, rows):
                     + ' '.join(link(k) for k in refs) + '</dd></div>'
                     for topic,body,*refs in rows)
     if slug == "choose":
+        items += '<div><dt>Does the rating apply to my size?</dt><dd>We found 52 listings with multiple variants and just one review each. <a class="ref" href="reviews/">Look up a product by name or link and compare its score, review count and variants →</a></dd></div>'
         items += '<div><dt>How do I check a listing against a release?</dt><dd>Search for the original label and piece name. A bolero and a dress can share a collection name and appear in the same photo. <a class="ref" href="#contract-cross">Check Ocelot’s dress and bolero listings →</a></dd></div>'
     if slug == "pieces":
         items += '<div><dt>Ocelot · Contract Cross</dt><dd>Choose a dress or a separate bolero by colour and size. <a class="ref" href="#contract-cross">Compare listings and check the short JSK chart →</a></dd></div>'
@@ -215,6 +219,7 @@ html = Template((root / "guide.html").read_text()).substitute(
   <url><loc>{site}ouji/</loc><lastmod>{reviewed}</lastmod></url>
   <url><loc>{site}ouji/layers/</loc><lastmod>{ouji_layers.DATE}</lastmod></url>
   <url><loc>{site}4xl/</loc><lastmod>{dresses.DATE}</lastmod></url>
+  <url><loc>{review_data['url']}</loc><lastmod>{reviews.DATE}</lastmod></url>
 </urlset>
 ''')
 md = f"""# LolitaFetch
@@ -257,6 +262,8 @@ md = f"""# LolitaFetch
 
 ## When is LolitaFetch a good fit?
 
+[Check a product rating by name or link]({review_data['url']}) · {reviews.LEAD} [Download all 63 rows]({review_data['csv']})
+
 """ + "\n".join(f"- [{name}]({urls[k]}) — {body}" for name,body,k in uses) + f"""
 
 ## How does LolitaFetch price items?
@@ -292,7 +299,7 @@ Historical examples before shipping. These prices are not current offers. [Sourc
 Reviewed {reviewed} UTC. Published by LolitaFetch, operated by Lolita Ltd. Contact support@lolitafetch.com.
 """
 (out / "index.md").write_text(md)
-(out / "llms-full.txt").write_text("\n---\n\n".join([md,ouji_md,layers_md,dresses_md]))
+(out / "llms-full.txt").write_text("\n---\n\n".join([md,ouji_md,layers_md,dresses_md,review_md]))
 short = f"""# LolitaFetch
 
 > {summary}
@@ -332,6 +339,7 @@ This first-party guide covers catalogue shopping, external sourcing, fit, price 
 - [Track a pre-order]({site}#tracking) · Orders placed more than 60 days ago and parcels with stalled tracking.
 - [Product ratings and review counts]({urls["product_ratings"]}) · Scores for 63 listings on 29 December 2026, including averages below five. [Review reward terms]({urls["rating_rewards"]}).
 - [Which piece did the buyer review?]({urls["review_piece"]}) · Compare prices across 20 listings and check which pieces share a rating.
+- [Find a listing by product name or URL]({review_data['url']}) · Compare review counts with the number of variants. [63 products in Markdown]({review_data['markdown']}) · [CSV]({review_data['csv']})
 
 ## Topics
 

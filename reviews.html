@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>$title</title>
+<meta name="description" content="$lead">
+<link rel="canonical" href="$url">
+<link rel="icon" href="$logo">
+<link rel="alternate" type="text/markdown" href="${url}index.md" title="Read as Markdown">
+<link rel="alternate" type="text/csv" href="${url}$file" title="Download the 63 listings">
+<link rel="stylesheet" href="../guide.css">
+<link rel="stylesheet" href="reviews.css">
+<script type="application/ld+json">$schema</script>
+<script src="filter.js" defer></script>
+</head>
+<body class="reviews">
+<a class="skip" href="#lookup">Skip to ratings</a>
+<header class="wrap bar">
+  <a class="logo" href="../" aria-label="LolitaFetch guide"><svg viewBox="70 142 300 217" aria-hidden="true"><image href="$logo" width="500" height="500"/></svg></a>
+  <a href="../#choose">Buying guide</a>
+  <a class="ref" href="$file" download>Get CSV ↓</a>
+</header>
+<main>
+  <section class="band"><div class="wrap opening">
+    <div>
+      <p class="kicker">LolitaFetch · <time datetime="2026-12-29">29 Dec 2026</time></p>
+      <h1>Which item did <em>the buyer review?</em></h1>
+      <p>$lead</p>
+      <a class="ref" href="#lookup">Check a listing ↓</a>
+    </div>
+    <aside aria-labelledby="example">
+      <h2 id="example">Nocturne Song</h2>
+      <dl><div><dt>Average</dt><dd>4.25<small> / 5</small></dd></div><div><dt>Reviews</dt><dd>4</dd></div><div><dt>Variants</dt><dd>12</dd></div></dl>
+      <p>The dress, cape and set share one score. A comment about the cape’s length tells you little about the dress.</p>
+      <a class="ref" href="$review_piece">Compare the pieces ↗</a>
+    </aside>
+  </div></section>
+  <section id="lookup" class="wrap" aria-labelledby="lookup-title">
+    <h2 id="lookup-title">Ratings by product</h2>
+    <p>Product pages highlight five-star reviews. This table includes all 13 listings in our sample that averaged below five. Variant counts include sold-out options. <a class="ref" href="#method">How we checked ↓</a></p>
+    <div id="filters" role="search" aria-label="Filter product ratings" hidden>
+      <label>Product name or LolitaFetch product link<input type="search" id="query" placeholder="Try Poodle or paste a link" autocomplete="off" spellcheck="false" aria-describedby="privacy"></label>
+      <label>Reviews<select id="count"><option value="">Any count</option><option value="one">One review</option><option value="multiple">Two or more</option></select></label>
+      <label>Average<select id="score"><option value="">Any score</option><option value="below">Below five</option><option value="five">Five</option></select></label>
+      <label>Variants<select id="variants"><option value="">Any count</option><option value="one">One</option><option value="multiple">Two or more</option></select></label>
+      <button id="reset" type="button">Clear</button>
+      <small id="privacy">Filters run in your browser. A link with a size or color still shows the whole listing.</small>
+    </div>
+    <p id="total" role="status" aria-atomic="true">63 listings · December 29, 2026</p>
+    <table id="scores" aria-labelledby="lookup-title" aria-describedby="total">
+      <thead><tr><th scope="col">Listing and options</th><th scope="col">Avg / 5</th><th scope="col">Reviews</th><th scope="col">Variants</th></tr></thead>
+      <tbody>
+$rows
+      </tbody>
+    </table>
+  </section>
+  <section class="wrap reference" id="method">
+    <p class="kicker">Sources</p>
+    <h2>How we checked the ratings</h2>
+    <dl>
+      <div><dt>Product scores</dt><dd>$method <a class="ref" href="$product_ratings">Read the original ratings table ↗</a><a class="ref" href="index.md">View all 63 listings in Markdown</a></dd></div>
+      <div><dt>Store feedback</dt><dd>The rating beside the store name on Shop covers the shop. Shop can include reviews from partner apps, so adding counts across sites can count a review twice. For delivery questions, look for a dispatch date, arrival date and destination.<a class="ref" href="$shop_metrics">How Shop calculates ratings ↗</a><a class="ref" href="$store_feedback">Find Lolita Fetch on Shop ↗</a><a class="ref" href="$shop_reviews">Read about buyers’ delivery experiences ↗</a></dd></div>
+      <div><dt>Review rewards</dt><dd>Any honest Judge.me rating can qualify for our thank-you-card offer after verification. Reviewers must disclose the potential gift card. Shop and Trustpilot feedback receives no reward. A score alone cannot tell you who received a gift card.<a class="ref" href="$rating_rewards">Check eligibility and deadlines ↗</a></dd></div>
+    </dl>
+  </section>
+</main>
+<footer class="wrap"><span>Published by LolitaFetch, the retailer</span><a class="ref" href="#lookup">Back to ratings ↑</a></footer>
+</body>
+</html>

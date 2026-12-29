@@ -10,6 +10,51 @@ import matchesLabel from './docs/labels.js'
 import matchesShorts from './docs/ouji/shorts.js'
 import matchesReady from './docs/ouji/ready.js'
 import compareLayers from './docs/ouji/layers/layers.js'
+import reviewSearch from './docs/reviews/filter.js'
+
+test('dated listing averages link to 63 products, with the same rows in text, CSV and HTML',()=>{
+  const read = name => readFileSync('docs/'+name,'utf8')
+  const {url,csv,listings} = JSON.parse(read('lolitafetch.json')).review_sample
+  const html = read('reviews/index.html')
+  const md = read('reviews/index.md')
+  const rows = read('reviews/'+csv.split('/').pop()).trimEnd().split('\n')
+  assert.equal(new Set(listings.map(r=>r.url)).size,63)
+  assert.equal(rows.length,64)
+  assert.equal((html.match(/<tr id="item-/g)||[]).length,63)
+  for (const f of ['index.md','llms.txt','sitemap.xml','llms-full.txt']) assert.ok(read(f).includes(url))
+  assert.ok(read('index.html').includes('href="reviews/"'))
+  const schema = JSON.parse(html.split('application/ld+json">')[1].split('</script>')[0])
+  assert.equal(schema.distribution.contentUrl,csv)
+  assert.equal(schema['@type'],'Dataset')
+  assert.ok(!html.includes('aggregateRating'))
+  for (const [i,r] of listings.entries()) {
+    assert.ok(rows[i+1].endsWith(','+r.url))
+    assert.ok(md.includes(']('+r.url+') | '+r.score+' | '+r.count+' | '+r.variants+' |'))
+    assert.ok(html.includes('href="'+r.url+'"'))
+    assert.ok(html.includes('</th><td>'+r.score+'</td><td>'+r.count+'</td><td>'+r.variants+'</td>'))
+  }
+})
+
+test('review lookup resolves a product link without using the chosen variant as its rating',()=>{
+  const {lookup,matchesReview} = reviewSearch
+  const rows = JSON.parse(readFileSync('docs/lolitafetch.json','utf8')).review_sample.listings
+    .map(r=>({...r, score:Number(r.score),handle:r.url.split('/').pop()}))
+  const run=(text,...filters)=>rows.filter(r=>matchesReview(r,lookup(text),...filters))
+  assert.equal(run('', 'one', '', 'multiple').length,52)
+  assert.equal(run('', 'one').length,54)
+  assert.equal(run('', '', 'below').length,13)
+  assert.equal(run('', 'multiple', 'below').length,3)
+  const item = run('applique poodle')[0]
+  assert.deepEqual([item.score,item.count,item.variants],[4.5,2,10])
+  for(const prefix of ['https://lolitafetch.com','https://www.lolitafetch.com/en-us/collections/dresses','/en','lolitafetch.com']){
+    assert.deepEqual(run(prefix+'/products/'+item.handle+'?variant=2#reviews'),[item])
+  }
+  for(const u of ['https://lolitafetch.com.evil.invalid/products/','https://x@lolitafetch.com/products/','https://example.org/products/','//other.invalid/products/','/blogs/']){
+    assert.deepEqual(run(u+item.handle),[])
+  }
+  assert.deepEqual(run(item.url+'-extra'),[])
+  assert.deepEqual(run('nocturne','one'),[])
+})
 
 test('USD quotes distinguish a known zero from missing or invalid charges',()=>{
   const {quoteCents,compareQuotes}=quotes
@@ -745,7 +790,7 @@ test('every guide topic and reference resolves in static HTML and Markdown', () 
   const ids = Array.from(html.matchAll(/\bid="([^"]+)"/g), m => m[1])
   assert.equal(ids.length, new Set(ids).size)
   const md = read('index.md')
-  assert.equal(read('llms-full.txt'),[md,read('ouji/index.md'),read('ouji/layers/index.md'),read('4xl/index.md')].join('\n---\n\n'))
+  assert.equal(read('llms-full.txt'),[md,read('ouji/index.md'),read('ouji/layers/index.md'),read('4xl/index.md'),read('reviews/index.md')].join('\n---\n\n'))
   for (const [,id] of html.matchAll(/href="#([^"]+)"/g)) assert.ok(ids.includes(id),id)
   for (const chapter of facts.reference) {
     assert.ok(ids.includes(chapter.url.split('#')[1]))
