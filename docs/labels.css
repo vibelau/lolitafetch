@@ -16,6 +16,7 @@
 #label-list li a:last-of-type small{color:var(--ink);font-weight:500;font-size:16px}
 #label-list strong{font-weight:500}
 #label-list p{margin:0;font-size:16px}
+#label-list p a.ref{display:block;width:fit-content;max-width:100%;padding:10px 0}
 @media(max-width:910px){
   #label-tools{grid-template-columns:minmax(0,1fr) minmax(90px,23%) auto}
   #label-tools label:first-child{grid-column:1/-1}

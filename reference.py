@@ -1,5 +1,19 @@
 """Curated, source-attributed facts shared by the HTML, Markdown and JSON guide."""
 sources = {
+    "nyanya_post": ("NyaNya_LolitaBoutique on Sina · 8 May 2024", "https://www.sina.cn/news/detail/5031806754098358.html"),
+    "nyanya_fit": ("Body measurements for both sets", "/pages/nyanya-madoka-homura-size-guide"),
+    "madoka_m": ("Madoka Kaname set · M", "/products/collaboration-lolita-dress-homura-akemi-madoka-kaname?variant=45167732883617"),
+    "madoka_record": ("Madoka set in Lolibrary", "https://lolibrary.org/items/chinese-indie-nyanya-x-puella-magi-madoka-magica-collaboration-madoka-kaname-themed-set"),
+    "homura_m": ("Homura Akemi set · M", "/products/collaboration-lolita-dress-homura-akemi-madoka-kaname?variant=45167732916385"),
+    "homura_record": ("Homura set in Lolibrary", "https://lolibrary.org/items/chinese-indie-nyanya-x-puella-magi-madoka-magica-collaboration-akemi-homura-themed-set"),
+    "macaron_post": ("婴梵塔 on Sina · Macaron OP", "https://www.sina.cn/news/detail/5349948519352484.html"),
+    "macaron_fabric": ("婴梵塔 on Sina · two-tier JSK fabrics", "https://www.sina.cn/news/detail/5228612258370862.html"),
+    "macaron_m": ("Yellow OP · M", "/products/sweet-lolita-op-printed-dress-side-zipper?variant=48166011994273"),
+    "macaron_jsk_m": ("Yellow combed cotton JSK · M", "/products/infanta-macaron-dolly-house-two-tier-cotton-jsk?variant=48164624072865"),
+    "macaron_pink_m": ("Pink cotton sateen JSK · M", "/products/infanta-macaron-dolly-house-two-tier-cotton-jsk?variant=48164623843489"),
+    "poodle_record": ("Poodle Embroidery OP in Lolibrary", "https://lolibrary.org/items/infanta-poodle-embroidery-op"),
+    "poodle_store": ("Poodle in our Infanta directory", "/pages/chinese-lolita-brands/infanta#series-12686"),
+    "poodle_m": ("Pink Poodle OP · M", "/products/polka-dot-old-school-lolita-dress-poodle-embroidery?variant=48166008881313"),
     "taobao": ("Taobao and Tmall brand directory", "/pages/taobao-lolita-brands"),
     "routes": ("How to buy Taobao Lolita online", "/blogs/lolita-fashion-styles/best-website-to-buy-taobao-lolita-online"),
     "cost": ("Dress prices in France and Australia", "/pages/how-much-does-a-lolita-dress-cost"),
@@ -60,6 +74,20 @@ chapters = [
          "On Trustpilot, one person was still deciding whether to order. Other reviewers describe what arrived. In the r/lolitafashion discussion, one shopper says their tights arrived without a tracking update. Read each buyer’s account separately from our replies.", "public_reviews", "buyer_thread"),
         ("What happened on a gifted order?",
          "We supplied items for Roli’s review. Roli had to change two selections because the originals were unavailable. The order went in on 28 September 2026, shipped on 2 October and reached an Australian post office on 20 October. Roli reported a delay because the label lacked a Parcel Collect ID. If you use a pickup service, ask us to confirm the full address before dispatch.", "roli", "contact"),
+    ]),
+    ("attribution", "How can I check the label and the exact dress?", "Release records", [
+        ("One collaboration, two outfits",
+         "LolitaFetch lists NyaNya as the label for both sets. NyaNya’s announcement names two designs, Madoka Kaname (鹿目圆) and Homura Akemi (晓美焰). Only Madoka includes a one-piece dress. Select Homura for the blouse, jacket and skirt. The recommended body bust for M is up to 87 cm for Madoka and 86 cm for Homura.", "nyanya_post", "nyanya_fit"),
+        ("Madoka · shoulder width",
+         "The M dress measures 90 cm at the bust and 74 cm at the waist. Our chart gives a shoulder width of 35.7 cm. Lolibrary, a community archive, lists 35.3 cm. If the shoulder seam matters for fit, ask us to confirm the measurement for your size. The M set was US$224 before shipping on 29 December 2026.", "madoka_m", "madoka_record"),
+        ("Homura · room for the jacket",
+         "Check the jacket before choosing the size for all three pieces. For M, Lolibrary groups the blouse and jacket together at 94 cm bust and 78 cm waist. Our blouse chart agrees. Our jacket chart gives a 92 cm bust and a 76 cm maximum waist. Compare those figures with a jacket you can button over a blouse. The M set was US$244 before shipping on 29 December 2026.", "homura_m", "homura_record"),
+        ("Infanta · Macaron Dolly House",
+         "Look for 婴梵塔 and 马卡龙, then check the cut. The yellow one-piece (OP) and yellow jumper skirt (JSK) in M both measure 91 cm including lace. The OP bodice is 38.5 cm long and the JSK bodice is 36.5 cm. Both cost US$54 before shipping on 29 December 2026.", "macaron_post", "macaron_m", "macaron_jsk_m"),
+        ("Which Macaron fabric?",
+         "A post under the name 婴梵塔 distinguishes the two-tier JSK in cotton sateen (贡缎棉) from the combed cotton version. Check both colour and fabric in the selector. On 29 December 2026, the pink sateen JSK in M cost US$71 before shipping, US$17 more than the yellow combed cotton JSK.", "macaron_fabric", "macaron_pink_m", "macaron_jsk_m"),
+        ("Infanta · Poodle (贵宾犬)",
+         "Infanta is the label on our listing. Our directory dates Poodle to 2010 and Lolibrary dates its entry to 2025. The size charts agree on bust, waist and length from S to XL. We cannot confirm that the records refer to the same production run or identify the original artist. Ask for the release year and label details before buying.", "poodle_store", "poodle_record", "poodle_m"),
     ]),
     ("designers", "How do I identify a Chinese Lolita brand?", "Research task", [
         ("Find the original name",
@@ -146,7 +174,8 @@ sources.update({
     "wigs": ("Wigs and clip-in options", "/collections/wigs"),
     "shoes": ("Lolita shoe sizing", "/collections/footwear"),
 })
-chapters.insert(2, ("pieces", "Where can I find Gothic Lolita clothing and accessories?", "Shop by piece", [
+before_fit = next(i for i, section in enumerate(chapters) if section[0] == "fit")
+chapters.insert(before_fit, ("pieces", "Where can I find Gothic Lolita clothing and accessories?", "Shop by piece", [
     ("Gothic dresses and capes",
      "LolitaFetch’s Gothic collection includes designs from With PUJI, LACE GARDEN and BLOOD SUPPLY. On a listing like Nocturne Song, the cape, dress and combination have separate options. Choose the combination if you want both layers, then check which accessories are extra.", "gothic"),
     ("Infanta · Midnight Magic",

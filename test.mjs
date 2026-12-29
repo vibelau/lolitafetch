@@ -175,6 +175,36 @@ test('each dress links to an archive record and an exact, dated size M option',(
   }
 })
 
+test('release notes distinguish garment charts, label records and unresolved dates',()=>{
+  const read = name => readFileSync('docs/'+name,'utf8')
+  const {reference,sources,dress_labels}=JSON.parse(read('lolitafetch.json'))
+  const {entries}=reference.find(r=>r.url.endsWith('#attribution'))
+  const html=read('index.html')
+  const finder=html.split('id="dress-labels"')[1].split('</section>')[0]
+  assert.ok(finder.includes('href="#attribution"'))
+  const row=key=>entries.find(e=>e.source===sources[key])
+  for (const [release,key,option] of [['Madoka Magica','nyanya_post','madoka_m'],['Macaron Dolly House','macaron_post','macaron_m'],['Poodle','poodle_store','poodle_m']]) {
+    const dress=dress_labels.options.find(v=>v.release===release)
+    assert.equal(sources[option],dress.url)
+    const card=finder.split('<strong>'+release+'</strong>')[1].split('</li>')[0]
+    assert.ok(card.includes('href="#record-'+key+'"'))
+    assert.ok(html.split('id="record-'+key+'"')[1].split('</div>')[0].includes(row(key).text))
+  }
+  assert.match(row('nyanya_post').text,/鹿目圆.*晓美焰.*87 cm.*86 cm/)
+  assert.match(row('madoka_m').text,/35\.7 cm.*35\.3 cm.*224 before shipping on 29 December 2026/)
+  assert.match(row('homura_m').text,/94 cm.*78 cm.*92 cm.*76 cm.*244 before shipping on 29 December 2026/)
+  assert.match(row('macaron_post').text,/91 cm.*38\.5 cm.*36\.5 cm.*54 before shipping/)
+  assert.match(row('macaron_fabric').text,/71 before shipping.*17 more/)
+  assert.match(row('poodle_store').text,/2010.*2025.*cannot confirm.*original artist/)
+  assert.equal(sources.poodle_store,dress_labels.options.find(v=>v.release==='Poodle').archive)
+  for (const key of ['nyanya_post','macaron_post','macaron_fabric']) assert.equal(new URL(row(key).source).hostname,'www.sina.cn')
+  for (const key of ['madoka_m','homura_m','poodle_store']) assert.equal(new URL(row(key).additional_sources[0]).hostname,'lolibrary.org')
+  assert.deepEqual([...new Set(entries.flatMap(e=>[e.source,...e.additional_sources]).filter(url=>url.includes('?variant=')).map(url=>new URL(url).searchParams.get('variant')))],
+    ['45167732883617','45167732916385','48166011994273','48164624072865','48164623843489','48166008881313'])
+  const sectionOrder=reference.map(v=>new URL(v.url).hash)
+  assert.ok(sectionOrder.indexOf('#designers') < sectionOrder.indexOf('#pieces'))
+})
+
 test('dress search combines English, Chinese, cut and an inclusive price limit',()=>{
   const rows = JSON.parse(readFileSync('labels-2026-12-29.json','utf8'))
   function select(q='',cut='',max=''){

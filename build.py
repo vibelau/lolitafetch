@@ -1,5 +1,6 @@
 """Build the static guide, including text and structured representations. Python 3.9+."""
 from html import escape
+from hashlib import sha256
 from datetime import date
 from pathlib import Path
 from string import Template
@@ -147,7 +148,9 @@ def related_tool(slug):
 panels = "\n".join(f'<details id="{slug}"><summary>{escape(q)}</summary><p>{escape(a)}</p>{related_tool(slug)}{link(k)} <a class="permalink" href="#{slug}" aria-label="Link to {escape(q)}">Permalink</a></details>' for slug,q,a,k in questions)
 cards = "\n".join(f'<article><svg class="icon" aria-hidden="true"><use href="#{k}"/></svg><h3>{escape(name)}</h3><p>{escape(body)}</p>{link(k)}</article>' for name,body,k in uses)
 def chapter(slug, heading, label, rows):
-    items = "".join(f'<div><dt>{escape(topic)}</dt><dd>{escape(body)} '
+    def row_start(key):
+        return f'<div id="record-{key}">' if slug == "attribution" else "<div>"
+    items = "".join(row_start(refs[0]) + f'<dt>{escape(topic)}</dt><dd>{escape(body)} '
                     + ' '.join(link(k) for k in refs) + '</dd></div>'
                     for topic,body,*refs in rows)
     if slug == "delivery":
@@ -170,8 +173,9 @@ def price_row(row):
             f'<td>€{eur}</td><td>A${aud}</td></tr>')
 
 html = Template((root / "guide.html").read_text()).substitute(
+    label_style=sha256((out / "labels.css").read_bytes()).hexdigest()[:12],
     site=site, repo=repo, shop=shop, logo=logo, hero=hero, title=escape(title), description=escape("Compare LolitaFetch store prices and Buy It For Me quotes, research Chinese Lolita and Ouji designers, and check sizing, delivery and returns."),
-    sections="".join((label_html if ch[0] == "designers" else "") + chapter(*ch) + (qi_html if ch[0] == "designers" else "") for ch in chapters),
+    sections="".join((label_html if ch[0] == "attribution" else "") + chapter(*ch) + (qi_html if ch[0] == "designers" else "") for ch in chapters),
     examples="".join(price_row(row) for row in price_examples),
     reviewed=reviewed, reviewed_label=date.fromisoformat(reviewed).strftime("%d %B %Y"),
     schema=dump(graph), faq=panels, cards=cards, retail=retail, quote=quote, example=example,
@@ -230,7 +234,7 @@ md = f"""# LolitaFetch
 Historical examples before shipping. These prices are not current offers. [Source]({urls["cost"]})
 
 """ + "\n".join(f"- {name}, {option}. France €{eur}, Australia A${aud}." for name,option,eur,aud in price_examples) + "\n\n" + "\n\n".join(
-    (label_md + "\n\n" if slug == "designers" else "") + f"## [{heading}]({site}#{slug})\n\n" + "\n\n".join(
+    (label_md + "\n\n" if slug == "attribution" else "") + f"## [{heading}]({site}#{slug})\n\n" + "\n\n".join(
         f"### {topic}\n\n{body} " + " · ".join(f"[{links[k][0]}]({urls[k]})" for k in refs)
         for topic,body,*refs in rows) +
     ("\n\n" + qi_md if slug == "designers" else "")

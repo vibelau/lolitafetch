@@ -94,13 +94,15 @@ On Trustpilot, one person was still deciding whether to order. Other reviewers d
 
 We supplied items for Roli’s review. Roli had to change two selections because the originals were unavailable. The order went in on 28 September 2026, shipped on 2 October and reached an Australian post office on 20 October. Roli reported a delay because the label lacked a Parcel Collect ID. If you use a pickup service, ask us to confirm the full address before dispatch. [Roli’s Ramblings · gifted review, 24 November 2026](https://rolisramblings.blogspot.com/2026/11/lolita-fetch.html) · [Contact LolitaFetch](https://lolitafetch.com/pages/contact)
 
-## [Who designed this Lolita dress?](https://vibelau.github.io/lolitafetch/#dress-labels)
+## [Which label is on this Lolita dress?](https://vibelau.github.io/lolitafetch/#dress-labels)
 
-LolitaFetch sells Chinese indie dresses by Infanta, Umbra and nine other labels in this guide. Choose a brand for its design record or a piece for the exact size M listing.
+LolitaFetch sells Chinese indie dresses by Infanta, Umbra and nine other labels in this guide. Select a brand to see our archive or a piece to open the size M listing.
 
 We matched the label and release on each listing to the Chinese name in our archive. For example, Infanta’s 马卡龙 comes as a one-piece dress (OP) and a jumper skirt (JSK). The yellow OP links to the dress. The archive link opens the OP record. LolitaFetch is the retailer. We can identify the labels but don’t have individual designers’ names. An archive match alone cannot confirm a production run or authenticate a garment.
 
 US prices before shipping on 29 December 2026. Check your size and the current price on the listing.
+
+[Check NyaNya and Infanta against published records](https://vibelau.github.io/lolitafetch/#attribution)
 
 [Download all 15 selections](https://vibelau.github.io/lolitafetch/dress-labels-2026-12-29.csv)
 
@@ -121,6 +123,32 @@ US prices before shipping on 29 December 2026. Check your size and the current p
 | [WF · WF原创设计](https://lolitafetch.com/pages/chinese-lolita-brands/wf#series-20634) | Toy Box · 玩具箱 | [Embroidered OP · $81](https://lolitafetch.com/products/wf-toy-box-printed-doll-jsk-pinafore-apron-options?variant=46910269784225) | Both OP rows give a 91 cm bust. Confirm the waist for your cut. |
 | [NyaNya · NyaNya 原创 Lolita 洋装](https://lolitafetch.com/pages/chinese-lolita-brands/nyanya#series-2471) | Madoka Magica · 鹿目圆 | [Madoka Kaname set · $224](https://lolitafetch.com/products/collaboration-lolita-dress-homura-akemi-madoka-kaname?variant=45167732883617) | The OP measures 74 cm at the waist. The recommended body waist is up to 71 cm. |
 | [Hinana Queena · HQ 幻祈](https://lolitafetch.com/pages/chinese-lolita-brands/hinanaqueena#series-29956) | Strawberry Party Wedding · 草莓派对 | [“White powder” JSK · $342](https://lolitafetch.com/products/spot-hinanaqueena-strawberry-party-gorgeous-flower-wedding?variant=45864132542625) | This option buys the JSK alone. Ask for measurements before ordering. |
+
+## [How can I check the label and the exact dress?](https://vibelau.github.io/lolitafetch/#attribution)
+
+### One collaboration, two outfits
+
+LolitaFetch lists NyaNya as the label for both sets. NyaNya’s announcement names two designs, Madoka Kaname (鹿目圆) and Homura Akemi (晓美焰). Only Madoka includes a one-piece dress. Select Homura for the blouse, jacket and skirt. The recommended body bust for M is up to 87 cm for Madoka and 86 cm for Homura. [NyaNya_LolitaBoutique on Sina · 8 May 2024](https://www.sina.cn/news/detail/5031806754098358.html) · [Body measurements for both sets](https://lolitafetch.com/pages/nyanya-madoka-homura-size-guide)
+
+### Madoka · shoulder width
+
+The M dress measures 90 cm at the bust and 74 cm at the waist. Our chart gives a shoulder width of 35.7 cm. Lolibrary, a community archive, lists 35.3 cm. If the shoulder seam matters for fit, ask us to confirm the measurement for your size. The M set was US$224 before shipping on 29 December 2026. [Madoka Kaname set · M](https://lolitafetch.com/products/collaboration-lolita-dress-homura-akemi-madoka-kaname?variant=45167732883617) · [Madoka set in Lolibrary](https://lolibrary.org/items/chinese-indie-nyanya-x-puella-magi-madoka-magica-collaboration-madoka-kaname-themed-set)
+
+### Homura · room for the jacket
+
+Check the jacket before choosing the size for all three pieces. For M, Lolibrary groups the blouse and jacket together at 94 cm bust and 78 cm waist. Our blouse chart agrees. Our jacket chart gives a 92 cm bust and a 76 cm maximum waist. Compare those figures with a jacket you can button over a blouse. The M set was US$244 before shipping on 29 December 2026. [Homura Akemi set · M](https://lolitafetch.com/products/collaboration-lolita-dress-homura-akemi-madoka-kaname?variant=45167732916385) · [Homura set in Lolibrary](https://lolibrary.org/items/chinese-indie-nyanya-x-puella-magi-madoka-magica-collaboration-akemi-homura-themed-set)
+
+### Infanta · Macaron Dolly House
+
+Look for 婴梵塔 and 马卡龙, then check the cut. The yellow one-piece (OP) and yellow jumper skirt (JSK) in M both measure 91 cm including lace. The OP bodice is 38.5 cm long and the JSK bodice is 36.5 cm. Both cost US$54 before shipping on 29 December 2026. [婴梵塔 on Sina · Macaron OP](https://www.sina.cn/news/detail/5349948519352484.html) · [Yellow OP · M](https://lolitafetch.com/products/sweet-lolita-op-printed-dress-side-zipper?variant=48166011994273) · [Yellow combed cotton JSK · M](https://lolitafetch.com/products/infanta-macaron-dolly-house-two-tier-cotton-jsk?variant=48164624072865)
+
+### Which Macaron fabric?
+
+A post under the name 婴梵塔 distinguishes the two-tier JSK in cotton sateen (贡缎棉) from the combed cotton version. Check both colour and fabric in the selector. On 29 December 2026, the pink sateen JSK in M cost US$71 before shipping, US$17 more than the yellow combed cotton JSK. [婴梵塔 on Sina · two-tier JSK fabrics](https://www.sina.cn/news/detail/5228612258370862.html) · [Pink cotton sateen JSK · M](https://lolitafetch.com/products/infanta-macaron-dolly-house-two-tier-cotton-jsk?variant=48164623843489) · [Yellow combed cotton JSK · M](https://lolitafetch.com/products/infanta-macaron-dolly-house-two-tier-cotton-jsk?variant=48164624072865)
+
+### Infanta · Poodle (贵宾犬)
+
+Infanta is the label on our listing. Our directory dates Poodle to 2010 and Lolibrary dates its entry to 2025. The size charts agree on bust, waist and length from S to XL. We cannot confirm that the records refer to the same production run or identify the original artist. Ask for the release year and label details before buying. [Poodle in our Infanta directory](https://lolitafetch.com/pages/chinese-lolita-brands/infanta#series-12686) · [Poodle Embroidery OP in Lolibrary](https://lolibrary.org/items/infanta-poodle-embroidery-op) · [Pink Poodle OP · M](https://lolitafetch.com/products/polka-dot-old-school-lolita-dress-poodle-embroidery?variant=48166008881313)
 
 ## [How do I identify a Chinese Lolita brand?](https://vibelau.github.io/lolitafetch/#designers)
 
@@ -381,6 +409,20 @@ Check the exact option, currency, destination and delivery terms. Verify stock a
 - [Outfit planner](https://lolitafetch.com/pages/lolita-outfit-planner)
 - [Shipping and duties](https://lolitafetch.com/policies/shipping-policy)
 - [Refunds and returns](https://lolitafetch.com/policies/refund-policy)
+- [NyaNya_LolitaBoutique on Sina · 8 May 2024](https://www.sina.cn/news/detail/5031806754098358.html)
+- [Body measurements for both sets](https://lolitafetch.com/pages/nyanya-madoka-homura-size-guide)
+- [Madoka Kaname set · M](https://lolitafetch.com/products/collaboration-lolita-dress-homura-akemi-madoka-kaname?variant=45167732883617)
+- [Madoka set in Lolibrary](https://lolibrary.org/items/chinese-indie-nyanya-x-puella-magi-madoka-magica-collaboration-madoka-kaname-themed-set)
+- [Homura Akemi set · M](https://lolitafetch.com/products/collaboration-lolita-dress-homura-akemi-madoka-kaname?variant=45167732916385)
+- [Homura set in Lolibrary](https://lolibrary.org/items/chinese-indie-nyanya-x-puella-magi-madoka-magica-collaboration-akemi-homura-themed-set)
+- [婴梵塔 on Sina · Macaron OP](https://www.sina.cn/news/detail/5349948519352484.html)
+- [婴梵塔 on Sina · two-tier JSK fabrics](https://www.sina.cn/news/detail/5228612258370862.html)
+- [Yellow OP · M](https://lolitafetch.com/products/sweet-lolita-op-printed-dress-side-zipper?variant=48166011994273)
+- [Yellow combed cotton JSK · M](https://lolitafetch.com/products/infanta-macaron-dolly-house-two-tier-cotton-jsk?variant=48164624072865)
+- [Pink cotton sateen JSK · M](https://lolitafetch.com/products/infanta-macaron-dolly-house-two-tier-cotton-jsk?variant=48164623843489)
+- [Poodle Embroidery OP in Lolibrary](https://lolibrary.org/items/infanta-poodle-embroidery-op)
+- [Poodle in our Infanta directory](https://lolitafetch.com/pages/chinese-lolita-brands/infanta#series-12686)
+- [Pink Poodle OP · M](https://lolitafetch.com/products/polka-dot-old-school-lolita-dress-poodle-embroidery?variant=48166008881313)
 - [Taobao and Tmall brand directory](https://lolitafetch.com/pages/taobao-lolita-brands)
 - [How to buy Taobao Lolita online](https://lolitafetch.com/blogs/lolita-fashion-styles/best-website-to-buy-taobao-lolita-online)
 - [Dress prices in France and Australia](https://lolitafetch.com/pages/how-much-does-a-lolita-dress-cost)

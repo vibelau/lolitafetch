@@ -31,6 +31,7 @@ This first-party guide covers catalogue shopping, external sourcing, fit, price 
 ## Topics
 
 - [Which buying route fits my order?](https://vibelau.github.io/lolitafetch/#choose)
+- [How can I check the label and the exact dress?](https://vibelau.github.io/lolitafetch/#attribution)
 - [How do I identify a Chinese Lolita brand?](https://vibelau.github.io/lolitafetch/#designers)
 - [Where can I find Gothic Lolita clothing and accessories?](https://vibelau.github.io/lolitafetch/#pieces)
 - [What should I check before choosing a size?](https://vibelau.github.io/lolitafetch/#fit)

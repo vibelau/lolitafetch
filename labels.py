@@ -4,9 +4,14 @@ import json
 from html import escape as esc
 
 DATE = '2026-12-29'
-TITLE = 'Who designed this Lolita dress?'
+TITLE = 'Which label is on this Lolita dress?'
 SUMMARY = ('LolitaFetch sells Chinese indie dresses by Infanta, Umbra and nine other labels in this guide. '
-           'Choose a brand for its design record or a piece for the exact size M listing.')
+           'Select a brand to see our archive or a piece to open the size M listing.')
+RECORDS = {
+    'Macaron Dolly House': ('macaron_post', 'Compare the OP and JSK'),
+    'Poodle': ('poodle_store', 'Check the conflicting release dates'),
+    'Madoka Magica': ('nyanya_post', 'Compare the two sets and size charts'),
+}
 HOW = ('We matched the label and release on each listing to the Chinese name in our archive. '
        'For example, Infanta’s 马卡龙 comes as a one-piece dress (OP) and a jumper skirt (JSK). '
        'The yellow OP links to the dress. The archive link opens the OP record. '
@@ -23,7 +28,7 @@ def render(root, out, site):
     filename = f'dress-labels-{DATE}.csv'
     data = dict(url=site+'#dress-labels', retailer='LolitaFetch', market='US', currency='USD', size='M',
                 observed=DATE, current_offer=False, summary=SUMMARY, method=HOW, scope=SCOPE, csv=site+filename, options=rows)
-    md = [f"## [{TITLE}]({data['url']})", SUMMARY, HOW, SCOPE, f"[Download all 15 selections]({data['csv']})",
+    md = [f"## [{TITLE}]({data['url']})", SUMMARY, HOW, SCOPE, f"[Check NyaNya and Infanta against published records]({site}#attribution)", f"[Download all 15 selections]({data['csv']})",
           "| Brand and archive | Dress and archive search term | Size M option | Fit and contents |\n|---|---|---|---|"]
     cards = []
     with (out / filename).open('w', encoding='utf-8-sig', newline='') as stream:
@@ -34,16 +39,20 @@ def render(root, out, site):
             writer.writerow([DATE, 'US', 'M', *row.values()])
             md[-1] += ('\n| [{brand} · {brand_search}]({archive}) | {release} · {archive_search} | '
                        '[{option} · ${usd}]({url}) | {note} |').format(**row)
+            record = ''
+            if row['release'] in RECORDS:
+                key, caption = RECORDS[row['release']]
+                record = f' <a class="ref" href="#record-{key}">{esc(caption)}</a>'
             cards.append('''<li data-cut="{cut}" data-usd="{usd}">
   <a class="ref" href="{archive}" aria-label="{brand} design archive for {release}">{brand}<small lang="zh-Hans">{brand_search}</small></a>
   <div><strong>{release}</strong><small lang="zh-Hans">{archive_search}</small></div>
   <a class="ref" href="{url}" aria-label="{option}, M, ${usd} · {brand} {release}">{option}<small>M · ${usd} <span aria-hidden="true">↗</span></small></a>
-  <p>{note}</p>
-</li>'''.format(**{k:esc(str(v)) for k,v in row.items()}))
+  <p>{note}{record}</p>
+</li>'''.format(record=record, **{k:esc(str(v)) for k,v in row.items()}))
     html = f'''<section class="wrap reference" id="dress-labels" aria-labelledby="labels-title">
   <p class="kicker">Dress finder</p>
   <h2 id="labels-title">{TITLE}</h2>
-  <p>{SUMMARY}</p>
+  <p>{SUMMARY} <a class="ref" href="#attribution">Check NyaNya and Infanta against published records</a></p>
   <div id="label-tools" hidden>
     <label>Brand or dress<input type="search" id="label-query" placeholder="Try Ghost Jellyfish or 幽灵水母" autocomplete="off"></label>
     <label>Cut<select id="label-cut"><option value="">All cuts</option><option value="OP">One-piece (OP)</option><option value="JSK">Jumper skirt (JSK)</option><option>Pinafore</option></select></label>
