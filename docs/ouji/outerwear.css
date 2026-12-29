@@ -1,0 +1,41 @@
+#aristocrat {padding-block:clamp(42px,5vw,72px);border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums}
+#aristocrat h2 {max-width:23em}
+#aristocrat>p:not(.kicker) {max-width:85ch}
+#layer-tool {margin-top:26px;border:1px solid var(--line);border-radius:14px;background:#fffcf8}
+.layer-row,.layer-advice {display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+.layer-panel {display:grid;grid-template-columns:minmax(0,1fr) 7rem;grid-template-rows:auto 1fr;gap:12px;padding:clamp(18px,2.4vw,32px);min-width:0}
+.layer-panel+.layer-panel {border-left:1px solid var(--line)}
+.layer-panel label {font-weight:500;min-width:0}
+.layer-panel select {display:block;width:100%;min-width:0;min-height:46px;margin-top:6px;font:inherit;font-weight:400;background:white;color:var(--ink);padding:7px;border:1px solid var(--muted);border-radius:5px}
+.layer-choice {grid-column:1/-1;display:flex;flex-direction:column;align-items:flex-start}
+.layer-brand,.layer-list p,.layer-note {color:var(--muted);font-size:16px}
+.layer-brand {margin:6px 0}
+.layer-facts {display:flex;flex-wrap:wrap;gap:2px 16px}
+.layer-facts span {white-space:nowrap}
+.layer-choice .ref,.layer-download,.layer-list a {display:inline-flex;align-items:center;min-height:44px}
+.layer-choice .layer-facts {margin-bottom:7px}
+.layer-choice .ref {margin-top:auto}
+.layer-sum {background:var(--soft);border-radius:0 0 14px 14px;display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;justify-content:space-between;border-top:1px solid var(--line);padding:14px clamp(18px,2.4vw,32px)}
+.layer-sum output {font:clamp(23px,2.25vw,31px)/1.35 Georgia,serif;color:var(--rose)}
+.layer-advice {gap:5%}
+.layer-advice h3,.layer-list h3 {font-size:clamp(24px,2.2vw,29px)}
+.layer-list p {margin:0 0 6px}
+.layer-list ul {margin:0;padding:0}
+.layer-list li {display:grid;grid-template-columns:minmax(150px,21%) 1fr;align-items:center;border-top:1px solid var(--line);padding:4px 0}
+.layer-list a {width:fit-content}
+.layer-download {margin-top:12px}
+@media(max-width:1040px) and (min-width:801px),(max-width:520px) {
+  .layer-panel {grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto 1fr}
+  .layer-panel select {font-size:16px}
+}
+@media(max-width:800px){
+  .layer-row,.layer-advice {grid-template-columns:minmax(0,1fr);gap:0}
+  .layer-panel+.layer-panel {border-left:0;border-top:1px solid var(--line)}
+  .layer-advice h3 {margin-top:24px}
+  .layer-advice p {margin-bottom:0}
+  #aristocrat .layer-note {margin-top:24px}
+}
+@media(max-width:620px){
+  .layer-list li {display:block;padding:3px 0 15px}
+  .layer-facts {gap:4px 12px;font-size:16px}
+}

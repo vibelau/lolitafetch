@@ -3,6 +3,7 @@ import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import estimate from './docs/calculator.js'
 import matchesShirt from './docs/ouji/shirts.js'
+import pairTotal from './docs/ouji/outerwear.js'
 import compareSet from './docs/ouji/sets.js'
 import matchesLabel from './docs/labels.js'
 import matchesShorts from './docs/ouji/shorts.js'
@@ -328,13 +329,71 @@ test('a coat without the blouse or pants, a tie, and unsupported prices',()=>{
   for (const bad of [NaN,Infinity,-1,50.3,0,'42'])assert.throws(()=>compareSet(79,[bad]),RangeError)
 })
 
+test('Gothic Aristocrat chart matches the 35 variant links, sizes and prices in all formats', () => {
+  const read = f => readFileSync('docs/'+f,'utf8')
+  const x = JSON.parse(read('lolitafetch.json')).ouji_guide.outerwear
+  const html = read('ouji/index.html')
+  const md = read('ouji/index.md')
+  const graph = JSON.parse(html.split('<script type="application/ld+json">')[1].split('</script>')[0])['@graph']
+  const dataset = graph.find(r=>r['@id']===x.url)
+  assert.equal(x.url,'https://vibelau.github.io/lolitafetch/ouji/#aristocrat')
+  assert.equal(dataset.distribution.contentUrl,x.csv)
+  assert.equal(dataset.isBasedOn.length,7)
+  assert.equal(dataset.temporalCoverage,x.observed)
+  assert.equal(x.current_offer,false)
+  assert.equal(x.shipping_included,false)
+  assert.ok(read('index.html').includes('href="ouji/#aristocrat"') && html.includes('href="#aristocrat"'))
+  for (const name of ['llms.txt','llms-full.txt','index.md']) assert.ok(read(name).includes(x.csv))
+  const section = html.split('<section id="aristocrat"')[1].split('</section>')[0]
+  const list = section.split('<details id="coat-charts">')[1].split('</details>')[0]
+  const csv = read('ouji/'+x.csv.split('/').at(-1)).trim().split('\n')
+  const dims = csv.shift().split(',').slice(9,-1).map(d=>d.replace('_cm',''))
+  assert.equal(csv.length,35)
+  assert.equal(new Set(x.options.map(t=>t.variant)).size,35)
+  assert.equal(x.options.length,35)
+  assert.equal(list.split('<li ').length-1,35)
+  let n = 0
+  for (const [i,r] of x.options.entries()) {
+    assert.equal(new URL(r.url).search,'?variant='+r.variant)
+    assert.ok(graph[1].citation.includes(r.url) && dataset.isBasedOn.includes(r.url.split('?')[0]))
+    const line = list.split('<li ').find(row=>row.includes(r.url)).split('</li>')[0]
+    assert.ok(line.includes('data-size="'+r.size+'"') && line.includes('data-price="'+r.usd+'"'))
+    assert.ok(md.includes('['+r.cut+']('+r.url+') | $'+r.usd+' |'))
+    assert.deepEqual(csv[i].split(','),[x.observed,'US',r.brand,r.style,r.garment,r.size,r.cut,r.option,String(r.usd),...dims.map(k=>r.cm[k]||''),r.url])
+    for (const [field,v] of Object.entries(r.cm)) {
+      const name=({shoulder:'Shoulders',front:'Front length',back:'Back length'})[field] || field[0].toUpperCase()+field.slice(1)
+      assert.ok(line.includes('<span>'+name+' '+v.replace('-','–')+'</span>'))
+      n++
+    }
+  }
+  assert.equal(n,148)
+})
+test('coats and trousers stay independent when the matching size is absent', () => {
+  const comparison = JSON.parse(readFileSync('docs/lolitafetch.json','utf8')).ouji_guide.outerwear
+  const rows = comparison.options
+  const picks = (name,kind,size) => rows.find(r=>r.style.includes(name) && r.kind===kind && r.size===size)
+  const price = (name,bottom,size) => pairTotal([picks(name,'outerwear',size)?.usd,picks(bottom,'trousers',size)?.usd])
+  assert.equal(price('Murky','Red and Black','M'),119)
+  assert.equal(price('Sorcerer','Sorcerer','S'),86)
+  assert.equal(price('Sorcerer','Sorcerer','M'),null)
+  assert.equal(price('Sorcerer','Red and Black','M'),72)
+  assert.equal(pairTotal([0,29]),null)
+  const [long,short] = ['Murky','Sea of Hope'].map(name=>picks(name,'outerwear','M').cm)
+  assert.equal(long.length-short.length,27)
+  assert.equal(short.chest-long.chest,4)
+  const m = rows.filter(r=>r.style==='Black and Blue' && r.size==='M')
+  assert.deepEqual(m.map(r=>r.cut),['M','M (Men)'])
+  assert.deepEqual(m.map(r=>r.cm.chest),['91','99'])
+  assert.deepEqual(rows.filter(r=>r.style==='Lost Alice').map(r=>r.usd),Array(8).fill(108))
+})
 test('all 30 shirt options and 148 measurements are available without scripts', () => {
   const read = name => readFileSync('docs/'+name, 'utf8')
   const {shirts} = JSON.parse(read('lolitafetch.json')).ouji_guide
   const page = read('ouji/index.html')
   const article = JSON.parse(page.split('<script type="application/ld+json">')[1].split('</script>')[0])['@graph'][1]
   const dataset = JSON.parse(page.split('<script type="application/ld+json">')[1].split('</script>')[0])['@graph'].find(n=>n['@type']==='Dataset')
-  assert.deepEqual(article.hasPart.map(x=>x['@id']),[dataset['@id'],JSON.parse(read('lolitafetch.json')).ouji_guide.shorts.url])
+  const guide = JSON.parse(read('lolitafetch.json')).ouji_guide
+  assert.deepEqual(article.hasPart.map(x=>x['@id']),[dataset['@id'],guide.shorts.url,guide.outerwear.url])
   // The surrounding Article is not a parent dataset in Google Dataset Search.
   assert.equal(dataset.isPartOf,undefined)
   assert.equal(dataset['@id'],shirts.url)

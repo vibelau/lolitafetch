@@ -159,6 +159,7 @@ def chapter(slug, heading, label, rows):
     if slug == "delivery":
         items += '<div><dt>After delivery</dt><dd><a class="ref" href="#returns">Find the return window for one or more parcels, exchange costs and refund timing →</a></dd></div>'
     if slug == "designers":
+        items += '<div><dt>Gothic Aristocrat coats and trousers</dt><dd>See how a 125 cm Immortal Thorn coat compares with a short Princess Chronicles jacket. <a class="ref" href="ouji/#aristocrat">Choose two pieces and compare sizes →</a></dd></div>'
         items += '<div><dt>Is the whole Ouji set worth it?</dt><dd>Keep just the pieces you need and compare their total with the price of the set. <a class="ref" href="ouji/#set-cost">Compare 15 outfits in size M →</a></dd></div>'
         items += '<div><dt>Compare Ouji options</dt><dd>See how a waist cincher and shorts can fit differently in the same size. <a class="ref" href="ouji/">Three Ouji brands and their size charts →</a><a class="ref" href="ouji/#neckwear">Buy a jabot or brooch separately and check which shirts include one →</a></dd></div>'
     if slug == "fit":
@@ -205,6 +206,8 @@ md = f"""# LolitaFetch
 {ouji.intro} [Compare garments and measurements in Markdown]({site}ouji/index.md)
 
 [Ouji shorts size finder]({site}ouji/#shorts) · Compare 36 options across nine Princess Chronicles designs. [Download waist, hips, length and US prices]({facts['ouji_guide']['shorts']['csv']})
+
+[Gothic Aristocrat coats and trousers]({site}ouji/#aristocrat) · Compare Immortal Thorn and Princess Chronicles and price two pieces in different sizes. [Download all 35 options]({facts['ouji_guide']['outerwear']['csv']})
 
 [Ouji headwear]({site}ouji/#headwear) · Check a 56–58 cm beret, a clip-on crown and the brim widths and heights of seven hats.
 
@@ -276,6 +279,7 @@ This first-party guide covers catalogue shopping, external sourcing, fit, price 
 - [Ouji clothing comparison]({site}ouji/index.md): Two S–2XL garment charts, a tailcoat and a cape sold separately or in a set.
 - [Ouji shorts size finder]({site}ouji/#shorts) · Nine designs with 36 options. [Garment measurements in cm and inches and dated US prices]({facts['ouji_guide']['shorts']['csv']}).
 - [Ouji headwear]({site}ouji/#headwear) · Beret fit in inches or cm, crown attachment and seven hats by brim width and height.
+- [Gothic Aristocrat coats and trousers]({site}ouji/#aristocrat) · Choose a coat, jacket or long vest to wear with trousers. [Measurements and dated US prices for 35 options]({facts['ouji_guide']['outerwear']['csv']}).
 - [Ouji jabots and brooches]({site}ouji/#neckwear) · Compare individual pieces with a shirt that includes a detachable jabot.
 - [Ouji set calculator]({site}ouji/#set-cost) · Compare the parts you need against a full set. [Size M prices for 15 outfits]({facts['ouji_guide']['set_prices']['csv']}).
 - [Ouji shirt size finder]({site}ouji/#shirts) · Seven shirts from XS to 2XL, with 30 specific options and [measurements in cm and inches]({facts['ouji_guide']['shirts']['csv']}).

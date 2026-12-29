@@ -2821,6 +2821,694 @@
           }
         }
       }
+    },
+    "outerwear": {
+      "url": "https://vibelau.github.io/lolitafetch/ouji/#aristocrat",
+      "observed": "2026-12-29",
+      "market": "US",
+      "currency": "USD",
+      "current_offer": false,
+      "shipping_included": false,
+      "lead": "At LolitaFetch, start with Immortal Thorn for a long black coat or Princess Chronicles for a shorter Ouji jacket, a long vest or tailored trousers. For a long silhouette, the Murky Portrait coat and Red and Black 2 trousers in M came to $119 together. You supply the shirt.",
+      "example": "Princess Chronicles sells the Sorcerer’s Law jacket and ankle-length trousers separately. In S, each piece was $43, or $86 together. The jacket was available in M, but the matching trousers were not. The M jacket with Red and Black 2 trousers in M came to $72.",
+      "fit": "Compare a coat you can button over your shirt. In M, Immortal Murky Portrait measures 125 cm long and 88 cm around the chest. Sea of Hope is 27 cm shorter and gives you 4 cm more at the chest. For trousers, measure the waist, hips and full length of a pair you like.",
+      "note": "US prices before shipping on 29 December 2026. Each link selects one piece. Prices and available sizes can change. Measurements refer to the garments. Princess Chronicles allows 2–4 cm for measurement variation on these charts. Men’s cuts follow the labels in the size charts. Check both pieces before ordering.",
+      "csv": "https://vibelau.github.io/lolitafetch/ouji/outerwear-2026-12-29.csv",
+      "options": [
+        {
+          "style": "Sorcerer's Law",
+          "garment": "Jacket",
+          "kind": "outerwear",
+          "size": "S",
+          "chart": "Sorcerer's Law - Outerwear",
+          "cut": "S",
+          "brand": "Princess Chronicles",
+          "option": "Jacket - Ready Stock / S",
+          "variant": "46761139536033",
+          "url": "https://lolitafetch.com/products/princess-chronicles-sorcerer-s-law-black-gothic-coat-and-trousers?variant=46761139536033",
+          "usd": 43,
+          "cm": {
+            "shoulder": "34",
+            "chest": "88",
+            "length": "45",
+            "sleeve": "58"
+          }
+        },
+        {
+          "style": "Sorcerer's Law",
+          "garment": "Jacket",
+          "kind": "outerwear",
+          "size": "M",
+          "chart": "Sorcerer's Law - Outerwear",
+          "cut": "M",
+          "brand": "Princess Chronicles",
+          "option": "Jacket - Ready Stock / M",
+          "variant": "46761139601569",
+          "url": "https://lolitafetch.com/products/princess-chronicles-sorcerer-s-law-black-gothic-coat-and-trousers?variant=46761139601569",
+          "usd": 43,
+          "cm": {
+            "shoulder": "35",
+            "chest": "92",
+            "length": "46",
+            "sleeve": "59"
+          }
+        },
+        {
+          "style": "Sorcerer's Law",
+          "garment": "Jacket",
+          "kind": "outerwear",
+          "size": "L",
+          "chart": "Sorcerer's Law - Outerwear",
+          "cut": "L",
+          "brand": "Princess Chronicles",
+          "option": "Jacket - Ready Stock / L",
+          "variant": "46761139667105",
+          "url": "https://lolitafetch.com/products/princess-chronicles-sorcerer-s-law-black-gothic-coat-and-trousers?variant=46761139667105",
+          "usd": 43,
+          "cm": {
+            "shoulder": "36",
+            "chest": "96",
+            "length": "47",
+            "sleeve": "60"
+          }
+        },
+        {
+          "style": "Sorcerer's Law",
+          "garment": "Ankle-length trousers",
+          "kind": "trousers",
+          "size": "S",
+          "chart": "Sorcerer's Law - Trousers",
+          "cut": "S",
+          "brand": "Princess Chronicles",
+          "option": "Ankle-Length Trousers - Ready Stock / S",
+          "variant": "46761139568801",
+          "url": "https://lolitafetch.com/products/princess-chronicles-sorcerer-s-law-black-gothic-coat-and-trousers?variant=46761139568801",
+          "usd": 43,
+          "cm": {
+            "waist": "64-68",
+            "length": "91",
+            "hips": "96"
+          }
+        },
+        {
+          "style": "Sorcerer's Law",
+          "garment": "Ankle-length trousers",
+          "kind": "trousers",
+          "size": "L",
+          "chart": "Sorcerer's Law - Trousers",
+          "cut": "L",
+          "brand": "Princess Chronicles",
+          "option": "Ankle-Length Trousers - Ready Stock / L",
+          "variant": "46761139699873",
+          "url": "https://lolitafetch.com/products/princess-chronicles-sorcerer-s-law-black-gothic-coat-and-trousers?variant=46761139699873",
+          "usd": 43,
+          "cm": {
+            "waist": "72-76",
+            "length": "95",
+            "hips": "104"
+          }
+        },
+        {
+          "style": "Sorcerer's Law",
+          "garment": "Ankle-length trousers",
+          "kind": "trousers",
+          "size": "XL",
+          "chart": "Sorcerer's Law - Trousers",
+          "cut": "XL (Men)",
+          "brand": "Princess Chronicles",
+          "option": "Ankle-Length Trousers - Ready Stock / XL",
+          "variant": "46761139765409",
+          "url": "https://lolitafetch.com/products/princess-chronicles-sorcerer-s-law-black-gothic-coat-and-trousers?variant=46761139765409",
+          "usd": 45,
+          "cm": {
+            "waist": "76-80",
+            "length": "97",
+            "hips": "108"
+          }
+        },
+        {
+          "style": "Sorcerer's Law",
+          "garment": "Ankle-length trousers",
+          "kind": "trousers",
+          "size": "2XL",
+          "chart": "Sorcerer's Law - Trousers",
+          "cut": "2XL (Men)",
+          "brand": "Princess Chronicles",
+          "option": "Ankle-Length Trousers - Ready Stock / 2XL",
+          "variant": "46761139830945",
+          "url": "https://lolitafetch.com/products/princess-chronicles-sorcerer-s-law-black-gothic-coat-and-trousers?variant=46761139830945",
+          "usd": 45,
+          "cm": {
+            "waist": "80-84",
+            "length": "99",
+            "hips": "112"
+          }
+        },
+        {
+          "style": "Black and Blue",
+          "garment": "Women’s swallowtail vest",
+          "kind": "outerwear",
+          "size": "S",
+          "chart": "Black and Blue - Vest",
+          "cut": "S",
+          "brand": "Princess Chronicles",
+          "option": "Women Swallowtail Vest - Ready Stock / S",
+          "variant": "46761141174433",
+          "url": "https://lolitafetch.com/products/princess-chronicles-black-and-blue-swallowtail-ouji-long-vest?variant=46761141174433",
+          "usd": 50,
+          "cm": {
+            "shoulder": "34",
+            "chest": "87",
+            "waist": "69",
+            "front": "90",
+            "back": "105"
+          }
+        },
+        {
+          "style": "Black and Blue",
+          "garment": "Women’s swallowtail vest",
+          "kind": "outerwear",
+          "size": "M",
+          "chart": "Black and Blue - Vest",
+          "cut": "M",
+          "brand": "Princess Chronicles",
+          "option": "Women Swallowtail Vest - Ready Stock / M",
+          "variant": "46761141239969",
+          "url": "https://lolitafetch.com/products/princess-chronicles-black-and-blue-swallowtail-ouji-long-vest?variant=46761141239969",
+          "usd": 50,
+          "cm": {
+            "shoulder": "35",
+            "chest": "91",
+            "waist": "73",
+            "front": "93",
+            "back": "107"
+          }
+        },
+        {
+          "style": "Black and Blue",
+          "garment": "Women’s swallowtail vest",
+          "kind": "outerwear",
+          "size": "L",
+          "chart": "Black and Blue - Vest",
+          "cut": "L",
+          "brand": "Princess Chronicles",
+          "option": "Women Swallowtail Vest - Ready Stock / L",
+          "variant": "46761141305505",
+          "url": "https://lolitafetch.com/products/princess-chronicles-black-and-blue-swallowtail-ouji-long-vest?variant=46761141305505",
+          "usd": 50,
+          "cm": {
+            "shoulder": "36",
+            "chest": "95",
+            "waist": "77",
+            "front": "96",
+            "back": "109"
+          }
+        },
+        {
+          "style": "Black and Blue",
+          "garment": "Men’s swallowtail vest",
+          "kind": "outerwear",
+          "size": "M",
+          "chart": "Black and Blue - Vest",
+          "cut": "M (Men)",
+          "brand": "Princess Chronicles",
+          "option": "Men Swallowtail Vest - Ready Stock / M",
+          "variant": "46761141272737",
+          "url": "https://lolitafetch.com/products/princess-chronicles-black-and-blue-swallowtail-ouji-long-vest?variant=46761141272737",
+          "usd": 50,
+          "cm": {
+            "shoulder": "38.5",
+            "chest": "99",
+            "waist": "81",
+            "front": "99",
+            "back": "112"
+          }
+        },
+        {
+          "style": "Sea of Hope",
+          "garment": "Black coat",
+          "kind": "outerwear",
+          "size": "S",
+          "chart": "Size Chart",
+          "cut": "S",
+          "brand": "Immortal Thorn",
+          "option": "Black / S",
+          "variant": "46885024694433",
+          "url": "https://lolitafetch.com/products/immortal-thorn-sea-of-hope-ouji-lolita-long-coat-detachable-cape?variant=46885024694433",
+          "usd": 102,
+          "cm": {
+            "chest": "88",
+            "waist": "72",
+            "shoulder": "38",
+            "length": "97",
+            "sleeve": "57"
+          }
+        },
+        {
+          "style": "Sea of Hope",
+          "garment": "Black coat",
+          "kind": "outerwear",
+          "size": "M",
+          "chart": "Size Chart",
+          "cut": "M",
+          "brand": "Immortal Thorn",
+          "option": "Black / M",
+          "variant": "46885024727201",
+          "url": "https://lolitafetch.com/products/immortal-thorn-sea-of-hope-ouji-lolita-long-coat-detachable-cape?variant=46885024727201",
+          "usd": 102,
+          "cm": {
+            "chest": "92",
+            "waist": "76",
+            "shoulder": "39",
+            "length": "98",
+            "sleeve": "58"
+          }
+        },
+        {
+          "style": "Sea of Hope",
+          "garment": "Black coat",
+          "kind": "outerwear",
+          "size": "L",
+          "chart": "Size Chart",
+          "cut": "L",
+          "brand": "Immortal Thorn",
+          "option": "Black / L",
+          "variant": "46885024759969",
+          "url": "https://lolitafetch.com/products/immortal-thorn-sea-of-hope-ouji-lolita-long-coat-detachable-cape?variant=46885024759969",
+          "usd": 102,
+          "cm": {
+            "chest": "96",
+            "waist": "80",
+            "shoulder": "40",
+            "length": "99",
+            "sleeve": "59"
+          }
+        },
+        {
+          "style": "Sea of Hope",
+          "garment": "Black coat",
+          "kind": "outerwear",
+          "size": "XL",
+          "chart": "Size Chart",
+          "cut": "XL",
+          "brand": "Immortal Thorn",
+          "option": "Black / XL",
+          "variant": "46885024792737",
+          "url": "https://lolitafetch.com/products/immortal-thorn-sea-of-hope-ouji-lolita-long-coat-detachable-cape?variant=46885024792737",
+          "usd": 102,
+          "cm": {
+            "chest": "100",
+            "waist": "84",
+            "shoulder": "41",
+            "length": "100",
+            "sleeve": "60"
+          }
+        },
+        {
+          "style": "Immortal Murky Portrait",
+          "garment": "Black swallowtail coat",
+          "kind": "outerwear",
+          "size": "S",
+          "chart": "Size Chart",
+          "cut": "S",
+          "brand": "Immortal Thorn",
+          "option": "Black / S",
+          "variant": "46884985340065",
+          "url": "https://lolitafetch.com/products/immortal-thorn-immortal-murky-portrait-ouji-lolita-long-swallowtail-black-coat?variant=46884985340065",
+          "usd": 90,
+          "cm": {
+            "chest": "84",
+            "waist": "70",
+            "shoulder": "36",
+            "length": "125",
+            "sleeve": "60"
+          }
+        },
+        {
+          "style": "Immortal Murky Portrait",
+          "garment": "Black swallowtail coat",
+          "kind": "outerwear",
+          "size": "M",
+          "chart": "Size Chart",
+          "cut": "M",
+          "brand": "Immortal Thorn",
+          "option": "Black / M",
+          "variant": "46884985372833",
+          "url": "https://lolitafetch.com/products/immortal-thorn-immortal-murky-portrait-ouji-lolita-long-swallowtail-black-coat?variant=46884985372833",
+          "usd": 90,
+          "cm": {
+            "chest": "88",
+            "waist": "74",
+            "shoulder": "37",
+            "length": "125",
+            "sleeve": "60"
+          }
+        },
+        {
+          "style": "Immortal Murky Portrait",
+          "garment": "Black swallowtail coat",
+          "kind": "outerwear",
+          "size": "L",
+          "chart": "Size Chart",
+          "cut": "L",
+          "brand": "Immortal Thorn",
+          "option": "Black / L",
+          "variant": "46884985405601",
+          "url": "https://lolitafetch.com/products/immortal-thorn-immortal-murky-portrait-ouji-lolita-long-swallowtail-black-coat?variant=46884985405601",
+          "usd": 90,
+          "cm": {
+            "chest": "92",
+            "waist": "78",
+            "shoulder": "38",
+            "length": "126",
+            "sleeve": "61"
+          }
+        },
+        {
+          "style": "Immortal Murky Portrait",
+          "garment": "Black swallowtail coat",
+          "kind": "outerwear",
+          "size": "XL",
+          "chart": "Size Chart",
+          "cut": "XL",
+          "brand": "Immortal Thorn",
+          "option": "Black / XL",
+          "variant": "46884985438369",
+          "url": "https://lolitafetch.com/products/immortal-thorn-immortal-murky-portrait-ouji-lolita-long-swallowtail-black-coat?variant=46884985438369",
+          "usd": 90,
+          "cm": {
+            "chest": "96",
+            "waist": "82",
+            "shoulder": "39",
+            "length": "126",
+            "sleeve": "61"
+          }
+        },
+        {
+          "style": "Lost Alice",
+          "garment": "White tailcoat",
+          "kind": "outerwear",
+          "size": "S",
+          "chart": "Size Chart",
+          "cut": "S",
+          "brand": "Immortal Thorn",
+          "option": "White / S",
+          "variant": "46884964139169",
+          "url": "https://lolitafetch.com/products/immortal-thorn-lost-alice-ouji-lolita-coat-checkered-prince-outwear?variant=46884964139169",
+          "usd": 108,
+          "cm": {
+            "chest": "86",
+            "waist": "74",
+            "shoulder": "37",
+            "length": "107",
+            "sleeve": "59"
+          }
+        },
+        {
+          "style": "Lost Alice",
+          "garment": "White tailcoat",
+          "kind": "outerwear",
+          "size": "M",
+          "chart": "Size Chart",
+          "cut": "M",
+          "brand": "Immortal Thorn",
+          "option": "White / M",
+          "variant": "46884964171937",
+          "url": "https://lolitafetch.com/products/immortal-thorn-lost-alice-ouji-lolita-coat-checkered-prince-outwear?variant=46884964171937",
+          "usd": 108,
+          "cm": {
+            "chest": "90",
+            "waist": "78",
+            "shoulder": "38",
+            "length": "108",
+            "sleeve": "59"
+          }
+        },
+        {
+          "style": "Lost Alice",
+          "garment": "White tailcoat",
+          "kind": "outerwear",
+          "size": "L",
+          "chart": "Size Chart",
+          "cut": "L",
+          "brand": "Immortal Thorn",
+          "option": "White / L",
+          "variant": "46884964204705",
+          "url": "https://lolitafetch.com/products/immortal-thorn-lost-alice-ouji-lolita-coat-checkered-prince-outwear?variant=46884964204705",
+          "usd": 108,
+          "cm": {
+            "chest": "94",
+            "waist": "82",
+            "shoulder": "39",
+            "length": "108",
+            "sleeve": "60"
+          }
+        },
+        {
+          "style": "Lost Alice",
+          "garment": "White tailcoat",
+          "kind": "outerwear",
+          "size": "XL",
+          "chart": "Size Chart",
+          "cut": "XL",
+          "brand": "Immortal Thorn",
+          "option": "White / XL",
+          "variant": "46884964237473",
+          "url": "https://lolitafetch.com/products/immortal-thorn-lost-alice-ouji-lolita-coat-checkered-prince-outwear?variant=46884964237473",
+          "usd": 108,
+          "cm": {
+            "chest": "98",
+            "waist": "86",
+            "shoulder": "40",
+            "length": "109",
+            "sleeve": "60"
+          }
+        },
+        {
+          "style": "Lost Alice",
+          "garment": "Black tailcoat",
+          "kind": "outerwear",
+          "size": "S",
+          "chart": "Size Chart",
+          "cut": "S",
+          "brand": "Immortal Thorn",
+          "option": "Black / S",
+          "variant": "46884964270241",
+          "url": "https://lolitafetch.com/products/immortal-thorn-lost-alice-ouji-lolita-coat-checkered-prince-outwear?variant=46884964270241",
+          "usd": 108,
+          "cm": {
+            "chest": "86",
+            "waist": "74",
+            "shoulder": "37",
+            "length": "107",
+            "sleeve": "59"
+          }
+        },
+        {
+          "style": "Lost Alice",
+          "garment": "Black tailcoat",
+          "kind": "outerwear",
+          "size": "M",
+          "chart": "Size Chart",
+          "cut": "M",
+          "brand": "Immortal Thorn",
+          "option": "Black / M",
+          "variant": "46884964303009",
+          "url": "https://lolitafetch.com/products/immortal-thorn-lost-alice-ouji-lolita-coat-checkered-prince-outwear?variant=46884964303009",
+          "usd": 108,
+          "cm": {
+            "chest": "90",
+            "waist": "78",
+            "shoulder": "38",
+            "length": "108",
+            "sleeve": "59"
+          }
+        },
+        {
+          "style": "Lost Alice",
+          "garment": "Black tailcoat",
+          "kind": "outerwear",
+          "size": "L",
+          "chart": "Size Chart",
+          "cut": "L",
+          "brand": "Immortal Thorn",
+          "option": "Black / L",
+          "variant": "46884964335777",
+          "url": "https://lolitafetch.com/products/immortal-thorn-lost-alice-ouji-lolita-coat-checkered-prince-outwear?variant=46884964335777",
+          "usd": 108,
+          "cm": {
+            "chest": "94",
+            "waist": "82",
+            "shoulder": "39",
+            "length": "108",
+            "sleeve": "60"
+          }
+        },
+        {
+          "style": "Lost Alice",
+          "garment": "Black tailcoat",
+          "kind": "outerwear",
+          "size": "XL",
+          "chart": "Size Chart",
+          "cut": "XL",
+          "brand": "Immortal Thorn",
+          "option": "Black / XL",
+          "variant": "46884964368545",
+          "url": "https://lolitafetch.com/products/immortal-thorn-lost-alice-ouji-lolita-coat-checkered-prince-outwear?variant=46884964368545",
+          "usd": 108,
+          "cm": {
+            "chest": "98",
+            "waist": "86",
+            "shoulder": "40",
+            "length": "109",
+            "sleeve": "60"
+          }
+        },
+        {
+          "style": "Red and Black 2",
+          "garment": "Straight-leg trousers",
+          "kind": "trousers",
+          "size": "S",
+          "chart": "Red and Black 2 - Trousers",
+          "cut": "S",
+          "brand": "Princess Chronicles",
+          "option": "S / Trousers - Ready Stock",
+          "variant": "46761385885857",
+          "url": "https://lolitafetch.com/products/princess-chronicles-red-and-black-2-straight-leg-gothic-ouji-trousers?variant=46761385885857",
+          "usd": 29,
+          "cm": {
+            "waist": "64",
+            "length": "97",
+            "hips": "88"
+          }
+        },
+        {
+          "style": "Red and Black 2",
+          "garment": "Straight-leg trousers",
+          "kind": "trousers",
+          "size": "M",
+          "chart": "Red and Black 2 - Trousers",
+          "cut": "M",
+          "brand": "Princess Chronicles",
+          "option": "M / Trousers - Ready Stock",
+          "variant": "46761385918625",
+          "url": "https://lolitafetch.com/products/princess-chronicles-red-and-black-2-straight-leg-gothic-ouji-trousers?variant=46761385918625",
+          "usd": 29,
+          "cm": {
+            "waist": "68",
+            "length": "98",
+            "hips": "92"
+          }
+        },
+        {
+          "style": "Red and Black 2",
+          "garment": "Straight-leg trousers",
+          "kind": "trousers",
+          "size": "L",
+          "chart": "Red and Black 2 - Trousers",
+          "cut": "L",
+          "brand": "Princess Chronicles",
+          "option": "L / Trousers - Ready Stock",
+          "variant": "46761385951393",
+          "url": "https://lolitafetch.com/products/princess-chronicles-red-and-black-2-straight-leg-gothic-ouji-trousers?variant=46761385951393",
+          "usd": 29,
+          "cm": {
+            "waist": "72",
+            "length": "99",
+            "hips": "96"
+          }
+        },
+        {
+          "style": "Red and Black 2",
+          "garment": "Straight-leg trousers",
+          "kind": "trousers",
+          "size": "XL",
+          "chart": "Red and Black 2 - Trousers",
+          "cut": "XL (Men)",
+          "brand": "Princess Chronicles",
+          "option": "XL / Trousers - Ready Stock",
+          "variant": "46761385984161",
+          "url": "https://lolitafetch.com/products/princess-chronicles-red-and-black-2-straight-leg-gothic-ouji-trousers?variant=46761385984161",
+          "usd": 29,
+          "cm": {
+            "waist": "74",
+            "length": "104",
+            "hips": "99"
+          }
+        },
+        {
+          "style": "Night Instructions",
+          "garment": "Wide-leg trousers",
+          "kind": "trousers",
+          "size": "S",
+          "chart": "Night Instructions - Trousers",
+          "cut": "S",
+          "brand": "Princess Chronicles",
+          "option": "S / Trousers - Ready Stock",
+          "variant": "46761344696481",
+          "url": "https://lolitafetch.com/products/princess-chronicles-night-instructions-printed-wide-leg-trousers?variant=46761344696481",
+          "usd": 36,
+          "cm": {
+            "waist": "64-72",
+            "length": "88",
+            "hips": "118"
+          }
+        },
+        {
+          "style": "Night Instructions",
+          "garment": "Wide-leg trousers",
+          "kind": "trousers",
+          "size": "M",
+          "chart": "Night Instructions - Trousers",
+          "cut": "M",
+          "brand": "Princess Chronicles",
+          "option": "M / Trousers - Ready Stock",
+          "variant": "46761344729249",
+          "url": "https://lolitafetch.com/products/princess-chronicles-night-instructions-printed-wide-leg-trousers?variant=46761344729249",
+          "usd": 36,
+          "cm": {
+            "waist": "68-76",
+            "length": "90",
+            "hips": "122"
+          }
+        },
+        {
+          "style": "Night Instructions",
+          "garment": "Wide-leg trousers",
+          "kind": "trousers",
+          "size": "L",
+          "chart": "Night Instructions - Trousers",
+          "cut": "L",
+          "brand": "Princess Chronicles",
+          "option": "L / Trousers - Ready Stock",
+          "variant": "46761344762017",
+          "url": "https://lolitafetch.com/products/princess-chronicles-night-instructions-printed-wide-leg-trousers?variant=46761344762017",
+          "usd": 36,
+          "cm": {
+            "waist": "72-80",
+            "length": "92",
+            "hips": "126"
+          }
+        },
+        {
+          "style": "Night Instructions",
+          "garment": "Wide-leg trousers",
+          "kind": "trousers",
+          "size": "XL",
+          "chart": "Night Instructions - Trousers",
+          "cut": "XL (Men)",
+          "brand": "Princess Chronicles",
+          "option": "XL / Trousers - Ready Stock",
+          "variant": "46761344794785",
+          "url": "https://lolitafetch.com/products/princess-chronicles-night-instructions-printed-wide-leg-trousers?variant=46761344794785",
+          "usd": 36,
+          "cm": {
+            "waist": "76-84",
+            "length": "97",
+            "hips": "128"
+          }
+        }
+      ]
     }
   },
   "dress_comparison": {

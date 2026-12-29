@@ -46,6 +46,103 @@ The black M on the charted listing measures 38 cm across the shoulders and 90 cm
 
 [Lost Alice · black tailcoat in M](https://lolitafetch.com/products/immortal-ouji-lolita-tailcoat-checkered-panels-split-tail?variant=46961413980321) · [Lost Alice · black M with size chart](https://lolitafetch.com/products/immortal-thorn-lost-alice-ouji-lolita-coat-checkered-prince-outwear?variant=46884964303009)
 
+## [Coats and trousers for a Gothic Aristocrat look](https://vibelau.github.io/lolitafetch/ouji/#aristocrat)
+
+At LolitaFetch, start with Immortal Thorn for a long black coat or Princess Chronicles for a shorter Ouji jacket, a long vest or tailored trousers. For a long silhouette, the Murky Portrait coat and Red and Black 2 trousers in M came to $119 together. You supply the shirt.
+
+Princess Chronicles sells the Sorcerer’s Law jacket and ankle-length trousers separately. In S, each piece was $43, or $86 together. The jacket was available in M, but the matching trousers were not. The M jacket with Red and Black 2 trousers in M came to $72.
+
+Compare a coat you can button over your shirt. In M, Immortal Murky Portrait measures 125 cm long and 88 cm around the chest. Sea of Hope is 27 cm shorter and gives you 4 cm more at the chest. For trousers, measure the waist, hips and full length of a pair you like.
+
+US prices before shipping on 29 December 2026. Each link selects one piece. Prices and available sizes can change. Measurements refer to the garments. Princess Chronicles allows 2–4 cm for measurement variation on these charts. Men’s cuts follow the labels in the size charts. Check both pieces before ordering.
+
+[Download the measurements and US prices](https://vibelau.github.io/lolitafetch/ouji/outerwear-2026-12-29.csv)
+
+### Princess Chronicles · Sorcerer's Law · Jacket
+
+| Selected size | USD | Garment measurements in cm |
+| --- | ---: | --- |
+| [S](https://lolitafetch.com/products/princess-chronicles-sorcerer-s-law-black-gothic-coat-and-trousers?variant=46761139536033) | $43 | Chest 88 · Shoulders 34 · Sleeve 58 · Length 45 |
+| [M](https://lolitafetch.com/products/princess-chronicles-sorcerer-s-law-black-gothic-coat-and-trousers?variant=46761139601569) | $43 | Chest 92 · Shoulders 35 · Sleeve 59 · Length 46 |
+| [L](https://lolitafetch.com/products/princess-chronicles-sorcerer-s-law-black-gothic-coat-and-trousers?variant=46761139667105) | $43 | Chest 96 · Shoulders 36 · Sleeve 60 · Length 47 |
+
+### Princess Chronicles · Sorcerer's Law · Ankle-length trousers
+
+| Selected size | USD | Garment measurements in cm |
+| --- | ---: | --- |
+| [S](https://lolitafetch.com/products/princess-chronicles-sorcerer-s-law-black-gothic-coat-and-trousers?variant=46761139568801) | $43 | Waist 64–68 · Hips 96 · Length 91 |
+| [L](https://lolitafetch.com/products/princess-chronicles-sorcerer-s-law-black-gothic-coat-and-trousers?variant=46761139699873) | $43 | Waist 72–76 · Hips 104 · Length 95 |
+| [XL (Men)](https://lolitafetch.com/products/princess-chronicles-sorcerer-s-law-black-gothic-coat-and-trousers?variant=46761139765409) | $45 | Waist 76–80 · Hips 108 · Length 97 |
+| [2XL (Men)](https://lolitafetch.com/products/princess-chronicles-sorcerer-s-law-black-gothic-coat-and-trousers?variant=46761139830945) | $45 | Waist 80–84 · Hips 112 · Length 99 |
+
+### Princess Chronicles · Black and Blue · Women’s swallowtail vest
+
+| Selected size | USD | Garment measurements in cm |
+| --- | ---: | --- |
+| [S](https://lolitafetch.com/products/princess-chronicles-black-and-blue-swallowtail-ouji-long-vest?variant=46761141174433) | $50 | Chest 87 · Waist 69 · Shoulders 34 · Front length 90 · Back length 105 |
+| [M](https://lolitafetch.com/products/princess-chronicles-black-and-blue-swallowtail-ouji-long-vest?variant=46761141239969) | $50 | Chest 91 · Waist 73 · Shoulders 35 · Front length 93 · Back length 107 |
+| [L](https://lolitafetch.com/products/princess-chronicles-black-and-blue-swallowtail-ouji-long-vest?variant=46761141305505) | $50 | Chest 95 · Waist 77 · Shoulders 36 · Front length 96 · Back length 109 |
+
+### Princess Chronicles · Black and Blue · Men’s swallowtail vest
+
+| Selected size | USD | Garment measurements in cm |
+| --- | ---: | --- |
+| [M (Men)](https://lolitafetch.com/products/princess-chronicles-black-and-blue-swallowtail-ouji-long-vest?variant=46761141272737) | $50 | Chest 99 · Waist 81 · Shoulders 38.5 · Front length 99 · Back length 112 |
+
+### Immortal Thorn · Sea of Hope · Black coat
+
+| Selected size | USD | Garment measurements in cm |
+| --- | ---: | --- |
+| [S](https://lolitafetch.com/products/immortal-thorn-sea-of-hope-ouji-lolita-long-coat-detachable-cape?variant=46885024694433) | $102 | Chest 88 · Waist 72 · Shoulders 38 · Sleeve 57 · Length 97 |
+| [M](https://lolitafetch.com/products/immortal-thorn-sea-of-hope-ouji-lolita-long-coat-detachable-cape?variant=46885024727201) | $102 | Chest 92 · Waist 76 · Shoulders 39 · Sleeve 58 · Length 98 |
+| [L](https://lolitafetch.com/products/immortal-thorn-sea-of-hope-ouji-lolita-long-coat-detachable-cape?variant=46885024759969) | $102 | Chest 96 · Waist 80 · Shoulders 40 · Sleeve 59 · Length 99 |
+| [XL](https://lolitafetch.com/products/immortal-thorn-sea-of-hope-ouji-lolita-long-coat-detachable-cape?variant=46885024792737) | $102 | Chest 100 · Waist 84 · Shoulders 41 · Sleeve 60 · Length 100 |
+
+### Immortal Thorn · Immortal Murky Portrait · Black swallowtail coat
+
+| Selected size | USD | Garment measurements in cm |
+| --- | ---: | --- |
+| [S](https://lolitafetch.com/products/immortal-thorn-immortal-murky-portrait-ouji-lolita-long-swallowtail-black-coat?variant=46884985340065) | $90 | Chest 84 · Waist 70 · Shoulders 36 · Sleeve 60 · Length 125 |
+| [M](https://lolitafetch.com/products/immortal-thorn-immortal-murky-portrait-ouji-lolita-long-swallowtail-black-coat?variant=46884985372833) | $90 | Chest 88 · Waist 74 · Shoulders 37 · Sleeve 60 · Length 125 |
+| [L](https://lolitafetch.com/products/immortal-thorn-immortal-murky-portrait-ouji-lolita-long-swallowtail-black-coat?variant=46884985405601) | $90 | Chest 92 · Waist 78 · Shoulders 38 · Sleeve 61 · Length 126 |
+| [XL](https://lolitafetch.com/products/immortal-thorn-immortal-murky-portrait-ouji-lolita-long-swallowtail-black-coat?variant=46884985438369) | $90 | Chest 96 · Waist 82 · Shoulders 39 · Sleeve 61 · Length 126 |
+
+### Immortal Thorn · Lost Alice · White tailcoat
+
+| Selected size | USD | Garment measurements in cm |
+| --- | ---: | --- |
+| [S](https://lolitafetch.com/products/immortal-thorn-lost-alice-ouji-lolita-coat-checkered-prince-outwear?variant=46884964139169) | $108 | Chest 86 · Waist 74 · Shoulders 37 · Sleeve 59 · Length 107 |
+| [M](https://lolitafetch.com/products/immortal-thorn-lost-alice-ouji-lolita-coat-checkered-prince-outwear?variant=46884964171937) | $108 | Chest 90 · Waist 78 · Shoulders 38 · Sleeve 59 · Length 108 |
+| [L](https://lolitafetch.com/products/immortal-thorn-lost-alice-ouji-lolita-coat-checkered-prince-outwear?variant=46884964204705) | $108 | Chest 94 · Waist 82 · Shoulders 39 · Sleeve 60 · Length 108 |
+| [XL](https://lolitafetch.com/products/immortal-thorn-lost-alice-ouji-lolita-coat-checkered-prince-outwear?variant=46884964237473) | $108 | Chest 98 · Waist 86 · Shoulders 40 · Sleeve 60 · Length 109 |
+
+### Immortal Thorn · Lost Alice · Black tailcoat
+
+| Selected size | USD | Garment measurements in cm |
+| --- | ---: | --- |
+| [S](https://lolitafetch.com/products/immortal-thorn-lost-alice-ouji-lolita-coat-checkered-prince-outwear?variant=46884964270241) | $108 | Chest 86 · Waist 74 · Shoulders 37 · Sleeve 59 · Length 107 |
+| [M](https://lolitafetch.com/products/immortal-thorn-lost-alice-ouji-lolita-coat-checkered-prince-outwear?variant=46884964303009) | $108 | Chest 90 · Waist 78 · Shoulders 38 · Sleeve 59 · Length 108 |
+| [L](https://lolitafetch.com/products/immortal-thorn-lost-alice-ouji-lolita-coat-checkered-prince-outwear?variant=46884964335777) | $108 | Chest 94 · Waist 82 · Shoulders 39 · Sleeve 60 · Length 108 |
+| [XL](https://lolitafetch.com/products/immortal-thorn-lost-alice-ouji-lolita-coat-checkered-prince-outwear?variant=46884964368545) | $108 | Chest 98 · Waist 86 · Shoulders 40 · Sleeve 60 · Length 109 |
+
+### Princess Chronicles · Red and Black 2 · Straight-leg trousers
+
+| Selected size | USD | Garment measurements in cm |
+| --- | ---: | --- |
+| [S](https://lolitafetch.com/products/princess-chronicles-red-and-black-2-straight-leg-gothic-ouji-trousers?variant=46761385885857) | $29 | Waist 64 · Hips 88 · Length 97 |
+| [M](https://lolitafetch.com/products/princess-chronicles-red-and-black-2-straight-leg-gothic-ouji-trousers?variant=46761385918625) | $29 | Waist 68 · Hips 92 · Length 98 |
+| [L](https://lolitafetch.com/products/princess-chronicles-red-and-black-2-straight-leg-gothic-ouji-trousers?variant=46761385951393) | $29 | Waist 72 · Hips 96 · Length 99 |
+| [XL (Men)](https://lolitafetch.com/products/princess-chronicles-red-and-black-2-straight-leg-gothic-ouji-trousers?variant=46761385984161) | $29 | Waist 74 · Hips 99 · Length 104 |
+
+### Princess Chronicles · Night Instructions · Wide-leg trousers
+
+| Selected size | USD | Garment measurements in cm |
+| --- | ---: | --- |
+| [S](https://lolitafetch.com/products/princess-chronicles-night-instructions-printed-wide-leg-trousers?variant=46761344696481) | $36 | Waist 64–72 · Hips 118 · Length 88 |
+| [M](https://lolitafetch.com/products/princess-chronicles-night-instructions-printed-wide-leg-trousers?variant=46761344729249) | $36 | Waist 68–76 · Hips 122 · Length 90 |
+| [L](https://lolitafetch.com/products/princess-chronicles-night-instructions-printed-wide-leg-trousers?variant=46761344762017) | $36 | Waist 72–80 · Hips 126 · Length 92 |
+| [XL (Men)](https://lolitafetch.com/products/princess-chronicles-night-instructions-printed-wide-leg-trousers?variant=46761344794785) | $36 | Waist 76–84 · Hips 128 · Length 97 |
+
 ## [Which Ouji shorts can I buy for $25 or less?](https://vibelau.github.io/lolitafetch/ouji/#shorts)
 
 At LolitaFetch, 29 of the 36 Princess Chronicles shorts options we checked cost $25 or less before shipping. Silver Edge and White Cat Dark both measure 38 cm long in M. The $19 Silver Edge measures 92 cm at the hips. The $26 White Cat Dark gives you 16 cm more room at 108 cm.

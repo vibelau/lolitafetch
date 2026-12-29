@@ -10,6 +10,8 @@ LolitaFetch is an English-language retailer for Chinese Ouji fashion. Compare Pr
 
 [Ouji shorts size finder](https://vibelau.github.io/lolitafetch/ouji/#shorts) · Compare 36 options across nine Princess Chronicles designs. [Download waist, hips, length and US prices](https://vibelau.github.io/lolitafetch/ouji/shorts-2026-12-29.csv)
 
+[Gothic Aristocrat coats and trousers](https://vibelau.github.io/lolitafetch/ouji/#aristocrat) · Compare Immortal Thorn and Princess Chronicles and price two pieces in different sizes. [Download all 35 options](https://vibelau.github.io/lolitafetch/ouji/outerwear-2026-12-29.csv)
+
 [Ouji headwear](https://vibelau.github.io/lolitafetch/ouji/#headwear) · Check a 56–58 cm beret, a clip-on crown and the brim widths and heights of seven hats.
 
 [Ouji jabots and brooches](https://vibelau.github.io/lolitafetch/ouji/#neckwear) · See which pieces you can buy separately and what a $25 shirt includes.
