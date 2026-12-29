@@ -133,6 +133,24 @@ details:target{border-color:var(--rose)}
 .examples th:first-child{width:auto}
 }
 
+#qi p:not(.kicker){max-width:74ch;margin:1em 0}
+#qi .scope{font-size:16px;color:var(--muted)}
+#qi dl>div{display:grid;grid-template-columns:28% 1fr 1.1fr;gap:3%;padding:18px 0}
+#qi small{font:400 16px/1.4 Jost,"Avenir Next",Arial,sans-serif;letter-spacing:0;margin-top:6px}
+#qi dd strong{display:block;font-size:15px;font-weight:500;color:var(--muted)}
+#qi .ref{display:flex;align-items:center;flex-wrap:wrap;gap:0 .4em;min-height:44px;margin:0;width:fit-content;line-height:1.45}
+#qi dd .ref{padding:5px 0;font-variant-numeric:tabular-nums}
+#qi dt .ref{margin-top:-10px}
+@media(max-width:760px){
+  #qi dl>div{grid-template-columns:1fr 1fr;gap:10px 6%}
+  #qi dt{grid-column:1/-1;margin:0}
+  #qi small{margin-top:2px}
+}
+@media(max-width:460px){
+  #qi dl>div{grid-template-columns:1fr}
+  #qi dd strong{font-size:14px}
+}
+
 /* Comparison guide */
 .contents .special{font-weight:500;color:var(--rose)}
 .contents .special:after{content:" →"}

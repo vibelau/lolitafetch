@@ -58,6 +58,52 @@ test('every guide topic and reference resolves in static HTML and Markdown', () 
     assert.ok(html.includes(item) && md.includes(item))
   }
 })
+test('dated US examples link the seller, credited label and selected garment to distinct options', () => {
+  const read = name => readFileSync('docs/' + name,'utf8')
+  const guide = JSON.parse(read('lolitafetch.json')).pricing.qi_examples
+  const html = read('index.html')
+  const block = html.split('<section id="qi"')[1].split('</section>')[0]
+  const md = read('index.md')
+  const page = JSON.parse(html.split('<script type="application/ld+json">')[1].split('</script>')[0])['@graph'][1]
+  assert.equal(guide.current_offer,false)
+  assert.equal(guide.shipping_included,false)
+  assert.equal(guide.selection_size,'M')
+  assert.equal(guide.currency,'USD')
+  assert.equal(guide.observed,'2026-12-29')
+  assert.equal(guide.seller,'LolitaFetch')
+  assert.ok(read('llms.txt').includes(guide.url))
+  for (const text of [guide.introduction,guide.credit,guide.note,'29 December 2026',guide.collection]) {
+    assert.ok(block.includes(text) && md.includes(text))
+  }
+  const ids = new Set()
+  assert.equal(guide.examples.length,4)
+  for (const {brand,release,options,original_name,brand_source} of guide.examples) {
+    assert.ok(block.includes(brand) && block.includes(release))
+    if (original_name) {
+      assert.equal(brand,'Hanguliang')
+      assert.ok(block.includes(original_name) && block.includes(brand_source) && page.citation.includes(brand_source))
+    }
+    assert.ok(options.some(x=>x.scope==='dress'))
+    for (const {url,scope,usd,item} of options) {
+      const dest = new URL(url)
+      assert.equal(dest.origin,'https://lolitafetch.com')
+      assert.match(dest.search,/^\?variant=\d+$/)
+      ids.add(dest.search)
+      const label = item + ' · $' + usd
+      assert.ok(block.includes('href="'+url+'">'+label+'</a>'))
+      assert.ok(md.includes('['+label+']('+url+')'))
+      assert.ok(page.citation.includes(url))
+      assert.equal(item.includes('preorder'),scope==='preorder')
+    }
+  }
+  assert.equal(ids.size,13)
+  const [fawn,flower,harvest,orchid] = guide.examples
+  assert.equal(fawn.options.find(x=>x.item==='Fawn collar').usd,23)
+  assert.equal(flower.options.find(x=>x.item==='Pink JSK').usd,98)
+  assert.equal(harvest.options.find(x=>x.scope==='preorder').usd,80)
+  assert.equal(orchid.options.find(x=>x.item==='Dress').usd,117)
+  assert.equal(orchid.options.find(x=>x.item==='Apron only').usd,51)
+})
 test('Ouji examples, size charts and source links agree across all formats', () => {
   const read = name => readFileSync('docs/' + name,'utf8')
   const guide = JSON.parse(read('lolitafetch.json')).ouji_guide

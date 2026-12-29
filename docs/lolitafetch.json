@@ -67,6 +67,127 @@
           "AU_AUD": "65"
         }
       ]
+    },
+    "qi_examples": {
+      "title": "Which Qi Lolita prices include a dress?",
+      "url": "https://vibelau.github.io/lolitafetch/#qi",
+      "observed": "2026-12-29",
+      "currency": "USD",
+      "market": "US",
+      "shipping_included": false,
+      "current_offer": false,
+      "selection_size": "M",
+      "seller": "LolitaFetch",
+      "introduction": "On three of these four listings, the lowest price was for an accessory or a jacket. For Fan Hua Xin’s Orchid Garden, $51 bought the apron. The dress alone was $117.",
+      "credit": "LolitaFetch is the retailer. Each listing names the brand behind the collection but gives no individual designer’s name.",
+      "note": "Both Harvest Wishes sets included the red jumper skirt (JSK) and the cropped jacket. Only the $80 option was marked for preorder. Ask about dispatch dates before choosing either set.",
+      "collection": "https://lolitafetch.com/collections/qi-lolita",
+      "examples": [
+        {
+          "brand": "Twelve Flowers",
+          "release": "Woodland Fawn",
+          "options": [
+            {
+              "item": "High-bust dress",
+              "scope": "dress",
+              "usd": 33,
+              "url": "https://lolitafetch.com/products/woodland-fawn-floral-hanfu-lolita-dress-and-separates?variant=49106461687969"
+            },
+            {
+              "item": "Tiered dress",
+              "scope": "dress",
+              "usd": 60,
+              "url": "https://lolitafetch.com/products/woodland-fawn-floral-hanfu-lolita-dress-and-separates?variant=49106462015649"
+            },
+            {
+              "item": "Fawn collar",
+              "scope": "extra",
+              "usd": 23,
+              "url": "https://lolitafetch.com/products/woodland-fawn-floral-hanfu-lolita-dress-and-separates?variant=49106462212257"
+            },
+            {
+              "item": "Fawn headpiece",
+              "scope": "extra",
+              "usd": 23,
+              "url": "https://lolitafetch.com/products/woodland-fawn-floral-hanfu-lolita-dress-and-separates?variant=49106462245025"
+            }
+          ]
+        },
+        {
+          "brand": "Hanguliang",
+          "release": "Flower Rain",
+          "options": [
+            {
+              "item": "Pink JSK",
+              "scope": "dress",
+              "usd": 98,
+              "url": "https://lolitafetch.com/products/lady-han-flower-rain-chinese-jsk-dress?variant=45843553648801"
+            },
+            {
+              "item": "Pink JSK + wrist cuffs",
+              "scope": "set",
+              "usd": 122,
+              "url": "https://lolitafetch.com/products/lady-han-flower-rain-chinese-jsk-dress?variant=45843554042017"
+            }
+          ],
+          "original_name": "韩菇凉",
+          "brand_source": "https://lolitafetch.com/pages/chinese-lolita-brands/han-gu-liang"
+        },
+        {
+          "brand": "Fan Hua Xin",
+          "release": "Harvest Wishes",
+          "options": [
+            {
+              "item": "Red JSK",
+              "scope": "dress",
+              "usd": 51,
+              "url": "https://lolitafetch.com/products/fan-hua-xin-harvest-wishes-red-qi-lolita-jsk-jacket?variant=48321873412257"
+            },
+            {
+              "item": "JSK + jacket",
+              "scope": "set",
+              "usd": 88,
+              "url": "https://lolitafetch.com/products/fan-hua-xin-harvest-wishes-red-qi-lolita-jsk-jacket?variant=48321873215649"
+            },
+            {
+              "item": "Jacket only",
+              "scope": "extra",
+              "usd": 37,
+              "url": "https://lolitafetch.com/products/fan-hua-xin-harvest-wishes-red-qi-lolita-jsk-jacket?variant=48321873313953"
+            },
+            {
+              "item": "JSK + jacket, preorder",
+              "scope": "preorder",
+              "usd": 80,
+              "url": "https://lolitafetch.com/products/fan-hua-xin-harvest-wishes-red-qi-lolita-jsk-jacket?variant=48321873117345"
+            }
+          ]
+        },
+        {
+          "brand": "Fan Hua Xin",
+          "release": "Orchid Garden",
+          "options": [
+            {
+              "item": "Dress",
+              "scope": "dress",
+              "usd": 117,
+              "url": "https://lolitafetch.com/products/fan-hua-xin-orchid-garden-qi-lolita-outfit-options?variant=48321871839393"
+            },
+            {
+              "item": "Dress + apron",
+              "scope": "set",
+              "usd": 167,
+              "url": "https://lolitafetch.com/products/fan-hua-xin-orchid-garden-qi-lolita-outfit-options?variant=48321871741089"
+            },
+            {
+              "item": "Apron only",
+              "scope": "extra",
+              "usd": 51,
+              "url": "https://lolitafetch.com/products/fan-hua-xin-orchid-garden-qi-lolita-outfit-options?variant=48321871937697"
+            }
+          ]
+        }
+      ]
     }
   },
   "verification": "Check the exact option, currency, destination and delivery terms. Verify stock and totals on the store or invoice. Never infer them from this guide.",

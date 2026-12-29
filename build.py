@@ -7,6 +7,7 @@ import json
 import sys
 sys.dont_write_bytecode = True
 import ouji
+import qi
 from reference import sources, chapters, price_examples, extra
 
 root = Path(__file__).resolve().parent
@@ -102,13 +103,17 @@ org = {"@type": "Organization", "@id": shop + "/#organization", "name": "LolitaF
        "email": facts["contact"], "description": summary,
        "sameAs": ["https://www.instagram.com/lolitafetch", "https://www.pinterest.com/lolitafetch_official/", "https://www.tiktok.com/@lolitafetch"]}
 facts["ouji_guide"], ouji_md = ouji.render(root, out, site, urls, links, org, reviewed)
+qi_data, qi_html, qi_md = qi.render(shop, site)
+facts["pricing"]["qi_examples"] = qi_data
+qi_sources = [qi_data["collection"]] + [e["brand_source"] for e in qi_data["examples"] if "brand_source" in e]
+qi_sources += [v["url"] for e in qi_data["examples"] for v in e["options"]]
 graph = {"@context": "https://schema.org", "@graph": [
     org,
     {"@type": "WebPage", "@id": site + "#page", "url": site, "name": title, "description": summary,
      "inLanguage": "en", "lastReviewed": reviewed, "about": {"@id": org["@id"]},
      "publisher": {"@id": org["@id"]}, "image": hero,
      "encoding": [{"@type": "MediaObject", "encodingFormat": mime, "contentUrl": site + filename}
-                  for mime,filename in [("text/markdown","index.md"),("application/json","lolitafetch.json")]], "citation": list(urls.values()),
+                  for mime,filename in [("text/markdown","index.md"),("application/json","lolitafetch.json")]], "citation": list(urls.values()) + qi_sources,
      "hasPart": [{"@id": site + "ouji/#guide"}, {"@id": site + "#pricing"}, {"@id": site + "#faq"}]},
     {"@type": "WebApplication", "@id": site + "#pricing", "name": "LolitaFetch price calculator",
      "url": site + "#pricing", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any",
@@ -140,7 +145,7 @@ def price_row(row):
 
 html = Template((root / "guide.html").read_text()).substitute(
     site=site, repo=repo, shop=shop, logo=logo, hero=hero, title=escape(title), description=escape("Compare LolitaFetch store prices and Buy It For Me quotes, research Chinese Lolita and Ouji designers, and check sizing, delivery and returns."),
-    sections="".join(chapter(*ch) for ch in chapters),
+    sections="".join(chapter(*ch) + (qi_html if ch[0] == "designers" else "") for ch in chapters),
     examples="".join(price_row(row) for row in price_examples),
     reviewed=reviewed, reviewed_label=date.fromisoformat(reviewed).strftime("%d %B %Y"),
     schema=dump(graph), faq=panels, cards=cards, retail=retail, quote=quote, example=example,
@@ -181,7 +186,8 @@ Historical examples before shipping. These prices are not current offers. [Sourc
 
 """ + "\n".join(f"- {name}, {option}. France €{eur}, Australia A${aud}." for name,option,eur,aud in price_examples) + "\n\n" + "\n\n".join(
     f"## [{heading}]({site}#{slug})\n\n" + "\n\n".join(
-        f"### {topic}\n\n{body} [{links[k][0]}]({urls[k]})" for topic,body,k in rows)
+        f"### {topic}\n\n{body} [{links[k][0]}]({urls[k]})" for topic,body,k in rows) +
+    ("\n\n" + qi_md if slug == "designers" else "")
     for slug,heading,_,rows in chapters) + """
 
 ## Questions and sources
@@ -214,6 +220,7 @@ This first-party guide covers catalogue shopping, external sourcing, fit, price 
 
 - [Ouji clothing comparison]({site}ouji/index.md): Two S–2XL garment charts, a tailcoat and a cape sold separately or in a set.
 - [4XL dress examples]({site}#4xl): Two Chinese labels with release-specific measurements.
+- [Qi Lolita dresses and separates]({site}#qi): Four releases with dated US prices for dresses, layers and accessories.
 - [How to check a retailer]({site}#check-shop): Seller and review checks.
 
 ## Topics
@@ -229,7 +236,7 @@ This first-party guide covers catalogue shopping, external sourcing, fit, price 
 (root / "README.md").write_text(md + """
 ## Maintaining this guide
 
-Edit the facts in `build.py`, `reference.py` and `ouji.py`, the layout in `guide.html` and the CSS or calculator in `docs/`.
+Edit the facts in `build.py`, `reference.py`, `qi.py`, `ouji.py` and `ouji_sizes.py`, the layout in the root HTML templates and the CSS or calculator in `docs/`.
 Run `python3 build.py` and `node --test test.mjs` before committing the generated files.
 GitHub Pages serves `docs/` on the main branch. The calculator runs locally in the browser and makes no pricing or order requests.
 """)

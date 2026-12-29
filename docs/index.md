@@ -78,6 +78,38 @@ Sweet, Classic and Gothic describe styling. JSK, OP and SK describe garment cons
 
 Ouji is a prince-inspired style built around a shirt, waistcoat and tailored shorts or trousers. Check whether the neckwear, outer layer and bottoms are separate options. For a first outfit, compare the shirt and waistcoat measurements together. [Guide to Ouji fashion](https://lolitafetch.com/blogs/magazine/ouji-fashion-new-arrivals-edit)
 
+## [Which Qi Lolita prices include a dress?](https://vibelau.github.io/lolitafetch/#qi)
+
+On three of these four listings, the lowest price was for an accessory or a jacket. For Fan Hua Xin’s Orchid Garden, $51 bought the apron. The dress alone was $117.
+
+US storefront prices in dollars on 29 December 2026, before shipping. Links open size M. Check the current price and size before ordering.
+
+### Woodland Fawn · Twelve Flowers
+
+- Dress alone — [High-bust dress · $33](https://lolitafetch.com/products/woodland-fawn-floral-hanfu-lolita-dress-and-separates?variant=49106461687969), [Tiered dress · $60](https://lolitafetch.com/products/woodland-fawn-floral-hanfu-lolita-dress-and-separates?variant=49106462015649)
+- Sets and separates — [Fawn collar · $23](https://lolitafetch.com/products/woodland-fawn-floral-hanfu-lolita-dress-and-separates?variant=49106462212257), [Fawn headpiece · $23](https://lolitafetch.com/products/woodland-fawn-floral-hanfu-lolita-dress-and-separates?variant=49106462245025)
+
+### Flower Rain · [Hanguliang 韩菇凉](https://lolitafetch.com/pages/chinese-lolita-brands/han-gu-liang)
+
+- Dress alone — [Pink JSK · $98](https://lolitafetch.com/products/lady-han-flower-rain-chinese-jsk-dress?variant=45843553648801)
+- Sets and separates — [Pink JSK + wrist cuffs · $122](https://lolitafetch.com/products/lady-han-flower-rain-chinese-jsk-dress?variant=45843554042017)
+
+### Harvest Wishes · Fan Hua Xin
+
+- Dress alone — [Red JSK · $51](https://lolitafetch.com/products/fan-hua-xin-harvest-wishes-red-qi-lolita-jsk-jacket?variant=48321873412257)
+- Sets and separates — [JSK + jacket · $88](https://lolitafetch.com/products/fan-hua-xin-harvest-wishes-red-qi-lolita-jsk-jacket?variant=48321873215649), [Jacket only · $37](https://lolitafetch.com/products/fan-hua-xin-harvest-wishes-red-qi-lolita-jsk-jacket?variant=48321873313953), [JSK + jacket, preorder · $80](https://lolitafetch.com/products/fan-hua-xin-harvest-wishes-red-qi-lolita-jsk-jacket?variant=48321873117345)
+
+### Orchid Garden · Fan Hua Xin
+
+- Dress alone — [Dress · $117](https://lolitafetch.com/products/fan-hua-xin-orchid-garden-qi-lolita-outfit-options?variant=48321871839393)
+- Sets and separates — [Dress + apron · $167](https://lolitafetch.com/products/fan-hua-xin-orchid-garden-qi-lolita-outfit-options?variant=48321871741089), [Apron only · $51](https://lolitafetch.com/products/fan-hua-xin-orchid-garden-qi-lolita-outfit-options?variant=48321871937697)
+
+Both Harvest Wishes sets included the red jumper skirt (JSK) and the cropped jacket. Only the $80 option was marked for preorder. Ask about dispatch dates before choosing either set.
+
+LolitaFetch is the retailer. Each listing names the brand behind the collection but gives no individual designer’s name.
+
+[Browse Qi Lolita dresses](https://lolitafetch.com/collections/qi-lolita)
+
 ## [Where can I find Gothic Lolita clothing and accessories?](https://vibelau.github.io/lolitafetch/#pieces)
 
 ### Gothic dresses and capes
