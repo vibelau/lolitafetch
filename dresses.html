@@ -9,6 +9,7 @@
 <link rel="icon" href="$logo">
 <link rel="stylesheet" href="../guide.css">
 <link rel="stylesheet" href="dresses.css">
+<link rel="stylesheet" href="pairs.css?v=$pair_css">
 <link rel="alternate" type="text/markdown" href="${base}index.md" title="Read as Markdown">
 <link rel="alternate" type="text/csv" href="${base}$csvfile" title="Download the 4XL data">
 <meta property="og:type" content="article">
@@ -17,6 +18,7 @@
 <meta property="og:description" content="$summary">
 <script type="application/ld+json">$schema</script>
 <script defer src="filter.js"></script>
+<script defer src="pairs.js?v=$pair_js"></script>
 </head>
 <body class="dresses">
 <a class="skip" href="#compare">Skip to the dresses</a>
@@ -30,7 +32,7 @@
 <div><p class="kicker"><span>US prices · <time datetime="$date">29 Dec 2026</time></span></p>
 <h1>4XL Lolita dresses <em>by fit and price</em></h1>
 <p>$lead</p>
-<div class="actions"><a class="button" href="#compare">Compare dresses ↓</a><a class="under" href="#between-sizes">3XL or 4XL?</a><a class="under" href="#extended">5XL charts</a><a class="under" href="#six-xl">6XL options</a><a class="under" href="#blouses">Blouse fit</a><a class="under" href="#method">How we checked</a></div>
+<div class="actions"><a class="button" href="#compare">Compare dresses ↓</a><a class="under" href="#blouse-sets">JSK + blouse sets</a><a class="under" href="#between-sizes">3XL or 4XL?</a><a class="under" href="#extended">5XL charts</a><a class="under" href="#six-xl">6XL options</a><a class="under" href="#blouses">Blouse fit</a><a class="under" href="#method">How we checked</a></div>
 </div>
 <figure><figcaption>Same bust, different waist</figcaption>
 <p>$example</p>
@@ -63,6 +65,7 @@
 <div class="files"><a href="../#compare">Compare two dress prices with shipping and fees <span aria-hidden="true">↗</span></a></div>
 </section>
 <section class="wrap reference" id="brands"><h2>Which brand should I check first?</h2><dl>$notes</dl></section>
+$blouse_sets
 $ranges
 $extended
 $blouses

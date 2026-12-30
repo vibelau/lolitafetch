@@ -1,0 +1,44 @@
+#blouse-sets p{max-width:79ch;margin-block:16px}
+#blouse-sets .kicker{margin-top:0}
+#pair-controls{border-block:1px solid var(--line);padding:23px 0 15px;margin:24px 0}
+#pair-controls .filters{grid-template-columns:.85fr .85fr 1fr 1fr 1.1fr;align-items:end}
+#pair-controls label{grid-column:auto}
+#pair-controls .pair-tools{display:flex;flex-wrap:wrap;gap:0 26px}
+#pair-controls #pair-help{margin-bottom:4px}
+#pair-controls #pair-status{margin:12px 0 0;font-weight:550;min-height:28px;font-variant-numeric:tabular-nums}
+#pair-controls #pair-all-label{display:flex;align-items:center;gap:12px;min-height:44px;cursor:pointer}
+#pair-controls #pair-all{accent-color:var(--rose);width:20px;height:20px;flex:none;margin:0}
+#pair-empty{color:var(--rose)}
+#pair-table{border-collapse:collapse;width:100%;font-size:16px;font-variant-numeric:tabular-nums;text-align:right}
+#pair-table caption{text-align:left;color:var(--muted);font-size:15px;padding:4px 0 14px}
+#pair-table thead{background:var(--soft)}
+#pair-table th,#pair-table td{padding:14px 10px}
+#pair-table th{font-weight:550}
+#pair-table td{white-space:nowrap}
+#pair-table th:first-child{text-align:left;width:32%;padding-left:14px}
+#pair-table tr{border-bottom:1px solid var(--line)}
+#pair-table tbody th{font-size:18px}
+#pair-table a.ref{display:flex;align-items:center;min-height:44px;width:fit-content;max-width:100%;font-size:16px;line-height:1.45;white-space:normal;overflow-wrap:anywhere;margin:0}
+#pair-table tbody tr:is(:focus-within,:hover){background:var(--soft)}
+#pair-table small{display:block;color:var(--muted);font:400 15px/1.5 Jost,Arial,sans-serif;margin-top:3px}
+#pair-table small:empty{display:none}
+#pair-table [data-result=match] th{box-shadow:inset 3px 0 var(--rose)}
+#pair-table [data-result=match] small{color:var(--rose);font-weight:550}
+@media(max-width:920px){
+ #pair-controls .filters{grid-template-columns:repeat(6,minmax(0,1fr))}
+ #pair-controls .filters label{grid-column:span 2}
+ #pair-controls .filters label:nth-child(-n+2){grid-column:span 3}
+ #pair-table,#pair-table caption,#pair-table tbody{display:block}
+ #pair-table thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+ #pair-table tbody tr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));padding-block:4px 15px}
+ #pair-table tr th:first-child{grid-column:1/-1;width:auto;padding:8px 12px}
+ #pair-table td{padding:6px 9px;text-align:left}
+ #pair-table td:before{content:attr(data-label);display:block;color:var(--muted);font-size:14px;white-space:normal}
+}
+@media(max-width:610px){
+ #pair-controls .filters{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #pair-controls .filters label:nth-child(n){grid-column:span 1}
+ #pair-controls .filters label:last-child{grid-column:span 2}
+ #pair-controls .filters input,#pair-controls .filters select{margin-top:6px}
+ #pair-table tbody tr{grid-template-columns:repeat(2,minmax(0,1fr))}
+}

@@ -216,6 +216,7 @@ def chapter(slug, heading, label, rows):
         items += '<div><dt>Is the whole Ouji set worth it?</dt><dd>The Rabbit Theater shirt and shorts cost $55 together in S to L on December 29, 2026. The $48 waist cincher is a separate piece. <a class="ref" href="ouji/#whole-outfit">Check the pieces and sizes →</a> <a class="ref" href="ouji/#set-cost">Compare 15 outfits in size M →</a> <a class="ref" href="ouji/#mix-sizes">Mix sizes in Heir or Silver Covenant →</a></dd></div>'
         items += '<div><dt>Compare Ouji options</dt><dd>See how a waist cincher and shorts can fit differently in the same size. <a class="ref" href="ouji/">Three Ouji brands and their size charts →</a><a class="ref" href="ouji/#neckwear">Buy a jabot or brooch separately and check which shirts include one →</a></dd></div>'
     if slug == "fit":
+        items += '<div><dt>Does a 4XL blouse have the same bust as the dress?</dt><dd>In Yueele’s Lavender Tea Garden, the blouse measures 124 cm at the bust. The jumper skirt ranges from 118 to 132 cm. <a class="ref" href="4xl/#blouse-sets">Check both pieces in eight 3XL and 4XL sets →</a></dd></div>'
         items += '<div><dt>Will the jacket fit over my shirt?</dt><dd>In M, the Lost Alice coat has the same shoulder width as the Yan Ye shirt, but its chest measures 4 cm less. <a class="ref" href="ouji/layers/">Compare the measurements of two layers →</a></dd></div>'
         items += '<div><dt>Blouses under a jumper skirt</dt><dd>Two size L blouses differ by 24 cm in length. Check where the hem will sit under your dress. <a class="ref" href="4xl/#blouses">Compare seven blouse options and a gifted review →</a></dd></div>'
         items += '<div><dt>Ouji shirt sizes</dt><dd>Eight options with 38 cm shoulders range from 90 to 114 cm around the chest. <a class="ref" href="ouji/#immortal-38">Compare Retro Ouji M and Voyage L →</a> <a class="ref" href="ouji/#shirts">Filter 62 shirt options →</a> <a class="ref" href="ouji/#shirt-120">Find 120 cm shirts by shoulder width →</a> <a class="ref" href="ouji/#shirt-cuts">Compare two shirts side by side →</a></dd></div>'
@@ -294,6 +295,8 @@ md = f"""# LolitaFetch
 ## [4XL Lolita dress comparison]({site}4xl/)
 
 {dresses.LEAD} [View the 27 options]({site}4xl/index.md) · [Download the dated CSV]({facts['dress_comparison']['csv']})
+
+[Compare Yueele 3XL and 4XL sets]({site}4xl/#blouse-sets) · Filter the blouse and jumper skirt separately. [Download the set measurements]({facts['dress_comparison']['blouse_sets']['csv']}).
 
 [3XL or 4XL in Hello Princess Lolita?]({facts['dress_ranges']['url']}) Check the bust and waist of a dress you own against both size ranges.
 
@@ -378,6 +381,7 @@ This first-party guide covers catalogue shopping, external sourcing, fit, price 
 - [Ouji shirt size finder]({site}ouji/#shirts) · Compare [62 options across 13 designs]({site}ouji/#shirt-cuts), including [four XL choices with a 120 cm chest]({site}ouji/#shirt-120). [Compare two white shirts with 38 cm shoulders]({site}ouji/#immortal-38). [Download cm and inches]({facts['ouji_guide']['shirts']['csv']}).
 - [4XL dress examples]({site}#4xl): Two Chinese labels with release-specific measurements.
 - [Compare 23 designs in 4XL]({site}4xl/) · US price and size filters, 27 selected options and [garment data]({facts['dress_comparison']['csv']}).
+- [Yueele blouse and JSK sets]({site}4xl/#blouse-sets) · Check both layers across eight listings in 3XL and 4XL. [Set measurements]({facts['dress_comparison']['blouse_sets']['csv']}).
 - [3XL or 4XL in Hello Princess Lolita?]({facts['dress_ranges']['url']}) · Compare garment measurements and open the full sets in three colours.
 - [4XL and 5XL size charts]({site}4xl/#extended) · Three designs with garment measurements, plus [four 6XL options]({site}4xl/#six-xl) with incomplete fit data.
 - [Blouses for layering]({site}4xl/#blouses) · Seven options from Yueele and Star Fantasy, plus a reviewer’s measurement of one gifted blouse.

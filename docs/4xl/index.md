@@ -68,6 +68,37 @@ Midsummer Star uses body measurements. Both navy 4XL cuts with silver foil list 
 
 [Midsummer Star OP · 4XL](https://lolitafetch.com/products/strawberry-witch-midsummer-star-silver-foil-lolita-op-dress?variant=46885304303777) · [Midsummer Star JSK · 4XL](https://lolitafetch.com/products/strawberry-witch-midsummer-star-silver-foil-lolita-jsk-dress?variant=46885235327137) · [Strawberry Witch · 草莓巫女](https://lolitafetch.com/pages/chinese-lolita-brands/cao-mei-wu-nu-yang-zhuang-yuan-chuang-she-ji)
 
+## [Will both pieces of a 4XL set fit?](https://vibelau.github.io/lolitafetch/4xl/#blouse-sets)
+
+Compare a blouse and a jumper skirt (JSK) you already wear together. Enter the full circumference of each garment. One size selection covers both pieces in these Yueele sets.
+
+For a 122 cm JSK bust, a 112 cm waist and a 124 cm blouse bust, Pink Garden in 4XL meets all three minimums. Its skirt waist measures 118 cm. Cocoa Bunny Sailor has the same 122 cm JSK bust but a 106 cm waist.
+
+Lavender Tea Garden and Botanical Tea Garden each list a 4XL JSK bust of 118–132 cm and a blouse bust of 124 cm. The blouse has its own limit. These are separate listings with matching chart values.
+
+LolitaFetch checked 20 US options across eight Yueele listings on 30 December 2026. Each colour link opens the named size and includes the blouse. Prices exclude shipping and discounts. A dash marks a missing measurement. Ask about the waist or fabric stretch before ordering.
+
+| Yueele size and set | JSK bust | JSK waist | Blouse bust | Shoulder | Sleeve | USD |
+|---|---:|---:|---:|---:|---:|---:|
+| Pink Garden · 4XL · [Pink Print JSK + apricot blouse](https://lolitafetch.com/products/yueele-pink-garden-plus-size-lolita-outfit-set-8725301887137?variant=47232663257249) | 122 | 118 | 124 | 44 | 29 | $39 |
+| Botanical Tea Garden · 4XL · [Purple JSK + white blouse](https://lolitafetch.com/products/yueele-botanical-tea-garden-plus-size-lolita-outfit-set-8725302804641?variant=47232725909665), [Green JSK + white blouse](https://lolitafetch.com/products/yueele-botanical-tea-garden-plus-size-lolita-outfit-set-8725302804641?variant=47232726073505) | 118–132 | 100–111 | 124 | 44 | 29 | $39 |
+| Cocoa Apricot · 4XL · [Brown JSK + apricot blouse](https://lolitafetch.com/products/yueele-cocoa-apricot-plus-size-lolita-outfit-set-8725306769569?variant=47233049100449) | 122 | — | 122 | 44 | 50 | $39 |
+| Cocoa Bunny Sailor · 4XL · [Pink JSK + white blouse](https://lolitafetch.com/products/yueele-cocoa-bunny-sailor-plus-size-lolita-outfit-set-8725306867873?variant=47233057587361) | 122 | 106 | 126 | 44 | 50 | $42 |
+| Lavender Tea Garden · 4XL · [Purple JSK + white blouse](https://lolitafetch.com/products/yueele-lavender-tea-garden-plus-size-lolita-outfit-set-8725308080289?variant=47233153368225), [Green JSK + white blouse](https://lolitafetch.com/products/yueele-lavender-tea-garden-plus-size-lolita-outfit-set-8725308080289?variant=47233153532065) | 118–132 | 100–111 | 124 | 44 | 29 | $39 |
+| Scarlet Garden · 4XL · [Red JSK + white blouse](https://lolitafetch.com/products/yueele-scarlet-garden-plus-size-lolita-outfit-set-8725307949217?variant=47233144848545) | 122 | — | 126 | 44 | 30 | $39 |
+| Spring Rose · 4XL · [Pink JSK + white blouse](https://lolitafetch.com/products/yueele-spring-rose-plus-size-lolita-outfit-set-8725307326625?variant=47233101168801) | 120 | — | 124 | 42 | 68 | $39 |
+| Teddy Tea Party · 4XL · [Pink JSK + white blouse](https://lolitafetch.com/products/yueele-teddy-tea-party-plus-size-lolita-outfit-set-8725307883681?variant=47233136492705) | 120 | — | 124 | 44 | 63 | $39 |
+| Pink Garden · 3XL · [Pink Print JSK + apricot blouse](https://lolitafetch.com/products/yueele-pink-garden-plus-size-lolita-outfit-set-8725301887137?variant=47232663224481) | 116 | 112 | 118 | 43 | 28 | $39 |
+| Botanical Tea Garden · 3XL · [Purple JSK + white blouse](https://lolitafetch.com/products/yueele-botanical-tea-garden-plus-size-lolita-outfit-set-8725302804641?variant=47232725876897), [Green JSK + white blouse](https://lolitafetch.com/products/yueele-botanical-tea-garden-plus-size-lolita-outfit-set-8725302804641?variant=47232726040737) | 112–126 | 94–105 | 118 | 43 | 28 | $39 |
+| Cocoa Apricot · 3XL · [Brown JSK + apricot blouse](https://lolitafetch.com/products/yueele-cocoa-apricot-plus-size-lolita-outfit-set-8725306769569?variant=47233049067681) | 116 | — | 116 | 43 | 49 | $39 |
+| Cocoa Bunny Sailor · 3XL · [Pink JSK + white blouse](https://lolitafetch.com/products/yueele-cocoa-bunny-sailor-plus-size-lolita-outfit-set-8725306867873?variant=47233057554593) | 116 | — | 122 | 43 | 49 | $42 |
+| Lavender Tea Garden · 3XL · [Purple JSK + white blouse](https://lolitafetch.com/products/yueele-lavender-tea-garden-plus-size-lolita-outfit-set-8725308080289?variant=47233153335457), [Green JSK + white blouse](https://lolitafetch.com/products/yueele-lavender-tea-garden-plus-size-lolita-outfit-set-8725308080289?variant=47233153499297) | 112–126 | 94–105 | 118 | 43 | 28 | $39 |
+| Scarlet Garden · 3XL · [Red JSK + white blouse](https://lolitafetch.com/products/yueele-scarlet-garden-plus-size-lolita-outfit-set-8725307949217?variant=47233144815777) | 116 | — | 122 | 43 | 30 | $39 |
+| Spring Rose · 3XL · [Pink JSK + white blouse](https://lolitafetch.com/products/yueele-spring-rose-plus-size-lolita-outfit-set-8725307326625?variant=47233101136033) | 114 | — | 118 | 41 | 67 | $39 |
+| Teddy Tea Party · 3XL · [Pink JSK + white blouse](https://lolitafetch.com/products/yueele-teddy-tea-party-plus-size-lolita-outfit-set-8725307883681?variant=47233136459937) | 114 | — | 118 | 43 | 62 | $39 |
+
+[Download the set measurements in centimetres](https://vibelau.github.io/lolitafetch/4xl/yueele-sets-2026-12-30.csv) · [How to measure each piece](https://lolitafetch.com/blogs/lolita-fashion-styles/yueele-plus-size-lolita-jsk-blouse-fit)
+
 ## [3XL or 4XL when the bust measurements overlap?](https://vibelau.github.io/lolitafetch/4xl/#between-sizes)
 
 Hello Princess Lolita gives the same dress measurements for Tajiya and Shaoyun Weiwei. A dress with a 125 cm bust and a 118 cm waist falls on the edge of both sizes. At 125 cm and 122 cm, only the 4XL chart covers both measurements.

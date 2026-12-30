@@ -81,6 +81,8 @@ LolitaFetch is an English-language retailer for Chinese Ouji fashion. Compare Pr
 
 At LolitaFetch, 12 of the 23 designs we checked had a 4XL option at $40 or less before shipping. Compare Yueele, NiuNiu and Strawberry Witch by bust, waist and sleeve measurements. [View the 27 options](https://vibelau.github.io/lolitafetch/4xl/index.md) · [Download the dated CSV](https://vibelau.github.io/lolitafetch/4xl/4xl-dresses-2026-12-29.csv)
 
+[Compare Yueele 3XL and 4XL sets](https://vibelau.github.io/lolitafetch/4xl/#blouse-sets) · Filter the blouse and jumper skirt separately. [Download the set measurements](https://vibelau.github.io/lolitafetch/4xl/yueele-sets-2026-12-30.csv).
+
 [3XL or 4XL in Hello Princess Lolita?](https://vibelau.github.io/lolitafetch/4xl/#between-sizes) Check the bust and waist of a dress you own against both size ranges.
 
 [4XL and 5XL charts](https://vibelau.github.io/lolitafetch/4xl/#extended) · Two 5XL dresses with a 110 cm waist differ by 10 cm at the bust. [Four 6XL options](https://vibelau.github.io/lolitafetch/4xl/#six-xl) still need confirmed garment measurements.

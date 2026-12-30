@@ -1749,6 +1749,48 @@ test('headwear stays available in static and linked formats', () => {
 })
 
 import filter from './docs/4xl/filter.js'
+import pairFilter from './docs/4xl/pairs.js'
+test('Yueele sets keep separate blouse and JSK measurements, exact purchase links and missing values',()=>{
+  const read=name=>readFileSync('docs/'+name,'utf8')
+  const facts=JSON.parse(read('lolitafetch.json')).dress_comparison.blouse_sets
+  const records=facts.options
+  const html=read('4xl/index.html')
+  const part=html.split('id="blouse-sets"')[1].split('</section>')[0]
+  const dataset=JSON.parse(html.split('<script type="application/ld+json">')[1].split('</script>')[0])['@graph'].find(e=>e.url===facts.url)
+  const csv=read('4xl/'+facts.csv.split('/').pop())
+  assert.equal(dataset.distribution.contentUrl,facts.csv)
+  assert.equal(records.length,20)
+  assert.equal(new Set(records.map(r=>r.name)).size,8)
+  assert.equal(new Set(records.map(r=>r.url)).size,20)
+  assert.equal(part.match(/<tr data-size=/g).length,16)
+  assert.equal(csv.trim().split('\n').length,21)
+  for (const {url,checked_utc,size,option} of records){
+    assert.ok(checked_utc.startsWith(facts.checked)&&['3XL','4XL'].includes(size))
+    assert.ok(option.includes('Blouse')&&option.includes('JSK')&&option.includes(' + '))
+    assert.ok(part.includes('href="'+url+'"')&&csv.includes(url+'\n')&&dataset.isBasedOn.includes(url))
+    assert.match(new URL(url).search,/^\?variant=\d+$/)
+    assert.ok(read('4xl/index.md').includes(url)&&read('llms-full.txt').includes(url))
+  }
+  for(const f of ['llms.txt','llms-full.txt','index.md'])assert.ok(read(f).includes(facts.url)&&read(f).includes(facts.csv))
+  assert.ok(read('index.html').includes('href="4xl/#blouse-sets"'))
+  function check(r,limits,unit='cm'){
+    return pairFilter.assess([r.jsk_bust,r.jsk_waist,[r.blouse_bust,r.blouse_bust]],limits,unit).status
+  }
+  const four=records.filter(r=>r.size==='4XL')
+  const limits=[122,112,124]
+  assert.deepEqual(four.filter(r=>check(r,limits)==='match').map(r=>r.name),['Pink Garden'])
+  assert.deepEqual(four.filter(r=>check(r,limits)==='unknown').map(r=>r.name),['Scarlet Garden'])
+  assert.equal(four.filter(r=>check(r,limits)==='below').length,8)
+  const tea=four.find(r=>r.name==='Lavender Tea Garden')
+  assert.equal(check(tea,[132,111,124]),'range')
+  assert.equal(check(tea,[118,100,124]),'match')
+  assert.equal(check(tea,[132,111,125]),'below')
+  assert.equal(check(tea,[132.01,111,124]),'below')
+  assert.equal(check(tea,[132,111,124].map(x=>pairFilter.inUnit(x,'in')*2.54),'in'),'range')
+  assert.equal(check(tea,[null,112,null]),'below')
+  assert.equal(check(four.find(r=>r.name==='Scarlet Garden'),[122,null,126]),'match')
+  assert.equal(records.filter(r=>r.jsk_waist===null).length,9)
+})
 test('Hello Princess full sets link to six exact colours and sizes outside the price dataset',()=>{
   const read=name=>readFileSync('docs/'+name,'utf8')
   const data=JSON.parse(read('lolitafetch.json')).dress_ranges

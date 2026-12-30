@@ -2,6 +2,7 @@
 import csv
 import extended
 import princess
+import yueele_sets
 import json
 from html import escape as esc
 from string import Template
@@ -164,6 +165,9 @@ def render(root,out,site,shop,org,review):
         if extra:
             md.extend([fit_note.replace('The filter above','The table'),'', ' · '.join(f'[{label}]({dest})' for label,dest in fit_links.items()),''])
     ranges,range_html,range_md=princess.render(root,url)
+    sets,set_html,set_md,chart,versions=yueele_sets.render(root,folder,url,org)
+    graph['@graph'].append(chart)
+    md.extend(set_md)
     md.extend(range_md)
     sizes,extended_html,extended_md=extended.render(root,url,DATE)
     md.extend(extended_md)
@@ -176,10 +180,11 @@ def render(root,out,site,shop,org,review):
         niuniu=NIUNIU,fit_link=FIT_LINK,size_change=SIZE_CHANGE,price_check=PRICE_CHECK,
         schema=json.dumps(graph,ensure_ascii=False,indent=2),plot=''.join(plot),storeguide=guide,rows='\n'.join(rendered),
         brands=''.join(f'<option>{b}</option>' for b in NOTES),count='23 designs · 27 options',notes=''.join(notes),
-        method=''.join(f'<p>{p}</p>' for p in METHOD),blouses=blouse_html,extended=extended_html,ranges=range_html)
+        method=''.join(f'<p>{p}</p>' for p in METHOD),blouses=blouse_html,extended=extended_html,ranges=range_html,
+        blouse_sets=set_html,pair_js=versions[0],pair_css=versions[1])
     (folder/'index.html').write_text(page)
     (folder/'index.md').write_text(text)
     return dict(url=url,checked=DATE,csv=url+csvfile,market='US',currency='USD',size='4XL',designs=23,
-                options=27,scope=METHOD[0],measurement=METHOD[1],pricing=METHOD[2],
+                options=27,scope=METHOD[0],measurement=METHOD[1],pricing=METHOD[2],blouse_sets=sets,
                 separate_body_chart=dict(brand='Strawberry Witch',design='Midsummer Star',size='4XL',bust_cm=[110,115],
                                          waist_cm=[90,95],measurement_basis='recommended body range',links=fit_links)),blouses,sizes,ranges,text
