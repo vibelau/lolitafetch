@@ -1465,6 +1465,7 @@
     "ouji_accessories": "https://lolitafetch.com/pages/ouji-brooches-and-jabots",
     "blue_vest": "https://lolitafetch.com/pages/princess-chronicles-black-and-blue",
     "ouji_prom": "https://lolitafetch.com/blogs/lolita-fashion-styles/ready-stock-ouji-outfits-for-prom",
+    "ouji_prom_pieces": "https://lolitafetch.com/collections/ready-stock-ouji-separates",
     "ouji_ready": "https://lolitafetch.com/pages/ready-stock-ouji",
     "cincher": "https://lolitafetch.com/products/princess-chronicles-rabbit-theater-chessboard-lolita-prince-set?variant=46761395552417",
     "ouji_store": "https://lolitafetch.com/collections/ouji-prince-style",
@@ -4756,7 +4757,9 @@
         ],
         "typical_transit_business_days": 10,
         "guaranteed": false,
-        "example_shorts": "https://lolitafetch.com/products/princess-chronicles-shadow-story-irregular-hem-black-ouji-shorts?variant=46761388900513"
+        "example_shorts": "https://lolitafetch.com/products/princess-chronicles-shadow-story-irregular-hem-black-ouji-shorts?variant=46761388900513",
+        "separates": "https://lolitafetch.com/collections/ready-stock-ouji-separates",
+        "dress_code": "Need long pants for prom? Night Instructions trousers in L measure 92 cm long. The embroidered shorts in L measure 52 cm. Choose your shirt separately and check the stock label on both pieces."
       },
       "pairs": 68
     },
@@ -11043,6 +11046,11 @@
             "title": "Ready stock by Ouji size",
             "description": "Pair a shirt with shorts in a different size and recheck both selections.",
             "url": "https://lolitafetch.com/pages/ready-stock-ouji"
+          },
+          {
+            "title": "Long trousers or shorts for prom?",
+            "description": "Shop Princess Chronicles Ouji separates. Compare Night Instructions trousers with Dream Void Mirror shorts and a shirt with a bow tie.",
+            "url": "https://lolitafetch.com/collections/ready-stock-ouji-separates"
           },
           {
             "title": "Will my Ouji outfit be ready for prom?",

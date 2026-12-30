@@ -43,6 +43,7 @@
 ### Stock, shipping and reviews
 
 - [Ready stock by Ouji size](https://lolitafetch.com/pages/ready-stock-ouji) · Pair a shirt with shorts in a different size and recheck both selections.
+- [Long trousers or shorts for prom?](https://lolitafetch.com/collections/ready-stock-ouji-separates) · Shop Princess Chronicles Ouji separates. Compare Night Instructions trousers with Dream Void Mirror shorts and a shirt with a bow tie.
 - [Will my Ouji outfit be ready for prom?](https://lolitafetch.com/blogs/lolita-fashion-styles/ready-stock-ouji-outfits-for-prom) · Check ready stock for each piece, your dress code and the time left for delivery.
 - [US shipping together or separately?](https://lolitafetch.com/pages/us-shipping-cost-examples) · See how postage for a jabot and brooch differs in San Francisco and Honolulu.
 - [Why does my tracking say USPS Awaiting Item?](https://lolitafetch.com/pages/usps-awaiting-item) · Compare pre-shipment with “Departed Shipping Partner Facility” and check a missing delivery scan.
@@ -852,6 +853,7 @@ Check the exact option, currency, destination and delivery terms. Verify stock a
 - [See individual jabots and brooches](https://lolitafetch.com/pages/ouji-brooches-and-jabots)
 - [Compare Black and Blue shirts, vests and three brooch shapes](https://lolitafetch.com/pages/princess-chronicles-black-and-blue)
 - [Compare five Ouji outfits for prom](https://lolitafetch.com/blogs/lolita-fashion-styles/ready-stock-ouji-outfits-for-prom)
+- [Shop Ouji shirts, trousers and shorts for prom](https://lolitafetch.com/collections/ready-stock-ouji-separates)
 - [Choose ready stock Ouji pieces by size](https://lolitafetch.com/pages/ready-stock-ouji)
 - [Rabbit Theater · waist cincher in M](https://lolitafetch.com/products/princess-chronicles-rabbit-theater-chessboard-lolita-prince-set?variant=46761395552417)
 - [Ouji clothing and set options](https://lolitafetch.com/collections/ouji-prince-style)

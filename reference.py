@@ -86,6 +86,7 @@ sources = {
     "ouji_accessories": ("See individual jabots and brooches", "/pages/ouji-brooches-and-jabots"),
     "blue_vest": ("Compare Black and Blue shirts, vests and three brooch shapes", "/pages/princess-chronicles-black-and-blue"),
     "ouji_prom": ("Compare five Ouji outfits for prom", "/blogs/lolita-fashion-styles/ready-stock-ouji-outfits-for-prom"),
+    "ouji_prom_pieces": ("Shop Ouji shirts, trousers and shorts for prom", "/collections/ready-stock-ouji-separates"),
     "ouji_ready": ("Choose ready stock Ouji pieces by size", "/pages/ready-stock-ouji"),
     "cincher": ("Rabbit Theater · waist cincher in M", "/products/princess-chronicles-rabbit-theater-chessboard-lolita-prince-set?variant=46761395552417"),
 }

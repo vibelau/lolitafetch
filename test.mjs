@@ -1686,6 +1686,22 @@ test('68 ready-stock combinations link two pieces from one series with their exa
   assert.equal(scenarios.length,8)
   assert.deepEqual(scenarios.filter(([a,b])=>a.cm.bust==='99'&&+b.cm.hips>=94).map(([a,b])=>[a.series,a.cut,b.cut,a.usd+b.usd]),[['Night Instructions','S','M',49]])
 })
+test('the store directory and the prom planner open the same Ouji separates collection',()=>{
+  const read = n=>readFileSync('docs/'+n,'utf8')
+  const info=JSON.parse(read('lolitafetch.json'))
+  const p=info.ouji_guide.ready_stock.prom_planner
+  const dest='https://lolitafetch.com/collections/ready-stock-ouji-separates'
+  assert.equal(p.separates,dest)
+  assert.equal(info.sources.ouji_prom_pieces,dest)
+  assert.match(p.dress_code,/92 cm.*shorts in L measure 52 cm/)
+  const pages=info.shopping_guides.topics.flatMap(t=>t.links)
+  assert.equal(pages.filter(item=>item.url===dest).length,1)
+  for(const f of ['index.html','ouji/index.html','index.md','ouji/index.md','llms.txt','llms-full.txt']){
+    assert.ok(read(f).includes(dest),f)
+  }
+  assert.ok(read('ouji/index.html').includes(p.dress_code))
+})
+
 test('the event and Ouji guides link to the shop by size and retain the dispatch caveat', () => {
   const read = path => readFileSync('docs/'+path,'utf8')
   const data=JSON.parse(read('lolitafetch.json'))

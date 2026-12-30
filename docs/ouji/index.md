@@ -22,6 +22,10 @@ Count Monday to Friday starting the day after ordering. The estimate assumes sta
 
 Check each size. On December 30, 2026, Shadow Story shorts listed both “Shorts - Ready Stock” and “black shorts (pre order)”. A mixed order normally ships together when everything is ready. Ask about separate shipping before or promptly after ordering. Extra charges may apply.
 
+Need long pants for prom? Night Instructions trousers in L measure 92 cm long. The embroidered shorts in L measure 52 cm. Choose your shirt separately and check the stock label on both pieces.
+
+[Shop Ouji shirts, trousers and shorts for prom](https://lolitafetch.com/collections/ready-stock-ouji-separates)
+
 [Shadow Story shorts in M](https://lolitafetch.com/products/princess-chronicles-shadow-story-irregular-hem-black-ouji-shorts?variant=46761388900513) · [Check prom dates](https://vibelau.github.io/lolitafetch/ouji/#prom-dates) · [Ask about dispatch](https://lolitafetch.com/pages/contact)
 
 ### Compare sizes for each pairing

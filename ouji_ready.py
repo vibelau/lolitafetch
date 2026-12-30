@@ -82,11 +82,15 @@ def render(root,folder,base,urls):
     shadow,=[r for r in rows if r['series']=='Shadow Story' and r['item']=='shorts' and r['cut']=='M']
     assert 'Shorts - Ready Stock' in shadow['option']
     plan['example_shorts']=shadow['url']
+    plan['separates']=urls['ouji_prom_pieces']
+    plan['dress_code']=('Need long pants for prom? Night Instructions trousers in L measure 92 cm long. '
+                        'The embroidered shorts in L measure 52 cm. Choose your shirt separately and check the stock label on both pieces.')
     blocks=[]
     md=[f'## [{title}]({d["url"]})',answer,dates,
         f'[Shirt S · $28]({sample["url"]}) · [Shorts M · $21]({shorts["url"]})',timing,
         f'[US size links]({d["source"]}) · [Dispatch policy]({d["shipping"]}) · [Delivery FAQ]({d["faq"]}) · [Prom guide]({urls["ouji_prom"]}) · [All 68 pairings]({d["csv"]})',
         f'### [{plan["question"]}]({plan["url"]})',plan['example'],plan['method'],plan['mixed'],
+        plan['dress_code'],f'[Shop Ouji shirts, trousers and shorts for prom]({plan["separates"]})',
         f'[Shadow Story shorts in M]({shadow["url"]}) · [Check prom dates]({plan["url"]}) · [Ask about dispatch]({plan["contact"]})',
         '### Compare sizes for each pairing',
         'Finished garment measurements in centimetres. Allow 2–4 cm for measurement variation. Men and Women indicate the maker’s cuts.']
@@ -118,5 +122,6 @@ def render(root,folder,base,urls):
         shirt=sample['url'],shorts=shorts['url'],faq=d['faq'],groups=''.join(blocks),csv=name,
         question=plan['question'],example=plan['example'],method=plan['method'],mixed=plan['mixed'],
         contact=plan['contact'],shadow=plan['example_shorts'],
+        separates=plan['separates'],dress_code=plan['dress_code'],
         chest=sizes(values('bust')),hips=sizes(values('hips')),waist=sizes(range(64,85)))
     return d,block,'\n\n'.join(md)
