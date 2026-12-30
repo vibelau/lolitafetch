@@ -12,6 +12,23 @@ A store score covers the shop. [Shop may include eligible partner reviews](https
 
 Any honest Judge.me rating can qualify for the thank-you-card offer after verification. Reviewers must disclose the potential gift card. Shop and Trustpilot feedback receives no reward. [Eligibility and deadlines](https://lolitafetch.com/pages/share-rewards#reward-terms)
 
+## Why can Shop show a different rating?
+
+Checked December 30, 2026. For Nocturne Song, our 4.25 rounds to the 4.3 shown on Shop. Both list four ratings. For the Chocolate Treats ring, we counted two ratings and Shop showed five. Shop can include reviews from partner apps, so adding the counts could count the same review twice.
+
+Each score is out of five, with the number of ratings in parentheses. Open a product name for the store listing or a Shop score to read reviews. Rabbit Theater was outside our December 29 sample. We have no store score to compare for that set.
+
+| Product | LolitaFetch | Shop |
+|---|---|---|
+| [Nocturne Song dress and cape](https://lolitafetch.com/products/1st-anniversary-nocturne-song-black-dress-cape-set) | 4.25 (4) | [4.3 (4)](https://shop.com/products/8787289211041/nocturne-song-black-dress-and-cape-set?variantId=48030360567969&fromShop=true) |
+| [Magic Petticoat](https://lolitafetch.com/products/motadalu-adjustable-lolita-hoop-petticoat-three-layer-flounc) | 3.0 (1) | [3 (1)](https://shop.com/products/8712599863457/motadalu-magic-petticoat-lolita-hoop-petticoat-with-a-three-layer-flounce-hem?variantId=46961420992673&fromShop=true) |
+| [Chocolate Treats ring](https://lolitafetch.com/products/bear-doll-chocolate-treats-adjustable-ring-chocolate-motifs) | 5.0 (2) | [5 (5)](https://shop.com/products/8696144527521/bear-doll-chocolate-treats-adjustable-ring-with-chocolate-motifs?variantId=46910529765537&fromShop=true) |
+| [Rabbit Theater Ouji set](https://lolitafetch.com/products/princess-chronicles-rabbit-theater-chessboard-lolita-prince-set) | Outside sample | [4.5 (6)](https://shop.com/products/8624620896417/princess-chronicles-rabbit-theater-chessboard-ouji-fashion-shirt-set?variantId=46761395290273&fromShop=true) |
+
+On December 30 we checked all 63 English product pages again. All 50 listings averaging five showed a score beside the title in the page HTML. The 13 averaging below five had a rating in the product data but no score beside the title. The five-star selection on a product page can leave out feedback you can read on Shop.
+
+## All 63 listings from December 29
+
 | Listing | Average / 5 | Reviews | Variants | Options |
 |---|---:|---:|---:|---|
 | [Nocturne Song — Black Dress and Cape Set](https://lolitafetch.com/products/1st-anniversary-nocturne-song-black-dress-cape-set) | 4.25 | 4 | 12 | Style · Size |

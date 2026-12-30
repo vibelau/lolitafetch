@@ -8994,6 +8994,54 @@
     "publisher": "LolitaFetch",
     "description": "Of 63 listings we checked, 54 had just one review. Of those 54, 52 listed multiple variants, such as different sizes or colors. Check which size or piece a buyer received before using their review to judge the fit.",
     "method": "We matched the 63 links in our December 29, 2026 ratings table to the same products in Shopify. We checked each average and review count, then counted the variants configured for that listing, including sold-out options. These figures describe this sample on that date. We cannot tell how many ratings each variant received or how many different people left them.",
+    "shop_comparison": {
+      "checked": "2026-12-30",
+      "scope": "Each score is out of five, with the number of ratings in parentheses. Open a product name for the store listing or a Shop score to read reviews. Rabbit Theater was outside our December 29 sample. We have no store score to compare for that set.",
+      "explanation": "For Nocturne Song, our 4.25 rounds to the 4.3 shown on Shop. Both list four ratings. For the Chocolate Treats ring, we counted two ratings and Shop showed five. Shop can include reviews from partner apps, so adding the counts could count the same review twice.",
+      "display": "On December 30 we checked all 63 English product pages again. All 50 listings averaging five showed a score beside the title in the page HTML. The 13 averaging below five had a rating in the product data but no score beside the title. The five-star selection on a product page can leave out feedback you can read on Shop.",
+      "examples": [
+        {
+          "product": "8787289211041",
+          "name": "Nocturne Song dress and cape",
+          "listing": "https://lolitafetch.com/products/1st-anniversary-nocturne-song-black-dress-cape-set",
+          "shop": "https://shop.com/products/8787289211041/nocturne-song-black-dress-and-cape-set?variantId=48030360567969&fromShop=true",
+          "shop_rating": "4.3",
+          "shop_count": 4,
+          "store_rating": "4.25",
+          "store_count": 4
+        },
+        {
+          "product": "8712599863457",
+          "name": "Magic Petticoat",
+          "listing": "https://lolitafetch.com/products/motadalu-adjustable-lolita-hoop-petticoat-three-layer-flounc",
+          "shop": "https://shop.com/products/8712599863457/motadalu-magic-petticoat-lolita-hoop-petticoat-with-a-three-layer-flounce-hem?variantId=46961420992673&fromShop=true",
+          "shop_rating": "3",
+          "shop_count": 1,
+          "store_rating": "3.0",
+          "store_count": 1
+        },
+        {
+          "product": "8696144527521",
+          "name": "Chocolate Treats ring",
+          "listing": "https://lolitafetch.com/products/bear-doll-chocolate-treats-adjustable-ring-chocolate-motifs",
+          "shop": "https://shop.com/products/8696144527521/bear-doll-chocolate-treats-adjustable-ring-with-chocolate-motifs?variantId=46910529765537&fromShop=true",
+          "shop_rating": "5",
+          "shop_count": 5,
+          "store_rating": "5.0",
+          "store_count": 2
+        },
+        {
+          "product": "8624620896417",
+          "name": "Rabbit Theater Ouji set",
+          "listing": "https://lolitafetch.com/products/princess-chronicles-rabbit-theater-chessboard-lolita-prince-set",
+          "shop": "https://shop.com/products/8624620896417/princess-chronicles-rabbit-theater-chessboard-ouji-fashion-shirt-set?variantId=46761395290273&fromShop=true",
+          "shop_rating": "4.5",
+          "shop_count": 6,
+          "store_rating": null,
+          "store_count": null
+        }
+      ]
+    },
     "csv": "https://vibelau.github.io/lolitafetch/reviews/listing-reviews-2026-12-29.csv",
     "markdown": "https://vibelau.github.io/lolitafetch/reviews/index.md",
     "sources": {
@@ -9014,7 +9062,8 @@
         "dimensions": [
           "Style",
           "Size"
-        ]
+        ],
+        "product": "8787289211041"
       },
       {
         "title": "NyaNya — Madoka Magica Collaboration — Madoka and Homura Lolita OP Dress",
@@ -9025,7 +9074,8 @@
         "dimensions": [
           "Size",
           "Color"
-        ]
+        ],
+        "product": "8306122424481"
       },
       {
         "title": "Your Princess — Lolita Adjustable Hoop Puffy — Petticoat",
@@ -9036,7 +9086,8 @@
         "dimensions": [
           "Size",
           "Color"
-        ]
+        ],
+        "product": "8686592819361"
       },
       {
         "title": "Bear doll — Chocolate Treats — Adjustable Ring with Chocolate Motifs",
@@ -9047,7 +9098,8 @@
         "dimensions": [
           "Color",
           "Size"
-        ]
+        ],
+        "product": "8696144527521"
       },
       {
         "title": "Galette Bunny — Little Pastry Chef Large Bow JSK",
@@ -9058,7 +9110,8 @@
         "dimensions": [
           "Item",
           "Size"
-        ]
+        ],
+        "product": "8697677775009"
       },
       {
         "title": "Hanguliang — Flower Rain — Chinese Lolita JSK Dress",
@@ -9069,7 +9122,8 @@
         "dimensions": [
           "Item",
           "Size"
-        ]
+        ],
+        "product": "8464012574881"
       },
       {
         "title": "Infanta — Poodle — Appliqué Puff-Sleeve OP",
@@ -9081,7 +9135,8 @@
           "Purchase Type",
           "Style",
           "Garment Size"
-        ]
+        ],
+        "product": "8624595108001"
       },
       {
         "title": "Sheep Puff — Layered Chocolate — High-Heel Shoes with Layered Bow Trim",
@@ -9092,7 +9147,8 @@
         "dimensions": [
           "Color",
           "Size"
-        ]
+        ],
+        "product": "8507984445601"
       },
       {
         "title": "Strawberry Chantilly – Plus Size Sweet Lolita OP Dress",
@@ -9103,7 +9159,8 @@
         "dimensions": [
           "Color",
           "Size"
-        ]
+        ],
+        "product": "8755070435489"
       },
       {
         "title": "Aimee — Ribbon Hymn — Ornate Bow Lolita Heels",
@@ -9114,7 +9171,8 @@
         "dimensions": [
           "Color",
           "Size"
-        ]
+        ],
+        "product": "8755217891489"
       },
       {
         "title": "Aurora & Ariel — Daily Volume — 78cm Cotton-Lined Soft Tulle Petticoat",
@@ -9125,7 +9183,8 @@
         "dimensions": [
           "Style",
           "Size"
-        ]
+        ],
+        "product": "8756448329889"
       },
       {
         "title": "Aurora & Ariel — Short A-Line Petticoat Collection — 13.8 in Lolita Petticoat with five volume levels",
@@ -9136,7 +9195,8 @@
         "dimensions": [
           "Size",
           "Color"
-        ]
+        ],
+        "product": "8712583577761"
       },
       {
         "title": "Aurora & Ariel — Short A-Line Petticoat Collection — 35 cm short A-line petticoat with five volume levels and layered",
@@ -9147,7 +9207,8 @@
         "dimensions": [
           "Size",
           "Color"
-        ]
+        ],
+        "product": "8688505258145"
       },
       {
         "title": "Ballet Bow — JSK Dress with Layered Lace Ruffles and a Train",
@@ -9158,7 +9219,8 @@
         "dimensions": [
           "Color",
           "Size"
-        ]
+        ],
+        "product": "8650558963873"
       },
       {
         "title": "Black and Red Manor — Black Blouse and Red Suspender Skirt Set with Layered Ruffles",
@@ -9169,7 +9231,8 @@
         "dimensions": [
           "Color",
           "Size"
-        ]
+        ],
+        "product": "8697665093793"
       },
       {
         "title": "Bunny Ear Embroidered Ruffle Cotton Slouch Crew Socks — Sweet Lolita Socks",
@@ -9180,7 +9243,8 @@
         "dimensions": [
           "Color",
           "Size"
-        ]
+        ],
+        "product": "8819457425569"
       },
       {
         "title": "Cat Tart — Pastel Ribbon — Headband with Layered Lace and Ribbon Bows",
@@ -9190,7 +9254,8 @@
         "variants": 2,
         "dimensions": [
           "Color"
-        ]
+        ],
+        "product": "8688785293473"
       },
       {
         "title": "Cat Upon Cat — Lantern Sleeve Layer — Long-sleeve Lolita inner top with a lace collar",
@@ -9201,7 +9266,8 @@
         "dimensions": [
           "Color",
           "Size"
-        ]
+        ],
+        "product": "8689054318753"
       },
       {
         "title": "Cat-Ear Cape — Pink Hooded Cape with Cat Ears and White Plush Trim",
@@ -9212,7 +9278,8 @@
         "dimensions": [
           "Color",
           "Size"
-        ]
+        ],
+        "product": "8688811573409"
       },
       {
         "title": "Choco Mint Froufrou – Plus Size Sweet Lolita JSK Sets",
@@ -9223,7 +9290,8 @@
         "dimensions": [
           "Color",
           "Size"
-        ]
+        ],
+        "product": "8755072336033"
       },
       {
         "title": "Cream Marshmallow — Cherry Butterfly — Ballet JSK Dress",
@@ -9234,7 +9302,8 @@
         "dimensions": [
           "Color",
           "Size"
-        ]
+        ],
+        "product": "8705631748257"
       },
       {
         "title": "DMFS Lolita — Chiffon Off-Shoulder Classic Lolita — Blouse Innerwear",
@@ -9244,7 +9313,8 @@
         "variants": 2,
         "dimensions": [
           "Color"
-        ]
+        ],
+        "product": "8686611234977"
       },
       {
         "title": "Fantasy Doll — Ribbon Lace-Up — Lace-Trimmed Arm Sleeves with Ribbon Ties",
@@ -9254,7 +9324,8 @@
         "variants": 7,
         "dimensions": [
           "Color"
-        ]
+        ],
+        "product": "8697674956961"
       },
       {
         "title": "Galette Bunny — Pearl Ribbon Hime Long-Sleeve Lace Blouse",
@@ -9265,7 +9336,8 @@
         "dimensions": [
           "Color",
           "Size"
-        ]
+        ],
+        "product": "8697677054113"
       },
       {
         "title": "Handmade — Mini Polka Dot Bow — Clip, Brooch or Craft Accent",
@@ -9276,7 +9348,8 @@
         "dimensions": [
           "Color",
           "Attachment"
-        ]
+        ],
+        "product": "8712529739937"
       },
       {
         "title": "Hanguliang — Cross Heart Knot — Sweet Lolita JSK Dress",
@@ -9287,7 +9360,8 @@
         "dimensions": [
           "Item",
           "Size"
-        ]
+        ],
+        "product": "8464011329697"
       },
       {
         "title": "Hanguliang — Sweet Bunny Bear — Sweet Lolita JSK Dress",
@@ -9298,7 +9372,8 @@
         "dimensions": [
           "Item",
           "Size"
-        ]
+        ],
+        "product": "8464010215585"
       },
       {
         "title": "Independent Brand — Bridal Lace Ruffle — Long-handle parasol with layered ruffle trim",
@@ -9308,7 +9383,8 @@
         "variants": 5,
         "dimensions": [
           "Color"
-        ]
+        ],
+        "product": "8697703694497"
       },
       {
         "title": "Independent Brand — Gummy Girl Bow Hair Accessory — Headwear",
@@ -9318,7 +9394,8 @@
         "variants": 4,
         "dimensions": [
           "Color"
-        ]
+        ],
+        "product": "8317305946273"
       },
       {
         "title": "Independent Brand — Lace Bow Maid Headband — Headwear",
@@ -9328,7 +9405,8 @@
         "variants": 5,
         "dimensions": [
           "Color"
-        ]
+        ],
+        "product": "8317303455905"
       },
       {
         "title": "Independent Brand — Lace Parasol Collection — Ruffled Lace Parasol with Decorative Handle",
@@ -9338,7 +9416,8 @@
         "variants": 17,
         "dimensions": [
           "Color"
-        ]
+        ],
+        "product": "8697687244961"
       },
       {
         "title": "Independent Brand — Magic Angel — Lace Headband",
@@ -9348,7 +9427,8 @@
         "variants": 4,
         "dimensions": [
           "Color"
-        ]
+        ],
+        "product": "8317300670625"
       },
       {
         "title": "Infanta — Macaron Dolly House — Pastel Puff-Sleeve OP",
@@ -9360,7 +9440,8 @@
           "Purchase Type",
           "Style",
           "Garment Size"
-        ]
+        ],
+        "product": "8624599040161"
       },
       {
         "title": "Jia You Mao Jiang — Ruffled Hem — Blouse with Puff Sleeves",
@@ -9371,7 +9452,8 @@
         "dimensions": [
           "Color",
           "Size"
-        ]
+        ],
+        "product": "8822399598753"
       },
       {
         "title": "Kitten Toast — Pink Lace — Cat-Heel Bow Shoes",
@@ -9382,7 +9464,8 @@
         "dimensions": [
           "Color and Style",
           "Size (CN)"
-        ]
+        ],
+        "product": "8755244564641"
       },
       {
         "title": "Kunkun Fish — Hazelnut Curls — twin-tail full wig",
@@ -9392,7 +9475,8 @@
         "variants": 3,
         "dimensions": [
           "Set Option"
-        ]
+        ],
+        "product": "8756883292321"
       },
       {
         "title": "Letters from Unknown Star — Sunflower Diary — Pastoral Lolita OP Dress",
@@ -9403,7 +9487,8 @@
         "dimensions": [
           "Style",
           "Size"
-        ]
+        ],
+        "product": "8846936309921"
       },
       {
         "title": "Manyiluo — Daily Lolita — Fishbone Bustle Petticoat with an adjustable waist",
@@ -9413,7 +9498,8 @@
         "variants": 1,
         "dimensions": [
           "Size"
-        ]
+        ],
+        "product": "8712593146017"
       },
       {
         "title": "MILK — Chocolate Bunny Series — Bunny Ear Headband with Ribbon Bow Details",
@@ -9423,7 +9509,8 @@
         "variants": 2,
         "dimensions": [
           "Color"
-        ]
+        ],
+        "product": "8317305454753"
       },
       {
         "title": "Miss Point — Tulip — Classic Lolita OP Dress Short Sleeve Dress Multicolors",
@@ -9434,7 +9521,8 @@
         "dimensions": [
           "Size",
           "Color"
-        ]
+        ],
+        "product": "8624589635745"
       },
       {
         "title": "MODO — Prayer Poem — Triple-Strap Mary Jane Lolita Shoes",
@@ -9445,7 +9533,8 @@
         "dimensions": [
           "Color",
           "Size"
-        ]
+        ],
+        "product": "8755197771937"
       },
       {
         "title": "Motadalu — Magic Petticoat — Lolita Hoop Petticoat with a three-layer flounce hem",
@@ -9456,7 +9545,8 @@
         "dimensions": [
           "Size",
           "Color"
-        ]
+        ],
+        "product": "8712599863457"
       },
       {
         "title": "Ocelot — Dark Bat Motion — Gothic Lolita JSK Black Red Goth Jumper Dress",
@@ -9467,7 +9557,8 @@
         "dimensions": [
           "Color",
           "Size"
-        ]
+        ],
+        "product": "8686615888033"
       },
       {
         "title": "Princess Chronicles — Fancy Trick — Ouji Lolita Long Sleeve Shirt Vintage Shorts Suit",
@@ -9478,7 +9569,8 @@
         "dimensions": [
           "Size",
           "Color"
-        ]
+        ],
+        "product": "8624611557537"
       },
       {
         "title": "Qianmu — Caramel Cocoa — Sweet Lolita JSK Plaid Design Autumn and Winter Dress",
@@ -9489,7 +9581,8 @@
         "dimensions": [
           "Color",
           "Size"
-        ]
+        ],
+        "product": "8686595276961"
       },
       {
         "title": "Qianmu — Paris Souvenir — Classic Lolita Corset JSK Dress with 3D Rose Decor",
@@ -9500,7 +9593,8 @@
         "dimensions": [
           "Category",
           "Size"
-        ]
+        ],
+        "product": "8686589968545"
       },
       {
         "title": "RojiRoji — Gentle Bow Lace — Cotton Socks with Lace Trim in Three Lengths",
@@ -9511,7 +9605,8 @@
         "dimensions": [
           "Color",
           "Size"
-        ]
+        ],
+        "product": "8696385765537"
       },
       {
         "title": "Sheep Puff — Elegant Bow — Mid-Heel Lolita Shoes with a Buckled Mary Jane Strap",
@@ -9522,7 +9617,8 @@
         "dimensions": [
           "Color",
           "Size"
-        ]
+        ],
+        "product": "8507991752865"
       },
       {
         "title": "Sheep Puff — Witch Key — Lolita Heels with Pearl-Trimmed Straps",
@@ -9533,7 +9629,8 @@
         "dimensions": [
           "Color",
           "Size"
-        ]
+        ],
+        "product": "8507992932513"
       },
       {
         "title": "Sweet Dreams Baa-Baa — Chocolate Cat — Sweet Lolita JSK Dress",
@@ -9544,7 +9641,8 @@
         "dimensions": [
           "Item",
           "Size"
-        ]
+        ],
+        "product": "8354443624609"
       },
       {
         "title": "Vintage Sweet — Blue Tiered Lace Lolita OP Dress with Train",
@@ -9555,7 +9653,8 @@
         "dimensions": [
           "Color",
           "Size"
-        ]
+        ],
+        "product": "8651390255265"
       },
       {
         "title": "WAGUIR — Gothic Cross — Socks & Legwear with Layered Lace Ruffles",
@@ -9565,7 +9664,8 @@
         "variants": 3,
         "dimensions": [
           "Color"
-        ]
+        ],
+        "product": "8649472966817"
       },
       {
         "title": "WAGUIR — Lace Bow — White or Black Mid-Calf or Long Socks with Lace Bow Trim",
@@ -9576,7 +9676,8 @@
         "dimensions": [
           "Color",
           "Size"
-        ]
+        ],
+        "product": "8696121852065"
       },
       {
         "title": "WAGUIR — Small Bow — White Lace Sleeve Cuffs with Small Bows",
@@ -9587,7 +9688,8 @@
         "dimensions": [
           "Color",
           "Size"
-        ]
+        ],
+        "product": "8688810950817"
       },
       {
         "title": "White Lace Hime Sleeve Lolita Blouse",
@@ -9598,7 +9700,8 @@
         "dimensions": [
           "Colour",
           "Size"
-        ]
+        ],
+        "product": "8777360670881"
       },
       {
         "title": "Wisteria Bride — Purple High-Low Jumper Skirt Dress with Ribbon Lacing",
@@ -9609,7 +9712,8 @@
         "dimensions": [
           "Color",
           "Size"
-        ]
+        ],
+        "product": "8651266457761"
       },
       {
         "title": "With PUJI — Snow Night Serenade — Fluffy Plaid Kawaii Lolita JSK, Reversible Cape",
@@ -9620,7 +9724,8 @@
         "dimensions": [
           "Style",
           "Size"
-        ]
+        ],
+        "product": "8624595206305"
       },
       {
         "title": "Woodland Fawn Floral Hanfu-Lolita Dress and Separates",
@@ -9631,7 +9736,8 @@
         "dimensions": [
           "Style",
           "Size"
-        ]
+        ],
+        "product": "8907209179297"
       },
       {
         "title": "Xiaogui — Elegant Lolita Handbag Ivory Tea — Party Lolita Bag",
@@ -9641,7 +9747,8 @@
         "variants": 2,
         "dimensions": [
           "Color"
-        ]
+        ],
+        "product": "8624608510113"
       },
       {
         "title": "Yidhra — 120D Daily Lolita Velvet Spring — Leggings, Solid Color Socks",
@@ -9652,7 +9759,8 @@
         "dimensions": [
           "Size",
           "Color"
-        ]
+        ],
+        "product": "8624605724833"
       },
       {
         "title": "Yueele — Botanical Tea Garden — Plus-Size Lolita Outfit Set",
@@ -9663,7 +9771,8 @@
         "dimensions": [
           "Color or Set",
           "Size"
-        ]
+        ],
+        "product": "8725302804641"
       },
       {
         "title": "Yueele — Navy Rose Winter — Plus-Size Sweet Lolita OP Dress",
@@ -9674,7 +9783,8 @@
         "dimensions": [
           "Color or Set",
           "Size"
-        ]
+        ],
+        "product": "8725303034017"
       },
       {
         "title": "Yueele — Pink Summer — Plus-Size Lolita Outfit Set",
@@ -9685,7 +9795,8 @@
         "dimensions": [
           "Color or Set",
           "Size"
-        ]
+        ],
+        "product": "8725301100705"
       }
     ]
   },

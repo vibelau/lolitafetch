@@ -36,18 +36,31 @@
       <a class="ref" href="$review_piece">Compare the pieces ↗</a>
     </aside>
   </div></section>
+  <section class="wrap" id="shop-ratings" aria-labelledby="shop-title">
+    <p class="kicker"><time datetime="2026-12-30">30 Dec 2026</time></p>
+    <h2 id="shop-title">Why can Shop show a different rating?</h2>
+    <p>$explanation <a class="ref" href="$shop_metrics">How Shop counts reviews ↗</a></p>
+    <table id="sources" aria-labelledby="shop-title">
+      <thead><tr><th scope="col">Product</th><th scope="col">LolitaFetch</th><th scope="col">Shop</th></tr></thead>
+      <tbody>
+$examples
+      </tbody>
+    </table>
+    <p>$reading <a href="#lookup" class="ref">Search all 63 listings ↓</a></p>
+  </section>
   <section id="lookup" class="wrap" aria-labelledby="lookup-title">
     <h2 id="lookup-title">Ratings by product</h2>
     <p>Product pages highlight five-star reviews. This table includes all 13 listings in our sample that averaged below five. Variant counts include sold-out options. <a class="ref" href="#method">How we checked ↓</a></p>
     <div id="filters" role="search" aria-label="Filter product ratings" hidden>
-      <label>Product name or LolitaFetch product link<input type="search" id="query" placeholder="Try Poodle or paste a link" autocomplete="off" spellcheck="false" aria-describedby="privacy"></label>
+      <label>Name, LolitaFetch or Shop product link<input type="search" id="query" placeholder="Try Poodle or paste a link" autocomplete="off" spellcheck="false" aria-describedby="privacy"></label>
       <label>Reviews<select id="count"><option value="">Any count</option><option value="one">One review</option><option value="multiple">Two or more</option></select></label>
       <label>Average<select id="score"><option value="">Any score</option><option value="below">Below five</option><option value="five">Five</option></select></label>
       <label>Variants<select id="variants"><option value="">Any count</option><option value="one">One</option><option value="multiple">Two or more</option></select></label>
       <button id="reset" type="button">Clear</button>
-      <small id="privacy">Filters run in your browser. A link with a size or color still shows the whole listing.</small>
+      <small id="privacy">Your search stays in this browser. We match Shop product IDs to the LolitaFetch sample. Scores cover every option on the listing.</small>
     </div>
     <p id="total" role="status" aria-atomic="true">63 listings · December 29, 2026</p>
+    <a id="comparison" class="ref" hidden></a>
     <table id="scores" aria-labelledby="lookup-title" aria-describedby="total">
       <thead><tr><th scope="col">Listing and options</th><th scope="col">Avg / 5</th><th scope="col">Reviews</th><th scope="col">Variants</th></tr></thead>
       <tbody>
@@ -59,6 +72,7 @@ $rows
     <p class="kicker">Sources</p>
     <h2>How we checked the ratings</h2>
     <dl>
+      <div><dt>Missing scores</dt><dd>$display_note <a class="ref" href="#shop-ratings">Compare four products on Shop ↑</a></dd></div>
       <div><dt>Product scores</dt><dd>$method <a class="ref" href="$product_ratings">Read the original ratings table ↗</a><a class="ref" href="index.md">View all 63 listings in Markdown</a></dd></div>
       <div><dt>Store feedback</dt><dd>The rating beside the store name on Shop covers the shop. Shop can include reviews from partner apps, so adding counts across sites can count a review twice. For delivery questions, look for a dispatch date, arrival date and destination.<a class="ref" href="$shop_metrics">How Shop calculates ratings ↗</a><a class="ref" href="$store_feedback">Find Lolita Fetch on Shop ↗</a><a class="ref" href="$shop_reviews">Read about buyers’ delivery experiences ↗</a></dd></div>
       <div><dt>Review rewards</dt><dd>Any honest Judge.me rating can qualify for our thank-you-card offer after verification. Reviewers must disclose the potential gift card. Shop and Trustpilot feedback receives no reward. A score alone cannot tell you who received a gift card.<a class="ref" href="$rating_rewards">Check eligibility and deadlines ↗</a></dd></div>

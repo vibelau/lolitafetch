@@ -89,6 +89,8 @@ At LolitaFetch, 12 of the 23 designs we checked had a 4XL option at $40 or less 
 
 [Check a product rating by name or link](https://vibelau.github.io/lolitafetch/reviews/) · Of 63 listings we checked, 54 had just one review. Of those 54, 52 listed multiple variants, such as different sizes or colors. Check which size or piece a buyer received before using their review to judge the fit. [Download all 63 rows](https://vibelau.github.io/lolitafetch/reviews/listing-reviews-2026-12-29.csv)
 
+[Compare four product ratings on Shop and LolitaFetch](https://vibelau.github.io/lolitafetch/reviews/#shop-ratings) · Check the number of ratings behind each score. A Shop product link works in the lookup even when its title differs.
+
 - [Discover a label](https://lolitafetch.com/pages/designers) — Search English and Chinese brand names, see past collections and distinguish the designer from a marketplace seller.
 - [Check the fit](https://lolitafetch.com/pages/plus-size-lolita) — Compare bust and waist measurements across brands. For a flexible fit, look for shirring or a designer’s custom-size option.
 - [Plan an outfit](https://lolitafetch.com/pages/lolita-outfit-planner) — Start with a dress and match the blouse, shoes and accessories. Check the skirt shape and length before picking a petticoat.

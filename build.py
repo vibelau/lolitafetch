@@ -192,7 +192,7 @@ def chapter(slug, heading, label, rows):
                     + '</dd></div>'
                     for topic,body,*refs in rows)
     if slug == "choose":
-        items += '<div><dt>Does the rating apply to my size?</dt><dd>We found 52 listings with multiple variants and just one review each. <a class="ref" href="reviews/">Look up a product by name or link and compare its score, review count and variants →</a></dd></div>'
+        items += '<div><dt>Does the rating apply to my size?</dt><dd>We found 52 listings with multiple variants and just one review each. <a class="ref" href="reviews/">Look up a product by name or link and compare its score, review count and variants →</a><a class="ref" href="reviews/#shop-ratings">Why do Shop and LolitaFetch sometimes show different ratings? →</a></dd></div>'
         items += '<div><dt>How do I check a listing against a release?</dt><dd>Search for the original label and piece name. A bolero and a dress can share a collection name and appear in the same photo. <a class="ref" href="#contract-cross">Check Ocelot’s dress and bolero listings →</a></dd></div>'
     if slug == "pieces":
         items += '<div><dt>Ocelot · Contract Cross</dt><dd>Choose a dress or a separate bolero by colour and size. <a class="ref" href="#contract-cross">Compare listings and check the short JSK chart →</a></dd></div>'
@@ -241,7 +241,7 @@ html = Template((root / "guide.html").read_text()).substitute(
   <url><loc>{site}ouji/</loc><lastmod>{facts["ouji_guide"]["reviewed"]}</lastmod></url>
   <url><loc>{site}ouji/layers/</loc><lastmod>{ouji_layers.DATE}</lastmod></url>
   <url><loc>{site}4xl/</loc><lastmod>{facts['dress_ranges']['checked']}</lastmod></url>
-  <url><loc>{review_data['url']}</loc><lastmod>{reviews.DATE}</lastmod></url>
+  <url><loc>{review_data['url']}</loc><lastmod>{reviews.CHECKED}</lastmod></url>
 </urlset>
 ''')
 md = f"""# LolitaFetch
@@ -293,6 +293,8 @@ md = f"""# LolitaFetch
 ## When is LolitaFetch a good fit?
 
 [Check a product rating by name or link]({review_data['url']}) · {reviews.LEAD} [Download all 63 rows]({review_data['csv']})
+
+[Compare four product ratings on Shop and LolitaFetch]({review_data['url']}#shop-ratings) · Check the number of ratings behind each score. A Shop product link works in the lookup even when its title differs.
 
 """ + "\n".join(f"- [{name}]({urls[k]}) — {body}" for name,body,k in uses) + f"""
 
@@ -379,6 +381,7 @@ This first-party guide covers catalogue shopping, external sourcing, fit, price 
 - [Product ratings and review counts]({urls["product_ratings"]}) · Scores for 63 listings on 29 December 2026, including averages below five. [Review reward terms]({urls["rating_rewards"]}).
 - [Which piece did the buyer review?]({urls["review_piece"]}) · Compare prices across 20 listings and check which pieces share a rating.
 - [Find a listing by product name or URL]({review_data['url']}) · Compare review counts with the number of variants. [63 products in Markdown]({review_data['markdown']}) · [CSV]({review_data['csv']})
+- [Shop and LolitaFetch ratings compared]({review_data['url']}#shop-ratings) · Check four products and keep review counts separate.
 
 ## Topics
 

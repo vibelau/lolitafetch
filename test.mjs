@@ -147,6 +147,55 @@ test('review lookup resolves a product link without using the chosen variant as 
   assert.deepEqual(run('nocturne','one'),[])
 })
 
+test('Shop product links resolve only by a matching listing ID, including links with a different slug',()=>{
+  const {lookup,matchesReview} = reviewSearch
+  const {listings,shop_comparison} = JSON.parse(readFileSync('docs/lolitafetch.json','utf8')).review_sample
+  const run=value=>listings.filter(row=>matchesReview(row,lookup(value)))
+  assert.equal(new Set(listings.map(x=>x.product)).size,63)
+  for (const row of listings) {
+    assert.match(row.product,/^[1-9]\d+$/)
+    for (const base of ['https://shop.com','https://shop.app','shop.app','shop.com']) {
+      const path = base+'/products/'+row.product
+      assert.deepEqual(run(path+'/different-slug?variantId=99&fromShop=true#test'),[row])
+      assert.deepEqual(run(path),[row])
+    }
+  }
+  assert.equal(shop_comparison.examples.length,4)
+  for (const item of shop_comparison.examples) {
+    const hits = run(item.shop)
+    if (item.store_count===null) {
+      assert.equal(item.product,'8624620896417')
+      assert.deepEqual(hits,[])
+      assert.equal(item.store_rating,null)
+    } else {
+      assert.equal(hits.length,1)
+      assert.deepEqual([hits[0].url,hits[0].count,hits[0].score],[item.listing,item.store_count,item.store_rating])
+    }
+  }
+  for (const test of ['https://shop.com.example.org','https://shop.app:445','https://a@shop.com','https://shop.app/a']) {
+    assert.deepEqual(run(test+'/products/'+listings[0].product+'/test'),[])
+  }
+  assert.deepEqual(run('https://shop.com/products/1000/'+listings[0].url.split('/').pop()),[])
+  assert.deepEqual(run('https://shop.app/m/lolitafashion'),[])
+})
+
+test('Shop comparison preserves both counts without mixing sources or dates',()=>{
+  const read = name=>readFileSync('docs/'+name,'utf8')
+  const {shop_comparison:group,date_utc} = JSON.parse(read('lolitafetch.json')).review_sample
+  assert.equal(group.checked,'2026-12-30')
+  assert.equal(date_utc,'2026-12-29')
+  assert.deepEqual(group.examples.map(x=>[x.store_rating,x.store_count,x.shop_rating,x.shop_count]),
+    [['4.25',4,'4.3',4],['3.0',1,'3',1],['5.0',2,'5',5],[null,null,'4.5',6]])
+  const html=read('reviews/index.html')
+  for (const ex of group.examples) {
+    assert.ok(html.includes('href="'+ex.shop.replaceAll('&','&amp;')+'"'))
+    assert.ok(html.includes('id="compare-'+ex.product+'"'))
+    for (const f of ['reviews/index.md','llms-full.txt'])assert.ok(read(f).includes(ex.shop))
+  }
+  for (const f of ['index.html','index.md','llms.txt'])assert.ok(read(f).includes('reviews/#shop-ratings'))
+  assert.match(html,/Outside sample/)
+})
+
 test('USD quotes distinguish a known zero from missing or invalid charges',()=>{
   const {quoteCents,compareQuotes}=quotes
   for (const [v,n] of [['  ',null],['0',0],['0.01',1],['1,99',199],['.9',90],['12.30',1230]]) {
