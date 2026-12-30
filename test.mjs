@@ -1295,6 +1295,20 @@ test('Gothic release records are separate from the selected garments and Shop fe
   const {citation} = JSON.parse(read('index.html').split('<script type="application/ld+json">')[1].split('</script>')[0])['@graph'][1]
   const entries = id => reference.find(r => r.url.endsWith('#' + id)).entries
   const piece = key => entries('pieces').find(r => r.source === sources[key])
+  const leaf = piece('leaf_js')
+  assert.deepEqual(leaf.additional_sources, [sources.leaf_chart, sources.leaf_other])
+  assert.match(leaf.text,/With PUJI.*88 cm.*114 cm.*Epetice.*Urtto.*84 cm.*109.5 cm/)
+  assert.deepEqual(piece('leaf_pair').additional_sources, [sources.leaf_js, sources.leaf_necklace])
+  assert.match(piece('leaf_pair').text,/30 December 2026.*US\$54.*US\$10.*US\$61.*US\$3/)
+  const leafLabels = ['leaf_js','leaf_necklace','leaf_pair']
+  assert.deepEqual(leafLabels.map(k=>new URL(sources[k]).searchParams.get('variant')),
+    ['47951615557793','47951615656097','47951615361185'])
+  const page = read('index.html')
+  assert.ok(page.includes('href="#dead-leaf-butterfly"') && page.includes('id="dead-leaf-butterfly"'))
+  for (const k of [...leafLabels,'leaf_chart','leaf_other']){
+    assert.ok(citation.includes(sources[k]))
+    for(const f of ['index.html','index.md','llms-full.txt']) assert.ok(read(f).includes(sources[k]))
+  }
   const dress = piece('midnight_m')
   assert.deepEqual(dress.additional_sources, [sources.midnight_clips, sources.midnight_archive, sources.midnight_post])
   assert.match(dress.text, /婴梵塔.*午夜魔法.*cannot authenticate.*JSK - Black-Red.*Clip Pair - Black-Red/)

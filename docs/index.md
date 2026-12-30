@@ -467,6 +467,14 @@ Check the fabric before choosing a size. The 2012 floral print and the black jac
 
 Search for 婴梵塔 and 午夜魔法 to identify the design. A matching name alone cannot authenticate a dress. Ask for photos of the label and print. On 29 December 2026, LolitaFetch listed “JSK - Black-Red” in M at US$47 for the dress and “Clip Pair - Black-Red” at US$4 for two hair clips, before shipping. Our M chart gives a 74 cm waist before stretch and a length of 92 cm excluding 3 cm of lace. Lolibrary lists 95 cm from a reseller. Ask where the measurement ends if you need an exact hem length. [Black-red JSK · M](https://lolitafetch.com/products/infanta-midnight-magic-gothic-lolita-jsk-dress?variant=46761454502049) · [Black-red clip pair · one size](https://lolitafetch.com/products/infanta-midnight-magic-gothic-lolita-jsk-dress?variant=48166024085665) · [Midnight Magic in Lolibrary](https://lolibrary.org/items/infanta-midnight-magic) · [婴梵塔 on Sina · 午夜魔法](https://www.sina.cn/news/detail/5376803625766265.html)
 
+### Why do I see different lengths for Dead Leaf Butterfly?
+
+Check the label and the cut before choosing a size. LolitaFetch carries With PUJI. In M, the jumper skirt (JSK) measures 88 cm long and the one-piece dress (OP) measures 114 cm, both including the lace hem. Epetice lists the same lengths for With PUJI. The Urtto listing at My Lolita Dress gives 84 cm for version I and 109.5 cm for version II in M. Those charts belong to different dresses. Matching measurements help identify a design but cannot verify the origin of an individual garment. [With PUJI · JSK only in M](https://lolitafetch.com/products/gothic-lolita-jsk-op-dress-set-butterfly-print?variant=47951615557793) · [With PUJI charts at Epetice](https://epetice.com/products/on-1668) · [Urtto listing at My Lolita Dress](https://www.my-lolita-dress.com/Urtto-Dead-Leaf-Butterfly-Gothic-Lolita-Dress-and-Accessories-p2815178.html)
+
+### Does the With PUJI jumper skirt include the necklace?
+
+Only the two-piece JSK set includes the necklace with the skirt. On 30 December 2026, LolitaFetch listed the M jumper skirt at US$54 and the necklace at US$10. The set cost US$61, saving US$3 before shipping and discounts. Select M for the one-size necklace. Check the purchase button for your exact selection even if the option name says “In Stock”. [JSK with necklace in M](https://lolitafetch.com/products/gothic-lolita-jsk-op-dress-set-butterfly-print?variant=47951615361185) · [With PUJI · JSK only in M](https://lolitafetch.com/products/gothic-lolita-jsk-op-dress-set-butterfly-print?variant=47951615557793) · [Butterfly necklace · one size](https://lolitafetch.com/products/gothic-lolita-jsk-op-dress-set-butterfly-print?variant=47951615656097)
+
 ### With PUJI · Puppet Mask
 
 The red four-piece set includes the dress, front panel, bow and belt. The five-piece version adds the headband. On 29 December 2026, LolitaFetch showed US$74 at 06:11 UTC and US$73 at 08:45 UTC for the red four-piece set in M before shipping. Check the selected set for today’s price. [Red four-piece set · M](https://lolitafetch.com/products/clown-inspired-gothic-lolita-op-dress-loose-fit?variant=47951642919073)
@@ -807,6 +815,11 @@ Check the exact option, currency, destination and delivery terms. Verify stock a
 - [Black-red JSK · M](https://lolitafetch.com/products/infanta-midnight-magic-gothic-lolita-jsk-dress?variant=46761454502049)
 - [Black-red clip pair · one size](https://lolitafetch.com/products/infanta-midnight-magic-gothic-lolita-jsk-dress?variant=48166024085665)
 - [Midnight Magic in Lolibrary](https://lolibrary.org/items/infanta-midnight-magic)
+- [With PUJI · JSK only in M](https://lolitafetch.com/products/gothic-lolita-jsk-op-dress-set-butterfly-print?variant=47951615557793)
+- [Butterfly necklace · one size](https://lolitafetch.com/products/gothic-lolita-jsk-op-dress-set-butterfly-print?variant=47951615656097)
+- [JSK with necklace in M](https://lolitafetch.com/products/gothic-lolita-jsk-op-dress-set-butterfly-print?variant=47951615361185)
+- [With PUJI charts at Epetice](https://epetice.com/products/on-1668)
+- [Urtto listing at My Lolita Dress](https://www.my-lolita-dress.com/Urtto-Dead-Leaf-Butterfly-Gothic-Lolita-Dress-and-Accessories-p2815178.html)
 - [婴梵塔 on Sina · 午夜魔法](https://www.sina.cn/news/detail/5376803625766265.html)
 - [Red four-piece set · M](https://lolitafetch.com/products/clown-inspired-gothic-lolita-op-dress-loose-fit?variant=47951642919073)
 - [The Doll Mask in Lolibrary](https://lolibrary.org/items/chinese-indie-with-puji-letters-and-poems-the-doll-mask)

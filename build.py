@@ -185,6 +185,8 @@ panels = "\n".join(f'<details id="{slug}"><summary>{escape(q)}</summary><p>{esca
 cards = "\n".join(f'<article><svg class="icon" aria-hidden="true"><use href="#{k}"/></svg><h3>{escape(name)}</h3><p>{escape(body)}</p>{link(k)}</article>' for name,body,k in uses)
 def chapter(slug, heading, label, rows):
     def row_start(key):
+        if slug == "pieces" and key == "leaf_js":
+            return '<div id="dead-leaf-butterfly">'
         if slug == "choose" and key == "pricing":
             return '<div id="handling-fee">'
         if slug == "delivery" and key == "track":
@@ -200,6 +202,7 @@ def chapter(slug, heading, label, rows):
                     + '</dd></div>'
                     for topic,body,*refs in rows)
     if slug == "choose":
+        items += '<div><dt>What if two dresses share an English name?</dt><dd>Look for the brand and dress type on each chart. <a class="ref" href="#dead-leaf-butterfly">Compare the Dead Leaf Butterfly size charts →</a></dd></div>'
         items += '<div><dt>Does the rating apply to my size?</dt><dd>We found 52 listings with multiple variants and just one review each. <a class="ref" href="reviews/">Look up a product by name or link and compare its score, review count and variants →</a><a class="ref" href="reviews/#shop-ratings">Why do Shop and LolitaFetch sometimes show different ratings? →</a></dd></div>'
         items += '<div><dt>How do I check a listing against a release?</dt><dd>Search for the original label and piece name. A bolero and a dress can share a collection name and appear in the same photo. <a class="ref" href="#contract-cross">Check Ocelot’s dress and bolero listings →</a></dd></div>'
     if slug == "pieces":
