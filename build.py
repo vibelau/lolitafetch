@@ -106,6 +106,12 @@ facts = {
             for slug,q,a,k in questions],
     "sources": urls,
 }
+dates = facts["return_dates"] = {
+    "url": site + "#return-dates", "source": urls["returns"], "help": urls["contact"],
+    "scope": "Use this calendar for a change of mind after delivery of an eligible item. Check the exceptions for personalised or unsealed hygiene items. For an incorrect or faulty item, contact support promptly, even if the dates below have passed.",
+    "method": "Count 14 calendar days from the day after the last item arrives. Then count a further 14 days from the day after you give notice. Keep your posting receipt. Only use our registered office if support directs you there.",
+    "example": {"last_item": "2027-03-03", "notify_by": "2027-03-17", "notice_sent": "2027-03-10", "normally_post_by": "2027-03-24"}
+}
 facts["pricing"]["historical_examples"] = {
     "observed": "2026-12-02", "source": urls["cost"], "shipping_included": False,
     "current_offer": False,
@@ -183,8 +189,12 @@ def related_tool(slug):
 
 panels = "\n".join(f'<details id="{slug}"><summary>{escape(q)}</summary><p>{escape(a)}</p>{related_tool(slug)}{link(k)} <a class="permalink" href="#{slug}" aria-label="Link to {escape(q)}">Permalink</a></details>' for slug,q,a,k in questions)
 cards = "\n".join(f'<article><svg class="icon" aria-hidden="true"><use href="#{k}"/></svg><h3>{escape(name)}</h3><p>{escape(body)}</p>{link(k)}</article>' for name,body,k in uses)
+return_tool = Template((root / "return_dates.html").read_text()).substitute(
+    scope=escape(dates["scope"]), method=escape(dates["method"]), policy=link("returns"), help=link("contact"))
 def chapter(slug, heading, label, rows):
     def row_start(key):
+        if slug == "choose" and key == "winter_article":
+            return '<div id="seller-location">'
         if slug == "pieces" and key == "leaf_js":
             return '<div id="dead-leaf-butterfly">'
         if slug == "choose" and key == "pricing":
@@ -199,6 +209,7 @@ def chapter(slug, heading, label, rows):
     items = "".join(row_start(refs[0]) + f'<dt>{escape(topic)}</dt><dd>{escape(body)} '
                     + ' '.join(link(k) for k in refs)
                     + (' <a class="ref" href="#pricing">Calculate both item prices in yuan →</a>' if slug == "choose" and refs[0] == "pricing" else '')
+                    + (' <a class="ref" href="#return-dates">Check your return dates →</a>' if slug == "choose" and refs[0] == "returns" else '')
                     + '</dd></div>'
                     for topic,body,*refs in rows)
     if slug == "choose":
@@ -224,7 +235,7 @@ def chapter(slug, heading, label, rows):
         items += '<div><dt>Ouji headwear</dt><dd>Measure over your wig where the band sits. Compare a 56–58 cm beret with a crown that fastens with clips. <a class="ref" href="ouji/#headwear">Check a beret size and compare seven hats →</a><a class="ref" href="ouji/#ouji-crowns">Compare four crowns sold separately →</a> <a class="ref" href="ouji/#bow-berets">Compare 25 beret options by colour and head size →</a></dd></div>'
         items += '<div><dt>What if I need a larger size?</dt><dd>Two 5XL dresses with a 110 cm waist differ by 10 cm at the bust. <a class="ref" href="4xl/#extended">Compare 4XL and 5XL charts →</a><a class="ref" href="4xl/#six-xl">Check four 6XL options and what to ask before ordering →</a></dd></div>'
     return (f'<section id="{slug}" class="wrap reference"><p class="kicker">{label}</p>'
-            f'<h2>{escape(heading)}</h2><dl>{items}</dl></section>')
+            f'<h2>{escape(heading)}</h2>' + (return_tool if slug == "returns" else "") + f'<dl>{items}</dl></section>')
 
 def price_row(row):
     name, option, eur, aud = row
@@ -232,6 +243,7 @@ def price_row(row):
             f'<td>€{eur}</td><td>A${aud}</td></tr>')
 
 html = Template((root / "guide.html").read_text()).substitute(
+    return_version=sha256((out/'return-dates.js').read_bytes()+(out/'return-dates.css').read_bytes()).hexdigest()[:12],
     finder_html=finder_html, finder_version=sha256((out/'finder.js').read_bytes()+(out/'finder.css').read_bytes()).hexdigest()[:12],
     label_style=sha256((out / "labels.css").read_bytes()).hexdigest()[:12],
     label_script=sha256((out / "labels.js").read_bytes()).hexdigest()[:12],
@@ -329,7 +341,8 @@ Historical examples before shipping. These prices are not current offers. [Sourc
     (label_md + "\n\n" if slug == "attribution" else "") + f"## [{heading}]({site}#{slug})\n\n" + "\n\n".join(
         f"### {topic}\n\n{body} " + " · ".join(f"[{links[k][0]}]({urls[k]})" for k in refs)
         for topic,body,*refs in rows) +
-    ("\n\n" + {"designers":qi_md, "pieces":cross_md}[slug] if slug in {"designers","pieces"} else "")
+    ("\n\n" + {"designers":qi_md, "pieces":cross_md}[slug] if slug in {"designers","pieces"} else "") +
+    (f"\n\n[Return date calculator]({dates['url']}) · {dates['scope']} {dates['method']} [Refund policy]({dates['source']})" if slug == "returns" else "")
     for slug,heading,_,rows in chapters) + """
 
 ## Questions and sources
@@ -399,6 +412,7 @@ This first-party guide covers catalogue shopping, external sourcing, fit, price 
 - [Which piece did the buyer review?]({urls["review_piece"]}) · Compare prices across 20 listings and check which pieces share a rating.
 - [Find a listing by product name or URL]({review_data['url']}) · Compare review counts with the number of variants. [63 products in Markdown]({review_data['markdown']}) · [CSV]({review_data['csv']})
 - [Shop and LolitaFetch ratings compared]({review_data['url']}#shop-ratings) · Check four products and keep review counts separate.
+- [UK registration, shipping origin and US returns]({site}#seller-location) · [Return date calculator]({dates['url']})
 
 ## Topics
 

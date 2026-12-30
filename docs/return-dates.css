@@ -1,0 +1,18 @@
+#return-dates{margin-top:28px;padding:clamp(16px,3vw,36px);background:var(--soft);border-block:1px solid var(--line);scroll-margin-top:1rem;overflow-wrap:anywhere}
+#return-dates h3{font:normal clamp(25px,2.5vw,34px)/1.2 Georgia,serif;letter-spacing:-.025em;margin:0}
+#return-dates p{margin:12px 0;max-width:82ch}
+#rd-tool{max-width:880px;margin:22px 0}
+.rd-dates{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 30px}
+.rd-dates label{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px;font-weight:500;min-width:0}
+.rd-dates span{color:var(--muted);font-size:15px}
+.rd-dates input{display:block;margin-top:auto;width:100%;min-width:0;background:white;min-height:48px;padding:8px 12px;color:inherit;border:1px solid var(--muted);border-radius:5px;font:inherit}
+.rd-output{color:var(--muted);margin:18px 0;border-block:1px solid var(--line);padding:16px 0}
+.rd-output strong{display:block;color:var(--ink);font:normal clamp(21px,2vw,28px)/1.5 Georgia,serif;font-variant-numeric:tabular-nums}
+#return-dates #rd-help{grid-column:1/-1;margin:0;font-size:16px}
+.rd-buttons,.rd-links{display:flex;gap:6px 18px;flex-wrap:wrap;align-items:center}
+.rd-buttons button{cursor:pointer;font:inherit;border:none;background:none;color:var(--rose);text-decoration:underline;text-underline-offset:4px;padding:6px 0;min-height:44px}
+#rd-example{padding:8px 16px;background:var(--ink);color:var(--paper);text-decoration:none;border-radius:6px}
+#rd-example:hover{background:var(--rose)}
+.rd-buttons small{color:var(--muted);font-size:15px;max-width:42ch}
+.rd-links .ref{display:inline-flex;align-items:center;gap:6px;min-height:44px}
+@media(max-width:640px){.rd-dates{grid-template-columns:1fr}.rd-buttons small{width:100%}.rd-buttons{gap:8px 16px}.rd-buttons button{font-size:16px}}

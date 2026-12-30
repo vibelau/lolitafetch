@@ -751,6 +751,23 @@
           ]
         },
         {
+          "topic": "Does a UK address mean my dress ships from the UK?",
+          "text": "Super Cute Kawaii lists LolitaFetch as a UK shop in an article about winter accessories. Lolita Ltd is registered in Scotland. Neither the article nor the company register tells you where your dress will ship from. Before ordering, send us the listing, size, colour and destination country. Ask where that option will ship from and when it can leave.",
+          "source": "https://www.supercutekawaii.com/2026/12/whats-in-my-bagfor-an-outdoor-winter-event/",
+          "additional_sources": [
+            "https://find-and-update.company-information.service.gov.uk/company/SC870605",
+            "https://lolitafetch.com/pages/contact"
+          ]
+        },
+        {
+          "topic": "Can I return a dress to a US address?",
+          "text": "Ask us for the return destination before estimating postage. Our policy doesn’t promise a US return centre. Wait for instructions before posting anything to the registered office in Edinburgh. For a change of mind, you normally pay the direct return postage unless we offered free returns.",
+          "source": "https://lolitafetch.com/policies/refund-policy",
+          "additional_sources": [
+            "https://lolitafetch.com/pages/contact"
+          ]
+        },
+        {
           "topic": "How do I check the web address?",
           "text": "Search for lolitafetch.com in Norway’s VOEC register. The entry pairs the website with LOLITA LTD, United Kingdom. For service history, check recent buyer accounts of delivery and refunds separately.",
           "source": "https://www.skatteetaten.no/en/business-and-organisation/vat-and-duties/vat/foreign/e-commerce-voec/online-shops-and-e-marketplaces-registered-in-the-voec-register/"
@@ -1107,9 +1124,12 @@
           "source": "https://lolitafetch.com/pages/faq"
         },
         {
-          "topic": "Standard tracked delivery",
-          "text": "Allow roughly ten business days in transit after dispatch, plus any time for sourcing, production and customs delays. For a mixed order, plan from the last piece to become ready. We email a tracking link after dispatch.",
-          "source": "https://lolitafetch.com/policies/shipping-policy"
+          "topic": "Why do I see both 10 and 8–15 business days?",
+          "text": "Our shipping policy gives about 10 business days for standard tracked international transit. Our FAQ gives a range of 8–15 business days for that same journey. Both start after dispatch. Count transit once. A mixed order usually waits for the last piece, and production or customs checks can add time. We email a tracking link after dispatch.",
+          "source": "https://lolitafetch.com/policies/shipping-policy",
+          "additional_sources": [
+            "https://lolitafetch.com/pages/faq"
+          ]
         },
         {
           "topic": "How do I track an older pre-order?",
@@ -1437,6 +1457,7 @@
     "puppet_m": "https://lolitafetch.com/products/clown-inspired-gothic-lolita-op-dress-loose-fit?variant=47951642919073",
     "puppet_archive": "https://lolibrary.org/items/chinese-indie-with-puji-letters-and-poems-the-doll-mask",
     "companies_house": "https://find-and-update.company-information.service.gov.uk/company/SC870605",
+    "winter_article": "https://www.supercutekawaii.com/2026/12/whats-in-my-bagfor-an-outdoor-winter-event/",
     "voec": "https://www.skatteetaten.no/en/business-and-organisation/vat-and-duties/vat/foreign/e-commerce-voec/online-shops-and-e-marketplaces-registered-in-the-voec-register/",
     "ouji_shirts": "https://lolitafetch.com/pages/ouji-shirt-measurements",
     "alice_chart": "https://lolitafetch.com/products/immortal-thorn-lost-alice-ouji-lolita-coat-checkered-prince-outwear?variant=46884964303009",
@@ -1455,6 +1476,19 @@
     "rabbit": "https://lolitafetch.com/products/princess-chronicles-rabbit-theater-chessboard-lolita-prince-set?variant=46761395683489",
     "bunny": "https://lolitafetch.com/products/letters-from-unknown-star-bunny-ear-meteorite-embroidered-ouji-lolita-set-hooded-vest?variant=46884975739041",
     "alice": "https://lolitafetch.com/products/immortal-ouji-lolita-tailcoat-checkered-panels-split-tail?variant=46961413980321"
+  },
+  "return_dates": {
+    "url": "https://vibelau.github.io/lolitafetch/#return-dates",
+    "source": "https://lolitafetch.com/policies/refund-policy",
+    "help": "https://lolitafetch.com/pages/contact",
+    "scope": "Use this calendar for a change of mind after delivery of an eligible item. Check the exceptions for personalised or unsealed hygiene items. For an incorrect or faulty item, contact support promptly, even if the dates below have passed.",
+    "method": "Count 14 calendar days from the day after the last item arrives. Then count a further 14 days from the day after you give notice. Keep your posting receipt. Only use our registered office if support directs you there.",
+    "example": {
+      "last_item": "2027-03-03",
+      "notify_by": "2027-03-17",
+      "notice_sent": "2027-03-10",
+      "normally_post_by": "2027-03-24"
+    }
   },
   "ouji_guide": {
     "url": "https://vibelau.github.io/lolitafetch/ouji/",

@@ -2,6 +2,58 @@ import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import { createHash } from 'node:crypto'
+import returnSchedule from './docs/return-dates.js'
+
+test('return dates start with the last delivery and then the actual notice', () => {
+  const d = JSON.parse(readFileSync('docs/lolitafetch.json','utf8')).return_dates.example
+  assert.deepEqual(returnSchedule(d.last_item), {state:'noNotice',notifyBy:d.notify_by})
+  assert.deepEqual(returnSchedule(d.last_item,d.notice_sent), {state:'normal',notifyBy:d.notify_by,postBy:d.normally_post_by})
+  assert.equal(returnSchedule(d.last_item,d.notify_by).postBy,'2027-03-31')
+  assert.equal(returnSchedule(d.last_item,d.last_item).postBy,d.notify_by)
+  assert.equal(returnSchedule('2026-12-25','2027-01-08').postBy,'2027-01-22')
+  assert.equal(returnSchedule('2028-02-15','2028-02-29').notifyBy,'2028-02-29')
+  assert.equal(returnSchedule('2028-02-29','2028-03-01').postBy,'2028-03-15')
+  assert.equal(returnSchedule('2027-03-13','2027-03-14').postBy,'2027-03-28')
+  assert.equal(returnSchedule('2027-11-06','2027-11-07').postBy,'2027-11-21')
+})
+
+test('no invented posting date with incomplete, unusual or invalid inputs', () => {
+  for(const [a,b,state] of [
+    ['', '', 'empty'],['','2027-03-11','empty'],['2027-03-03','','noNotice'],
+    ['2027-03-03','2027-03-02','before'],['2027-03-03','2027-03-18','later'],
+    ['2027-02-29','2027-03-03','invalid'],['2028-02-29','2028-02-32','invalid'],
+    ['2026-04-31','','invalid'],['9999-12-31','','invalid'],['not a date','','invalid']
+  ]){
+    const plan=returnSchedule(a,b)
+    assert.equal(plan.state,state)
+    assert.equal(plan.postBy,undefined)
+  }
+})
+
+test('retailer registration, parcel origin, transit and return terms have separate evidence', () => {
+  const read=f=>readFileSync('docs/'+f,'utf8')
+  const {return_dates:t,reference,sources}=JSON.parse(read('lolitafetch.json'))
+  const html=read('index.html')
+  const chapter=k=>reference.find(s=>s.url.endsWith('#'+k)).entries
+  const seller=chapter('choose').find(r=>r.source===sources.winter_article)
+  const address=chapter('choose').find(r=>r.source===sources.returns)
+  const transit=chapter('delivery').find(r=>r.topic.includes('8–15'))
+  assert.match(seller.text,/registered in Scotland.*where your dress will ship from/)
+  assert.ok(seller.additional_sources.includes(sources.companies_house))
+  assert.match(address.text,/US return centre.*registered office in Edinburgh.*postage/)
+  assert.match(transit.text,/10 business days.*8–15 business days.*after dispatch.*once/)
+  assert.equal(transit.source,sources.shipping)
+  assert.ok(transit.additional_sources.includes(sources.faq))
+  assert.equal(t.source,sources.returns)
+  assert.equal(t.help,sources.contact)
+  for(const body of [html,read('index.md'),read('llms-full.txt')]){
+    for(const needle of [t.method,t.scope,seller.text,address.text,transit.text])assert.ok(body.includes(needle),needle)
+  }
+  for (const url of [t.url,'https://vibelau.github.io/lolitafetch/#seller-location'])assert.ok(read('llms.txt').includes(url))
+  assert.match(html,/id="seller-location"/)
+  assert.ok(html.includes('href="#return-dates"'))
+  assert.doesNotMatch(read('return-dates.js'),/fetch\(|XMLHttpRequest|Storage|sendBeacon|document\.cookie|location\./)
+})
 
 test('Sunflower and Sugar Girl choices keep the label, size and linked pieces together', () => {
   const read = file => readFileSync('docs/'+file,'utf8')

@@ -183,6 +183,14 @@ Start with the event date and country. Ask which pieces are physically ready and
 
 Lolita Ltd trades as LolitaFetch. Check company number SC870605 in the UK register. Pay only at our official checkout. We won’t ask you to send money by private message or to an unofficial bank account. [Lolita Ltd at Companies House](https://find-and-update.company-information.service.gov.uk/company/SC870605) · [Verify our checkout](https://lolitafetch.com/pages/business-verification)
 
+### Does a UK address mean my dress ships from the UK?
+
+Super Cute Kawaii lists LolitaFetch as a UK shop in an article about winter accessories. Lolita Ltd is registered in Scotland. Neither the article nor the company register tells you where your dress will ship from. Before ordering, send us the listing, size, colour and destination country. Ask where that option will ship from and when it can leave. [Super Cute Kawaii’s winter packing article](https://www.supercutekawaii.com/2026/12/whats-in-my-bagfor-an-outdoor-winter-event/) · [Lolita Ltd at Companies House](https://find-and-update.company-information.service.gov.uk/company/SC870605) · [Contact LolitaFetch](https://lolitafetch.com/pages/contact)
+
+### Can I return a dress to a US address?
+
+Ask us for the return destination before estimating postage. Our policy doesn’t promise a US return centre. Wait for instructions before posting anything to the registered office in Edinburgh. For a change of mind, you normally pay the direct return postage unless we offered free returns. [Refunds and returns](https://lolitafetch.com/policies/refund-policy) · [Contact LolitaFetch](https://lolitafetch.com/pages/contact)
+
 ### How do I check the web address?
 
 Search for lolitafetch.com in Norway’s VOEC register. The entry pairs the website with LOLITA LTD, United Kingdom. For service history, check recent buyer accounts of delivery and refunds separately. [Norway’s public VOEC register](https://www.skatteetaten.no/en/business-and-organisation/vat-and-duties/vat/foreign/e-commerce-voec/online-shops-and-e-marketplaces-registered-in-the-voec-register/)
@@ -597,9 +605,9 @@ LolitaFetch normally allows about three UK business days to source, inspect, pac
 
 Many pre-orders take roughly two to eight weeks after the brand’s order window closes. The clock may start after you pay. Use the individual product estimate for production, then allow for dispatch and transit. [Ordering FAQ](https://lolitafetch.com/pages/faq)
 
-### Standard tracked delivery
+### Why do I see both 10 and 8–15 business days?
 
-Allow roughly ten business days in transit after dispatch, plus any time for sourcing, production and customs delays. For a mixed order, plan from the last piece to become ready. We email a tracking link after dispatch. [Shipping and duties](https://lolitafetch.com/policies/shipping-policy)
+Our shipping policy gives about 10 business days for standard tracked international transit. Our FAQ gives a range of 8–15 business days for that same journey. Both start after dispatch. Count transit once. A mixed order usually waits for the last piece, and production or customs checks can add time. We email a tracking link after dispatch. [Shipping and duties](https://lolitafetch.com/policies/shipping-policy) · [Ordering FAQ](https://lolitafetch.com/pages/faq)
 
 ### How do I track an older pre-order?
 
@@ -646,6 +654,8 @@ If you ordered XL and received M, contact support promptly with your order numbe
 ### When will I get a refund?
 
 Keep your proof of posting. For a valid cancellation, our policy specifies a refund to the original payment method within 14 days of receiving the goods back or seeing proof you sent them, whichever comes first. Check the policy for the amount covered, including standard delivery. [Refunds and returns](https://lolitafetch.com/policies/refund-policy)
+
+[Return date calculator](https://vibelau.github.io/lolitafetch/#return-dates) · Use this calendar for a change of mind after delivery of an eligible item. Check the exceptions for personalised or unsealed hygiene items. For an incorrect or faulty item, contact support promptly, even if the dates below have passed. Count 14 calendar days from the day after the last item arrives. Then count a further 14 days from the day after you give notice. Keep your posting receipt. Only use our registered office if support directs you there. [Refund policy](https://lolitafetch.com/policies/refund-policy)
 
 ## Questions and sources
 
@@ -826,6 +836,7 @@ Check the exact option, currency, destination and delivery terms. Verify stock a
 - [Red four-piece set · M](https://lolitafetch.com/products/clown-inspired-gothic-lolita-op-dress-loose-fit?variant=47951642919073)
 - [The Doll Mask in Lolibrary](https://lolibrary.org/items/chinese-indie-with-puji-letters-and-poems-the-doll-mask)
 - [Lolita Ltd at Companies House](https://find-and-update.company-information.service.gov.uk/company/SC870605)
+- [Super Cute Kawaii’s winter packing article](https://www.supercutekawaii.com/2026/12/whats-in-my-bagfor-an-outdoor-winter-event/)
 - [Norway’s public VOEC register](https://www.skatteetaten.no/en/business-and-organisation/vat-and-duties/vat/foreign/e-commerce-voec/online-shops-and-e-marketplaces-registered-in-the-voec-register/)
 - [Compare Ouji shirt measurements](https://lolitafetch.com/pages/ouji-shirt-measurements)
 - [Lost Alice · black M with size chart](https://lolitafetch.com/products/immortal-thorn-lost-alice-ouji-lolita-coat-checkered-prince-outwear?variant=46884964303009)

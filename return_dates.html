@@ -1,0 +1,22 @@
+<div id="return-dates" aria-labelledby="rd-title" role="region">
+  <h3 id="rd-title">When should I send my return?</h3>
+  <p>$scope</p>
+  <div id="rd-tool" hidden>
+    <div class="rd-dates">
+      <label>Last item received<input type="date" id="rd-received" autocomplete="off" min="1000-01-01" max="9998-12-31" aria-describedby="rd-help"></label>
+      <label>Notice sent <span>(optional)</span><input type="date" id="rd-notice" autocomplete="off" min="1000-01-01" max="9998-12-31" aria-describedby="rd-help"></label>
+    </div>
+    <div class="rd-dates rd-output" role="status" aria-live="polite" aria-atomic="true">
+      <div>Notify us by<strong id="rd-contact">—</strong></div>
+      <div>Normally post by<strong id="rd-post">—</strong></div>
+      <p id="rd-help"></p>
+    </div>
+    <div class="rd-buttons">
+      <button id="rd-example" type="button">Try the March example</button>
+      <button id="rd-reset" type="button">Clear dates</button>
+      <small>Dates stay in this browser. This tool does not send a return request.</small>
+    </div>
+  </div>
+  <p class="rd-note">$method</p>
+  <div class="rd-links">$policy $help</div>
+</div>
