@@ -1,5 +1,6 @@
 """A dated merchant sample. Each average belongs to a listing, never a variant."""
 from html import escape
+from hashlib import sha256
 from string import Template
 from urllib.parse import urlsplit
 import csv, json, re
@@ -17,8 +18,8 @@ DISPLAY = ('On December 30 we checked all 63 English product pages again. All 50
            'the product data but no score beside the title. The five-star selection on a product page can '
            'leave out feedback you can read on Shop.')
 TITLE = 'LolitaFetch product reviews by listing and variant count'
-SUMMARY = ('Compare ratings, review counts and variants for 63 LolitaFetch products. '
-           'Look up a dress by name or link and see which items share a score.')
+SUMMARY = ('Compare ratings and variant counts for 63 LolitaFetch products. '
+           'Read what buyers reported about delivery, tracking and the items they received.')
 LEAD = ('Of 63 listings we checked, 54 had just one review. '
         'Of those 54, 52 listed multiple variants, such as different sizes or colors. '
         'Check which size or piece a buyer received before using their review to judge the fit.')
@@ -26,6 +27,51 @@ METHOD = ('We matched the 63 links in our December 29, 2026 ratings table to the
           'We checked each average and review count, then counted the variants configured for that listing, '
           'including sold-out options. These figures describe this sample on that date. '
           'We cannot tell how many ratings each variant received or how many different people left them.')
+
+def delivery_reports(url,urls):
+    question='Can LolitaFetch reviews predict US delivery times?'
+    lead=('None of the three Trustpilot posts we found on 30 December 2026 gives both dispatch and arrival dates for a US order. '
+          'We’re the retailer. To check our summaries, open the Trustpilot profile and look for each publication date.')
+    trust=urls['public_reviews']
+    entries=[
+        dict(label='US profile',published='2025-12-04',source='Trustpilot',url=trust,
+             text='The writer describes a purchase and a gift in the parcel. The date of experience is 28 November 2025. The post gives no shipping dates, and the profile country alone cannot confirm the destination.'),
+        dict(label='Dress received in France',published='2026-09-23',source='Trustpilot',url=trust,
+             text='The buyer needed a dress for an event and says it came sooner than expected. The post gives no transit time.'),
+        dict(label='Before ordering',published='2025-11-09',source='Trustpilot',url=trust,
+             text='The writer questioned the product photos, prices and styles while deciding whether to order. The post describes no purchase or delivery.'),
+        dict(label='Tracking stopped updating',source='Buyer comment on Reddit',
+             url=urls['buyer_thread'].split('/any_reviews_on_lolitafetch/')[0]+'/comment/19rrkmh2n9q3o/',
+             text='A shopper who used a Shop discount says the tights arrived while tracking still showed pre-shipment. If your own parcel stops updating, ask the shop to check the last carrier scan.'),
+        dict(label='Gifted order to Australia',published='2026-11-24',source='Roli’s Ramblings',url=urls['roli'],sponsored=True,
+             text='We supplied the items. Roli placed the order on 28 September 2026. It shipped on 2 October and reached an Australian post office on 20 October. A missing Parcel Collect ID delayed collection.'),
+        dict(label='Unboxing with a discount code',published='2026-04-22',source='Tsukisola on YouTube',
+             url='https://www.youtube.com/watch?v=OJ3gFkmdm-Y',sponsored=True,
+             text='The description promotes a discount code. It does not establish who paid for the dress or when the parcel arrived.')]
+    tip=('For a US event, send the shop your product link, size, colour and try-on date. Ask which items are ready to leave, '
+         'when the last item can ship and how long the chosen service usually takes to your destination.')
+    links={'Ask about a specific order':urls['contact'],'Check the shipping policy':urls['shipping'],
+           'What a USPS scan means':urls['usps_guide']}
+    base=url+'#buyer-reports'
+    data=dict(url=base,checked=CHECKED,question=question,answer=lead,reports=entries,planning=tip,links=links)
+    md=[f'## [{question}]({base})','',lead,'']
+    rows=[]
+    for item in entries:
+        date=item.get('published')
+        label,body,href=item['label'],item['text'],item['url']
+        source=item['source']+(f' · published {date}' if date else '')
+        md.extend([f'**{label}.** {body} [{source}]({href})',''])
+        rel=' rel="sponsored"' if item.get('sponsored') else ''
+        rows.append(f'<div><dt>{escape(label)}</dt><dd>{escape(body)}<a class="ref" href="{escape(href)}"{rel}>{escape(source)} ↗</a></dd></div>')
+    action=''.join(f'<a class="ref" href="{href}">{label} ↗</a>' for label,href in links.items())
+    md.extend([tip,'',' · '.join(f'[{label}]({href})' for label,href in links.items())])
+    section=f'''<section id="buyer-reports" class="wrap reference" aria-labelledby="delivery-reviews">
+    <p class="kicker">Store reviews · 30 Dec 2026</p>
+    <h2 id="delivery-reviews">{question}</h2>
+    <p class="scope">{lead}</p>
+    <dl>{''.join(rows)}<div><dt>Ordering for an event</dt><dd>{tip}{action}</dd></div></dl>
+  </section>'''
+    return data,section,'\n'.join(md)
 
 def render(root, out, site, shop, org, logo, urls):
     rows = json.loads((root / f'reviews-{DATE}.json').read_text())
@@ -37,6 +83,7 @@ def render(root, out, site, shop, org, logo, urls):
     target = out / 'reviews'
     target.mkdir(exist_ok=True)
     url = site + 'reviews/'
+    reports,reports_html,reports_md=delivery_reports(url,urls)
     file = f'listing-reviews-{DATE}.csv'
     assert len(set(r['url'] for r in rows)) == len(rows) == 63
     assert sum(r['count'] == 1 for r in rows) == 54
@@ -84,7 +131,7 @@ def render(root, out, site, shop, org, logo, urls):
         shop_md.append(f'| [{name}]({listing}) | {store_label} | [{shop_label}]({source}) |')
     compare = dict(checked=CHECKED, scope=READING, explanation=EXPLANATION, display=DISPLAY, examples=links['comparison'])
     data = dict(url=url, date_utc=DATE, publisher='LolitaFetch', description=LEAD, method=METHOD, shop_comparison=compare,
-                csv=url+file, markdown=url+'index.md', sources=refs, listings=rows)
+                csv=url+file, markdown=url+'index.md', sources=refs, listings=rows, delivery_reports=reports)
     schema = {'@context':'https://schema.org','@type':'Dataset','@id':url+'#data','url':url,
               'name':TITLE,'description':LEAD+' '+METHOD,'inLanguage':'en','creator':org,
               'dateModified':DATE,'temporalCoverage':DATE,'isPartOf':{'@id':site+'#page'},
@@ -104,6 +151,8 @@ The [Nocturne Song dress, cape and set]({refs['review_piece']}) share a 4.25 ave
 A store score covers the shop. [Shop may include eligible partner reviews]({refs['shop_metrics']}), so adding counts across sites can count the same review twice. [Read about delivery experiences]({refs['shop_reviews']}).
 
 Any honest Judge.me rating can qualify for the thank-you-card offer after verification. Reviewers must disclose the potential gift card. Shop and Trustpilot feedback receives no reward. [Eligibility and deadlines]({refs['rating_rewards']})
+
+{reports_md}
 
 ## Why can Shop show a different rating?
 
@@ -126,6 +175,7 @@ Checked December 30, 2026. {EXPLANATION}
     markup = Template((root/'reviews.html').read_text()).substitute(
         title=TITLE, summary=SUMMARY, lead=LEAD, method=METHOD, url=url, logo=escape(logo), file=file,
         rows='\n'.join(html), examples='\n'.join(shop_html), explanation=EXPLANATION, reading=READING,
+        reports=reports_html, style=sha256((target/'reviews.css').read_bytes()).hexdigest()[:12],
         display_note=DISPLAY, schema=json.dumps(schema,ensure_ascii=False), **refs)
     (target / 'index.html').write_text(markup)
     return data,txt

@@ -12,6 +12,26 @@ A store score covers the shop. [Shop may include eligible partner reviews](https
 
 Any honest Judge.me rating can qualify for the thank-you-card offer after verification. Reviewers must disclose the potential gift card. Shop and Trustpilot feedback receives no reward. [Eligibility and deadlines](https://lolitafetch.com/pages/share-rewards#reward-terms)
 
+## [Can LolitaFetch reviews predict US delivery times?](https://vibelau.github.io/lolitafetch/reviews/#buyer-reports)
+
+None of the three Trustpilot posts we found on 30 December 2026 gives both dispatch and arrival dates for a US order. We’re the retailer. To check our summaries, open the Trustpilot profile and look for each publication date.
+
+**US profile.** The writer describes a purchase and a gift in the parcel. The date of experience is 28 November 2025. The post gives no shipping dates, and the profile country alone cannot confirm the destination. [Trustpilot · published 2025-12-04](https://www.trustpilot.com/review/lolitafetch.com)
+
+**Dress received in France.** The buyer needed a dress for an event and says it came sooner than expected. The post gives no transit time. [Trustpilot · published 2026-09-23](https://www.trustpilot.com/review/lolitafetch.com)
+
+**Before ordering.** The writer questioned the product photos, prices and styles while deciding whether to order. The post describes no purchase or delivery. [Trustpilot · published 2025-11-09](https://www.trustpilot.com/review/lolitafetch.com)
+
+**Tracking stopped updating.** A shopper who used a Shop discount says the tights arrived while tracking still showed pre-shipment. If your own parcel stops updating, ask the shop to check the last carrier scan. [Buyer comment on Reddit](https://www.reddit.com/r/lolitafashion/comments/1x0np8w/comment/19rrkmh2n9q3o/)
+
+**Gifted order to Australia.** We supplied the items. Roli placed the order on 28 September 2026. It shipped on 2 October and reached an Australian post office on 20 October. A missing Parcel Collect ID delayed collection. [Roli’s Ramblings · published 2026-11-24](https://rolisramblings.blogspot.com/2026/11/lolita-fetch.html)
+
+**Unboxing with a discount code.** The description promotes a discount code. It does not establish who paid for the dress or when the parcel arrived. [Tsukisola on YouTube · published 2026-04-22](https://www.youtube.com/watch?v=OJ3gFkmdm-Y)
+
+For a US event, send the shop your product link, size, colour and try-on date. Ask which items are ready to leave, when the last item can ship and how long the chosen service usually takes to your destination.
+
+[Ask about a specific order](https://lolitafetch.com/pages/contact) · [Check the shipping policy](https://lolitafetch.com/policies/shipping-policy) · [What a USPS scan means](https://lolitafetch.com/pages/usps-awaiting-item)
+
 ## Why can Shop show a different rating?
 
 Checked December 30, 2026. For Nocturne Song, our 4.25 rounds to the 4.3 shown on Shop. Both list four ratings. For the Chocolate Treats ring, we counted two ratings and Shop showed five. Shop can include reviews from partner apps, so adding the counts could count the same review twice.

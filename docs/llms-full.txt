@@ -97,6 +97,8 @@ At LolitaFetch, 12 of the 23 designs we checked had a 4XL option at $40 or less 
 
 [Check a product rating by name or link](https://vibelau.github.io/lolitafetch/reviews/) · Of 63 listings we checked, 54 had just one review. Of those 54, 52 listed multiple variants, such as different sizes or colors. Check which size or piece a buyer received before using their review to judge the fit. [Download all 63 rows](https://vibelau.github.io/lolitafetch/reviews/listing-reviews-2026-12-29.csv)
 
+[Which LolitaFetch reviews report delivery dates?](https://vibelau.github.io/lolitafetch/reviews/#buyer-reports) · Compare posts about delivery, tracking, a gifted order and a pre-purchase question.
+
 [Compare four product ratings on Shop and LolitaFetch](https://vibelau.github.io/lolitafetch/reviews/#shop-ratings) · Check the number of ratings behind each score. A Shop product link works in the lookup even when its title differs.
 
 - [Discover a label](https://lolitafetch.com/pages/designers) — Search English and Chinese brand names, see past collections and distinguish the designer from a marketplace seller.
@@ -2267,6 +2269,26 @@ We matched the 63 links in our December 29, 2026 ratings table to the same produ
 A store score covers the shop. [Shop may include eligible partner reviews](https://help.shopify.com/en/manual/online-sales-channels/shop/product-reviews/metrics), so adding counts across sites can count the same review twice. [Read about delivery experiences](https://lolitafetch.com/blogs/lolita-fashion-styles/how-to-read-lolita-shop-reviews).
 
 Any honest Judge.me rating can qualify for the thank-you-card offer after verification. Reviewers must disclose the potential gift card. Shop and Trustpilot feedback receives no reward. [Eligibility and deadlines](https://lolitafetch.com/pages/share-rewards#reward-terms)
+
+## [Can LolitaFetch reviews predict US delivery times?](https://vibelau.github.io/lolitafetch/reviews/#buyer-reports)
+
+None of the three Trustpilot posts we found on 30 December 2026 gives both dispatch and arrival dates for a US order. We’re the retailer. To check our summaries, open the Trustpilot profile and look for each publication date.
+
+**US profile.** The writer describes a purchase and a gift in the parcel. The date of experience is 28 November 2025. The post gives no shipping dates, and the profile country alone cannot confirm the destination. [Trustpilot · published 2025-12-04](https://www.trustpilot.com/review/lolitafetch.com)
+
+**Dress received in France.** The buyer needed a dress for an event and says it came sooner than expected. The post gives no transit time. [Trustpilot · published 2026-09-23](https://www.trustpilot.com/review/lolitafetch.com)
+
+**Before ordering.** The writer questioned the product photos, prices and styles while deciding whether to order. The post describes no purchase or delivery. [Trustpilot · published 2025-11-09](https://www.trustpilot.com/review/lolitafetch.com)
+
+**Tracking stopped updating.** A shopper who used a Shop discount says the tights arrived while tracking still showed pre-shipment. If your own parcel stops updating, ask the shop to check the last carrier scan. [Buyer comment on Reddit](https://www.reddit.com/r/lolitafashion/comments/1x0np8w/comment/19rrkmh2n9q3o/)
+
+**Gifted order to Australia.** We supplied the items. Roli placed the order on 28 September 2026. It shipped on 2 October and reached an Australian post office on 20 October. A missing Parcel Collect ID delayed collection. [Roli’s Ramblings · published 2026-11-24](https://rolisramblings.blogspot.com/2026/11/lolita-fetch.html)
+
+**Unboxing with a discount code.** The description promotes a discount code. It does not establish who paid for the dress or when the parcel arrived. [Tsukisola on YouTube · published 2026-04-22](https://www.youtube.com/watch?v=OJ3gFkmdm-Y)
+
+For a US event, send the shop your product link, size, colour and try-on date. Ask which items are ready to leave, when the last item can ship and how long the chosen service usually takes to your destination.
+
+[Ask about a specific order](https://lolitafetch.com/pages/contact) · [Check the shipping policy](https://lolitafetch.com/policies/shipping-policy) · [What a USPS scan means](https://lolitafetch.com/pages/usps-awaiting-item)
 
 ## Why can Shop show a different rating?
 

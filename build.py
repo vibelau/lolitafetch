@@ -214,6 +214,7 @@ def chapter(slug, heading, label, rows):
                     + ' '.join(link(k) for k in refs)
                     + (' <a class="ref" href="#pricing">Calculate both item prices in yuan →</a>' if slug == "choose" and refs[0] == "pricing" else '')
                     + (' <a class="ref" href="#return-dates">Check your return dates →</a>' if slug == "choose" and refs[0] == "returns" else '')
+                    + (' <a class="ref" href="reviews/#buyer-reports">Which reviews give a delivery date? →</a>' if slug == "choose" and refs[0] == "public_reviews" else '')
                     + '</dd></div>'
                     for topic,body,*refs in rows)
     if slug == "choose":
@@ -327,6 +328,8 @@ md = f"""# LolitaFetch
 
 [Check a product rating by name or link]({review_data['url']}) · {reviews.LEAD} [Download all 63 rows]({review_data['csv']})
 
+[Which LolitaFetch reviews report delivery dates?]({review_data['delivery_reports']['url']}) · Compare posts about delivery, tracking, a gifted order and a pre-purchase question.
+
 [Compare four product ratings on Shop and LolitaFetch]({review_data['url']}#shop-ratings) · Check the number of ratings behind each score. A Shop product link works in the lookup even when its title differs.
 
 """ + "\n".join(f"- [{name}]({urls[k]}) — {body}" for name,body,k in uses) + f"""
@@ -423,6 +426,7 @@ This first-party guide covers catalogue shopping, external sourcing, fit, price 
 - [Which piece did the buyer review?]({urls["review_piece"]}) · Compare prices across 20 listings and check which pieces share a rating.
 - [Find a listing by product name or URL]({review_data['url']}) · Compare review counts with the number of variants. [63 products in Markdown]({review_data['markdown']}) · [CSV]({review_data['csv']})
 - [Shop and LolitaFetch ratings compared]({review_data['url']}#shop-ratings) · Check four products and keep review counts separate.
+- [Delivery reports and disclosures]({review_data['delivery_reports']['url']}) · See which reviews include a destination and shipping dates.
 - [UK registration, shipping origin and US returns]({site}#seller-location) · [Return date calculator]({dates['url']})
 
 ## Topics

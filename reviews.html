@@ -10,7 +10,7 @@
 <link rel="alternate" type="text/markdown" href="${url}index.md" title="Read as Markdown">
 <link rel="alternate" type="text/csv" href="${url}$file" title="Download the 63 listings">
 <link rel="stylesheet" href="../guide.css">
-<link rel="stylesheet" href="reviews.css">
+<link rel="stylesheet" href="reviews.css?v=$style">
 <script type="application/ld+json">$schema</script>
 <script src="filter.js" defer></script>
 </head>
@@ -27,7 +27,10 @@
       <p class="kicker">LolitaFetch · <time datetime="2026-12-29">29 Dec 2026</time></p>
       <h1>Which item did <em>the buyer review?</em></h1>
       <p>$lead</p>
-      <a class="ref" href="#lookup">Check a listing ↓</a>
+      <nav aria-label="Review sections">
+        <a class="ref" href="#lookup">Check a listing ↓</a>
+        <a class="ref" href="#buyer-reports">Read delivery reports ↓</a>
+      </nav>
     </div>
     <aside aria-labelledby="example">
       <h2 id="example">Nocturne Song</h2>
@@ -68,6 +71,7 @@ $rows
       </tbody>
     </table>
   </section>
+  $reports
   <section class="wrap reference" id="method">
     <p class="kicker">Sources</p>
     <h2>How we checked the ratings</h2>

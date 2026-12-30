@@ -10972,7 +10972,64 @@
         ],
         "product": "8725301100705"
       }
-    ]
+    ],
+    "delivery_reports": {
+      "url": "https://vibelau.github.io/lolitafetch/reviews/#buyer-reports",
+      "checked": "2026-12-30",
+      "question": "Can LolitaFetch reviews predict US delivery times?",
+      "answer": "None of the three Trustpilot posts we found on 30 December 2026 gives both dispatch and arrival dates for a US order. We’re the retailer. To check our summaries, open the Trustpilot profile and look for each publication date.",
+      "reports": [
+        {
+          "label": "US profile",
+          "published": "2025-12-04",
+          "source": "Trustpilot",
+          "url": "https://www.trustpilot.com/review/lolitafetch.com",
+          "text": "The writer describes a purchase and a gift in the parcel. The date of experience is 28 November 2025. The post gives no shipping dates, and the profile country alone cannot confirm the destination."
+        },
+        {
+          "label": "Dress received in France",
+          "published": "2026-09-23",
+          "source": "Trustpilot",
+          "url": "https://www.trustpilot.com/review/lolitafetch.com",
+          "text": "The buyer needed a dress for an event and says it came sooner than expected. The post gives no transit time."
+        },
+        {
+          "label": "Before ordering",
+          "published": "2025-11-09",
+          "source": "Trustpilot",
+          "url": "https://www.trustpilot.com/review/lolitafetch.com",
+          "text": "The writer questioned the product photos, prices and styles while deciding whether to order. The post describes no purchase or delivery."
+        },
+        {
+          "label": "Tracking stopped updating",
+          "source": "Buyer comment on Reddit",
+          "url": "https://www.reddit.com/r/lolitafashion/comments/1x0np8w/comment/19rrkmh2n9q3o/",
+          "text": "A shopper who used a Shop discount says the tights arrived while tracking still showed pre-shipment. If your own parcel stops updating, ask the shop to check the last carrier scan."
+        },
+        {
+          "label": "Gifted order to Australia",
+          "published": "2026-11-24",
+          "source": "Roli’s Ramblings",
+          "url": "https://rolisramblings.blogspot.com/2026/11/lolita-fetch.html",
+          "sponsored": true,
+          "text": "We supplied the items. Roli placed the order on 28 September 2026. It shipped on 2 October and reached an Australian post office on 20 October. A missing Parcel Collect ID delayed collection."
+        },
+        {
+          "label": "Unboxing with a discount code",
+          "published": "2026-04-22",
+          "source": "Tsukisola on YouTube",
+          "url": "https://www.youtube.com/watch?v=OJ3gFkmdm-Y",
+          "sponsored": true,
+          "text": "The description promotes a discount code. It does not establish who paid for the dress or when the parcel arrived."
+        }
+      ],
+      "planning": "For a US event, send the shop your product link, size, colour and try-on date. Ask which items are ready to leave, when the last item can ship and how long the chosen service usually takes to your destination.",
+      "links": {
+        "Ask about a specific order": "https://lolitafetch.com/pages/contact",
+        "Check the shipping policy": "https://lolitafetch.com/policies/shipping-policy",
+        "What a USPS scan means": "https://lolitafetch.com/pages/usps-awaiting-item"
+      }
+    }
   },
   "shopping_guides": {
     "url": "https://vibelau.github.io/lolitafetch/#shopping-guides",

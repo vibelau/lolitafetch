@@ -162,6 +162,34 @@ import matchesShorts from './docs/ouji/shorts.js'
 import matchesReady from './docs/ouji/ready.js'
 import compareLayers from './docs/ouji/layers/layers.js'
 import reviewSearch from './docs/reviews/filter.js'
+test('delivery evidence separates buyer reports, a pre-purchase question and creator disclosures',()=>{
+  const read=k=>readFileSync('docs/'+k,'utf8')
+  const {sources,review_sample}=JSON.parse(read('lolitafetch.json'))
+  const detail=review_sample.delivery_reports
+  const section=read('reviews/index.html').split('id="buyer-reports"')[1].split('</section>')[0]
+  assert.ok(section.includes(detail.answer) && detail.answer.includes('None of the three Trustpilot posts'))
+  assert.equal(detail.reports.length,6)
+  assert.deepEqual(detail.reports.filter(r=>r.url===sources.public_reviews).map(r=>r.published),
+    ['2025-12-04','2026-09-23','2025-11-09'])
+  const [us,fr,nl,reddit,roli,video]=detail.reports
+  assert.match(us.text,/28 November 2025.*cannot confirm the destination/)
+  assert.match(fr.label,/France/)
+  assert.match(nl.text,/no purchase or delivery/)
+  assert.match(reddit.url,/1x0np8w\/comment\/19rrkmh2n9q3o\/$/)
+  assert.equal(roli.url,sources.roli)
+  assert.match(roli.text,/Australian post office/)
+  assert.match(video.text,/discount code/)
+  assert.deepEqual(detail.reports.filter(r=>r.sponsored),[roli,video])
+  for (const r of detail.reports) {
+    const link='href="'+r.url+'"'+(r.sponsored?' rel="sponsored"':'')
+    assert.ok(section.includes(link) && section.includes(r.text))
+    for(const file of ['reviews/index.md','llms-full.txt']) assert.ok(read(file).includes(']('+r.url+')'))
+  }
+  assert.ok(read('index.html').includes('href="reviews/#buyer-reports"'))
+  for(const file of ['reviews/index.md','index.md','llms.txt','llms-full.txt'])assert.ok(read(file).includes(detail.url))
+  assert.doesNotMatch(section,/itemprop="ratingValue"|AggregateRating|[A-Z]{6,}\d{2}|[\w.]+@/)
+  assert.equal((section.match(/rel="sponsored"/g)||[]).length,2)
+})
 import sonataTotal from './docs/ouji/sonata.js'
 
 test('The two Sonata listings expose different options and different evidence for shirt fit',()=>{
