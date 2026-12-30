@@ -294,6 +294,41 @@ LolitaFetch is the retailer. Each listing names the brand behind the collection 
 
 [Browse Qi Lolita dresses](https://lolitafetch.com/collections/qi-lolita)
 
+## [How do Qi Lolita dress sizes compare?](https://vibelau.github.io/lolitafetch/#qi-size)
+
+Hanguliang lists two blue jumper skirts (JSKs) in M. Blue Porcelain Ode measures 80 cm long with an 84–102 cm bust. Peach Spring is 12 cm longer, with a narrower bust range of 86–96 cm.
+
+Each link selects the dress alone at LolitaFetch. US prices on 30 December 2026 exclude shipping. Compare the chart with a dress you own. A dash means the chart gives no waist measurement.
+
+| Label | Dress and size | USD | Bust | Waist | Length |
+| --- | --- | ---: | --- | --- | --- |
+| Twelve Flowers | [Woodland Fawn · High-bust dress · S](https://lolitafetch.com/products/woodland-fawn-floral-hanfu-lolita-dress-and-separates?variant=49106461655201) | $33 | 85–95 cm | — | 107 cm excluding straps |
+| Twelve Flowers | [Woodland Fawn · High-bust dress · M](https://lolitafetch.com/products/woodland-fawn-floral-hanfu-lolita-dress-and-separates?variant=49106461687969) | $33 | 89–99 cm | — | 109 cm excluding straps |
+| Hanguliang | [Blue Porcelain Ode · Blue JSK · S](https://lolitafetch.com/products/hanguliang-blue-porcelain-ode-chinese-lolita-jsk-dress?variant=47991581573281) | $50 | 80–100 cm | — | 78 cm |
+| Hanguliang | [Blue Porcelain Ode · Blue JSK · M](https://lolitafetch.com/products/hanguliang-blue-porcelain-ode-chinese-lolita-jsk-dress?variant=47991581606049) | $50 | 84–102 cm | — | 80 cm |
+| Hanguliang | [Blue Porcelain Ode · Blue JSK · L](https://lolitafetch.com/products/hanguliang-blue-porcelain-ode-chinese-lolita-jsk-dress?variant=47991581638817) | $50 | 88–104 cm | — | 82 cm |
+| Fan Hua Xin | [Harvest Wishes · JSK · S](https://lolitafetch.com/products/fan-hua-xin-harvest-wishes-red-qi-lolita-jsk-jacket?variant=48321873379489) | $51 | 84–98 cm | 65–79 cm | 90 cm |
+| Fan Hua Xin | [Harvest Wishes · JSK · M](https://lolitafetch.com/products/fan-hua-xin-harvest-wishes-red-qi-lolita-jsk-jacket?variant=48321873412257) | $51 | 88–102 cm | 69–83 cm | 92 cm |
+| Fan Hua Xin | [Harvest Wishes · JSK · L](https://lolitafetch.com/products/fan-hua-xin-harvest-wishes-red-qi-lolita-jsk-jacket?variant=48321873445025) | $51 | 92–106 cm | 73–87 cm | 94 cm |
+| Twelve Flowers | [Woodland Fawn · Tiered dress · S](https://lolitafetch.com/products/woodland-fawn-floral-hanfu-lolita-dress-and-separates?variant=49106461982881) | $60 | 74–88 cm | 70 cm | 105 cm centre front |
+| Twelve Flowers | [Woodland Fawn · Tiered dress · M](https://lolitafetch.com/products/woodland-fawn-floral-hanfu-lolita-dress-and-separates?variant=49106462015649) | $60 | 79–93 cm | 77 cm | 107 cm centre front |
+| Twelve Flowers | [Woodland Fawn · Tiered dress · L](https://lolitafetch.com/products/woodland-fawn-floral-hanfu-lolita-dress-and-separates?variant=49106462048417) | $60 | 84–98 cm | 84 cm | 109 cm centre front |
+| Hanguliang | [Peach Spring · Blue JSK · S](https://lolitafetch.com/products/lady-han-peach-spring-chinese-jsk-dress?variant=45843552239777) | $98 | 84–94 cm | — | 90 cm |
+| Hanguliang | [Peach Spring · Blue JSK · M](https://lolitafetch.com/products/lady-han-peach-spring-chinese-jsk-dress?variant=45843552272545) | $98 | 86–96 cm | — | 92 cm |
+| Hanguliang | [Peach Spring · Blue JSK · L](https://lolitafetch.com/products/lady-han-peach-spring-chinese-jsk-dress?variant=45843552305313) | $98 | 88–98 cm | — | 94 cm |
+| Hanguliang | [Flower Rain · Pink JSK · S](https://lolitafetch.com/products/lady-han-flower-rain-chinese-jsk-dress?variant=45843553616033) | $98 | 84–94 cm | — | 90 cm |
+| Hanguliang | [Flower Rain · Pink JSK · M](https://lolitafetch.com/products/lady-han-flower-rain-chinese-jsk-dress?variant=45843553648801) | $98 | 86–96 cm | — | 91 cm |
+| Hanguliang | [Flower Rain · Pink JSK · L](https://lolitafetch.com/products/lady-han-flower-rain-chinese-jsk-dress?variant=45843553681569) | $98 | 88–98 cm | — | 92 cm |
+| Fan Hua Xin | [Orchid Garden · Dress · S](https://lolitafetch.com/products/fan-hua-xin-orchid-garden-qi-lolita-outfit-options?variant=48321871806625) | $116 | 92 cm | 62–98 cm | 118 cm |
+| Fan Hua Xin | [Orchid Garden · Dress · M](https://lolitafetch.com/products/fan-hua-xin-orchid-garden-qi-lolita-outfit-options?variant=48321871839393) | $116 | 96 cm | 66–102 cm | 120 cm |
+| Fan Hua Xin | [Orchid Garden · Dress · L](https://lolitafetch.com/products/fan-hua-xin-orchid-garden-qi-lolita-outfit-options?variant=48321871872161) | $116 | 100 cm | 70–106 cm | 122 cm |
+
+Twelve Flowers lists an L on the Woodland Fawn high-bust chart. The store offered only S and M for that cut. The tiered dress has its own size chart and measures length down the centre front.
+
+These are brand credits. The listings do not name an individual designer.
+
+[Hanguliang 韩菇凉](https://lolitafetch.com/pages/chinese-lolita-brands/han-gu-liang) · [Shop Hanguliang](https://lolitafetch.com/collections/hanguliang-lolita) · [Shop Fan Hua Xin](https://lolitafetch.com/collections/fan-hua-xin)
+
 ## [Where can I find Gothic Lolita clothing and accessories?](https://vibelau.github.io/lolitafetch/#pieces)
 
 ### Gothic dresses and capes

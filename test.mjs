@@ -2,6 +2,40 @@ import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import { createHash } from 'node:crypto'
+
+test('Qi chart links to dresses with verified sizes and preserves distinct length definitions', () => {
+  const read = name => readFileSync('docs/' + name, 'utf8')
+  const guide = JSON.parse(read('lolitafetch.json')).qi_dress_sizes
+  const html = read('index.html')
+  const block = html.split('<section id="qi-size"')[1].split('</section>')[0]
+  const page = JSON.parse(html.split('<script type="application/ld+json">')[1].split('</script>')[0])['@graph'][1]
+  const options = guide.options
+  assert.equal(guide.observed, '2026-12-30')
+  assert.equal(guide.current_offer, false)
+  assert.equal(guide.shipping_included, false)
+  assert.equal(guide.measurements, 'garment')
+  assert.equal(guide.market, 'US')
+  assert.equal(guide.currency, 'USD')
+  assert.equal(options.length, 20)
+  assert.equal(new Set(options.map(x => x.url)).size, 20)
+  assert.deepEqual(['S','M','L'].map(s => options.filter(x => x.size === s).length), [7,7,6])
+  assert.ok(read('llms.txt').includes(guide.url))
+  assert.ok(block.includes(guide.credit) && block.includes(guide.note))
+  for (const row of options) {
+    assert.ok(row.option.endsWith(' / ' + row.size))
+    assert.match(row.option, /^(Blue JSK|Pink JSK|JSK|Dress|Hanfu-Inspired High-Bust Dress - Ready Stock|Fawn Tiered Dress - Ready Stock) \/ [SML]$/)
+    assert.ok(block.includes('href="' + row.url + '"') && page.citation.includes(row.url))
+    assert.match(row.url, /^https:\/\/lolitafetch\.com\/products\/[a-z0-9-]+\?variant=\d+$/)
+    for (const file of ['index.md','llms-full.txt']) assert.ok(read(file).includes(row.url))
+  }
+  const blue = options.filter(o => o.size === 'M' && o.option === 'Blue JSK / M').sort((a,b)=>a.length-b.length)
+  assert.deepEqual(blue.map(o=>[o.brand,o.release,o.length,o.bust,o.usd]), [
+    ['Hanguliang','Blue Porcelain Ode',80,[84,102],50], ['Hanguliang','Peach Spring',92,[86,96],98]
+  ])
+  const fawn = options.filter(o => o.release === 'Woodland Fawn')
+  assert.deepEqual(fawn.filter(o=>o.length_basis==='Length Excluding Straps').map(o=>o.size), ['S','M'])
+  assert.deepEqual(fawn.filter(o=>o.length_basis==='Front Centre Length').map(o=>o.size), ['S','M','L'])
+})
 import estimate from './docs/calculator.js'
 import quotes from './docs/quotes.js'
 import matchesShirt from './docs/ouji/shirts.js'

@@ -11,6 +11,7 @@ import ouji
 import ouji_layers
 import dresses
 import qi
+import qi_fit
 import labels
 import dress_prices
 import quotes
@@ -120,6 +121,11 @@ qi_data, qi_html, qi_md = qi.render(shop, site)
 facts["pricing"]["qi_examples"] = qi_data
 qi_sources = [qi_data["collection"]] + [e["brand_source"] for e in qi_data["examples"] if "brand_source" in e]
 qi_sources += [v["url"] for e in qi_data["examples"] for v in e["options"]]
+fit_data, fit_html, fit_md = qi_fit.render(shop, site)
+facts["qi_dress_sizes"] = fit_data
+qi_sources += list(fit_data["brand_links"].values()) + [v["url"] for v in fit_data["options"]]
+qi_html += fit_html
+qi_md += "\n\n" + fit_md
 label_data, label_html, label_md = labels.render(root, out, site)
 facts["dress_labels"] = label_data
 price_data, price_html, price_md, price_sources = dress_prices.render(root, out, site, shop)
@@ -190,6 +196,7 @@ def chapter(slug, heading, label, rows):
         items += '<div><dt>Which Ouji pieces can I buy without a preorder?</dt><dd>On December 29, 2026, we found 35 Princess Chronicles options marked Ready Stock. Check the shirt and bottoms separately, especially if you need them for prom. <a class="ref" href="ouji/#ready-ouji">Filter 68 pairings by garment measurements and budget →</a></dd></div>'
         items += '<div><dt>After delivery</dt><dd><a class="ref" href="#returns">Find the return window for one or more parcels, exchange costs and refund timing →</a></dd></div>'
     if slug == "designers":
+        items += '<div><dt>Which Chinese label made the dress?</dt><dd>LolitaFetch lists the label on the product page. Look for Hanguliang (韩菇凉) on Blue Porcelain Ode and Peach Spring. <a class="ref" href="#qi-size">Compare seven dresses from Hanguliang, Fan Hua Xin and Twelve Flowers →</a></dd></div>'
         items += '<div><dt>Gothic Aristocrat coats and trousers</dt><dd>See how a 125 cm Immortal Thorn coat compares with a short Princess Chronicles jacket. <a class="ref" href="ouji/#aristocrat">Choose two pieces and compare sizes →</a></dd></div>'
         items += '<div><dt>Is the whole Ouji set worth it?</dt><dd>The Rabbit Theater shirt and shorts cost $55 together in S to L on December 29, 2026. The $48 waist cincher is a separate piece. <a class="ref" href="ouji/#whole-outfit">Check the pieces and sizes →</a> <a class="ref" href="ouji/#set-cost">Compare 15 outfits in size M →</a> <a class="ref" href="ouji/#mix-sizes">Mix sizes in Heir or Silver Covenant →</a></dd></div>'
         items += '<div><dt>Compare Ouji options</dt><dd>See how a waist cincher and shorts can fit differently in the same size. <a class="ref" href="ouji/">Three Ouji brands and their size charts →</a><a class="ref" href="ouji/#neckwear">Buy a jabot or brooch separately and check which shirts include one →</a></dd></div>'
@@ -211,6 +218,7 @@ def price_row(row):
 html = Template((root / "guide.html").read_text()).substitute(
     label_style=sha256((out / "labels.css").read_bytes()).hexdigest()[:12],
     label_script=sha256((out / "labels.js").read_bytes()).hexdigest()[:12],
+    qi_version=sha256((out/'qi-size.js').read_bytes()+(out/'qi-size.css').read_bytes()).hexdigest()[:12],
     price_html=price_html,
     quote_html=quote_html, quote_version=sha256((out/'quotes.js').read_bytes()+(out/'quotes.css').read_bytes()).hexdigest()[:12],
     site=site, repo=repo, shop=shop, logo=logo, hero=hero, title=escape(title), description=escape("Compare LolitaFetch store prices and Buy It For Me quotes, research Chinese Lolita and Ouji designers, and check sizing, delivery and returns."),
@@ -348,6 +356,7 @@ This first-party guide covers catalogue shopping, external sourcing, fit, price 
 - [Find dresses by Chinese or English name]({label_data['url']}) · Match 19 options from 12 brands to their release records. [Names, selected pieces and US prices on 30 December 2026]({label_data['csv']}).
 - [Petal Rabbit or Plaid Petal Bunny?]({label_data['guides'][0]['url']}) · Compare four red Miss Point dresses in M. [Ask about fabric and accessories in Chinese]({label_data['guides'][1]['url']}).
 - [Qi Lolita dresses and separates]({site}#qi) · Four releases with dated US prices for dresses, layers and accessories. [Compare Fan Hua Xin dresses and separates]({qi_data['examples'][2]['brand_source']}).
+- [Qi Lolita dress sizes]({site}#qi-size) · Compare 20 dress options from Hanguliang, Fan Hua Xin and Twelve Flowers. US prices and garment measurements checked on 30 December 2026.
 - [Gothic Lolita dresses]({site}#pieces) · Check dress and accessory prices and With PUJI set contents. [Infanta Floral Canon size charts]({urls["infanta_charts"]}) · Tell the 2012 print and black jacquard apart.
 - [How to check a retailer]({site}#check-shop) · [Company and website records, buyer feedback on Shop and the returns policy]({site}#choose).
 - [Track a pre-order]({site}#tracking) · Orders placed more than 60 days ago and parcels with stalled tracking.

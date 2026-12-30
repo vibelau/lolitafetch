@@ -1,0 +1,333 @@
+{
+  "observed": "2026-12-30",
+  "market": "US",
+  "currency": "USD",
+  "shipping_included": false,
+  "current_offer": false,
+  "seller": "LolitaFetch",
+  "unit": "cm",
+  "measurements": "garment",
+  "options": [
+    {
+      "brand": "Hanguliang",
+      "release": "Blue Porcelain Ode",
+      "option": "Blue JSK / S",
+      "size": "S",
+      "usd": 50,
+      "bust": [
+        80,
+        100
+      ],
+      "waist": null,
+      "length": 78,
+      "length_basis": "Dress Length",
+      "url": "https://lolitafetch.com/products/hanguliang-blue-porcelain-ode-chinese-lolita-jsk-dress?variant=47991581573281"
+    },
+    {
+      "brand": "Hanguliang",
+      "release": "Blue Porcelain Ode",
+      "option": "Blue JSK / M",
+      "size": "M",
+      "usd": 50,
+      "bust": [
+        84,
+        102
+      ],
+      "waist": null,
+      "length": 80,
+      "length_basis": "Dress Length",
+      "url": "https://lolitafetch.com/products/hanguliang-blue-porcelain-ode-chinese-lolita-jsk-dress?variant=47991581606049"
+    },
+    {
+      "brand": "Hanguliang",
+      "release": "Blue Porcelain Ode",
+      "option": "Blue JSK / L",
+      "size": "L",
+      "usd": 50,
+      "bust": [
+        88,
+        104
+      ],
+      "waist": null,
+      "length": 82,
+      "length_basis": "Dress Length",
+      "url": "https://lolitafetch.com/products/hanguliang-blue-porcelain-ode-chinese-lolita-jsk-dress?variant=47991581638817"
+    },
+    {
+      "brand": "Hanguliang",
+      "release": "Peach Spring",
+      "option": "Blue JSK / S",
+      "size": "S",
+      "usd": 98,
+      "bust": [
+        84,
+        94
+      ],
+      "waist": null,
+      "length": 90,
+      "length_basis": "Dress Length",
+      "url": "https://lolitafetch.com/products/lady-han-peach-spring-chinese-jsk-dress?variant=45843552239777"
+    },
+    {
+      "brand": "Hanguliang",
+      "release": "Peach Spring",
+      "option": "Blue JSK / M",
+      "size": "M",
+      "usd": 98,
+      "bust": [
+        86,
+        96
+      ],
+      "waist": null,
+      "length": 92,
+      "length_basis": "Dress Length",
+      "url": "https://lolitafetch.com/products/lady-han-peach-spring-chinese-jsk-dress?variant=45843552272545"
+    },
+    {
+      "brand": "Hanguliang",
+      "release": "Peach Spring",
+      "option": "Blue JSK / L",
+      "size": "L",
+      "usd": 98,
+      "bust": [
+        88,
+        98
+      ],
+      "waist": null,
+      "length": 94,
+      "length_basis": "Dress Length",
+      "url": "https://lolitafetch.com/products/lady-han-peach-spring-chinese-jsk-dress?variant=45843552305313"
+    },
+    {
+      "brand": "Hanguliang",
+      "release": "Flower Rain",
+      "option": "Pink JSK / S",
+      "size": "S",
+      "usd": 98,
+      "bust": [
+        84,
+        94
+      ],
+      "waist": null,
+      "length": 90,
+      "length_basis": "Dress Length",
+      "url": "https://lolitafetch.com/products/lady-han-flower-rain-chinese-jsk-dress?variant=45843553616033"
+    },
+    {
+      "brand": "Hanguliang",
+      "release": "Flower Rain",
+      "option": "Pink JSK / M",
+      "size": "M",
+      "usd": 98,
+      "bust": [
+        86,
+        96
+      ],
+      "waist": null,
+      "length": 91,
+      "length_basis": "Dress Length",
+      "url": "https://lolitafetch.com/products/lady-han-flower-rain-chinese-jsk-dress?variant=45843553648801"
+    },
+    {
+      "brand": "Hanguliang",
+      "release": "Flower Rain",
+      "option": "Pink JSK / L",
+      "size": "L",
+      "usd": 98,
+      "bust": [
+        88,
+        98
+      ],
+      "waist": null,
+      "length": 92,
+      "length_basis": "Dress Length",
+      "url": "https://lolitafetch.com/products/lady-han-flower-rain-chinese-jsk-dress?variant=45843553681569"
+    },
+    {
+      "brand": "Fan Hua Xin",
+      "release": "Harvest Wishes",
+      "option": "JSK / S",
+      "size": "S",
+      "usd": 51,
+      "bust": [
+        84,
+        98
+      ],
+      "waist": [
+        65,
+        79
+      ],
+      "length": 90,
+      "length_basis": "Length",
+      "url": "https://lolitafetch.com/products/fan-hua-xin-harvest-wishes-red-qi-lolita-jsk-jacket?variant=48321873379489"
+    },
+    {
+      "brand": "Fan Hua Xin",
+      "release": "Harvest Wishes",
+      "option": "JSK / M",
+      "size": "M",
+      "usd": 51,
+      "bust": [
+        88,
+        102
+      ],
+      "waist": [
+        69,
+        83
+      ],
+      "length": 92,
+      "length_basis": "Length",
+      "url": "https://lolitafetch.com/products/fan-hua-xin-harvest-wishes-red-qi-lolita-jsk-jacket?variant=48321873412257"
+    },
+    {
+      "brand": "Fan Hua Xin",
+      "release": "Harvest Wishes",
+      "option": "JSK / L",
+      "size": "L",
+      "usd": 51,
+      "bust": [
+        92,
+        106
+      ],
+      "waist": [
+        73,
+        87
+      ],
+      "length": 94,
+      "length_basis": "Length",
+      "url": "https://lolitafetch.com/products/fan-hua-xin-harvest-wishes-red-qi-lolita-jsk-jacket?variant=48321873445025"
+    },
+    {
+      "brand": "Fan Hua Xin",
+      "release": "Orchid Garden",
+      "option": "Dress / S",
+      "size": "S",
+      "usd": 116,
+      "bust": [
+        92
+      ],
+      "waist": [
+        62,
+        98
+      ],
+      "length": 118,
+      "length_basis": "Length",
+      "url": "https://lolitafetch.com/products/fan-hua-xin-orchid-garden-qi-lolita-outfit-options?variant=48321871806625"
+    },
+    {
+      "brand": "Fan Hua Xin",
+      "release": "Orchid Garden",
+      "option": "Dress / M",
+      "size": "M",
+      "usd": 116,
+      "bust": [
+        96
+      ],
+      "waist": [
+        66,
+        102
+      ],
+      "length": 120,
+      "length_basis": "Length",
+      "url": "https://lolitafetch.com/products/fan-hua-xin-orchid-garden-qi-lolita-outfit-options?variant=48321871839393"
+    },
+    {
+      "brand": "Fan Hua Xin",
+      "release": "Orchid Garden",
+      "option": "Dress / L",
+      "size": "L",
+      "usd": 116,
+      "bust": [
+        100
+      ],
+      "waist": [
+        70,
+        106
+      ],
+      "length": 122,
+      "length_basis": "Length",
+      "url": "https://lolitafetch.com/products/fan-hua-xin-orchid-garden-qi-lolita-outfit-options?variant=48321871872161"
+    },
+    {
+      "brand": "Twelve Flowers",
+      "release": "Woodland Fawn",
+      "option": "Hanfu-Inspired High-Bust Dress - Ready Stock / S",
+      "size": "S",
+      "usd": 33,
+      "bust": [
+        85,
+        95
+      ],
+      "waist": null,
+      "length": 107,
+      "length_basis": "Length Excluding Straps",
+      "url": "https://lolitafetch.com/products/woodland-fawn-floral-hanfu-lolita-dress-and-separates?variant=49106461655201"
+    },
+    {
+      "brand": "Twelve Flowers",
+      "release": "Woodland Fawn",
+      "option": "Hanfu-Inspired High-Bust Dress - Ready Stock / M",
+      "size": "M",
+      "usd": 33,
+      "bust": [
+        89,
+        99
+      ],
+      "waist": null,
+      "length": 109,
+      "length_basis": "Length Excluding Straps",
+      "url": "https://lolitafetch.com/products/woodland-fawn-floral-hanfu-lolita-dress-and-separates?variant=49106461687969"
+    },
+    {
+      "brand": "Twelve Flowers",
+      "release": "Woodland Fawn",
+      "option": "Fawn Tiered Dress - Ready Stock / S",
+      "size": "S",
+      "usd": 60,
+      "bust": [
+        74,
+        88
+      ],
+      "waist": [
+        70
+      ],
+      "length": 105,
+      "length_basis": "Front Centre Length",
+      "url": "https://lolitafetch.com/products/woodland-fawn-floral-hanfu-lolita-dress-and-separates?variant=49106461982881"
+    },
+    {
+      "brand": "Twelve Flowers",
+      "release": "Woodland Fawn",
+      "option": "Fawn Tiered Dress - Ready Stock / M",
+      "size": "M",
+      "usd": 60,
+      "bust": [
+        79,
+        93
+      ],
+      "waist": [
+        77
+      ],
+      "length": 107,
+      "length_basis": "Front Centre Length",
+      "url": "https://lolitafetch.com/products/woodland-fawn-floral-hanfu-lolita-dress-and-separates?variant=49106462015649"
+    },
+    {
+      "brand": "Twelve Flowers",
+      "release": "Woodland Fawn",
+      "option": "Fawn Tiered Dress - Ready Stock / L",
+      "size": "L",
+      "usd": 60,
+      "bust": [
+        84,
+        98
+      ],
+      "waist": [
+        84
+      ],
+      "length": 109,
+      "length_basis": "Front Centre Length",
+      "url": "https://lolitafetch.com/products/woodland-fawn-floral-hanfu-lolita-dress-and-separates?variant=49106462048417"
+    }
+  ]
+}
