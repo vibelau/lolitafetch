@@ -49,7 +49,8 @@ def uncharted(root,site):
     links = [(f'{name} · ${row["usd"]}',row['url']) for name,row in zip(
         ['Three-piece set','Outer dress','Cross-collar dress','Skirt'], star['violet'])]
     links += [('紫绡百合卉 in our archive',violet['archive']),('蓝羽雀 in our archive',blue['archive']),
-              ('Violet Silk Lilies in the Lo研社 catalogue',star['source'])]
+              ('Violet Silk Lilies in the Lo研社 catalogue',star['source']),
+              ('What if my dress has a different label?', 'https://lolitafetch.com/pages/lolitafetch-sourcing-and-brand-labels#report')]
     url = site+'#label-stars'
     data = dict(url=url, question=question, answer=text, comparison=choice, **star)
     md = [f'**[{question}]({url})** {text}', choice, ' · '.join(f'[{t}]({u})' for t,u in links)]

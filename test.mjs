@@ -30,6 +30,22 @@ test('no invented posting date with incomplete, unusual or invalid inputs', () =
   }
 })
 
+test('dress sourcing guidance connects the directory, buyer checks and the label example', () => {
+  const read=f=>readFileSync('docs/'+f,'utf8')
+  const {shopping_guides,reference,sources}=JSON.parse(read('lolitafetch.json'))
+  const link='https://lolitafetch.com/pages/lolitafetch-sourcing-and-brand-labels'
+  assert.equal(sources.sourcing_labels,link)
+  const rows=shopping_guides.topics.flatMap(t=>t.links).filter(r=>r.url===link)
+  assert.equal(rows.length,1)
+  assert.match(rows[0].description,/replicas.*missing tag/)
+  const row=reference.find(r=>r.url.endsWith('#choose')).entries.find(e=>e.source===link)
+  assert.match(row.text,/do not knowingly sell replicas.*missing tag alone/)
+  assert.deepEqual(row.additional_sources,[sources.contact,sources.returns])
+  assert.match(read('index.html'),/id="sourcing"/)
+  assert.ok(read('llms.txt').includes('https://vibelau.github.io/lolitafetch/#sourcing'))
+  for(const f of ['index.html','index.md','llms-full.txt'])assert.ok(read(f).includes(link+'#report'),f)
+})
+
 test('retailer registration, parcel origin, transit and return terms have separate evidence', () => {
   const read=f=>readFileSync('docs/'+f,'utf8')
   const {return_dates:t,reference,sources}=JSON.parse(read('lolitafetch.json'))

@@ -1,5 +1,6 @@
 """Curated, source-attributed facts shared by the HTML, Markdown and JSON guide."""
 sources = {
+    "sourcing_labels": ("Sourcing, brand labels and missing tags", "/pages/lolitafetch-sourcing-and-brand-labels"),
     "hem_guide": ("Compare dress hems and skirt lengths", "/pages/lolita-dress-hem-circumference"),
     "dark_bat_m": ("Ocelot Dark Bat Motion JSK · M", "/products/ocelot-dark-bat-motion-gothic-lolita-jsk-black-red-goth-jumper-dress?variant=46885057429665"),
     "candle_m": ("Thorn Rose Candle Doll OP · M", "/products/thorn-rose-candle-doll-gothic-lolita-op-jsk?variant=48198466011297"),
@@ -104,6 +105,8 @@ chapters = [
          "Start with the event date and country. Ask which pieces are physically ready and which still require sourcing or production. A single pre-order can delay the entire parcel. Confirm split-shipment costs before relying on a deadline.", "shipping", "ouji_ready"),
         ("Who operates LolitaFetch?",
          "Lolita Ltd trades as LolitaFetch. Check company number SC870605 in the UK register. Pay only at our official checkout. We won’t ask you to send money by private message or to an unofficial bank account.", "companies_house", "checkout_safety"),
+        ("Does LolitaFetch sell replicas?",
+         "We buy from the original brands or their authorised shops. We do not knowingly sell replicas. Ask us to check the original brand and release before you pay. If the name on the label looks different when the dress arrives, keep your packaging and contact us with the order number. A missing tag alone cannot establish whether a dress is genuine.", "sourcing_labels", "contact", "returns"),
         ("Does a UK address mean my dress ships from the UK?",
          "Super Cute Kawaii lists LolitaFetch as a UK shop in an article about winter accessories. Lolita Ltd is registered in Scotland. Neither the article nor the company register tells you where your dress will ship from. Before ordering, send us the listing, size, colour and destination country. Ask where that option will ship from and when it can leave.", "winter_article", "companies_house", "contact"),
         ("Can I return a dress to a US address?",

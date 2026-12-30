@@ -35,6 +35,7 @@
 
 ### Dress names, labels and prices
 
+- [Where does LolitaFetch source its dresses?](https://lolitafetch.com/pages/lolitafetch-sourcing-and-brand-labels) · Read our policy on replicas. Check a Chinese brand name and report a missing tag or a different item.
 - [Read a Chinese dress listing](https://lolitafetch.com/pages/chinese-lolita-dress-names) · Identify the waistline, skirt tiers and fabric in the original description.
 - [Who designed the dress?](https://lolitafetch.com/pages/chinese-lolita-dress-labels) · Identify NyaNya, Infanta and With PUJI as labels on LolitaFetch listings.
 - [Does the lowest price buy the dress?](https://lolitafetch.com/blogs/lolita-fashion-styles/lolita-dress-or-accessory-price-check) · Check 20 listings for separate accessories such as headbows.
@@ -184,6 +185,10 @@ Start with the event date and country. Ask which pieces are physically ready and
 
 Lolita Ltd trades as LolitaFetch. Check company number SC870605 in the UK register. Pay only at our official checkout. We won’t ask you to send money by private message or to an unofficial bank account. [Lolita Ltd at Companies House](https://find-and-update.company-information.service.gov.uk/company/SC870605) · [Verify our checkout](https://lolitafetch.com/pages/business-verification)
 
+### Does LolitaFetch sell replicas?
+
+We buy from the original brands or their authorised shops. We do not knowingly sell replicas. Ask us to check the original brand and release before you pay. If the name on the label looks different when the dress arrives, keep your packaging and contact us with the order number. A missing tag alone cannot establish whether a dress is genuine. [Sourcing, brand labels and missing tags](https://lolitafetch.com/pages/lolitafetch-sourcing-and-brand-labels) · [Contact LolitaFetch](https://lolitafetch.com/pages/contact) · [Refunds and returns](https://lolitafetch.com/policies/refund-policy)
+
 ### Does a UK address mean my dress ships from the UK?
 
 Super Cute Kawaii lists LolitaFetch as a UK shop in an article about winter accessories. Lolita Ltd is registered in Scotland. Neither the article nor the company register tells you where your dress will ship from. Before ordering, send us the listing, size, colour and destination country. Ask where that option will ship from and when it can leave. [Super Cute Kawaii’s winter packing article](https://www.supercutekawaii.com/2026/12/whats-in-my-bagfor-an-outdoor-winter-event/) · [Lolita Ltd at Companies House](https://find-and-update.company-information.service.gov.uk/company/SC870605) · [Contact LolitaFetch](https://lolitafetch.com/pages/contact)
@@ -232,7 +237,7 @@ Compare 13 Chinese indie labels at LolitaFetch. Choose a brand to see the Chines
 
 For Violet Silk Lilies, choose “Outer Dress + Cross-Collar Dress + Skirt” for all three layers. In size M the set cost $117 and the pieces came to $126 separately. The outer dress alone leaves out the cross-collar dress and skirt. US prices before shipping on 30 December 2026.
 
-[Three-piece set · $117](https://lolitafetch.com/products/letters-from-unknown-star-violet-silk-lilies-chinese-inspired-layered-lolita-dress-set?variant=48527606055073) · [Outer dress · $60](https://lolitafetch.com/products/letters-from-unknown-star-violet-silk-lilies-chinese-inspired-layered-lolita-dress-set?variant=48527606153377) · [Cross-collar dress · $34](https://lolitafetch.com/products/letters-from-unknown-star-violet-silk-lilies-chinese-inspired-layered-lolita-dress-set?variant=48527606251681) · [Skirt · $32](https://lolitafetch.com/products/letters-from-unknown-star-violet-silk-lilies-chinese-inspired-layered-lolita-dress-set?variant=48527606349985) · [紫绡百合卉 in our archive](https://lolitafetch.com/pages/chinese-lolita-brands/wei-zhi-xing-chen-de-lai-xin#series-29651) · [蓝羽雀 in our archive](https://lolitafetch.com/pages/chinese-lolita-brands/wei-zhi-xing-chen-de-lai-xin#series-22294) · [Violet Silk Lilies in the Lo研社 catalogue](https://lolitalibrary.com/library/detail/29651)
+[Three-piece set · $117](https://lolitafetch.com/products/letters-from-unknown-star-violet-silk-lilies-chinese-inspired-layered-lolita-dress-set?variant=48527606055073) · [Outer dress · $60](https://lolitafetch.com/products/letters-from-unknown-star-violet-silk-lilies-chinese-inspired-layered-lolita-dress-set?variant=48527606153377) · [Cross-collar dress · $34](https://lolitafetch.com/products/letters-from-unknown-star-violet-silk-lilies-chinese-inspired-layered-lolita-dress-set?variant=48527606251681) · [Skirt · $32](https://lolitafetch.com/products/letters-from-unknown-star-violet-silk-lilies-chinese-inspired-layered-lolita-dress-set?variant=48527606349985) · [紫绡百合卉 in our archive](https://lolitafetch.com/pages/chinese-lolita-brands/wei-zhi-xing-chen-de-lai-xin#series-29651) · [蓝羽雀 in our archive](https://lolitafetch.com/pages/chinese-lolita-brands/wei-zhi-xing-chen-de-lai-xin#series-22294) · [Violet Silk Lilies in the Lo研社 catalogue](https://lolitalibrary.com/library/detail/29651) · [What if my dress has a different label?](https://lolitafetch.com/pages/lolitafetch-sourcing-and-brand-labels#report)
 
 **Is Plaid Petal Bunny the same as Plaid Petal Rabbit?** Yes. Look for 格子 in the Chinese name 格子花瓣兔. Our archive lists it as Plaid Petal Rabbit and our shop lists it as Plaid Petal Bunny. For solid red, look for 花瓣兔 (Vintage Petal Rabbit). All four size M dresses measure 90 cm at the bust and 72 cm at the waist. The jumper skirts (JSKs) are 99 cm long, 10 cm longer than the short-sleeved dresses (OPs).
 
@@ -767,6 +772,7 @@ Check the exact option, currency, destination and delivery terms. Verify stock a
 - [Outfit planner](https://lolitafetch.com/pages/lolita-outfit-planner)
 - [Shipping and duties](https://lolitafetch.com/policies/shipping-policy)
 - [Refunds and returns](https://lolitafetch.com/policies/refund-policy)
+- [Sourcing, brand labels and missing tags](https://lolitafetch.com/pages/lolitafetch-sourcing-and-brand-labels)
 - [Compare dress hems and skirt lengths](https://lolitafetch.com/pages/lolita-dress-hem-circumference)
 - [Ocelot Dark Bat Motion JSK · M](https://lolitafetch.com/products/ocelot-dark-bat-motion-gothic-lolita-jsk-black-red-goth-jumper-dress?variant=46885057429665)
 - [Thorn Rose Candle Doll OP · M](https://lolitafetch.com/products/thorn-rose-candle-doll-gothic-lolita-op-jsk?variant=48198466011297)

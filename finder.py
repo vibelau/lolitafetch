@@ -63,6 +63,9 @@ TOPICS = [
          "Compare the two series and see which pieces are sold separately."),
     ]),
     ("Dress names, labels and prices", [
+        ("/pages/lolitafetch-sourcing-and-brand-labels",
+         "Where does LolitaFetch source its dresses?",
+         "Read our policy on replicas. Check a Chinese brand name and report a missing tag or a different item."),
         ("/pages/chinese-lolita-dress-names",
          "Read a Chinese dress listing",
          "Identify the waistline, skirt tiers and fabric in the original description."),

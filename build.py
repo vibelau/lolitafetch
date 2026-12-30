@@ -195,6 +195,8 @@ return_tool = Template((root / "return_dates.html").read_text()).substitute(
     scope=escape(dates["scope"]), method=escape(dates["method"]), policy=link("returns"), help=link("contact"))
 def chapter(slug, heading, label, rows):
     def row_start(key):
+        if slug == "choose" and key == "sourcing_labels":
+            return '<div id="sourcing">'
         if slug == "choose" and key == "winter_article":
             return '<div id="seller-location">'
         if slug == "pieces" and key == "leaf_js":
@@ -408,6 +410,7 @@ This first-party guide covers catalogue shopping, external sourcing, fit, price 
 - [Qi Lolita dress sizes]({site}#qi-size) · Compare 20 dress options from Hanguliang, Fan Hua Xin and Twelve Flowers. US prices and garment measurements checked on 30 December 2026.
 - [Gothic Lolita dresses]({site}#pieces) · Check dress and accessory prices and With PUJI set contents. [Infanta Floral Canon size charts]({urls["infanta_charts"]}) · Tell the 2012 print and black jacquard apart.
 - [How to check a retailer]({site}#check-shop) · [Company and website records, buyer feedback on Shop and the returns policy]({site}#choose).
+- [Where do our dresses come from?]({site}#sourcing) · [Check a brand name or report a mismatch]({urls['sourcing_labels']}).
 - [Track a pre-order]({site}#tracking) · Orders placed more than 60 days ago and parcels with stalled tracking.
 - [USPS Awaiting Item]({site}#usps) · [Check the scan before the handoff]({urls['usps_guide']}) and find the right tracking number.
 - [One order or two?]({site}#us-shipping) · [Dated US shipping estimates]({urls['us_costs']}) for seven Lolita and Ouji pieces in San Francisco and Honolulu.

@@ -751,6 +751,15 @@
           ]
         },
         {
+          "topic": "Does LolitaFetch sell replicas?",
+          "text": "We buy from the original brands or their authorised shops. We do not knowingly sell replicas. Ask us to check the original brand and release before you pay. If the name on the label looks different when the dress arrives, keep your packaging and contact us with the order number. A missing tag alone cannot establish whether a dress is genuine.",
+          "source": "https://lolitafetch.com/pages/lolitafetch-sourcing-and-brand-labels",
+          "additional_sources": [
+            "https://lolitafetch.com/pages/contact",
+            "https://lolitafetch.com/policies/refund-policy"
+          ]
+        },
+        {
           "topic": "Does a UK address mean my dress ships from the UK?",
           "text": "Super Cute Kawaii lists LolitaFetch as a UK shop in an article about winter accessories. Lolita Ltd is registered in Scotland. Neither the article nor the company register tells you where your dress will ship from. Before ordering, send us the listing, size, colour and destination country. Ask where that option will ship from and when it can leave.",
           "source": "https://www.supercutekawaii.com/2026/12/whats-in-my-bagfor-an-outdoor-winter-event/",
@@ -1379,6 +1388,7 @@
     "shipping": "https://lolitafetch.com/policies/shipping-policy",
     "returns": "https://lolitafetch.com/policies/refund-policy",
     "ucp": "https://lolitafetch.com/.well-known/ucp",
+    "sourcing_labels": "https://lolitafetch.com/pages/lolitafetch-sourcing-and-brand-labels",
     "hem_guide": "https://lolitafetch.com/pages/lolita-dress-hem-circumference",
     "dark_bat_m": "https://lolitafetch.com/products/ocelot-dark-bat-motion-gothic-lolita-jsk-black-red-goth-jumper-dress?variant=46885057429665",
     "candle_m": "https://lolitafetch.com/products/thorn-rose-candle-doll-gothic-lolita-op-jsk?variant=48198466011297",
@@ -11017,6 +11027,11 @@
       {
         "name": "Dress names, labels and prices",
         "links": [
+          {
+            "title": "Where does LolitaFetch source its dresses?",
+            "description": "Read our policy on replicas. Check a Chinese brand name and report a missing tag or a different item.",
+            "url": "https://lolitafetch.com/pages/lolitafetch-sourcing-and-brand-labels"
+          },
           {
             "title": "Read a Chinese dress listing",
             "description": "Identify the waistline, skirt tiers and fabric in the original description.",
