@@ -2,8 +2,8 @@
 function matchesLabel(row, query, cut, maximum) {
   if (cut && row.cut !== cut) return false
   if (maximum !== '' && row.usd > Number(maximum)) return false
-  const normalize = s => s.normalize('NFKC').toLowerCase().replace(/[\s·-]+/gu, '')
-  const words = query.trim().split(/\s+/u)
+  const normalize = s => s.normalize('NFKC').toLowerCase().replace(/[\s·()“”"–—-]+/gu, '')
+  const words = query.normalize('NFKC').trim().split(/[\s·()“”"–—]+/u)
   const names = normalize(row.names).replace('plaidpetalbunny','plaidpetalbunny plaidpetalrabbit')
   return words.every(word => names.includes(normalize(word)))
 }
@@ -50,6 +50,14 @@ if (typeof document !== 'undefined') {
     field('count').scrollIntoView({block:'start'})
   })
   field('example').hidden = false
+  function revealNames() {
+    if (window.location.hash === '#label-stars') field('stars').open = true
+  }
+  document.querySelectorAll('a[href="#label-stars"]').forEach(link => {
+    link.addEventListener('click', () => { field('stars').open = true })
+  })
+  window.addEventListener('hashchange', revealNames)
+  revealNames()
   window.addEventListener('pageshow', refresh)
   refresh()
   field('tools').hidden = false

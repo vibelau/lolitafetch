@@ -1,0 +1,62 @@
+{
+  "brand": "Letters from Unknown Star",
+  "alias": "Uncharted Stars",
+  "original": "未知星辰的来信",
+  "observed": "2026-12-30",
+  "market": "US",
+  "currency": "USD",
+  "size": "M",
+  "source": "https://lolitalibrary.com/library/detail/29651",
+  "dresses": [
+    {
+      "brand": "Letters from Unknown Star",
+      "brand_search": "未知星辰的来信",
+      "archive": "https://lolitafetch.com/pages/chinese-lolita-brands/wei-zhi-xing-chen-de-lai-xin#series-22294",
+      "release": "Blue Feather Sparrow",
+      "archive_search": "蓝羽雀",
+      "cut": "JSK",
+      "option": "Top + JSK",
+      "usd": 82,
+      "url": "https://lolitafetch.com/products/letters-from-unknown-star-blue-feather-sparrow-chinese-inspired-lolita-top-and-jsk-set?variant=48527357477025",
+      "note": "The JSK measures 90 cm around the bust and 73 cm at the waist. The top measures 96 cm at the bust."
+    },
+    {
+      "brand": "Letters from Unknown Star",
+      "brand_search": "未知星辰的来信",
+      "archive": "https://lolitafetch.com/pages/chinese-lolita-brands/wei-zhi-xing-chen-de-lai-xin#series-29651",
+      "release": "Violet Silk Lilies",
+      "archive_search": "紫绡百合卉",
+      "cut": "Layered",
+      "option": "Three-piece set",
+      "usd": 117,
+      "url": "https://lolitafetch.com/products/letters-from-unknown-star-violet-silk-lilies-chinese-inspired-layered-lolita-dress-set?variant=48527606055073",
+      "note": "Outer dress, cross-collar dress and skirt. The two dresses measure 101 and 108 cm at the bust."
+    }
+  ],
+  "violet": [
+    {
+      "option": "Outer Dress + Cross-Collar Dress + Skirt / M",
+      "usd": 117,
+      "url": "https://lolitafetch.com/products/letters-from-unknown-star-violet-silk-lilies-chinese-inspired-layered-lolita-dress-set?variant=48527606055073",
+      "checked_utc": "2026-12-30T13:05:51.017380+00:00"
+    },
+    {
+      "option": "Outer Dress / M",
+      "usd": 60,
+      "url": "https://lolitafetch.com/products/letters-from-unknown-star-violet-silk-lilies-chinese-inspired-layered-lolita-dress-set?variant=48527606153377",
+      "checked_utc": "2026-12-30T13:05:54.913805+00:00"
+    },
+    {
+      "option": "Cross-Collar Dress / M",
+      "usd": 34,
+      "url": "https://lolitafetch.com/products/letters-from-unknown-star-violet-silk-lilies-chinese-inspired-layered-lolita-dress-set?variant=48527606251681",
+      "checked_utc": "2026-12-30T13:05:59.322370+00:00"
+    },
+    {
+      "option": "Skirt / M",
+      "usd": 32,
+      "url": "https://lolitafetch.com/products/letters-from-unknown-star-violet-silk-lilies-chinese-inspired-layered-lolita-dress-set?variant=48527606349985",
+      "checked_utc": "2026-12-30T13:06:04.605897+00:00"
+    }
+  ]
+}

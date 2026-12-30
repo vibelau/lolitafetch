@@ -225,7 +225,13 @@ We supplied items for Roli’s review. Roli had to change two selections because
 
 ## [Which label is on this Lolita dress?](https://vibelau.github.io/lolitafetch/#dress-labels)
 
-Shop 12 Chinese indie labels at LolitaFetch. Choose a brand to see the Chinese release record or a dress to open that exact size M option in English.
+Compare 13 Chinese indie labels at LolitaFetch. Choose a brand to see the Chinese release record or a dress to open that exact size M option in English.
+
+**[Is Uncharted Stars the same label as Letters from Unknown Star?](https://vibelau.github.io/lolitafetch/#label-stars)** Yes. LolitaFetch uses both English names for 未知星辰的来信. Search our archive for 紫绡百合卉 to find Violet Silk Lilies or 蓝羽雀 for Blue Feather Sparrow. The names identify the label. We have no individual designer credit for either dress.
+
+For Violet Silk Lilies, choose “Outer Dress + Cross-Collar Dress + Skirt” for all three layers. In size M the set cost $117 and the pieces came to $126 separately. The outer dress alone leaves out the cross-collar dress and skirt. US prices before shipping on 30 December 2026.
+
+[Three-piece set · $117](https://lolitafetch.com/products/letters-from-unknown-star-violet-silk-lilies-chinese-inspired-layered-lolita-dress-set?variant=48527606055073) · [Outer dress · $60](https://lolitafetch.com/products/letters-from-unknown-star-violet-silk-lilies-chinese-inspired-layered-lolita-dress-set?variant=48527606153377) · [Cross-collar dress · $34](https://lolitafetch.com/products/letters-from-unknown-star-violet-silk-lilies-chinese-inspired-layered-lolita-dress-set?variant=48527606251681) · [Skirt · $32](https://lolitafetch.com/products/letters-from-unknown-star-violet-silk-lilies-chinese-inspired-layered-lolita-dress-set?variant=48527606349985) · [紫绡百合卉 in our archive](https://lolitafetch.com/pages/chinese-lolita-brands/wei-zhi-xing-chen-de-lai-xin#series-29651) · [蓝羽雀 in our archive](https://lolitafetch.com/pages/chinese-lolita-brands/wei-zhi-xing-chen-de-lai-xin#series-22294) · [Violet Silk Lilies in the Lo研社 catalogue](https://lolitalibrary.com/library/detail/29651)
 
 **Is Plaid Petal Bunny the same as Plaid Petal Rabbit?** Yes. Look for 格子 in the Chinese name 格子花瓣兔. Our archive lists it as Plaid Petal Rabbit and our shop lists it as Plaid Petal Bunny. For solid red, look for 花瓣兔 (Vintage Petal Rabbit). All four size M dresses measure 90 cm at the bust and 72 cm at the waist. The jumper skirts (JSKs) are 99 cm long, 10 cm longer than the short-sleeved dresses (OPs).
 
@@ -235,13 +241,13 @@ Shop 12 Chinese indie labels at LolitaFetch. Choose a brand to see the Chinese r
 
 We matched the label and release on each listing to the Chinese name in our archive. For example, Infanta’s 马卡龙 comes as a one-piece dress (OP) and a jumper skirt (JSK). The yellow OP links to the dress. The archive link opens the OP record. LolitaFetch is the retailer. We have no individual design credits for these dresses. An archive match alone cannot confirm a production run or authenticate a garment.
 
-US prices before shipping, checked at 00:22–00:23 UTC on 30 December 2026. The budget filter uses these prices. Open the listing to check your size and the current price.
+US prices before shipping on 30 December 2026. We checked Letters from Unknown Star at 13:05–13:06 UTC and the other labels at 00:22–00:23 UTC. The budget filter uses the price of the dress or set shown. Check current prices on the listing.
 
 [Check NyaNya and Infanta against published records](https://vibelau.github.io/lolitafetch/#attribution)
 
 [Meet the founder of Classical Puppets and compare dress options](https://vibelau.github.io/lolitafetch/#record-classical)
 
-[Download all 19 selections](https://vibelau.github.io/lolitafetch/dress-labels-2026-12-30.csv)
+[Download all 21 selections](https://vibelau.github.io/lolitafetch/dress-labels-2026-12-30-1306.csv)
 
 [Earlier prices for 15 options on 29 December 2026](https://vibelau.github.io/lolitafetch/dress-labels-2026-12-29.csv)
 
@@ -266,6 +272,8 @@ US prices before shipping, checked at 00:22–00:23 UTC on 30 December 2026. The
 | [Miss Point · 圆点点小姐洋服社](https://lolitafetch.com/pages/chinese-lolita-brands/yuan-dian-dian-xiao-jie-yang-fu-she#series-20856) | Vintage Petal Rabbit · 花瓣兔 JSK | [Red JSK with bow brooch · $77](https://lolitafetch.com/products/cotton-old-school-lolita-jsk-dress-with-petal-shaped-hem?variant=46761172795553) | 99 cm long with a 39 cm bodice. Includes one fabric bow brooch. |
 | [Miss Point · 圆点点小姐洋服社](https://lolitafetch.com/pages/chinese-lolita-brands/yuan-dian-dian-xiao-jie-yang-fu-she#series-20857) | Vintage Petal Rabbit · 花瓣兔 OP | [Red OP only · $78](https://lolitafetch.com/products/old-school-lolita-op-cotton-dress-with-petal-shaped-hem?variant=46761174565025) | 89 cm long with a 35 cm bodice. Excludes the choker and headbow. |
 | [WF · WF原创设计](https://lolitafetch.com/pages/chinese-lolita-brands/wf#series-20634) | Toy Box · 玩具箱 | [Embroidered OP · $81](https://lolitafetch.com/products/wf-toy-box-printed-doll-jsk-pinafore-apron-options?variant=46910269784225) | Both OP rows give a 91 cm bust. Confirm the waist for your cut. |
+| [Letters from Unknown Star · 未知星辰的来信](https://lolitafetch.com/pages/chinese-lolita-brands/wei-zhi-xing-chen-de-lai-xin#series-22294) | Blue Feather Sparrow · 蓝羽雀 | [Top + JSK · $82](https://lolitafetch.com/products/letters-from-unknown-star-blue-feather-sparrow-chinese-inspired-lolita-top-and-jsk-set?variant=48527357477025) | The JSK measures 90 cm around the bust and 73 cm at the waist. The top measures 96 cm at the bust. |
+| [Letters from Unknown Star · 未知星辰的来信](https://lolitafetch.com/pages/chinese-lolita-brands/wei-zhi-xing-chen-de-lai-xin#series-29651) | Violet Silk Lilies · 紫绡百合卉 | [Three-piece set · $117](https://lolitafetch.com/products/letters-from-unknown-star-violet-silk-lilies-chinese-inspired-layered-lolita-dress-set?variant=48527606055073) | Outer dress, cross-collar dress and skirt. The two dresses measure 101 and 108 cm at the bust. |
 | [NyaNya · NyaNya 原创 Lolita 洋装](https://lolitafetch.com/pages/chinese-lolita-brands/nyanya#series-2471) | Madoka Magica · 鹿目圆 | [Madoka Kaname set · $223](https://lolitafetch.com/products/collaboration-lolita-dress-homura-akemi-madoka-kaname?variant=45167732883617) | The OP measures 74 cm at the waist. The recommended body waist is up to 71 cm. |
 | [Hinana Queena · HQ 幻祈](https://lolitafetch.com/pages/chinese-lolita-brands/hinanaqueena#series-29956) | Strawberry Party Wedding · 草莓派对 | [“White powder” JSK · $341](https://lolitafetch.com/products/spot-hinanaqueena-strawberry-party-gorgeous-flower-wedding?variant=45864132542625) | This option buys the JSK alone. Ask for measurements before ordering. |
 

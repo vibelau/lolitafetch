@@ -663,12 +663,12 @@ test('each dress links to an archive record and an exact, dated size M option',(
   assert.equal(labels.current_offer,false)
   assert.equal(labels.observed,'2026-12-30')
   assert.equal(labels.size,'M')
-  assert.equal(labels.options.length,19)
-  assert.equal(new Set(labels.options.map(v=>v.brand)).size,12)
-  assert.equal(new Set(labels.options.map(v=>v.archive)).size,19)
+  assert.equal(labels.options.length,21)
+  assert.equal(new Set(labels.options.map(v=>v.brand)).size,13)
+  assert.equal(new Set(labels.options.map(v=>v.archive)).size,21)
   assert.ok(read('llms.txt').includes(labels.url) && md.includes(labels.csv))
   const rows=html.split('<ul role="list" id="label-list">')[1].split('</ul>')[0].split('<li ').slice(1)
-  assert.equal(rows.length,19)
+  assert.equal(rows.length,21)
   for (const [i, r] of labels.options.entries()) {
     assert.match(r.archive,/^https:\/\/lolitafetch\.com\/pages\/chinese-lolita-brands\/[a-z0-9-]+#series-\d+$/)
     assert.match(r.url,/^https:\/\/lolitafetch\.com\/products\/[a-z0-9-]+\?variant=\d+$/)
@@ -678,6 +678,38 @@ test('each dress links to an archive record and an exact, dated size M option',(
       assert.ok(rows[i].includes(r[key]) && md.includes(r[key]) && csv.includes(r[key]), r[key])
     }
   }
+})
+
+test('the two English names share one archive and four Violet Silk Lilies options',()=>{
+  const read = n=>readFileSync('docs/'+n,'utf8')
+  const labels=JSON.parse(read('lolitafetch.json')).dress_labels
+  const star=labels.uncharted
+  const html=read('index.html')
+  const citations=JSON.parse(html.split('<script type="application/ld+json">')[1].split('</script>')[0])['@graph'][1].citation
+  assert.equal(createHash('sha256').update(readFileSync('docs/dress-labels-2026-12-30.csv')).digest('hex'),
+    '701ec1fe11469f686ed85e402b029c5bcdba1c5dad7b0c980c573941241cbd40')
+  assert.deepEqual(labels.options.filter(r=>r.brand!==star.brand), JSON.parse(readFileSync('labels-2026-12-30.json','utf8')))
+  assert.deepEqual(labels.options.filter(r=>r.brand===star.brand),star.dresses)
+  assert.equal(new Set(star.dresses.map(r=>r.archive.split('#')[0])).size,1)
+  assert.deepEqual(star.dresses.map(r=>r.archive.split('#')[1]),['series-22294','series-29651'])
+  assert.deepEqual(star.violet.map(r=>r.url.split('variant=')[1]),['48527606055073','48527606153377','48527606251681','48527606349985'])
+  assert.deepEqual(star.violet.map(r=>r.usd),[117,60,34,32])
+  assert.match(star.comparison,/\$117.*\$126/)
+  assert.equal(star.violet[0].url,star.dresses[1].url)
+  assert.equal(read(labels.csv.split('/').at(-1)).split('Uncharted Stars').length-1,2)
+  for (const url of [star.source,...star.violet.map(row=>row.url)]) {
+    assert.ok(citations.includes(url))
+    for (const file of ['index.html','index.md','llms-full.txt'])assert.ok(read(file).includes(url))
+  }
+  const find=(q,cut='',max='')=>star.dresses.filter(r=>matchesLabel({...r,
+    names:[r.brand,star.alias,r.brand_search,r.release,r.archive_search,r.option].join(' ')
+  },q,cut,max)).map(r=>r.archive_search)
+  for (const q of ['UnchartedStars','未知星辰的来信','Letters from Unknown Star（未知星辰的来信）']){
+    assert.deepEqual(find(q),['蓝羽雀','紫绡百合卉'])
+  }
+  assert.deepEqual(find('Uncharted Stars','JSK',82),['蓝羽雀'])
+  assert.deepEqual(find('未知星辰 “Violet Silk Lilies”','Layered',117),['紫绡百合卉'])
+  assert.deepEqual(find('紫绡百合卉','','60'),[])
 })
 
 test('the original 15 label records keep their links and dated prices',()=>{
@@ -795,7 +827,7 @@ test('Classical Puppets distinguishes founder evidence from release and selectio
   assert.match(pieces.text,/OP2.1.*29 December 2026.*328.*227.*504.*81.*separately/)
   assert.ok(read('index.html').includes('href="#record-classical"'))
   assert.equal(read('index.html').split('id="record-classical"').length,2)
-  assert.equal(dress_labels.options.length,19)
+  assert.equal(dress_labels.options.length,21)
   assert.match(dress_labels.method,/no individual design credits for these dresses/)
   for (const name of ['index.html','index.md','llms-full.txt']) {
     for (const entry of [founder,pieces]) {

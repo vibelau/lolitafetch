@@ -9284,11 +9284,77 @@
     "size": "M",
     "observed": "2026-12-30",
     "current_offer": false,
-    "summary": "Shop 12 Chinese indie labels at LolitaFetch. Choose a brand to see the Chinese release record or a dress to open that exact size M option in English.",
+    "summary": "Compare 13 Chinese indie labels at LolitaFetch. Choose a brand to see the Chinese release record or a dress to open that exact size M option in English.",
     "method": "We matched the label and release on each listing to the Chinese name in our archive. For example, Infanta’s 马卡龙 comes as a one-piece dress (OP) and a jumper skirt (JSK). The yellow OP links to the dress. The archive link opens the OP record. LolitaFetch is the retailer. We have no individual design credits for these dresses. An archive match alone cannot confirm a production run or authenticate a garment.",
-    "scope": "US prices before shipping, checked at 00:22–00:23 UTC on 30 December 2026. The budget filter uses these prices. Open the listing to check your size and the current price.",
-    "csv": "https://vibelau.github.io/lolitafetch/dress-labels-2026-12-30.csv",
+    "scope": "US prices before shipping on 30 December 2026. We checked Letters from Unknown Star at 13:05–13:06 UTC and the other labels at 00:22–00:23 UTC. The budget filter uses the price of the dress or set shown. Check current prices on the listing.",
+    "csv": "https://vibelau.github.io/lolitafetch/dress-labels-2026-12-30-1306.csv",
     "previous_csv": "https://vibelau.github.io/lolitafetch/dress-labels-2026-12-29.csv",
+    "uncharted": {
+      "url": "https://vibelau.github.io/lolitafetch/#label-stars",
+      "question": "Is Uncharted Stars the same label as Letters from Unknown Star?",
+      "answer": "Yes. LolitaFetch uses both English names for 未知星辰的来信. Search our archive for 紫绡百合卉 to find Violet Silk Lilies or 蓝羽雀 for Blue Feather Sparrow. The names identify the label. We have no individual designer credit for either dress.",
+      "comparison": "For Violet Silk Lilies, choose “Outer Dress + Cross-Collar Dress + Skirt” for all three layers. In size M the set cost $117 and the pieces came to $126 separately. The outer dress alone leaves out the cross-collar dress and skirt. US prices before shipping on 30 December 2026.",
+      "brand": "Letters from Unknown Star",
+      "alias": "Uncharted Stars",
+      "original": "未知星辰的来信",
+      "observed": "2026-12-30",
+      "market": "US",
+      "currency": "USD",
+      "size": "M",
+      "source": "https://lolitalibrary.com/library/detail/29651",
+      "dresses": [
+        {
+          "brand": "Letters from Unknown Star",
+          "brand_search": "未知星辰的来信",
+          "archive": "https://lolitafetch.com/pages/chinese-lolita-brands/wei-zhi-xing-chen-de-lai-xin#series-22294",
+          "release": "Blue Feather Sparrow",
+          "archive_search": "蓝羽雀",
+          "cut": "JSK",
+          "option": "Top + JSK",
+          "usd": 82,
+          "url": "https://lolitafetch.com/products/letters-from-unknown-star-blue-feather-sparrow-chinese-inspired-lolita-top-and-jsk-set?variant=48527357477025",
+          "note": "The JSK measures 90 cm around the bust and 73 cm at the waist. The top measures 96 cm at the bust."
+        },
+        {
+          "brand": "Letters from Unknown Star",
+          "brand_search": "未知星辰的来信",
+          "archive": "https://lolitafetch.com/pages/chinese-lolita-brands/wei-zhi-xing-chen-de-lai-xin#series-29651",
+          "release": "Violet Silk Lilies",
+          "archive_search": "紫绡百合卉",
+          "cut": "Layered",
+          "option": "Three-piece set",
+          "usd": 117,
+          "url": "https://lolitafetch.com/products/letters-from-unknown-star-violet-silk-lilies-chinese-inspired-layered-lolita-dress-set?variant=48527606055073",
+          "note": "Outer dress, cross-collar dress and skirt. The two dresses measure 101 and 108 cm at the bust."
+        }
+      ],
+      "violet": [
+        {
+          "option": "Outer Dress + Cross-Collar Dress + Skirt / M",
+          "usd": 117,
+          "url": "https://lolitafetch.com/products/letters-from-unknown-star-violet-silk-lilies-chinese-inspired-layered-lolita-dress-set?variant=48527606055073",
+          "checked_utc": "2026-12-30T13:05:51.017380+00:00"
+        },
+        {
+          "option": "Outer Dress / M",
+          "usd": 60,
+          "url": "https://lolitafetch.com/products/letters-from-unknown-star-violet-silk-lilies-chinese-inspired-layered-lolita-dress-set?variant=48527606153377",
+          "checked_utc": "2026-12-30T13:05:54.913805+00:00"
+        },
+        {
+          "option": "Cross-Collar Dress / M",
+          "usd": 34,
+          "url": "https://lolitafetch.com/products/letters-from-unknown-star-violet-silk-lilies-chinese-inspired-layered-lolita-dress-set?variant=48527606251681",
+          "checked_utc": "2026-12-30T13:05:59.322370+00:00"
+        },
+        {
+          "option": "Skirt / M",
+          "usd": 32,
+          "url": "https://lolitafetch.com/products/letters-from-unknown-star-violet-silk-lilies-chinese-inspired-layered-lolita-dress-set?variant=48527606349985",
+          "checked_utc": "2026-12-30T13:06:04.605897+00:00"
+        }
+      ]
+    },
     "petal_question": "Is Plaid Petal Bunny the same as Plaid Petal Rabbit?",
     "petal_rabbit": "Yes. Look for 格子 in the Chinese name 格子花瓣兔. Our archive lists it as Plaid Petal Rabbit and our shop lists it as Plaid Petal Bunny. For solid red, look for 花瓣兔 (Vintage Petal Rabbit). All four size M dresses measure 90 cm at the bust and 72 cm at the waist. The jumper skirts (JSKs) are 99 cm long, 10 cm longer than the short-sleeved dresses (OPs).",
     "guides": [
@@ -9505,6 +9571,30 @@
         "usd": 81,
         "url": "https://lolitafetch.com/products/wf-toy-box-printed-doll-jsk-pinafore-apron-options?variant=46910269784225",
         "note": "Both OP rows give a 91 cm bust. Confirm the waist for your cut."
+      },
+      {
+        "brand": "Letters from Unknown Star",
+        "brand_search": "未知星辰的来信",
+        "archive": "https://lolitafetch.com/pages/chinese-lolita-brands/wei-zhi-xing-chen-de-lai-xin#series-22294",
+        "release": "Blue Feather Sparrow",
+        "archive_search": "蓝羽雀",
+        "cut": "JSK",
+        "option": "Top + JSK",
+        "usd": 82,
+        "url": "https://lolitafetch.com/products/letters-from-unknown-star-blue-feather-sparrow-chinese-inspired-lolita-top-and-jsk-set?variant=48527357477025",
+        "note": "The JSK measures 90 cm around the bust and 73 cm at the waist. The top measures 96 cm at the bust."
+      },
+      {
+        "brand": "Letters from Unknown Star",
+        "brand_search": "未知星辰的来信",
+        "archive": "https://lolitafetch.com/pages/chinese-lolita-brands/wei-zhi-xing-chen-de-lai-xin#series-29651",
+        "release": "Violet Silk Lilies",
+        "archive_search": "紫绡百合卉",
+        "cut": "Layered",
+        "option": "Three-piece set",
+        "usd": 117,
+        "url": "https://lolitafetch.com/products/letters-from-unknown-star-violet-silk-lilies-chinese-inspired-layered-lolita-dress-set?variant=48527606055073",
+        "note": "Outer dress, cross-collar dress and skirt. The two dresses measure 101 and 108 cm at the bust."
       },
       {
         "brand": "NyaNya",

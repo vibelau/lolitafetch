@@ -6,7 +6,7 @@ from html import escape as esc
 DATE = '2026-12-30'
 PRIOR = 'dress-labels-2026-12-29.csv'
 TITLE = 'Which label is on this Lolita dress?'
-SUMMARY = ('Shop 12 Chinese indie labels at LolitaFetch. Choose a brand to see the Chinese release record '
+SUMMARY = ('Compare 13 Chinese indie labels at LolitaFetch. Choose a brand to see the Chinese release record '
            'or a dress to open that exact size M option in English.')
 QUESTION = 'Is Plaid Petal Bunny the same as Plaid Petal Rabbit?'
 PETAL = ('Yes. Look for 格子 in the Chinese name 格子花瓣兔. Our archive lists it as Plaid Petal Rabbit '
@@ -27,22 +27,54 @@ HOW = ('We matched the label and release on each listing to the Chinese name in 
        'The yellow OP links to the dress. The archive link opens the OP record. '
        'LolitaFetch is the retailer. We have no individual design credits for these dresses. '
        'An archive match alone cannot confirm a production run or authenticate a garment.')
-SCOPE = ('US prices before shipping, checked at 00:22–00:23 UTC on 30 December 2026. '
-         'The budget filter uses these prices. Open the listing to check your size and the current price.')
+SCOPE = ('US prices before shipping on 30 December 2026. We checked Letters from Unknown Star at '
+         '13:05–13:06 UTC and the other labels at 00:22–00:23 UTC. '
+         'The budget filter uses the price of the dress or set shown. Check current prices on the listing.')
+
+def uncharted(root,site):
+    star = json.loads((root / f'uncharted-{DATE}.json').read_text())
+    all_in, *pieces = star['violet']
+    blue, violet = star['dresses']
+    assert all_in['url'] == violet['url'] and all_in['usd'] == violet['usd']
+    assert [r['option'] for r in pieces] == ['Outer Dress / M','Cross-Collar Dress / M','Skirt / M']
+    total = sum(r['usd'] for r in pieces)
+    question = 'Is Uncharted Stars the same label as Letters from Unknown Star?'
+    text = ('Yes. LolitaFetch uses both English names for 未知星辰的来信. '
+            'Search our archive for 紫绡百合卉 to find Violet Silk Lilies or 蓝羽雀 for Blue Feather Sparrow. '
+            'The names identify the label. We have no individual designer credit for either dress.')
+    choice = (f'For Violet Silk Lilies, choose “Outer Dress + Cross-Collar Dress + Skirt” for all three layers. '
+              f'In size M the set cost ${all_in["usd"]} and the pieces came to ${total} separately. '
+              'The outer dress alone leaves out the cross-collar dress and skirt. '
+              'US prices before shipping on 30 December 2026.')
+    links = [(f'{name} · ${row["usd"]}',row['url']) for name,row in zip(
+        ['Three-piece set','Outer dress','Cross-collar dress','Skirt'], star['violet'])]
+    links += [('紫绡百合卉 in our archive',violet['archive']),('蓝羽雀 in our archive',blue['archive']),
+              ('Violet Silk Lilies in the Lo研社 catalogue',star['source'])]
+    url = site+'#label-stars'
+    data = dict(url=url, question=question, answer=text, comparison=choice, **star)
+    md = [f'**[{question}]({url})** {text}', choice, ' · '.join(f'[{t}]({u})' for t,u in links)]
+    html = f'''<details id="label-stars"><summary>{question}</summary>
+    <p>{text}</p><p>{choice}</p>
+    <div class="price-links">{''.join(f'<a class="ref" href="{u}">{t}</a>' for t,u in links[:4])}</div>
+    <div class="price-links">{''.join(f'<a class="ref" href="{u}">{t}</a>' for t,u in links[4:])}</div>
+  </details>'''
+    return data,html,md
 
 def render(root, out, site):
     rows = json.loads((root / f'labels-{DATE}.json').read_text())
+    star,star_html,star_md = uncharted(root,site)
+    rows = sorted(rows+star['dresses'],key=lambda row:row['usd'])
     count = len(rows)
     brands = len({row['brand'] for row in rows})
-    assert count == len({row['url'] for row in rows}) == len({row['archive'] for row in rows}) == 19
-    assert brands == len({row['archive'].split('#')[0] for row in rows}) == 12
+    assert count == len({row['url'] for row in rows}) == len({row['archive'] for row in rows}) == 21
+    assert brands == len({row['archive'].split('#')[0] for row in rows}) == 13
     assert (out / PRIOR).is_file()
     assert [row['usd'] for row in rows] == sorted(row['usd'] for row in rows)
-    filename = f'dress-labels-{DATE}.csv'
+    filename = f'dress-labels-{DATE}-1306.csv'
     data = dict(url=site+'#dress-labels', retailer='LolitaFetch', market='US', currency='USD', size='M',
                 observed=DATE, current_offer=False, summary=SUMMARY, method=HOW, scope=SCOPE, csv=site+filename,
-                previous_csv=site+PRIOR, petal_question=QUESTION, petal_rabbit=PETAL, guides=[dict(title=t,url=u) for t,u in HELP], options=rows)
-    md = [f"## [{TITLE}]({data['url']})", SUMMARY, f"**{QUESTION}** {PETAL}", *[f"[{t}]({u})" for t,u in HELP],
+                previous_csv=site+PRIOR, uncharted=star, petal_question=QUESTION, petal_rabbit=PETAL, guides=[dict(title=t,url=u) for t,u in HELP], options=rows)
+    md = [f"## [{TITLE}]({data['url']})", SUMMARY, *star_md, f"**{QUESTION}** {PETAL}", *[f"[{t}]({u})" for t,u in HELP],
           HOW, SCOPE, f"[Check NyaNya and Infanta against published records]({site}#attribution)", f"[Meet the founder of Classical Puppets and compare dress options]({site}#record-classical)", f"[Download all {count} selections]({data['csv']})",
           f"[Earlier prices for 15 options on 29 December 2026]({data['previous_csv']})",
           f"[Krad Lanrete · check the print credit and compare dresses with separate pieces]({site}#record-krad)",
@@ -50,34 +82,38 @@ def render(root, out, site):
     cards = []
     with (out / filename).open('w', encoding='utf-8-sig', newline='') as stream:
         writer = csv.writer(stream, lineterminator='\n')
-        writer.writerow(['observed','market','size',*rows[0]])
+        writer.writerow(['observed','market','size',*rows[0],'also_listed_as'])
         for row in rows:
             assert list(row) == list(rows[0])
-            writer.writerow([DATE, 'US', 'M', *row.values()])
+            alias = star['alias'] if row['brand']==star['brand'] else ''
+            writer.writerow([DATE, 'US', 'M', *row.values(),alias])
             md[-1] += ('\n| [{brand} · {brand_search}]({archive}) | {release} · {archive_search} | '
                        '[{option} · ${usd}]({url}) | {note} |').format(**row)
             record = ''
             if row['release'] in RECORDS:
                 key, caption = RECORDS[row['release']]
                 record = f' <a class="ref" href="#record-{key}">{esc(caption)}</a>'
+            if alias:
+                record = ' <a class="ref" href="#label-stars">Compare the three layers of Violet Silk Lilies</a>' if row['cut']=='Layered' else ' <a class="ref" href="#label-stars">Check both English names</a>'
             cards.append('''<li data-cut="{cut}" data-usd="{usd}">
-  <a class="ref" href="{archive}" aria-label="{brand} design archive for {release}">{brand}<small lang="zh-Hans">{brand_search}</small></a>
+  <a class="ref" href="{archive}" aria-label="{brand} {brand_search} {alias} design archive for {release}">{brand}{also}<small lang="zh-Hans">{brand_search}</small></a>
   <div><strong>{release}</strong><small lang="zh-Hans">{archive_search}</small></div>
   <a class="ref" href="{url}" aria-label="{option}, M, ${usd} · {brand} {release}">{option}<small>M · ${usd} <span aria-hidden="true">↗</span></small></a>
   <p>{note}{record}</p>
-</li>'''.format(record=record, **{k:esc(str(v)) for k,v in row.items()}))
+</li>'''.format(record=record, alias=esc(alias), also=f'<small>{esc(alias)}</small>' if alias else '', **{k:esc(str(v)) for k,v in row.items()}))
     html = f'''<section class="wrap reference" id="dress-labels" aria-labelledby="labels-title">
   <p class="kicker">Dress finder</p>
   <h2 id="labels-title">{TITLE}</h2>
   <p>{SUMMARY}</p>
   <p><a class="ref" href="#record-krad">Krad Lanrete · check the print credit and compare dresses with separate pieces</a></p>
+  {star_html}
   <details id="label-petal"><summary>{QUESTION}</summary>
     <p>{PETAL}</p>
     <div class="price-links">{''.join(f'<a class="ref" href="{u}">{t}</a>' for t,u in HELP)}</div>
   </details>
   <div id="label-tools" hidden>
     <label>Brand or dress<input type="search" id="label-query" placeholder="Try Ghost Jellyfish or 幽灵水母" autocomplete="off"></label>
-    <label>Cut<select id="label-cut"><option value="">All cuts</option><option value="OP">One-piece (OP)</option><option value="JSK">Jumper skirt (JSK)</option><option>Pinafore</option></select></label>
+    <label>Cut<select id="label-cut"><option value="">All cuts</option><option value="OP">One-piece (OP)</option><option value="JSK">Jumper skirt (JSK)</option><option>Pinafore</option><option value="Layered">Layered dress set</option></select></label>
     <label>Max USD<input type="number" min="0" step="0.01" inputmode="decimal" placeholder="Any" id="label-usd"></label>
     <button type="button" id="label-reset">Clear filters</button>
   </div>

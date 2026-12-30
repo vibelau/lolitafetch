@@ -152,6 +152,8 @@ facts["review_sample"] = review_data
 facts["shopping_guides"], finder_html, finder_md, finder_sources = finder.render(site, shop)
 label_sources = list(dict.fromkeys(row[k] for row in label_data["options"] for k in ("archive", "url")))
 label_sources.extend(g["url"] for g in label_data["guides"])
+star = label_data["uncharted"]
+label_sources.extend([star['source'],*(o['url'] for o in star['violet'])])
 graph = {"@context": "https://schema.org", "@graph": [
     org,
     {"@type": "WebPage", "@id": site + "#page", "url": site, "name": title, "description": summary,
@@ -398,7 +400,8 @@ This first-party guide covers catalogue shopping, external sourcing, fit, price 
 - [3XL or 4XL in Hello Princess Lolita?]({facts['dress_ranges']['url']}) · Compare garment measurements and open the full sets in three colours.
 - [4XL and 5XL size charts]({site}4xl/#extended) · Three designs with garment measurements, plus [four 6XL options]({site}4xl/#six-xl) with incomplete fit data.
 - [Blouses for layering]({site}4xl/#blouses) · Seven options from Yueele and Star Fantasy, plus a reviewer’s measurement of one gifted blouse.
-- [Find dresses by Chinese or English name]({label_data['url']}) · Match 19 options from 12 brands to their release records. [Names, selected pieces and US prices on 30 December 2026]({label_data['csv']}).
+- [Find dresses by Chinese or English name]({label_data['url']}) · Match 21 options from 13 brands to their release records. [Names, selected pieces and US prices on 30 December 2026]({label_data['csv']}).
+- [Uncharted Stars or Letters from Unknown Star?]({star['url']}) · Find 未知星辰的来信 by either name. Compare all three layers of [Violet Silk Lilies]({star['violet'][0]['url']}) with each separate piece and check the [Chinese catalogue entry for 紫绡百合卉]({star['source']}).
 - [Petal Rabbit or Plaid Petal Bunny?]({label_data['guides'][0]['url']}) · Compare four red Miss Point dresses in M. [Ask about fabric and accessories in Chinese]({label_data['guides'][1]['url']}).
 - [Qi Lolita dresses and separates]({site}#qi) · Four releases with dated US prices for dresses, layers and accessories. [Compare Fan Hua Xin dresses and separates]({qi_data['examples'][2]['brand_source']}).
 - [Which Sunflower skirt comes with a pendant?]({pieces['url']}) · Compare Meow Studio and Designer’s Gift by piece. Check the side clips, sleeves and box options on three [Sugar Girl dresses]({pieces['sugar_girl_collection']}).
