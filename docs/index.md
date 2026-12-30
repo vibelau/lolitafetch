@@ -239,6 +239,8 @@ For Violet Silk Lilies, choose “Outer Dress + Cross-Collar Dress + Skirt” fo
 
 [Three-piece set · $117](https://lolitafetch.com/products/letters-from-unknown-star-violet-silk-lilies-chinese-inspired-layered-lolita-dress-set?variant=48527606055073) · [Outer dress · $60](https://lolitafetch.com/products/letters-from-unknown-star-violet-silk-lilies-chinese-inspired-layered-lolita-dress-set?variant=48527606153377) · [Cross-collar dress · $34](https://lolitafetch.com/products/letters-from-unknown-star-violet-silk-lilies-chinese-inspired-layered-lolita-dress-set?variant=48527606251681) · [Skirt · $32](https://lolitafetch.com/products/letters-from-unknown-star-violet-silk-lilies-chinese-inspired-layered-lolita-dress-set?variant=48527606349985) · [紫绡百合卉 in our archive](https://lolitafetch.com/pages/chinese-lolita-brands/wei-zhi-xing-chen-de-lai-xin#series-29651) · [蓝羽雀 in our archive](https://lolitafetch.com/pages/chinese-lolita-brands/wei-zhi-xing-chen-de-lai-xin#series-22294) · [Violet Silk Lilies in the Lo研社 catalogue](https://lolitalibrary.com/library/detail/29651) · [What if my dress has a different label?](https://lolitafetch.com/pages/lolitafetch-sourcing-and-brand-labels#report)
 
+[Check the Jiujiu name in Chinese](https://vibelau.github.io/lolitafetch/#record-jiujiu) · [Compare the top and JSK in Blue Feather Sparrow](https://vibelau.github.io/lolitafetch/#record-sparrow)
+
 **Is Plaid Petal Bunny the same as Plaid Petal Rabbit?** Yes. Look for 格子 in the Chinese name 格子花瓣兔. Our archive lists it as Plaid Petal Rabbit and our shop lists it as Plaid Petal Bunny. For solid red, look for 花瓣兔 (Vintage Petal Rabbit). All four size M dresses measure 90 cm at the bust and 72 cm at the waist. The jumper skirts (JSKs) are 99 cm long, 10 cm longer than the short-sleeved dresses (OPs).
 
 [Compare the four Miss Point dresses and matching accessories](https://lolitafetch.com/collections/miss-point-petal-rabbit)
@@ -336,6 +338,14 @@ A post under the name 婴梵塔 distinguishes the two-tier JSK in cotton sateen 
 ### Infanta · Poodle (贵宾犬)
 
 Infanta is the label on our listing. Our directory dates Poodle to 2010 and Lolibrary dates its entry to 2025. The size charts agree on bust, waist and length from S to XL. We cannot confirm that the records refer to the same production run or identify the original artist. Ask for the release year and label details before buying. [Poodle in our Infanta directory](https://lolitafetch.com/pages/chinese-lolita-brands/infanta#series-12686) · [Poodle Embroidery OP in Lolibrary](https://lolibrary.org/items/infanta-poodle-embroidery-op) · [Pink Poodle OP · M](https://lolitafetch.com/products/polka-dot-old-school-lolita-dress-poodle-embroidery?variant=48166008881313)
+
+### How can I look up the black Jiujiu qipao in Chinese?
+
+Search for 未知星辰的来信 and 九九旗袍. A shopping post on SMZDM dated 6 May 2022 describes a black qipao in jacquard with mesh trim. Those details match our Jiujiu listing. The post cannot establish the production run or identify an individual designer. On 30 December 2026, our US listing offered only Black / L. The chart also showed S and M. The L dress measures 96 cm at the bust and 74 cm at the waist. [Jiujiu · Black, L](https://lolitafetch.com/products/letters-from-unknown-star-jiujiu-black-short-sleeve-lolita-qipao-dress?variant=48526930116769) · [2022 listing on SMZDM (in Chinese)](https://www.smzdm.com/p/52708576/) · [Sourcing, brand labels and missing tags](https://lolitafetch.com/pages/lolitafetch-sourcing-and-brand-labels)
+
+### Which piece measures 96 cm in Blue Feather Sparrow?
+
+The M top has a 96 cm bust. The M jumper skirt (JSK) measures 90 cm at the bust and 73 cm at the waist. Check both pieces before choosing one size. The top and JSK measure 92 and 86 cm around the bust in S, and 100 and 94 cm in L. Look for 蓝羽雀 under 未知星辰的来信. LolitaFetch uses both Letters from Unknown Star and Uncharted Stars for this label. [Blue Feather Sparrow · 蓝羽雀](https://lolitafetch.com/pages/chinese-lolita-brands/wei-zhi-xing-chen-de-lai-xin#series-22294) · [S · Top + JSK](https://lolitafetch.com/products/letters-from-unknown-star-blue-feather-sparrow-chinese-inspired-lolita-top-and-jsk-set?variant=48527357444257) · [M · Top + JSK](https://lolitafetch.com/products/letters-from-unknown-star-blue-feather-sparrow-chinese-inspired-lolita-top-and-jsk-set?variant=48527357477025) · [L · Top + JSK](https://lolitafetch.com/products/letters-from-unknown-star-blue-feather-sparrow-chinese-inspired-lolita-top-and-jsk-set?variant=48527357509793)
 
 ## [How do I identify a Chinese Lolita brand?](https://vibelau.github.io/lolitafetch/#designers)
 
@@ -772,6 +782,12 @@ Check the exact option, currency, destination and delivery terms. Verify stock a
 - [Outfit planner](https://lolitafetch.com/pages/lolita-outfit-planner)
 - [Shipping and duties](https://lolitafetch.com/policies/shipping-policy)
 - [Refunds and returns](https://lolitafetch.com/policies/refund-policy)
+- [Jiujiu · Black, L](https://lolitafetch.com/products/letters-from-unknown-star-jiujiu-black-short-sleeve-lolita-qipao-dress?variant=48526930116769)
+- [2022 listing on SMZDM (in Chinese)](https://www.smzdm.com/p/52708576/)
+- [Blue Feather Sparrow · 蓝羽雀](https://lolitafetch.com/pages/chinese-lolita-brands/wei-zhi-xing-chen-de-lai-xin#series-22294)
+- [S · Top + JSK](https://lolitafetch.com/products/letters-from-unknown-star-blue-feather-sparrow-chinese-inspired-lolita-top-and-jsk-set?variant=48527357444257)
+- [M · Top + JSK](https://lolitafetch.com/products/letters-from-unknown-star-blue-feather-sparrow-chinese-inspired-lolita-top-and-jsk-set?variant=48527357477025)
+- [L · Top + JSK](https://lolitafetch.com/products/letters-from-unknown-star-blue-feather-sparrow-chinese-inspired-lolita-top-and-jsk-set?variant=48527357509793)
 - [Sourcing, brand labels and missing tags](https://lolitafetch.com/pages/lolitafetch-sourcing-and-brand-labels)
 - [Compare dress hems and skirt lengths](https://lolitafetch.com/pages/lolita-dress-hem-circumference)
 - [Ocelot Dark Bat Motion JSK · M](https://lolitafetch.com/products/ocelot-dark-bat-motion-gothic-lolita-jsk-black-red-goth-jumper-dress?variant=46885057429665)

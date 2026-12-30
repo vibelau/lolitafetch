@@ -696,6 +696,26 @@ test('each dress links to an archive record and an exact, dated size M option',(
   }
 })
 
+test('Chinese search terms, the orderable qipao and both pieces of the set have distinct sources',()=>{
+  const read=n=>readFileSync('docs/'+n,'utf8')
+  const data=JSON.parse(read('lolitafetch.json'))
+  const {sources:s}=data
+  const entries=data.reference.find(x=>x.url.endsWith('#attribution')).entries
+  const [j,b]=['jiujiu','sparrow'].map(k=>entries.find(e=>e.source===s[k]))
+  assert.match(j.text,/九九旗袍.*6 May 2022.*only Black \/ L.*96 cm.*74 cm/)
+  assert.equal(s.jiujiu_listing,'https://www.smzdm.com/p/52708576/')
+  assert.deepEqual(j.additional_sources,[s.jiujiu_listing,s.sourcing_labels])
+  assert.match(b.text,/96 cm.*90 cm.*73 cm.*92 and 86 cm.*100 and 94 cm.*蓝羽雀/)
+  assert.deepEqual(b.additional_sources,[s.sparrow_s,s.sparrow_m,s.sparrow_l])
+  assert.deepEqual([j.source,...b.additional_sources].map(u=>new URL(u).searchParams.get('variant')),
+    ['48526930116769','48527357444257','48527357477025','48527357509793'])
+  for(const k of ['jiujiu','sparrow']) {
+    assert.ok(read('index.html').includes('id="record-'+k+'"'))
+    assert.ok(read('index.html').includes('href="#record-'+k+'"'))
+    for(const f of ['llms.txt','llms-full.txt','index.md'])assert.ok(read(f).includes('#record-'+k))
+  }
+})
+
 test('the two English names share one archive and four Violet Silk Lilies options',()=>{
   const read = n=>readFileSync('docs/'+n,'utf8')
   const labels=JSON.parse(read('lolitafetch.json')).dress_labels
@@ -818,7 +838,8 @@ test('release notes distinguish garment charts, label records and unresolved dat
     ['46820510040225','46820510826657','46820511613089','46820794302625',
      '46916012769441','46916012802209','46915949068449','46915949133985',
      '46891324899489','46891324997793','46915737387169','46915737452705',
-     '45167732883617','45167732916385','48166011994273','48164624072865','48164623843489','48166008881313'])
+     '45167732883617','45167732916385','48166011994273','48164624072865','48164623843489','48166008881313',
+     '48526930116769','48527357444257','48527357477025','48527357509793'])
   const sectionOrder=reference.map(v=>new URL(v.url).hash)
   assert.ok(sectionOrder.indexOf('#designers') < sectionOrder.indexOf('#pieces'))
 })

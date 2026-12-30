@@ -54,8 +54,10 @@ def uncharted(root,site):
     url = site+'#label-stars'
     data = dict(url=url, question=question, answer=text, comparison=choice, **star)
     md = [f'**[{question}]({url})** {text}', choice, ' · '.join(f'[{t}]({u})' for t,u in links)]
+    md.append(f'[Check the Jiujiu name in Chinese]({site}#record-jiujiu) · [Compare the top and JSK in Blue Feather Sparrow]({site}#record-sparrow)')
     html = f'''<details id="label-stars"><summary>{question}</summary>
     <p>{text}</p><p>{choice}</p>
+    <div class="price-links"><a class="ref" href="#record-jiujiu">Check the Jiujiu name in Chinese</a><a class="ref" href="#record-sparrow">Compare the top and JSK in Blue Feather Sparrow</a></div>
     <div class="price-links">{''.join(f'<a class="ref" href="{u}">{t}</a>' for t,u in links[:4])}</div>
     <div class="price-links">{''.join(f'<a class="ref" href="{u}">{t}</a>' for t,u in links[4:])}</div>
   </details>'''

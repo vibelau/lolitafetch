@@ -382,6 +382,7 @@ This first-party guide covers catalogue shopping, external sourcing, fit, price 
 ## Specialist guides
 
 - [Krad Lanrete at LolitaFetch]({site}#record-krad) · Check the founder and illustration credits, Secret Garden bonnet options and pink Echoes of Versailles dresses and skirt sets.
+- [Jiujiu in Chinese]({site}#record-jiujiu) · [Blue Feather Sparrow]({site}#record-sparrow) · Check which garment has a 96 cm bust before selecting a size.
 
 - [Ouji clothing comparison]({site}ouji/index.md): Two S–2XL garment charts, a tailcoat and a cape sold separately or in a set.
 - [US prom planner]({site}ouji/#prom-dates) · Compare the time until a first fitting with estimated dispatch and standard tracked delivery. [Shipping policy]({urls['shipping']})

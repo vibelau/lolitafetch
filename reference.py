@@ -1,5 +1,11 @@
 """Curated, source-attributed facts shared by the HTML, Markdown and JSON guide."""
 sources = {
+    "jiujiu": ("Jiujiu · Black, L", "/products/letters-from-unknown-star-jiujiu-black-short-sleeve-lolita-qipao-dress?variant=48526930116769"),
+    "jiujiu_listing": ("2022 listing on SMZDM (in Chinese)", "https://www.smzdm.com/p/52708576/"),
+    "sparrow": ("Blue Feather Sparrow · 蓝羽雀", "/pages/chinese-lolita-brands/wei-zhi-xing-chen-de-lai-xin#series-22294"),
+    "sparrow_s": ("S · Top + JSK", "/products/letters-from-unknown-star-blue-feather-sparrow-chinese-inspired-lolita-top-and-jsk-set?variant=48527357444257"),
+    "sparrow_m": ("M · Top + JSK", "/products/letters-from-unknown-star-blue-feather-sparrow-chinese-inspired-lolita-top-and-jsk-set?variant=48527357477025"),
+    "sparrow_l": ("L · Top + JSK", "/products/letters-from-unknown-star-blue-feather-sparrow-chinese-inspired-lolita-top-and-jsk-set?variant=48527357509793"),
     "sourcing_labels": ("Sourcing, brand labels and missing tags", "/pages/lolitafetch-sourcing-and-brand-labels"),
     "hem_guide": ("Compare dress hems and skirt lengths", "/pages/lolita-dress-hem-circumference"),
     "dark_bat_m": ("Ocelot Dark Bat Motion JSK · M", "/products/ocelot-dark-bat-motion-gothic-lolita-jsk-black-red-goth-jumper-dress?variant=46885057429665"),
@@ -155,6 +161,10 @@ chapters = [
          "A post under the name 婴梵塔 distinguishes the two-tier JSK in cotton sateen (贡缎棉) from the combed cotton version. Check both colour and fabric in the selector. On 29 December 2026, the pink sateen JSK in M cost US$71 before shipping, US$17 more than the yellow combed cotton JSK.", "macaron_fabric", "macaron_pink_m", "macaron_jsk_m"),
         ("Infanta · Poodle (贵宾犬)",
          "Infanta is the label on our listing. Our directory dates Poodle to 2010 and Lolibrary dates its entry to 2025. The size charts agree on bust, waist and length from S to XL. We cannot confirm that the records refer to the same production run or identify the original artist. Ask for the release year and label details before buying.", "poodle_store", "poodle_record", "poodle_m"),
+        ("How can I look up the black Jiujiu qipao in Chinese?",
+         "Search for 未知星辰的来信 and 九九旗袍. A shopping post on SMZDM dated 6 May 2022 describes a black qipao in jacquard with mesh trim. Those details match our Jiujiu listing. The post cannot establish the production run or identify an individual designer. On 30 December 2026, our US listing offered only Black / L. The chart also showed S and M. The L dress measures 96 cm at the bust and 74 cm at the waist.", "jiujiu", "jiujiu_listing", "sourcing_labels"),
+        ("Which piece measures 96 cm in Blue Feather Sparrow?",
+         "The M top has a 96 cm bust. The M jumper skirt (JSK) measures 90 cm at the bust and 73 cm at the waist. Check both pieces before choosing one size. The top and JSK measure 92 and 86 cm around the bust in S, and 100 and 94 cm in L. Look for 蓝羽雀 under 未知星辰的来信. LolitaFetch uses both Letters from Unknown Star and Uncharted Stars for this label.", "sparrow", "sparrow_s", "sparrow_m", "sparrow_l"),
     ]),
     ("designers", "How do I identify a Chinese Lolita brand?", "Research task", [
         ("Find the original name",

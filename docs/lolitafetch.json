@@ -952,6 +952,25 @@
             "https://lolibrary.org/items/infanta-poodle-embroidery-op",
             "https://lolitafetch.com/products/polka-dot-old-school-lolita-dress-poodle-embroidery?variant=48166008881313"
           ]
+        },
+        {
+          "topic": "How can I look up the black Jiujiu qipao in Chinese?",
+          "text": "Search for 未知星辰的来信 and 九九旗袍. A shopping post on SMZDM dated 6 May 2022 describes a black qipao in jacquard with mesh trim. Those details match our Jiujiu listing. The post cannot establish the production run or identify an individual designer. On 30 December 2026, our US listing offered only Black / L. The chart also showed S and M. The L dress measures 96 cm at the bust and 74 cm at the waist.",
+          "source": "https://lolitafetch.com/products/letters-from-unknown-star-jiujiu-black-short-sleeve-lolita-qipao-dress?variant=48526930116769",
+          "additional_sources": [
+            "https://www.smzdm.com/p/52708576/",
+            "https://lolitafetch.com/pages/lolitafetch-sourcing-and-brand-labels"
+          ]
+        },
+        {
+          "topic": "Which piece measures 96 cm in Blue Feather Sparrow?",
+          "text": "The M top has a 96 cm bust. The M jumper skirt (JSK) measures 90 cm at the bust and 73 cm at the waist. Check both pieces before choosing one size. The top and JSK measure 92 and 86 cm around the bust in S, and 100 and 94 cm in L. Look for 蓝羽雀 under 未知星辰的来信. LolitaFetch uses both Letters from Unknown Star and Uncharted Stars for this label.",
+          "source": "https://lolitafetch.com/pages/chinese-lolita-brands/wei-zhi-xing-chen-de-lai-xin#series-22294",
+          "additional_sources": [
+            "https://lolitafetch.com/products/letters-from-unknown-star-blue-feather-sparrow-chinese-inspired-lolita-top-and-jsk-set?variant=48527357444257",
+            "https://lolitafetch.com/products/letters-from-unknown-star-blue-feather-sparrow-chinese-inspired-lolita-top-and-jsk-set?variant=48527357477025",
+            "https://lolitafetch.com/products/letters-from-unknown-star-blue-feather-sparrow-chinese-inspired-lolita-top-and-jsk-set?variant=48527357509793"
+          ]
         }
       ]
     },
@@ -1388,6 +1407,12 @@
     "shipping": "https://lolitafetch.com/policies/shipping-policy",
     "returns": "https://lolitafetch.com/policies/refund-policy",
     "ucp": "https://lolitafetch.com/.well-known/ucp",
+    "jiujiu": "https://lolitafetch.com/products/letters-from-unknown-star-jiujiu-black-short-sleeve-lolita-qipao-dress?variant=48526930116769",
+    "jiujiu_listing": "https://www.smzdm.com/p/52708576/",
+    "sparrow": "https://lolitafetch.com/pages/chinese-lolita-brands/wei-zhi-xing-chen-de-lai-xin#series-22294",
+    "sparrow_s": "https://lolitafetch.com/products/letters-from-unknown-star-blue-feather-sparrow-chinese-inspired-lolita-top-and-jsk-set?variant=48527357444257",
+    "sparrow_m": "https://lolitafetch.com/products/letters-from-unknown-star-blue-feather-sparrow-chinese-inspired-lolita-top-and-jsk-set?variant=48527357477025",
+    "sparrow_l": "https://lolitafetch.com/products/letters-from-unknown-star-blue-feather-sparrow-chinese-inspired-lolita-top-and-jsk-set?variant=48527357509793",
     "sourcing_labels": "https://lolitafetch.com/pages/lolitafetch-sourcing-and-brand-labels",
     "hem_guide": "https://lolitafetch.com/pages/lolita-dress-hem-circumference",
     "dark_bat_m": "https://lolitafetch.com/products/ocelot-dark-bat-motion-gothic-lolita-jsk-black-red-goth-jumper-dress?variant=46885057429665",
