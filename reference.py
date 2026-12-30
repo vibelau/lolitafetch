@@ -72,6 +72,7 @@ sources = {
     "alice_chart": ("Lost Alice · black M with size chart", "/products/immortal-thorn-lost-alice-ouji-lolita-coat-checkered-prince-outwear?variant=46884964303009"),
     "ouji_neckwear": ("Check which sets include neckwear", "/blogs/lolita-fashion-styles/ouji-sets-jabots-bow-ties-collars"),
     "ouji_accessories": ("See individual jabots and brooches", "/pages/ouji-brooches-and-jabots"),
+    "blue_vest": ("Compare Black and Blue shirts, vests and three brooch shapes", "/pages/princess-chronicles-black-and-blue"),
     "ouji_prom": ("Compare five Ouji outfits for prom", "/blogs/lolita-fashion-styles/ready-stock-ouji-outfits-for-prom"),
     "ouji_ready": ("Choose ready stock Ouji pieces by size", "/pages/ready-stock-ouji"),
     "cincher": ("Rabbit Theater · waist cincher in M", "/products/princess-chronicles-rabbit-theater-chessboard-lolita-prince-set?variant=46761395552417"),
@@ -148,6 +149,8 @@ chapters = [
          "Ouji is a prince-inspired style built around a shirt, waistcoat and tailored shorts or trousers. Check whether the neckwear, outer layer and bottoms are separate options. For a first outfit, compare the shirt and waistcoat measurements together.", "ouji"),
     ]),
     ("fit", "What should I check before choosing a size?", "Fit question", [
+        ("Will my vest button over the shirt?",
+         "Check both the chest and waist. In the Princess Chronicles Black and Blue men’s M, the shirt measures 92 cm at the chest and 83 cm at the waist. The swallowtail vest measures 99 cm and 81 cm. Compare both garments with layers you already wear together. The charts allow 2–4 cm for manual measurement.", "blue_vest"),
         ("What does the price include?",
          "A JSK is a sleeveless jumperskirt often worn over a blouse. An OP is a one-piece dress with its own upper body. An SK is a skirt worn with a separate top. A photo of a full outfit can show pieces sold separately, including bows, sleeves and headwear.", "types"),
         ("Will two size M dresses fit alike?",

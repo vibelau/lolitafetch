@@ -297,6 +297,13 @@ test('jabots, brooches and two shirts lead to the verified US option in every fo
   const graph=JSON.parse(html.split('<script type="application/ld+json">')[1].split('</script>')[0])['@graph']
   const cited=graph.find(v=>v['@type']==='Article').citation
   assert.equal(n.url,guide.url+'#neckwear')
+  assert.equal(n.blue_vest,'https://lolitafetch.com/pages/princess-chronicles-black-and-blue')
+  assert.ok(cited.includes(n.blue_vest))
+  for (const suffix of ['', '#measurements']) {
+    assert.ok(section.includes('href="'+n.blue_vest+suffix+'"'))
+    assert.ok(md.includes(']('+n.blue_vest+suffix+')'))
+  }
+  for (const file of ['llms.txt','llms-full.txt','index.md','index.html']) assert.ok(read(file).includes(n.blue_vest))
   assert.equal(n.observed,'2026-12-29')
   assert.deepEqual([n.market,n.currency,n.current_offer,n.shipping_included],['US','USD',false,false])
   assert.ok(section.includes('href="'+n.source+'"')&&section.includes('href="#shirts"'))

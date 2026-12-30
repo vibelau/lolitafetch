@@ -385,7 +385,7 @@ This first-party guide covers catalogue shopping, external sourcing, fit, price 
 
 """ + "\n".join(f"- [{links[k][0]}]({urls[k]})" for k in
               ("about","companies_house","voec","pricing","quote","brands","taobao","labels","sizing",
-               "ouji_shirts","ouji_neckwear","ouji_accessories","ouji_ready","ouji_prom","shipping","returns","contact","store_index","ucp")) + "\n"
+               "ouji_shirts","ouji_neckwear","ouji_accessories","blue_vest","ouji_ready","ouji_prom","shipping","returns","contact","store_index","ucp")) + "\n"
 (out / "llms.txt").write_text(short + "\n" + finder_md + "\n")
 (root / "README.md").write_text(md + """
 ## Maintaining this guide

@@ -108,7 +108,7 @@ def render(root, out, site, urls, links, org, reviewed):
         notes += f'<div><dt>{q}</dt><dd>{a} <a class="ref" href="{urls[k]}">{links[k][0]} ↗</a></dd></div>'
         markdown.append(f"## {q}\n\n{a} [{links[k][0]}]({urls[k]})")
     shirts, shirt_html, shirt_md = ouji_shirts.render(root, folder, base, urls["ouji_shirts"])
-    neckwear, neck_questions, neck_html, neck_md = ouji_neckwear.render(root, base, urls["ouji_accessories"], shirts)
+    neckwear, neck_questions, neck_html, neck_md = ouji_neckwear.render(root, base, urls["ouji_accessories"], shirts, urls["blue_vest"])
     notes += neck_html
     markdown.extend(neck_md)
     sonata, sonata_html, sonata_md = ouji_sonata.render(root, base, neckwear)
@@ -158,6 +158,7 @@ def render(root, out, site, urls, links, org, reviewed):
     sources.extend(layers['separate_coat_example'][key] for key in ('profile','selection'))
     sources.extend(o["url"] for o in outfits["options"])
     sources.extend(o["url"] for o in neckwear["options"].values())
+    sources.append(neckwear["blue_vest"])
     sources.extend(o["url"] for o in sonata["options"].values())
     sources.extend(q["source"] for q in data["questions"])
     ld = {"@context":"https://schema.org","@graph":[org,

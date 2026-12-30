@@ -885,6 +885,11 @@
       "url": "https://vibelau.github.io/lolitafetch/#fit",
       "entries": [
         {
+          "topic": "Will my vest button over the shirt?",
+          "text": "Check both the chest and waist. In the Princess Chronicles Black and Blue men’s M, the shirt measures 92 cm at the chest and 83 cm at the waist. The swallowtail vest measures 99 cm and 81 cm. Compare both garments with layers you already wear together. The charts allow 2–4 cm for manual measurement.",
+          "source": "https://lolitafetch.com/pages/princess-chronicles-black-and-blue"
+        },
+        {
           "topic": "What does the price include?",
           "text": "A JSK is a sleeveless jumperskirt often worn over a blouse. An OP is a one-piece dress with its own upper body. An SK is a skirt worn with a separate top. A photo of a full outfit can show pieces sold separately, including bows, sleeves and headwear.",
           "source": "https://lolitafetch.com/blogs/lolita-fashion-styles/jsk-op-sk-lolita-dress-types"
@@ -1246,6 +1251,7 @@
     "alice_chart": "https://lolitafetch.com/products/immortal-thorn-lost-alice-ouji-lolita-coat-checkered-prince-outwear?variant=46884964303009",
     "ouji_neckwear": "https://lolitafetch.com/blogs/lolita-fashion-styles/ouji-sets-jabots-bow-ties-collars",
     "ouji_accessories": "https://lolitafetch.com/pages/ouji-brooches-and-jabots",
+    "blue_vest": "https://lolitafetch.com/pages/princess-chronicles-black-and-blue",
     "ouji_prom": "https://lolitafetch.com/blogs/lolita-fashion-styles/ready-stock-ouji-outfits-for-prom",
     "ouji_ready": "https://lolitafetch.com/pages/ready-stock-ouji",
     "cincher": "https://lolitafetch.com/products/princess-chronicles-rabbit-theater-chessboard-lolita-prince-set?variant=46761395552417",
@@ -4578,7 +4584,8 @@
             "shoulder": 38
           }
         }
-      }
+      },
+      "blue_vest": "https://lolitafetch.com/pages/princess-chronicles-black-and-blue"
     },
     "sonata": {
       "url": "https://vibelau.github.io/lolitafetch/ouji/#sonata",

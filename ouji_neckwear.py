@@ -2,7 +2,7 @@
 from html import escape
 import json
 
-def render(root, base, source, shirts):
+def render(root, base, source, shirts, blue_vest):
     pieces = json.loads((root / 'neckwear-2026-12-29.json').read_text())
     assert len({v['variant'] for v in pieces.values()}) == len(pieces) == 7
     for item in pieces.values():
@@ -37,16 +37,18 @@ def render(root, base, source, shirts):
          'The two shirts differ by 20 cm at the chest despite the same 38 cm shoulder width. Compare with a shirt you can wear under your buttoned vest.',
          ['sonata'])]
     data = dict(url=base+'#neckwear', source=source, market='US', currency='USD', observed='2026-12-29',
-                current_offer=False, shipping_included=False, scope=note, options=pieces)
+                current_offer=False, shipping_included=False, scope=note, options=pieces, blue_vest=blue_vest)
     questions, html, md = [], [], []
     for anchor, title, answer, keys in rows:
         options = [(f"{labels[k]} · ${prices[k]}", pieces[k]['url']) for k in keys]
         if anchor == 'neckwear':
             options.append(('Choose a colour and price your pieces',base+'#sonata'))
+            options.append(('Compare rhombus, oval and teardrop brooches from Black and Blue',blue_vest))
             options.append(('See 14 jabots and brooches in photos',source))
             options.append(('Compare a jabot or brooch with delivery',base.removesuffix('ouji/')+'#compare'))
         if anchor == 'long-sleeves':
             options.append(('Compare 46 shirt options',shirts['url']))
+            options.append(('Check the shirt and vest side by side in cm and inches',blue_vest+'#measurements'))
         questions.append(dict(question=title,answer=answer,source=source,options=keys))
         links = ''.join(f'<a class="ref" href="{escape(url.removeprefix(base))}">{escape(label)} {"↓" if url.startswith(base) else "↗"}</a>' for label,url in options)
         text = ' · '.join(f'[{label}]({url})' for label,url in options)

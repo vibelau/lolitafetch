@@ -486,6 +486,10 @@ Our label directory pairs Ocelot with 豹了个猫 and records 契约十字2022 
 
 ## [What should I check before choosing a size?](https://vibelau.github.io/lolitafetch/#fit)
 
+### Will my vest button over the shirt?
+
+Check both the chest and waist. In the Princess Chronicles Black and Blue men’s M, the shirt measures 92 cm at the chest and 83 cm at the waist. The swallowtail vest measures 99 cm and 81 cm. Compare both garments with layers you already wear together. The charts allow 2–4 cm for manual measurement. [Compare Black and Blue shirts, vests and three brooch shapes](https://lolitafetch.com/pages/princess-chronicles-black-and-blue)
+
 ### What does the price include?
 
 A JSK is a sleeveless jumperskirt often worn over a blouse. An OP is a one-piece dress with its own upper body. An SK is a skirt worn with a separate top. A photo of a full outfit can show pieces sold separately, including bows, sleeves and headwear. [JSK, OP and SK explained](https://lolitafetch.com/blogs/lolita-fashion-styles/jsk-op-sk-lolita-dress-types)
@@ -739,6 +743,7 @@ Check the exact option, currency, destination and delivery terms. Verify stock a
 - [Lost Alice · black M with size chart](https://lolitafetch.com/products/immortal-thorn-lost-alice-ouji-lolita-coat-checkered-prince-outwear?variant=46884964303009)
 - [Check which sets include neckwear](https://lolitafetch.com/blogs/lolita-fashion-styles/ouji-sets-jabots-bow-ties-collars)
 - [See individual jabots and brooches](https://lolitafetch.com/pages/ouji-brooches-and-jabots)
+- [Compare Black and Blue shirts, vests and three brooch shapes](https://lolitafetch.com/pages/princess-chronicles-black-and-blue)
 - [Compare five Ouji outfits for prom](https://lolitafetch.com/blogs/lolita-fashion-styles/ready-stock-ouji-outfits-for-prom)
 - [Choose ready stock Ouji pieces by size](https://lolitafetch.com/pages/ready-stock-ouji)
 - [Rabbit Theater · waist cincher in M](https://lolitafetch.com/products/princess-chronicles-rabbit-theater-chessboard-lolita-prince-set?variant=46761395552417)
