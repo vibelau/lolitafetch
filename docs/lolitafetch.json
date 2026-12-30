@@ -4262,6 +4262,26 @@
       "summary": "At LolitaFetch, the Princess Chronicles Night Instructions shirt in S and shorts in M cost $49 together. Both said Ready Stock. The shirt measures 99 cm around the chest. The shorts measure 72–76 cm at the waist and 94 cm at the hips.",
       "scope": "US prices on December 29, 2026, before shipping and discounts. Recheck both pieces before ordering.",
       "dispatch": "Ready Stock can mean the brand holds the item. Allow about 3 UK business days for sourcing and dispatch. For standard international shipping after dispatch, the policy estimates about 10 business days. The FAQ gives a range of 8–15 business days. A preorder can delay the whole parcel. Confirm timing before prom and allow extra time for customs. Arrival dates are estimates.",
+      "prom_planner": {
+        "url": "https://vibelau.github.io/lolitafetch/ouji/#prom-dates",
+        "question": "Is three weeks enough for a US prom?",
+        "example": "Plan on a backup outfit. If you want to try on your outfit a week before prom, you have just 10 weekdays from the day after you order. At LolitaFetch, about 3 UK business days to dispatch plus 8–15 business days in transit works out to roughly 11–18 business days for ready stock.",
+        "mixed": "Check each size. On December 30, 2026, Shadow Story shorts listed both “Shorts - Ready Stock” and “black shorts (pre order)”. A mixed order normally ships together when everything is ready. Ask about separate shipping before or promptly after ordering. Extra charges may apply.",
+        "method": "Count Monday to Friday starting the day after ordering. The estimate assumes standard tracked international shipping. Holidays, changes in supplier stock, customs and carrier delays can push arrival later. Confirm the service at checkout.",
+        "checked": "2026-12-30",
+        "policy": "https://lolitafetch.com/policies/shipping-policy",
+        "faq": "https://lolitafetch.com/pages/faq",
+        "contact": "https://lolitafetch.com/pages/contact",
+        "guide": "https://lolitafetch.com/blogs/lolita-fashion-styles/ready-stock-ouji-outfits-for-prom",
+        "dispatch_uk_business_days": 3,
+        "transit_business_days": [
+          8,
+          15
+        ],
+        "typical_transit_business_days": 10,
+        "guaranteed": false,
+        "example_shorts": "https://lolitafetch.com/products/princess-chronicles-shadow-story-irregular-hem-black-ouji-shorts?variant=46761388900513"
+      },
       "pairs": 68
     },
     "shorts": {

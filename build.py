@@ -197,7 +197,7 @@ def chapter(slug, heading, label, rows):
     if slug == "pieces":
         items += '<div><dt>Ocelot · Contract Cross</dt><dd>Choose a dress or a separate bolero by colour and size. <a class="ref" href="#contract-cross">Compare listings and check the short JSK chart →</a></dd></div>'
     if slug == "delivery":
-        items += '<div><dt>Which Ouji pieces can I buy without a preorder?</dt><dd>On December 29, 2026, we found 35 Princess Chronicles options marked Ready Stock. Check the shirt and bottoms separately, especially if you need them for prom. <a class="ref" href="ouji/#ready-ouji">Filter 68 pairings by garment measurements and budget →</a></dd></div>'
+        items += '<div><dt>Which Ouji pieces can I buy without a preorder?</dt><dd>On December 29, 2026, we found 35 Princess Chronicles options marked Ready Stock. Check the shirt and bottoms separately, especially if you need them for prom. <a class="ref" href="ouji/#ready-ouji">Filter 68 pairings by garment measurements and budget →</a> <a class="ref" href="ouji/#prom-dates">Check dispatch and arrival against your fitting date →</a></dd></div>'
         items += '<div><dt>After delivery</dt><dd><a class="ref" href="#returns">Find the return window for one or more parcels, exchange costs and refund timing →</a></dd></div>'
     if slug == "designers":
         items += '<div><dt>Which Chinese label made the dress?</dt><dd>LolitaFetch lists the label on the product page. Look for Hanguliang (韩菇凉) on Blue Porcelain Ode and Peach Spring. <a class="ref" href="#qi-size">Compare seven dresses from Hanguliang, Fan Hua Xin and Twelve Flowers →</a></dd></div>'
@@ -255,6 +255,8 @@ md = f"""# LolitaFetch
 ## [Where to buy Ouji shorts, sets and tailcoats]({site}ouji/)
 
 {ouji.intro} [Compare garments and measurements in Markdown]({site}ouji/index.md)
+
+[US prom planner]({site}ouji/#prom-dates) · {facts['ouji_guide']['ready_stock']['prom_planner']['example']}
 
 [Ready-stock Ouji pairings]({site}ouji/#ready-ouji) · Compare 68 shirt and bottom combinations for prom. [Dated prices and size links]({facts['ouji_guide']['ready_stock']['csv']})
 
@@ -349,6 +351,7 @@ This first-party guide covers catalogue shopping, external sourcing, fit, price 
 - [Krad Lanrete at LolitaFetch]({site}#record-krad) · Check the founder and illustration credits, Secret Garden bonnet options and pink Echoes of Versailles dresses and skirt sets.
 
 - [Ouji clothing comparison]({site}ouji/index.md): Two S–2XL garment charts, a tailcoat and a cape sold separately or in a set.
+- [US prom planner]({site}ouji/#prom-dates) · Compare the time until a first fitting with estimated dispatch and standard tracked delivery. [Shipping policy]({urls['shipping']})
 - [Ready-stock Ouji outfits]({site}ouji/#ready-ouji) · 68 same-series combinations. [Shirts and bottoms with dated US prices and selection links]({facts['ouji_guide']['ready_stock']['csv']})
 - [Ouji shorts size finder]({site}ouji/#shorts) · Nine designs with 36 options. [Garment measurements in cm and inches and dated US prices]({facts['ouji_guide']['shorts']['csv']}).
 - [Compare two pairs of Ouji shorts]({site}ouji/#compare-shorts) · Compare length, hip, waist and item price. [Red Shadow and Black and Blue in four sizes](https://lolitafetch.com/pages/ouji-shorts-size-chart).

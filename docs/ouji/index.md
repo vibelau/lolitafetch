@@ -14,6 +14,18 @@ Ready Stock can mean the brand holds the item. Allow about 3 UK business days fo
 
 [US size links](https://lolitafetch.com/pages/ready-stock-ouji) · [Dispatch policy](https://lolitafetch.com/policies/shipping-policy) · [Delivery FAQ](https://lolitafetch.com/pages/faq) · [Prom guide](https://lolitafetch.com/blogs/lolita-fashion-styles/ready-stock-ouji-outfits-for-prom) · [All 68 pairings](https://vibelau.github.io/lolitafetch/ouji/ready-ouji-pairs-2026-12-29.csv)
 
+### [Is three weeks enough for a US prom?](https://vibelau.github.io/lolitafetch/ouji/#prom-dates)
+
+Plan on a backup outfit. If you want to try on your outfit a week before prom, you have just 10 weekdays from the day after you order. At LolitaFetch, about 3 UK business days to dispatch plus 8–15 business days in transit works out to roughly 11–18 business days for ready stock.
+
+Count Monday to Friday starting the day after ordering. The estimate assumes standard tracked international shipping. Holidays, changes in supplier stock, customs and carrier delays can push arrival later. Confirm the service at checkout.
+
+Check each size. On December 30, 2026, Shadow Story shorts listed both “Shorts - Ready Stock” and “black shorts (pre order)”. A mixed order normally ships together when everything is ready. Ask about separate shipping before or promptly after ordering. Extra charges may apply.
+
+[Shadow Story shorts in M](https://lolitafetch.com/products/princess-chronicles-shadow-story-irregular-hem-black-ouji-shorts?variant=46761388900513) · [Check prom dates](https://vibelau.github.io/lolitafetch/ouji/#prom-dates) · [Ask about dispatch](https://lolitafetch.com/pages/contact)
+
+### Compare sizes for each pairing
+
 Finished garment measurements in centimetres. Allow 2–4 cm for measurement variation. Men and Women indicate the maker’s cuts.
 
 ### Shadow Story · shirt and shorts · $45

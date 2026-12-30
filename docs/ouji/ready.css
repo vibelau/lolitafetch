@@ -25,3 +25,24 @@
 @media(max-width:1130px){.rs-group{grid-template-columns:1fr 1fr;gap:16px 5%}.rs-group>div{grid-column:1/-1}.rs-group p{display:inline;margin-left:1em}}
 @media(max-width:830px){.rs-group,.rs-intro{grid-template-columns:1fr;gap:16px}.rs-group p{display:block;margin-left:0}.rs-status{gap:0 14px}#rs-result{width:100%}.rs-group{padding-block:24px}}
 @media(max-width:400px){#ready-ouji table :is(td,th),#ready-ouji table a{font-size:14px}#ready-ouji table a{max-width:80px;text-align:left}.rs-fields{grid-template-columns:1fr 1fr;gap:8px}.rs-fields select{padding-inline:1px}.rs-fields label{font-size:15px}.rs-fields label:last-child{grid-column:1/-1}.rs-status button{font-size:15px}}
+
+.rs-steps{border-top:1px solid var(--line);padding-block:6px}
+#prom-dates,#rs-sizes{scroll-margin-top:16px}
+#prom-dates{border-top:1px solid var(--line);padding:28px 0}
+#prom-dates .kicker{margin:0 0 10px}
+#prom-dates h3{font-size:clamp(27px,3vw,39px);margin:0}
+#prom-dates>p{max-width:82ch;margin:12px 0}
+#prom-tool{display:grid;grid-template-columns:1fr 1fr;gap:20px 4%;margin:22px 0 12px}
+.prom-inputs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 16px;align-content:start}
+.prom-inputs label{font-size:16px;font-weight:500;min-width:0}
+.prom-inputs :is(input,select){display:block;min-width:0;width:100%;min-height:46px;font:400 16px Jost,Arial,sans-serif;color:inherit;background:white;border:1px solid var(--muted);border-radius:5px;padding:6px;margin-top:4px}
+#prom-help{font-size:15px;grid-column:1/-1;margin:0;color:var(--muted)}
+#prom-output{padding:clamp(16px,2vw,26px);background:var(--soft);border-radius:10px}
+#prom-verdict{font:400 clamp(24px,2.3vw,32px)/1.15 Georgia,serif;letter-spacing:-.025em;color:var(--rose)}
+#prom-tip{margin:10px 0 0}
+#prom-dates-list{margin:14px 0 0;font-size:16px}
+#prom-dates-list>div{border-top:1px solid var(--line);padding-block:5px;display:flex;justify-content:space-between;gap:0 12px;flex-wrap:wrap}
+#prom-dates-list dd{margin:0;font-weight:500}
+#rs-sizes h3{margin-top:0}
+@media(max-width:920px){#prom-tool{grid-template-columns:1fr}}
+@media(max-width:490px){.prom-inputs{grid-template-columns:1fr;gap:10px}#prom-dates-list>div:last-child{display:block}}

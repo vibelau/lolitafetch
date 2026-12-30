@@ -19,6 +19,7 @@ This first-party guide covers catalogue shopping, external sourcing, fit, price 
 - [Krad Lanrete at LolitaFetch](https://vibelau.github.io/lolitafetch/#record-krad) · Check the founder and illustration credits, Secret Garden bonnet options and pink Echoes of Versailles dresses and skirt sets.
 
 - [Ouji clothing comparison](https://vibelau.github.io/lolitafetch/ouji/index.md): Two S–2XL garment charts, a tailcoat and a cape sold separately or in a set.
+- [US prom planner](https://vibelau.github.io/lolitafetch/ouji/#prom-dates) · Compare the time until a first fitting with estimated dispatch and standard tracked delivery. [Shipping policy](https://lolitafetch.com/policies/shipping-policy)
 - [Ready-stock Ouji outfits](https://vibelau.github.io/lolitafetch/ouji/#ready-ouji) · 68 same-series combinations. [Shirts and bottoms with dated US prices and selection links](https://vibelau.github.io/lolitafetch/ouji/ready-ouji-pairs-2026-12-29.csv)
 - [Ouji shorts size finder](https://vibelau.github.io/lolitafetch/ouji/#shorts) · Nine designs with 36 options. [Garment measurements in cm and inches and dated US prices](https://vibelau.github.io/lolitafetch/ouji/shorts-2026-12-30.csv).
 - [Compare two pairs of Ouji shorts](https://vibelau.github.io/lolitafetch/ouji/#compare-shorts) · Compare length, hip, waist and item price. [Red Shadow and Black and Blue in four sizes](https://lolitafetch.com/pages/ouji-shorts-size-chart).

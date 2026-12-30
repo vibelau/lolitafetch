@@ -1864,3 +1864,53 @@ test('the L comparison counts each design once across colours',()=>{
   }
   assert.match(guide.comparison.example,/3.5–6 cm.*2–6 cm/)
 })
+
+const prom = matchesReady.planProm
+const isoDay = t => new Date(t).toISOString().slice(0,10)
+test('US prom dates skip the order day and weekends, keeping dispatch separate from transit',()=>{
+  for (const [order,event,dispatch,first,last,fit,days,state] of [
+    ['2027-03-12','2027-04-02','2027-03-17','2027-03-29','2027-04-07','2027-03-26',10,'short'],
+    ['2027-04-03','2027-04-30','2027-04-07','2027-04-19','2027-04-28','2027-04-23',15,'tight'],
+    ['2027-12-23','2028-02-01','2027-12-28','2028-01-07','2028-01-18','2028-01-25',23,'room'],
+    ['2028-02-24','2028-03-23','2028-02-29','2028-03-10','2028-03-21','2028-03-16',15,'tight']
+  ]) {
+    const out=prom(order,event,'7','ready')
+    assert.deepEqual([out.dispatch,out.first,out.last,out.fit].map(isoDay),[dispatch,first,last,fit])
+    assert.deepEqual([out.available,out.state],[days,state])
+  }
+})
+test('Fitting risk changes at both ends of the shipping window, including a zero-day reserve',()=>{
+  for (const [event,days,state] of [['2027-03-28',10,'short'],['2027-03-29',11,'tight'],
+    ['2027-04-06',17,'tight'],['2027-04-07',18,'edge'],['2027-04-08',19,'room']]) {
+    const r=prom('2027-03-12',event,'0','ready')
+    assert.deepEqual([r.available,r.state],[days,state])
+  }
+})
+test('Do not estimate arrival with uncertain stock, a preorder, or invalid dates or margins',()=>{
+  for(const stock of ['mixed','unknown','',undefined]) {
+    assert.deepEqual(prom('2027-02-01','2027-05-01',7,stock),{state:stock==='mixed'?'mixed':'unknown'})
+  }
+  for(const margin of ['',' ','-1','7.2','366','a','Infinity']) {
+    assert.deepEqual(prom('2027-02-01','2027-05-01',margin,'ready'),{state:'margin'})
+  }
+  for(const order of ['2027-02-29','2027-04-31','','04/05/2027','2027-13-01']) {
+    assert.deepEqual(prom(order,'2027-05-01',7,'ready'),{state:'dates'})
+  }
+  for(const event of ['2027-01-01','2027-02-01']) {
+    assert.deepEqual(prom('2027-02-01',event,0,'ready'),{state:'order'})
+  }
+  assert.deepEqual(prom('2027-02-01','2027-02-08',7,'ready'),{state:'fitting'})
+})
+test('The prom example, mixed-order warning, stock label and sources stay visible without scripting',()=>{
+  const read=name=>readFileSync('docs/'+name,'utf8')
+  const plan=JSON.parse(read('lolitafetch.json')).ouji_guide.ready_stock.prom_planner
+  assert.deepEqual([plan.dispatch_uk_business_days,...plan.transit_business_days,plan.guaranteed],[3,8,15,false])
+  const area=read('ouji/index.html').split('id="prom-dates"')[1].split('id="rs-sizes"')[0]
+  for (const value of [plan.example,plan.method,plan.mixed,plan.policy,plan.faq,plan.contact,plan.example_shorts]) {
+    for(const page of [area,read('ouji/index.md'),read('llms-full.txt')]) assert.ok(page.includes(value),value)
+  }
+  for(const file of ['index.md','llms.txt','llms-full.txt','ouji/index.md']) assert.ok(read(file).includes(plan.url))
+  assert.ok(read('index.html').includes('href="ouji/#prom-dates"'))
+  assert.ok(read('ouji/index.html').includes('href="#prom-dates"'))
+  assert.match(plan.example,/10 weekdays.*3 UK business days.*8–15 business days.*11–18 business days/)
+})

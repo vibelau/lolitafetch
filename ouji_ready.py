@@ -22,6 +22,26 @@ timing=('Ready Stock can mean the brand holds the item. Allow about 3 UK busines
         'Confirm timing before prom and allow extra time for customs. Arrival dates are estimates.')
 def sizes(values):
     return ''.join(f'<option value="{x:g}">{x:g} cm · {x/2.54:.1f} in</option>' for x in sorted(values))
+
+def prom_plan(base, urls):
+    return dict(
+        url=base+'#prom-dates',
+        question='Is three weeks enough for a US prom?',
+        example=('Plan on a backup outfit. If you want to try on your outfit a week before prom, '
+                 'you have just 10 weekdays from the day after you order. At LolitaFetch, '
+                 'about 3 UK business days to dispatch plus 8–15 business days in transit '
+                 'works out to roughly 11–18 business days for ready stock.'),
+        mixed=('Check each size. On December 30, 2026, Shadow Story shorts listed both '
+               '“Shorts - Ready Stock” and “black shorts (pre order)”. A mixed order normally '
+               'ships together when everything is ready. Ask about separate shipping before '
+               'or promptly after ordering. Extra charges may apply.'),
+        method=('Count Monday to Friday starting the day after ordering. The estimate assumes '
+                'standard tracked international shipping. Holidays, changes in supplier stock, '
+                'customs and carrier delays can push arrival later. Confirm the service at checkout.'),
+        checked='2026-12-30', policy=urls['shipping'], faq=urls['faq'], contact=urls['contact'],
+        guide=urls['ouji_prom'], dispatch_uk_business_days=3, transit_business_days=[8,15],
+        typical_transit_business_days=10, guaranteed=False)
+
 def table(items):
     first=items[0]
     shirt=first['item']=='shirt'
@@ -57,10 +77,18 @@ def render(root,folder,base,urls):
     name='ready-ouji-pairs-'+d['observed']+'.csv'
     d.update(url=base+'#ready-ouji',csv=base+name,source=urls['ouji_ready'],shipping=urls['shipping'],faq=urls['faq'],
              question=title,summary=answer,scope=dates,dispatch=timing)
+    plan=prom_plan(base,urls)
+    d['prom_planner']=plan
+    shadow,=[r for r in rows if r['series']=='Shadow Story' and r['item']=='shorts' and r['cut']=='M']
+    assert 'Shorts - Ready Stock' in shadow['option']
+    plan['example_shorts']=shadow['url']
     blocks=[]
     md=[f'## [{title}]({d["url"]})',answer,dates,
         f'[Shirt S · $28]({sample["url"]}) · [Shorts M · $21]({shorts["url"]})',timing,
         f'[US size links]({d["source"]}) · [Dispatch policy]({d["shipping"]}) · [Delivery FAQ]({d["faq"]}) · [Prom guide]({urls["ouji_prom"]}) · [All 68 pairings]({d["csv"]})',
+        f'### [{plan["question"]}]({plan["url"]})',plan['example'],plan['method'],plan['mixed'],
+        f'[Shadow Story shorts in M]({shadow["url"]}) · [Check prom dates]({plan["url"]}) · [Ask about dispatch]({plan["contact"]})',
+        '### Compare sizes for each pairing',
         'Finished garment measurements in centimetres. Allow 2–4 cm for measurement variation. Men and Women indicate the maker’s cuts.']
     pairs=[]
     for series,bottom,note in groups:
@@ -88,5 +116,7 @@ def render(root,folder,base,urls):
     block=Template((root/'ready.html').read_text()).substitute(
         title=title,answer=answer,timing=timing,dates=dates,stock=d['source'],shipping=d['shipping'],event=urls['ouji_prom'],
         shirt=sample['url'],shorts=shorts['url'],faq=d['faq'],groups=''.join(blocks),csv=name,
+        question=plan['question'],example=plan['example'],method=plan['method'],mixed=plan['mixed'],
+        contact=plan['contact'],shadow=plan['example_shorts'],
         chest=sizes(values('bust')),hips=sizes(values('hips')),waist=sizes(range(64,85)))
     return d,block,'\n\n'.join(md)
