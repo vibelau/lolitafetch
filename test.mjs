@@ -688,7 +688,11 @@ test('the two English names share one archive and four Violet Silk Lilies option
   const citations=JSON.parse(html.split('<script type="application/ld+json">')[1].split('</script>')[0])['@graph'][1].citation
   assert.equal(createHash('sha256').update(readFileSync('docs/dress-labels-2026-12-30.csv')).digest('hex'),
     '701ec1fe11469f686ed85e402b029c5bcdba1c5dad7b0c980c573941241cbd40')
-  assert.deepEqual(labels.options.filter(r=>r.brand!==star.brand), JSON.parse(readFileSync('labels-2026-12-30.json','utf8')))
+  const morning=JSON.parse(readFileSync('labels-2026-12-30.json','utf8'))
+  const first=labels.options.filter(r=>r.brand!==star.brand)
+  assert.deepEqual(first.map((r,i)=>({...r,usd:morning[i].usd})),morning)
+  assert.deepEqual(first.filter((r,i)=>r.usd!==morning[i].usd).map(r=>[r.release,r.usd]),
+    [['Ghost Jellyfish',74],['Strawberry Party Wedding',340]])
   assert.deepEqual(labels.options.filter(r=>r.brand===star.brand),star.dresses)
   assert.equal(new Set(star.dresses.map(r=>r.archive.split('#')[0])).size,1)
   assert.deepEqual(star.dresses.map(r=>r.archive.split('#')[1]),['series-22294','series-29651'])
@@ -727,7 +731,23 @@ test('the original 15 label records keep their links and dated prices',()=>{
     assert.deepEqual({...r,usd:old.usd},old)
     return r.usd-old.usd
   })
-  assert.deepEqual(delta,[0,0,0,-1,-1,0,0,-1,0,0,0,-1,0,-1,-1])
+  assert.deepEqual(delta,[0,0,0,-1,-1,0,0,-1,0,-1,0,-1,0,-1,-2])
+})
+
+test('each dress price can be traced to its individual US check',()=>{
+  const labels=JSON.parse(readFileSync('docs/lolitafetch.json','utf8')).dress_labels
+  const csv=readFileSync('docs/dress-labels-us.csv','utf8').trim().split('\n')
+  assert.ok(labels.csv.endsWith('/dress-labels-us.csv'))
+  assert.equal(csv.length,22)
+  assert.equal(Object.keys(labels.checks_by_variant).length,21)
+  assert.equal(createHash('sha256').update(readFileSync('docs/dress-labels-2026-12-30-1306.csv')).digest('hex'),
+    '20bee9906c11e281618e6df43ed99edcecd09472da4a1029a8ec8e7db3070fd5')
+  for (const [i,r] of labels.options.entries()){
+    const check=labels.checks_by_variant[new URL(r.url).searchParams.get('variant')]
+    assert.equal(r.usd,check.usd)
+    assert.ok(csv[i+1].includes(r.url) && csv[i+1].endsWith(check.checked_utc))
+    assert.ok(Number.isFinite(Date.parse(check.checked_utc)) && check.checked_utc.startsWith(labels.observed+'T13:'))
+  }
 })
 
 test('both plaid translations lead to the same two archive records',()=>{

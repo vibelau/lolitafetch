@@ -241,13 +241,13 @@ For Violet Silk Lilies, choose “Outer Dress + Cross-Collar Dress + Skirt” fo
 
 We matched the label and release on each listing to the Chinese name in our archive. For example, Infanta’s 马卡龙 comes as a one-piece dress (OP) and a jumper skirt (JSK). The yellow OP links to the dress. The archive link opens the OP record. LolitaFetch is the retailer. We have no individual design credits for these dresses. An archive match alone cannot confirm a production run or authenticate a garment.
 
-US prices before shipping on 30 December 2026. We checked Letters from Unknown Star at 13:05–13:06 UTC and the other labels at 00:22–00:23 UTC. The budget filter uses the price of the dress or set shown. Check current prices on the listing.
+US prices before shipping, checked between 13:05 and 13:14 UTC on 30 December 2026. The budget filter uses the price of the dress or set shown. The CSV gives the time of each check. Open the listing for current prices.
 
 [Check NyaNya and Infanta against published records](https://vibelau.github.io/lolitafetch/#attribution)
 
 [Meet the founder of Classical Puppets and compare dress options](https://vibelau.github.io/lolitafetch/#record-classical)
 
-[Download all 21 selections](https://vibelau.github.io/lolitafetch/dress-labels-2026-12-30-1306.csv)
+[Download all 21 selections](https://vibelau.github.io/lolitafetch/dress-labels-us.csv)
 
 [Earlier prices for 15 options on 29 December 2026](https://vibelau.github.io/lolitafetch/dress-labels-2026-12-29.csv)
 
@@ -265,7 +265,7 @@ US prices before shipping on 30 December 2026. We checked Letters from Unknown S
 | [WF · WF原创设计](https://lolitafetch.com/pages/chinese-lolita-brands/wf#series-22737) | Tomato Can · 番茄罐头 | [“Vintage hen” OP · $69](https://lolitafetch.com/products/wf-tomato-can-one-piece-dress-coordinate-pieces-tomato-print?variant=46915958243489) | Waist 80 cm. The same print also comes as a skirt. |
 | [DreamWhale · 梦鲸](https://lolitafetch.com/pages/chinese-lolita-brands/dreamwhale#series-16037) | Showa Dessert Window · 昭和甜品橱窗 | [Dusty rose JSK · $72](https://lolitafetch.com/products/dreamwhale-showa-dessert-window-retro-sweet-jsk-dress-set?variant=46934872588449) | Waist 74–84 cm. The dusty rose pinafore is a separate cut. |
 | [Miss Point · 圆点点小姐洋服社](https://lolitafetch.com/pages/chinese-lolita-brands/yuan-dian-dian-xiao-jie-yang-fu-she#series-24321) | Plaid Petal Bunny · 格子花瓣兔 JSK | [Red plaid JSK · $74](https://lolitafetch.com/products/old-school-lolita-plaid-jsk-dress-side-pockets?variant=46761170829473) | 99 cm long with two side pockets. The blouse is sold separately. |
-| [Umbra · 月之蚀](https://lolitafetch.com/pages/chinese-lolita-brands/umbra#series-33424) | Ghost Jellyfish · 幽灵水母 | [White OP · $75](https://lolitafetch.com/products/umbra-ghost-jellyfish-gothic-op-dress?variant=48029939990689) | Front 84 cm, back 121 cm. The veil headband is separate. |
+| [Umbra · 月之蚀](https://lolitafetch.com/pages/chinese-lolita-brands/umbra#series-33424) | Ghost Jellyfish · 幽灵水母 | [White OP · $74](https://lolitafetch.com/products/umbra-ghost-jellyfish-gothic-op-dress?variant=48029939990689) | Front 84 cm, back 121 cm. The veil headband is separate. |
 | [Infanta · 婴梵塔](https://lolitafetch.com/pages/chinese-lolita-brands/infanta#series-12686) | Poodle · 贵宾犬 | [Pink OP · $76](https://lolitafetch.com/products/polka-dot-old-school-lolita-dress-poodle-embroidery?variant=48166008881313) | Waist 70 cm. Look for the six embroidered poodles. |
 | [Miss Point · 圆点点小姐洋服社](https://lolitafetch.com/pages/chinese-lolita-brands/yuan-dian-dian-xiao-jie-yang-fu-she#series-24311) | Plaid Petal Bunny · 格子花瓣兔 OP | [Red plaid OP · $76](https://lolitafetch.com/products/old-school-lolita-plaid-op-dress-petal-shaped-hem?variant=46761171517601) | 89 cm long with a 35 cm bodice and 15 cm sleeves. |
 | [Dessert · 甜点师](https://lolitafetch.com/pages/chinese-lolita-brands/dessert#series-31999) | Raspberry Cake · 树莓蛋糕 | [OP full set · $77](https://lolitafetch.com/products/dessert-raspberry-cake-lolita-full-set-complete-coordinated?variant=46813690069153) | Waist 68–76 cm. The set includes the choker and waist bow. |
@@ -275,7 +275,7 @@ US prices before shipping on 30 December 2026. We checked Letters from Unknown S
 | [Letters from Unknown Star · 未知星辰的来信](https://lolitafetch.com/pages/chinese-lolita-brands/wei-zhi-xing-chen-de-lai-xin#series-22294) | Blue Feather Sparrow · 蓝羽雀 | [Top + JSK · $82](https://lolitafetch.com/products/letters-from-unknown-star-blue-feather-sparrow-chinese-inspired-lolita-top-and-jsk-set?variant=48527357477025) | The JSK measures 90 cm around the bust and 73 cm at the waist. The top measures 96 cm at the bust. |
 | [Letters from Unknown Star · 未知星辰的来信](https://lolitafetch.com/pages/chinese-lolita-brands/wei-zhi-xing-chen-de-lai-xin#series-29651) | Violet Silk Lilies · 紫绡百合卉 | [Three-piece set · $117](https://lolitafetch.com/products/letters-from-unknown-star-violet-silk-lilies-chinese-inspired-layered-lolita-dress-set?variant=48527606055073) | Outer dress, cross-collar dress and skirt. The two dresses measure 101 and 108 cm at the bust. |
 | [NyaNya · NyaNya 原创 Lolita 洋装](https://lolitafetch.com/pages/chinese-lolita-brands/nyanya#series-2471) | Madoka Magica · 鹿目圆 | [Madoka Kaname set · $223](https://lolitafetch.com/products/collaboration-lolita-dress-homura-akemi-madoka-kaname?variant=45167732883617) | The OP measures 74 cm at the waist. The recommended body waist is up to 71 cm. |
-| [Hinana Queena · HQ 幻祈](https://lolitafetch.com/pages/chinese-lolita-brands/hinanaqueena#series-29956) | Strawberry Party Wedding · 草莓派对 | [“White powder” JSK · $341](https://lolitafetch.com/products/spot-hinanaqueena-strawberry-party-gorgeous-flower-wedding?variant=45864132542625) | This option buys the JSK alone. Ask for measurements before ordering. |
+| [Hinana Queena · HQ 幻祈](https://lolitafetch.com/pages/chinese-lolita-brands/hinanaqueena#series-29956) | Strawberry Party Wedding · 草莓派对 | [“White powder” JSK · $340](https://lolitafetch.com/products/spot-hinanaqueena-strawberry-party-gorgeous-flower-wedding?variant=45864132542625) | This option buys the JSK alone. Ask for measurements before ordering. |
 
 ## [How can I check the label and the exact dress?](https://vibelau.github.io/lolitafetch/#attribution)
 

@@ -27,9 +27,9 @@ HOW = ('We matched the label and release on each listing to the Chinese name in 
        'The yellow OP links to the dress. The archive link opens the OP record. '
        'LolitaFetch is the retailer. We have no individual design credits for these dresses. '
        'An archive match alone cannot confirm a production run or authenticate a garment.')
-SCOPE = ('US prices before shipping on 30 December 2026. We checked Letters from Unknown Star at '
-         '13:05–13:06 UTC and the other labels at 00:22–00:23 UTC. '
-         'The budget filter uses the price of the dress or set shown. Check current prices on the listing.')
+SCOPE = ('US prices before shipping, checked between {start} and {end} UTC on 30 December 2026. '
+         'The budget filter uses the price of the dress or set shown. '
+         'The CSV gives the time of each check. Open the listing for current prices.')
 
 def uncharted(root,site):
     star = json.loads((root / f'uncharted-{DATE}.json').read_text())
@@ -63,30 +63,44 @@ def uncharted(root,site):
 def render(root, out, site):
     rows = json.loads((root / f'labels-{DATE}.json').read_text())
     star,star_html,star_md = uncharted(root,site)
-    rows = sorted(rows+star['dresses'],key=lambda row:row['usd'])
+    prices = json.loads((root / f'label-prices-{DATE}.json').read_text())
+    rows += star['dresses']
+    def variant(row):
+        return row['url'].split('?variant=')[1]
+    assert set(prices) == {variant(row) for row in rows}
+    for row in rows:
+        current = prices[variant(row)]
+        assert current['checked_utc'].startswith(DATE+'T') and current['checked_utc'].endswith('+00:00')
+        if row in star['dresses']:
+            assert row['usd']==current['usd']
+        row['usd']=current['usd']
+    rows.sort(key=lambda row:row['usd'])
+    times = [p['checked_utc'][11:16] for p in prices.values()]
+    scope = SCOPE.format(start=min(times),end=max(times))
     count = len(rows)
     brands = len({row['brand'] for row in rows})
     assert count == len({row['url'] for row in rows}) == len({row['archive'] for row in rows}) == 21
     assert brands == len({row['archive'].split('#')[0] for row in rows}) == 13
     assert (out / PRIOR).is_file()
     assert [row['usd'] for row in rows] == sorted(row['usd'] for row in rows)
-    filename = f'dress-labels-{DATE}-1306.csv'
+    filename = 'dress-labels-us.csv'
     data = dict(url=site+'#dress-labels', retailer='LolitaFetch', market='US', currency='USD', size='M',
-                observed=DATE, current_offer=False, summary=SUMMARY, method=HOW, scope=SCOPE, csv=site+filename,
+                observed=DATE, current_offer=False, summary=SUMMARY, method=HOW, scope=scope, csv=site+filename,
+                checks_by_variant=prices,
                 previous_csv=site+PRIOR, uncharted=star, petal_question=QUESTION, petal_rabbit=PETAL, guides=[dict(title=t,url=u) for t,u in HELP], options=rows)
     md = [f"## [{TITLE}]({data['url']})", SUMMARY, *star_md, f"**{QUESTION}** {PETAL}", *[f"[{t}]({u})" for t,u in HELP],
-          HOW, SCOPE, f"[Check NyaNya and Infanta against published records]({site}#attribution)", f"[Meet the founder of Classical Puppets and compare dress options]({site}#record-classical)", f"[Download all {count} selections]({data['csv']})",
+          HOW, scope, f"[Check NyaNya and Infanta against published records]({site}#attribution)", f"[Meet the founder of Classical Puppets and compare dress options]({site}#record-classical)", f"[Download all {count} selections]({data['csv']})",
           f"[Earlier prices for 15 options on 29 December 2026]({data['previous_csv']})",
           f"[Krad Lanrete · check the print credit and compare dresses with separate pieces]({site}#record-krad)",
           "| Brand and archive | Dress and archive search term | Size M option | Fit and contents |\n|---|---|---|---|"]
     cards = []
     with (out / filename).open('w', encoding='utf-8-sig', newline='') as stream:
         writer = csv.writer(stream, lineterminator='\n')
-        writer.writerow(['observed','market','size',*rows[0],'also_listed_as'])
+        writer.writerow(['observed','market','size',*rows[0],'also_listed_as','checked_utc'])
         for row in rows:
             assert list(row) == list(rows[0])
             alias = star['alias'] if row['brand']==star['brand'] else ''
-            writer.writerow([DATE, 'US', 'M', *row.values(),alias])
+            writer.writerow([DATE, 'US', 'M', *row.values(),alias,prices[variant(row)]['checked_utc']])
             md[-1] += ('\n| [{brand} · {brand_search}]({archive}) | {release} · {archive_search} | '
                        '[{option} · ${usd}]({url}) | {note} |').format(**row)
             record = ''
@@ -118,7 +132,7 @@ def render(root, out, site):
     <button type="button" id="label-reset">Clear filters</button>
   </div>
   <div class="label-summary"><span role="status" id="label-count" tabindex="-1">{count} options · {brands} brands</span><button type="button" class="ref" id="label-example" hidden>Show four Miss Point dresses</button><a class="ref" href="{filename}" download>Download all {count} (CSV)</a></div>
-  <p class="note">{SCOPE}</p>
+  <p class="note">{scope}</p>
   <div class="label-head" aria-hidden="true"><span>Brand archive</span><span>Dress &amp; search term</span><span>Size M · USD</span><span>Fit &amp; contents</span></div>
   <ul role="list" id="label-list">{''.join(cards)}</ul>
   <details><summary>How we matched each dress to a label</summary><p>{HOW}</p>

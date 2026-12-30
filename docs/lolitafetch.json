@@ -9286,8 +9286,94 @@
     "current_offer": false,
     "summary": "Compare 13 Chinese indie labels at LolitaFetch. Choose a brand to see the Chinese release record or a dress to open that exact size M option in English.",
     "method": "We matched the label and release on each listing to the Chinese name in our archive. For example, Infanta’s 马卡龙 comes as a one-piece dress (OP) and a jumper skirt (JSK). The yellow OP links to the dress. The archive link opens the OP record. LolitaFetch is the retailer. We have no individual design credits for these dresses. An archive match alone cannot confirm a production run or authenticate a garment.",
-    "scope": "US prices before shipping on 30 December 2026. We checked Letters from Unknown Star at 13:05–13:06 UTC and the other labels at 00:22–00:23 UTC. The budget filter uses the price of the dress or set shown. Check current prices on the listing.",
-    "csv": "https://vibelau.github.io/lolitafetch/dress-labels-2026-12-30-1306.csv",
+    "scope": "US prices before shipping, checked between 13:05 and 13:14 UTC on 30 December 2026. The budget filter uses the price of the dress or set shown. The CSV gives the time of each check. Open the listing for current prices.",
+    "csv": "https://vibelau.github.io/lolitafetch/dress-labels-us.csv",
+    "checks_by_variant": {
+      "46884979638433": {
+        "usd": 21,
+        "checked_utc": "2026-12-30T13:13:38.652776+00:00"
+      },
+      "48166011994273": {
+        "usd": 54,
+        "checked_utc": "2026-12-30T13:13:43.164295+00:00"
+      },
+      "46761470951585": {
+        "usd": 58,
+        "checked_utc": "2026-12-30T13:13:48.175116+00:00"
+      },
+      "46934871507105": {
+        "usd": 60,
+        "checked_utc": "2026-12-30T13:13:52.644608+00:00"
+      },
+      "47993606045857": {
+        "usd": 60,
+        "checked_utc": "2026-12-30T13:13:56.858521+00:00"
+      },
+      "46812410937505": {
+        "usd": 67,
+        "checked_utc": "2026-12-30T13:14:00.577541+00:00"
+      },
+      "46761342173345": {
+        "usd": 68,
+        "checked_utc": "2026-12-30T13:14:06.020161+00:00"
+      },
+      "46915958243489": {
+        "usd": 69,
+        "checked_utc": "2026-12-30T13:14:10.460965+00:00"
+      },
+      "46934872588449": {
+        "usd": 72,
+        "checked_utc": "2026-12-30T13:14:14.613353+00:00"
+      },
+      "46761170829473": {
+        "usd": 74,
+        "checked_utc": "2026-12-30T13:14:18.846242+00:00"
+      },
+      "48029939990689": {
+        "usd": 74,
+        "checked_utc": "2026-12-30T13:13:16.288253+00:00"
+      },
+      "48166008881313": {
+        "usd": 76,
+        "checked_utc": "2026-12-30T13:14:23.288767+00:00"
+      },
+      "46761171517601": {
+        "usd": 76,
+        "checked_utc": "2026-12-30T13:14:28.495318+00:00"
+      },
+      "46813690069153": {
+        "usd": 77,
+        "checked_utc": "2026-12-30T13:14:33.111604+00:00"
+      },
+      "46761172795553": {
+        "usd": 77,
+        "checked_utc": "2026-12-30T13:14:38.411386+00:00"
+      },
+      "46761174565025": {
+        "usd": 78,
+        "checked_utc": "2026-12-30T13:14:42.067550+00:00"
+      },
+      "46910269784225": {
+        "usd": 81,
+        "checked_utc": "2026-12-30T13:14:46.728240+00:00"
+      },
+      "45167732883617": {
+        "usd": 223,
+        "checked_utc": "2026-12-30T13:14:50.575755+00:00"
+      },
+      "45864132542625": {
+        "usd": 340,
+        "checked_utc": "2026-12-30T13:13:21.318503+00:00"
+      },
+      "48527357477025": {
+        "usd": 82,
+        "checked_utc": "2026-12-30T13:06:09.106261+00:00"
+      },
+      "48527606055073": {
+        "usd": 117,
+        "checked_utc": "2026-12-30T13:05:51.017380+00:00"
+      }
+    },
     "previous_csv": "https://vibelau.github.io/lolitafetch/dress-labels-2026-12-29.csv",
     "uncharted": {
       "url": "https://vibelau.github.io/lolitafetch/#label-stars",
@@ -9496,7 +9582,7 @@
         "archive_search": "幽灵水母",
         "cut": "OP",
         "option": "White OP",
-        "usd": 75,
+        "usd": 74,
         "url": "https://lolitafetch.com/products/umbra-ghost-jellyfish-gothic-op-dress?variant=48029939990689",
         "note": "Front 84 cm, back 121 cm. The veil headband is separate."
       },
@@ -9616,7 +9702,7 @@
         "archive_search": "草莓派对",
         "cut": "JSK",
         "option": "“White powder” JSK",
-        "usd": 341,
+        "usd": 340,
         "url": "https://lolitafetch.com/products/spot-hinanaqueena-strawberry-party-gorgeous-flower-wedding?variant=45864132542625",
         "note": "This option buys the JSK alone. Ask for measurements before ordering."
       }
