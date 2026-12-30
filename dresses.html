@@ -8,7 +8,7 @@
 <link rel="canonical" href="$base">
 <link rel="icon" href="$logo">
 <link rel="stylesheet" href="../guide.css">
-<link rel="stylesheet" href="dresses.css">
+<link rel="stylesheet" href="dresses.css?v=$fit_css">
 <link rel="stylesheet" href="pairs.css?v=$pair_css">
 <link rel="alternate" type="text/markdown" href="${base}index.md" title="Read as Markdown">
 <link rel="alternate" type="text/csv" href="${base}$csvfile" title="Download the 4XL data">
@@ -17,7 +17,7 @@
 <meta property="og:url" content="$base">
 <meta property="og:description" content="$summary">
 <script type="application/ld+json">$schema</script>
-<script defer src="filter.js"></script>
+<script defer src="filter.js?v=$fit_js"></script>
 <script defer src="pairs.js?v=$pair_js"></script>
 </head>
 <body class="dresses">
@@ -53,17 +53,26 @@
 <label>Units<select id="units"><option value="cm">cm</option><option value="in">inches</option></select></label>
 <label>Min bust (<span class="unit">cm</span>)<input type="text" inputmode="decimal" autocomplete="off" id="bust" placeholder="Any" aria-describedby="measure-help"></label>
 <label>Min waist (<span class="unit">cm</span>)<input type="text" inputmode="decimal" autocomplete="off" id="waist" placeholder="Any" aria-describedby="measure-help"></label>
+<label>Min shoulder width (<span class="unit">cm</span>)<input type="text" inputmode="decimal" autocomplete="off" id="shoulder" placeholder="Any" aria-describedby="sleeve-help"></label>
+<label>Min sleeve length (<span class="unit">cm</span>)<input type="text" inputmode="decimal" autocomplete="off" id="sleeve" placeholder="Any" aria-describedby="sleeve-help"></label>
 </div>
+<p class="note" id="sleeve-help">Shoulder and sleeve filters apply to one-piece dresses. Measure across the back from seam to seam and along the sleeve to the cuff. <a class="under" href="#sleeves">Check upper arm room</a></p>
 <p class="note">Filters use the displayed figures and the lower end of each range. Inches are rounded to two decimals. Your measurements stay in your browser.</p>
 </div>
 <div class="summary"><strong id="found" role="status">$count</strong><button hidden type="button" id="clear">Reset filters</button></div>
 <p id="advice" hidden></p>
+<details id="unmeasured" hidden>
+<summary id="unmeasured-label"></summary>
+<p>These dresses meet the other filters. Check the missing measurements with the shop before choosing a size.</p>
+<ul id="unmeasured-items"></ul>
+</details>
 <table id="dresses">
 <caption>Lowest item price first · Measurements in <span class="unit">cm</span> · A dash means the chart gives no figure. Choose a listing to check current terms.</caption>
 <thead><tr><th scope="col">Brand and dress</th><th scope="col">Bust</th><th scope="col">Waist</th><th scope="col">Shoulder</th><th scope="col">Sleeve</th><th scope="col">USD</th></tr></thead>
 <tbody>$rows</tbody></table>
 <div class="files"><a href="../#compare">Compare two dress prices with shipping and fees <span aria-hidden="true">↗</span></a></div>
 </section>
+$sleeves
 <section class="wrap reference" id="brands"><h2>Which brand should I check first?</h2><dl>$notes</dl></section>
 $blouse_sets
 $ranges

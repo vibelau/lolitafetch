@@ -8614,6 +8614,39 @@
         }
       ]
     },
+    "sleeve_guide": {
+      "url": "https://vibelau.github.io/lolitafetch/4xl/#sleeves",
+      "checked": "2026-12-30",
+      "question": "Which of these three black 4XL dresses has the widest shoulders?",
+      "answer": "Yueele’s Gothic one-piece dress Crimson Nocturne measures 47 cm across the shoulders. All three dresses have a 124 cm bust, but Black Ribbon has the longest confirmed sleeves at 63 cm.",
+      "options": [
+        {
+          "design": "Crimson Nocturne",
+          "url": "https://lolitafetch.com/products/yueele-crimson-nocturne-plus-size-gothic-lolita-op-dress-8725307097249?variant=47233083801761",
+          "shoulder_cm": 47,
+          "sleeve_cm": 62,
+          "upper_arm_cm": null
+        },
+        {
+          "design": "Cross Ribbon",
+          "url": "https://lolitafetch.com/products/niuniu-cross-ribbon-vintage-plus-size-lolita-op-dress-8724257734817?variant=47178349183137",
+          "shoulder_cm": 45,
+          "sleeve_cm": null,
+          "upper_arm_cm": null
+        },
+        {
+          "design": "Black Ribbon",
+          "url": "https://lolitafetch.com/products/yueele-black-ribbon-plus-size-sweet-lolita-op-dress-8725307261089?variant=47233092747425",
+          "shoulder_cm": 44,
+          "sleeve_cm": 63,
+          "upper_arm_cm": null
+        }
+      ],
+      "fit_check": "Choose a long-sleeved dress that lets you bend your elbow comfortably. Lay a sleeve flat and double its width at the fullest part of the upper arm. Ask the shop for the finished sleeve circumference at that same point in your chosen size. A cuff measurement tells you how wide the sleeve opening is.",
+      "chart_review": "On 30 December 2026 we checked 75 size charts across 69 listings in our plus-size OP collection. Only the jacket in the Eternal Echo set listed an upper sleeve circumference. In 2XL the jacket measures 41 cm at the bicep. The 37 cm on the dress chart measures the sleeve opening. The dress’s upper arm fit is still unknown.",
+      "collection": "https://lolitafetch.com/collections/plus-size-lolita-op-dresses",
+      "example": "https://lolitafetch.com/products/forest-wardrobe-classical-lolita-dress-and-coat-suit?variant=48140630917281"
+    },
     "separate_body_chart": {
       "brand": "Strawberry Witch",
       "design": "Midsummer Star",

@@ -50,6 +50,23 @@ All measurements in cm. A dash means the chart gives no figure.
 | NiuNiu | [Little Gardener · Ivory & Pink – Little Gardener](https://lolitafetch.com/products/niuniu-little-gardener-pastel-plus-size-lolita-op-dress-8724253671585?variant=47178305241249) | OP | 126 | 112 | — | — | $54 |
 | Strawberry Witch | [Nelly 2.0 · Black - Long Sleeve](https://lolitafetch.com/products/strawberry-witch-nelly-2-0-cotton-lolita-dress?variant=48355935453345) | OP | 120 | 105 | 42 | — | $80 |
 
+## [Which of these three black 4XL dresses has the widest shoulders?](https://vibelau.github.io/lolitafetch/4xl/#sleeves)
+
+Yueele’s Gothic one-piece dress Crimson Nocturne measures 47 cm across the shoulders. All three dresses have a 124 cm bust, but Black Ribbon has the longest confirmed sleeves at 63 cm.
+
+- [Yueele Crimson Nocturne · 4XL](https://lolitafetch.com/products/yueele-crimson-nocturne-plus-size-gothic-lolita-op-dress-8725307097249?variant=47233083801761) · 47 cm shoulders, 62 cm sleeves
+- [NiuNiu Cross Ribbon · 4XL](https://lolitafetch.com/products/niuniu-cross-ribbon-vintage-plus-size-lolita-op-dress-8724257734817?variant=47178349183137) · 45 cm shoulders, long sleeves with no length listed
+- [Yueele Black Ribbon · 4XL](https://lolitafetch.com/products/yueele-black-ribbon-plus-size-sweet-lolita-op-dress-8725307261089?variant=47233092747425) · 44 cm shoulders, 63 cm sleeves
+
+### How do I check upper arm room?
+
+Choose a long-sleeved dress that lets you bend your elbow comfortably. Lay a sleeve flat and double its width at the fullest part of the upper arm. Ask the shop for the finished sleeve circumference at that same point in your chosen size. A cuff measurement tells you how wide the sleeve opening is.
+
+On 30 December 2026 we checked 75 size charts across 69 listings in our plus-size OP collection. Only the jacket in the Eternal Echo set listed an upper sleeve circumference. In 2XL the jacket measures 41 cm at the bicep. The 37 cm on the dress chart measures the sleeve opening. The dress’s upper arm fit is still unknown.
+
+[Eternal Echo · 2XL dress and jacket charts](https://lolitafetch.com/products/forest-wardrobe-classical-lolita-dress-and-coat-suit?variant=48140630917281) · [Plus-size one-piece dresses](https://lolitafetch.com/collections/plus-size-lolita-op-dresses)
+
+
 ## Which brand should I check first?
 
 ### Yueele · 15 designs · $35–$44

@@ -1906,6 +1906,30 @@ test('headwear stays available in static and linked formats', () => {
 })
 
 import filter from './docs/4xl/filter.js'
+test('4XL shoulder and sleeve filters keep incomplete charts separate',()=>{
+  const read=name=>readFileSync('docs/'+name,'utf8')
+  const evidence=JSON.parse(read('lolitafetch.json')).dress_comparison.sleeve_guide
+  const section=read('4xl/index.html').split('id="sleeves"')[1].split('</section>')[0]
+  for(const file of ['index.md','4xl/index.md','llms.txt','llms-full.txt']) assert.ok(read(file).includes(evidence.url))
+  assert.ok(read('index.html').includes('href="4xl/#sleeves"'))
+  for(const u of [evidence.example,evidence.collection,...evidence.options.map(r=>r.url)]){
+    assert.ok(section.includes('href="'+u+'"') && read('4xl/index.md').includes(']('+u+')'))
+  }
+  assert.deepEqual(evidence.options.map(r=>[r.shoulder_cm,r.sleeve_cm,r.upper_arm_cm]),[[47,62,null],[45,null,null],[44,63,null]])
+  const [crimson,cross,black]=evidence.options.map(r=>({cut:'OP',shoulder:r.shoulder_cm,sleeve:r.sleeve_cm,bust:124}))
+  const q={unit:'cm',shoulder:45,sleeve:62}
+  const status=(row,extra={})=>filter.assess(row,{...q,...extra}).status
+  assert.equal(status(crimson),'match')
+  assert.equal(status(black),'excluded')
+  assert.equal(status(cross),'unknown')
+  assert.deepEqual(filter.assess(cross,q).missing,['sleeve'])
+  assert.equal(status(cross,{sleeve:null}),'match')
+  assert.equal(status(cross,{shoulder:45.01}),'excluded')
+  assert.equal(status({...cross,cut:'JSK'}),'excluded')
+  assert.equal(status({...cross,shoulder:NaN,sleeve:61}),'excluded')
+  assert.equal(status(crimson,{unit:'in',shoulder:18.5*2.54,sleeve:24.41*2.54}),'match')
+  assert.equal(status(crimson,{unit:'in',sleeve:24.42*2.54}),'excluded')
+})
 import pairFilter from './docs/4xl/pairs.js'
 test('Yueele sets keep separate blouse and JSK measurements, exact purchase links and missing values',()=>{
   const read=name=>readFileSync('docs/'+name,'utf8')

@@ -1,5 +1,6 @@
 """Build a dated, reproducible US garment comparison from verified public options."""
 import csv
+from hashlib import sha256
 import extended
 import princess
 import yueele_sets
@@ -94,6 +95,41 @@ def blouse_examples(root,url,review):
     </section>'''
     return data,block,md
 
+def shoulder_guide(rows,url,shop):
+    question='Which of these three black 4XL dresses has the widest shoulders?'
+    lead=('Yueele’s Gothic one-piece dress Crimson Nocturne measures 47 cm across the shoulders. '
+          'All three dresses have a 124 cm bust, but Black Ribbon has the longest confirmed sleeves at 63 cm.')
+    ask=('Choose a long-sleeved dress that lets you bend your elbow comfortably. Lay a sleeve flat and double its width at the fullest part of the upper arm. '
+         'Ask the shop for the finished sleeve circumference at that same point in your chosen size. A cuff measurement tells you how wide the sleeve opening is.')
+    note=('On 30 December 2026 we checked 75 size charts across 69 listings in our plus-size OP collection. '
+          'Only the jacket in the Eternal Echo set listed an upper sleeve circumference. In 2XL the jacket measures 41 cm at the bicep. '
+          'The 37 cm on the dress chart measures the sleeve opening. The dress’s upper arm fit is still unknown.')
+    example=shop+'/products/forest-wardrobe-classical-lolita-dress-and-coat-suit?variant=48140630917281'
+    collection=shop+'/collections/plus-size-lolita-op-dresses'
+    selected=[]
+    links=[]
+    data=dict(url=url+'#sleeves',checked='2026-12-30',question=question,answer=lead,options=selected,
+              fit_check=ask,chart_review=note,collection=collection,example=example)
+    md=['',f"## [{question}]({data['url']})",'',lead,'']
+    for name,shoulder,sleeve in [('Crimson Nocturne',47,62),('Cross Ribbon',45,None),('Black Ribbon',44,63)]:
+        r,=[x for x in rows if x['design']==name]
+        assert r['cut']=='OP' and r['shoulder_cm']==shoulder and r['sleeve_cm']==sleeve and r['bust_cm']==[124,124]
+        selected.append(dict(design=name,url=r['url'],shoulder_cm=shoulder,sleeve_cm=sleeve,upper_arm_cm=None))
+        label=r['brand']+' '+name+' · 4XL'
+        size=f'{shoulder} cm shoulders, '+(f'{sleeve} cm sleeves' if sleeve else 'long sleeves with no length listed')
+        links.append(f'<li><a class="under" href="{r["url"]}">{label}</a> · {size}</li>')
+        md.append(f'- [{label}]({r["url"]}) · {size}')
+    subtitle='How do I check upper arm room?'
+    label='Eternal Echo · 2XL dress and jacket charts'
+    block=f'''<section class="wrap reference" id="sleeves" aria-labelledby="shoulder-title">
+    <h2 id="shoulder-title">{question}</h2><p>{lead}</p>
+    <ul>{''.join(links)}</ul>
+    <h3>{subtitle}</h3><p>{ask}</p><p class="note">{note}</p>
+    <a class="ref" href="{example}">{label} ↗</a>
+    <a class="ref" href="{collection}">Plus-size one-piece dresses ↗</a></section>'''
+    md.extend(['','### '+subtitle,'',ask,'',note,'',f'[{label}]({example}) · [Plus-size one-piece dresses]({collection})',''])
+    return data,block,md
+
 def render(root,out,site,shop,org,review):
     rows=json.loads((root/f'dresses-{DATE}.json').read_text())
     folder=out/'4xl'
@@ -148,6 +184,8 @@ def render(root,out,site,shop,org,review):
         'Strawberry Witch · 草莓巫女':'https://lolitafetch.com/pages/chinese-lolita-brands/cao-mei-wu-nu-yang-zhuang-yuan-chuang-she-ji',
     }
     notes=[]
+    sleeve_data,sleeve_html,sleeve_md=shoulder_guide(rows,url,shop)
+    md.extend(sleeve_md)
     md.extend(['','## Which brand should I check first?',''])
     for brand,(text,name) in NOTES.items():
         subset=[r for r in rows if r['brand']==brand]
@@ -178,6 +216,8 @@ def render(root,out,site,shop,org,review):
     page=Template((root/'dresses.html').read_text()).substitute(
         base=url,title=TITLE,logo=org['logo'],date=DATE,summary=SUMMARY,lead=LEAD,example=EXAMPLE,help=HELP,csvfile=csvfile,
         niuniu=NIUNIU,fit_link=FIT_LINK,size_change=SIZE_CHANGE,price_check=PRICE_CHECK,
+        sleeves=sleeve_html,fit_js=sha256((folder/'filter.js').read_bytes()).hexdigest()[:12],
+        fit_css=sha256((folder/'dresses.css').read_bytes()).hexdigest()[:12],
         schema=json.dumps(graph,ensure_ascii=False,indent=2),plot=''.join(plot),storeguide=guide,rows='\n'.join(rendered),
         brands=''.join(f'<option>{b}</option>' for b in NOTES),count='23 designs · 27 options',notes=''.join(notes),
         method=''.join(f'<p>{p}</p>' for p in METHOD),blouses=blouse_html,extended=extended_html,ranges=range_html,
@@ -185,6 +225,6 @@ def render(root,out,site,shop,org,review):
     (folder/'index.html').write_text(page)
     (folder/'index.md').write_text(text)
     return dict(url=url,checked=DATE,csv=url+csvfile,market='US',currency='USD',size='4XL',designs=23,
-                options=27,scope=METHOD[0],measurement=METHOD[1],pricing=METHOD[2],blouse_sets=sets,
+                options=27,scope=METHOD[0],measurement=METHOD[1],pricing=METHOD[2],blouse_sets=sets,sleeve_guide=sleeve_data,
                 separate_body_chart=dict(brand='Strawberry Witch',design='Midsummer Star',size='4XL',bust_cm=[110,115],
                                          waist_cm=[90,95],measurement_basis='recommended body range',links=fit_links)),blouses,sizes,ranges,text
