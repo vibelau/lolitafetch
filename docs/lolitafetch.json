@@ -1725,7 +1725,7 @@
       "introduction": "Eight Ouji shirt options at LolitaFetch measure 38 cm (15.0 in) across the shoulders. The M Dawn of Arrival has a 90 cm chest and 22 cm sleeves. The L Eternal Treasure Voyage has a 114 cm chest and 67 cm sleeves. The chest measurements differ by 24 cm at the same shoulder width.",
       "choosing": "Button a shirt that fits you and lay it flat. Measure across the back between the shoulder seams. Double the width under the arms for the chest and at the narrowest point for the waist. Measure one sleeve from the shoulder seam to the cuff. Compare garment measurements here.",
       "notes": "These 62 options cover 13 designs from four brands. “Men” identifies a separate cut in the supplier chart. On Dream Void Mirror and Crimson, choose XL for the XL (Men) chart row. Some Princess Chronicles charts allow 2–4 cm of variation. Setting a minimum waist excludes the 26 options with no waist measurement, including all four with a 120 cm chest.",
-      "pricing": "US item prices on 30 December 2026, before shipping and checkout discounts. Prices and availability can change.",
+      "pricing": "US item prices on 30 December 2026, before shipping and discounts. The chart and calculator use the earlier prices. The white Night & Day Sonata shirt in S and L on the accessories listing was $64 at 10:17 UTC and $65 at 11:47 UTC. Check your chosen size for the latest price.",
       "comparison": {
         "url": "https://vibelau.github.io/lolitafetch/ouji/#shirt-cuts",
         "source": "https://lolitafetch.com/blogs/lolita-fashion-styles/ouji-shirt-size-guide",
@@ -1809,6 +1809,14 @@
           "profile": "https://lolitafetch.com/pages/chinese-lolita-brands/immortal-thorn",
           "a": "https://lolitafetch.com/products/immortal-thorn-retro-ouji-lolita-blouse-detachable-jabot-innerwear?variant=46885019222177",
           "b": "https://lolitafetch.com/products/immortal-thorn-eternal-treasure-voyage-ouji-lolita-chiffon-blouse-with-ruffles?variant=46884965351585"
+        },
+        "immortal_38": {
+          "url": "https://vibelau.github.io/lolitafetch/ouji/#immortal-38",
+          "title": "Which white Immortal Thorn shirts have 38 cm shoulders?",
+          "answer": "Retro Ouji in M and Eternal Treasure Voyage in L both measure 38 cm across the shoulders. Voyage has a 114 cm chest and a 108 cm waist. Retro Ouji measures 92 cm and 78 cm respectively. Voyage gives you 22 cm more at the chest and 30 cm more at the waist. If you see only white S and L for Voyage, open the charted listing below. Check Size and fit on the page you order from.",
+          "collection": "https://lolitafetch.com/collections/ouji-shirts-blouses?filter.p.vendor=Immortal+Thorn",
+          "a": "https://lolitafetch.com/products/immortal-thorn-retro-ouji-lolita-blouse-detachable-jabot-innerwear?variant=46885019156641",
+          "b": "https://lolitafetch.com/products/immortal-thorn-eternal-treasure-voyage-ouji-lolita-chiffon-blouse-with-ruffles?variant=46884965318817"
         }
       },
       "chest_120": {
@@ -2947,7 +2955,7 @@
       },
       {
         "question": "Can I buy an Ouji jabot or brooch for a vest I already own?",
-        "answer": "Yes. LolitaFetch sells the Night & Day Sonata accessories by Every Page of The Poem individually. For an open neckline, try a $14 jabot. If your vest buttons high, try an $11 chain brooch on the lapel. Choose “Jabot Only” or “Brooch Only” and “One Size”. If you see a $64 shirt, check the Category again. For a smaller accent, the oval brooch from Princess Chronicles costs $4.",
+        "answer": "Yes. LolitaFetch sells the Night & Day Sonata accessories by Every Page of The Poem individually. For an open neckline, try a $14 jabot. If your vest buttons high, try an $11 chain brooch on the lapel. Choose “Jabot Only” or “Brooch Only” and “One Size”. If you see “White Shirt Only”, check the Category again. For a smaller accent, the oval brooch from Princess Chronicles costs $4.",
         "source": "https://lolitafetch.com/pages/ouji-brooches-and-jabots",
         "options": [
           "white",
@@ -2967,7 +2975,7 @@
       },
       {
         "question": "How much room do I need under my vest?",
-        "answer": "The white Night & Day Sonata shirt in L costs $64, or $78 with a jabot added separately. It has a 110 cm chest and 63 cm sleeves. The white Dawn of Arrival in M has a 90 cm chest and 22 cm sleeves. The two shirts differ by 20 cm at the chest despite the same 38 cm shoulder width. Compare with a shirt you can wear under your buttoned vest.",
+        "answer": "At 10:17 UTC on December 30, the white Night & Day Sonata shirt in L was $64, or $78 with a jabot added separately. The shirt alone was $65 at 11:47 UTC. It has a 110 cm chest and 63 cm sleeves. The white Dawn of Arrival in M has a 90 cm chest and 22 cm sleeves. The two shirts differ by 20 cm at the chest despite the same 38 cm shoulder width. Compare with a shirt you can wear under your buttoned vest.",
         "source": "https://lolitafetch.com/pages/ouji-brooches-and-jabots",
         "options": [
           "sonata"
@@ -5269,7 +5277,7 @@
       "market": "US",
       "currency": "USD",
       "current_offer": false,
-      "scope": "LolitaFetch US item prices checked December 30, 2026. Each link opens one piece. Shipping and discounts are excluded. Confirm the dispatch date before ordering for an event.",
+      "scope": "LolitaFetch US item prices checked December 30, 2026. The calculator uses $64 for the white shirt on the accessories page. We saw $64 for S and L at 10:17 UTC and $65 at 11:47 UTC. Check the selected size before ordering. Shipping and discounts are excluded. Confirm the dispatch date before ordering for an event.",
       "options": {
         "white": {
           "variant": "46761132851361",

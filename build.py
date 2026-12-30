@@ -215,7 +215,7 @@ def chapter(slug, heading, label, rows):
     if slug == "fit":
         items += '<div><dt>Will the jacket fit over my shirt?</dt><dd>In M, the Lost Alice coat has the same shoulder width as the Yan Ye shirt, but its chest measures 4 cm less. <a class="ref" href="ouji/layers/">Compare the measurements of two layers →</a></dd></div>'
         items += '<div><dt>Blouses under a jumper skirt</dt><dd>Two size L blouses differ by 24 cm in length. Check where the hem will sit under your dress. <a class="ref" href="4xl/#blouses">Compare seven blouse options and a gifted review →</a></dd></div>'
-        items += '<div><dt>Ouji shirt sizes</dt><dd>Eight options with 38 cm shoulders range from 90 to 114 cm around the chest. <a class="ref" href="ouji/#shirts">Filter 62 shirt options →</a> <a class="ref" href="ouji/#shirt-120">Find 120 cm shirts by shoulder width →</a> <a class="ref" href="ouji/#shirt-cuts">Compare two shirts side by side →</a></dd></div>'
+        items += '<div><dt>Ouji shirt sizes</dt><dd>Eight options with 38 cm shoulders range from 90 to 114 cm around the chest. <a class="ref" href="ouji/#immortal-38">Compare Retro Ouji M and Voyage L →</a> <a class="ref" href="ouji/#shirts">Filter 62 shirt options →</a> <a class="ref" href="ouji/#shirt-120">Find 120 cm shirts by shoulder width →</a> <a class="ref" href="ouji/#shirt-cuts">Compare two shirts side by side →</a></dd></div>'
         items += '<div><dt>Which 4XL dresses cost $40 or less?</dt><dd>Our US price check found 12 designs with at least one option within that budget. Compare the finished garment with a dress you wear comfortably. <a class="ref" href="4xl/">Filter 23 designs by brand, measurements and price →</a></dd></div>'
         items += '<div><dt>Ouji headwear</dt><dd>Measure over your wig where the band sits. Compare a 56–58 cm beret with a crown that fastens with clips. <a class="ref" href="ouji/#headwear">Check a beret size and compare seven hats →</a><a class="ref" href="ouji/#ouji-crowns">Compare four crowns sold separately →</a> <a class="ref" href="ouji/#bow-berets">Compare 25 beret options by colour and head size →</a></dd></div>'
         items += '<div><dt>What if I need a larger size?</dt><dd>Two 5XL dresses with a 110 cm waist differ by 10 cm at the bust. <a class="ref" href="4xl/#extended">Compare 4XL and 5XL charts →</a><a class="ref" href="4xl/#six-xl">Check four 6XL options and what to ask before ordering →</a></dd></div>'
@@ -284,7 +284,7 @@ md = f"""# LolitaFetch
 
 [Mix Ouji sizes]({site}ouji/#mix-sizes) · Choose the jacket, shirt and shorts separately for Silver Covenant or Heir. See which set includes a detachable collar.
 
-[Ouji shirt size finder]({site}ouji/#shirts) · Compare 62 options from four brands by shoulder, chest, waist and sleeve. [Find shirts with a 120 cm chest]({site}ouji/#shirt-120). [Compare any two shirts]({site}ouji/#shirt-cuts). [Download measurements in both units]({facts['ouji_guide']['shirts']['csv']})
+[Ouji shirt size finder]({site}ouji/#shirts) · Compare 62 options from four brands by shoulder, chest, waist and sleeve. [Find shirts with a 120 cm chest]({site}ouji/#shirt-120). [Compare any two shirts]({site}ouji/#shirt-cuts). [Compare two white shirts with 38 cm shoulders]({site}ouji/#immortal-38). [Download measurements in both units]({facts['ouji_guide']['shirts']['csv']})
 
 [Shirts with jackets, coats and vests]({site}ouji/layers/) · {ouji_layers.SUMMARY} [Download the garment charts]({facts['ouji_layers']['csv']})
 
@@ -372,7 +372,7 @@ This first-party guide covers catalogue shopping, external sourcing, fit, price 
 - [Ouji set calculator]({site}ouji/#set-cost) · [15 outfit comparisons]({facts['ouji_guide']['set_prices']['csv']}) and [58 exact set and piece options]({facts['ouji_guide']['set_prices']['selections_csv']}) with size M prices in US dollars.
 - [Mix Ouji sizes]({site}ouji/#mix-sizes) · Choose the jacket, shirt and shorts separately for Silver Covenant or Heir. See which set includes a detachable collar.
 - [Ouji shirt and jacket comparison]({site}ouji/layers/) · {ouji_layers.SUMMARY} [Read the charts]({site}ouji/layers/index.md) · [Download CSV]({facts['ouji_layers']['csv']}).
-- [Ouji shirt size finder]({site}ouji/#shirts) · Compare [62 options across 13 designs]({site}ouji/#shirt-cuts), including [four XL choices with a 120 cm chest]({site}ouji/#shirt-120). [Download cm and inches]({facts['ouji_guide']['shirts']['csv']}).
+- [Ouji shirt size finder]({site}ouji/#shirts) · Compare [62 options across 13 designs]({site}ouji/#shirt-cuts), including [four XL choices with a 120 cm chest]({site}ouji/#shirt-120). [Compare two white shirts with 38 cm shoulders]({site}ouji/#immortal-38). [Download cm and inches]({facts['ouji_guide']['shirts']['csv']}).
 - [4XL dress examples]({site}#4xl): Two Chinese labels with release-specific measurements.
 - [Compare 23 designs in 4XL]({site}4xl/) · US price and size filters, 27 selected options and [garment data]({facts['dress_comparison']['csv']}).
 - [3XL or 4XL in Hello Princess Lolita?]({facts['dress_ranges']['url']}) · Compare garment measurements and open the full sets in three colours.

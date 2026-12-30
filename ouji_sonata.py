@@ -21,9 +21,10 @@ def render(root, base, neckwear):
         assert bool(p['shirt_cm'])==(key in ('suitS','suitL'))
     title='Which Night & Day Sonata pieces do I need?'
     intro=('Already have a shirt and vest? A single jabot costs $14, a brooch costs $11 and the two together cost $25. '
-           'Every Page of The Poem lists the clothing on two pages. Only the page with the $64 white shirt also offers all four accessories. '
+           'Every Page of The Poem lists the clothing on two pages. Look for the Jabot Only and Brooch Only options to find all four accessories. '
            'The white shirts on both pages come without a jabot.')
-    foot=('LolitaFetch US item prices checked December 30, 2026. Each link opens one piece. '
+    foot=('LolitaFetch US item prices checked December 30, 2026. The calculator uses $64 for the white shirt on the accessories page. '
+          'We saw $64 for S and L at 10:17 UTC and $65 at 11:47 UTC. Check the selected size before ordering. '
           'Shipping and discounts are excluded. Confirm the dispatch date before ordering for an event.')
     groups=[
         ('Jabot','No jabot',['white','red']),

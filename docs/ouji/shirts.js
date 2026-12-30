@@ -164,5 +164,6 @@ if (typeof document !== 'undefined' && document.getElementById('cut-controls')) 
     }
   }
   preset('xl','#immortal-xl')
+  preset('shoulder','#immortal-38')
   preset('wide','#shirt-120')
 }

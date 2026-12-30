@@ -25,7 +25,7 @@ def render(root, base, source, shirts, blue_vest):
         ('neckwear','Can I buy an Ouji jabot or brooch for a vest I already own?',
          'Yes. LolitaFetch sells the Night & Day Sonata accessories by Every Page of The Poem individually. '
          'For an open neckline, try a $14 jabot. If your vest buttons high, try an $11 chain brooch on the lapel. '
-         'Choose “Jabot Only” or “Brooch Only” and “One Size”. If you see a $64 shirt, check the Category again. '
+         'Choose “Jabot Only” or “Brooch Only” and “One Size”. If you see “White Shirt Only”, check the Category again. '
          'For a smaller accent, the oval brooch from Princess Chronicles costs $4.',
          ['white','red','gold','silver','oval']),
         ('shirt-and-jabot','Does $25 include the shirt?',
@@ -33,7 +33,7 @@ def render(root, base, source, shirts, blue_vest):
          'The $25 Dawn of Arrival shirt from Princess Chronicles comes with a detachable jabot. The brooch is separate.',
          ['dawn']),
         ('long-sleeves','How much room do I need under my vest?',
-         'The white Night & Day Sonata shirt in L costs $64, or $78 with a jabot added separately. '
+         'At 10:17 UTC on December 30, the white Night & Day Sonata shirt in L was $64, or $78 with a jabot added separately. The shirt alone was $65 at 11:47 UTC. '
          'It has a 110 cm chest and 63 cm sleeves. The white Dawn of Arrival in M has a 90 cm chest and 22 cm sleeves. '
          'The two shirts differ by 20 cm at the chest despite the same 38 cm shoulder width. Compare with a shirt you can wear under your buttoned vest.',
          ['sonata'])]

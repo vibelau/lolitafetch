@@ -25,8 +25,15 @@ LIMITS = ('These 62 options cover 13 designs from four brands. “Men” identif
           'On Dream Void Mirror and Crimson, choose XL for the XL (Men) chart row. '
           'Some Princess Chronicles charts allow 2–4 cm of variation. '
           'Setting a minimum waist excludes the 26 options with no waist measurement, including all four with a 120 cm chest.')
-PRICES = ('US item prices on 30 December 2026, before shipping and checkout discounts. '
-          'Prices and availability can change.')
+PRICES = ('US item prices on 30 December 2026, before shipping and discounts. The chart and calculator use the earlier prices. '
+          'The white Night & Day Sonata shirt in S and L on the accessories listing was $64 at 10:17 UTC and $65 at 11:47 UTC. '
+          'Check your chosen size for the latest price.')
+THORN_FILTER = 'https://lolitafetch.com/collections/ouji-shirts-blouses?filter.p.vendor=Immortal+Thorn'
+SHOULDERS = 'Which white Immortal Thorn shirts have 38 cm shoulders?'
+SHOULDER_NOTE = ('Retro Ouji in M and Eternal Treasure Voyage in L both measure 38 cm across the shoulders. '
+                 'Voyage has a 114 cm chest and a 108 cm waist. Retro Ouji measures 92 cm and 78 cm respectively. '
+                 'Voyage gives you 22 cm more at the chest and 30 cm more at the waist. '
+                 'If you see only white S and L for Voyage, open the charted listing below. Check Size and fit on the page you order from.')
 PAIR_SOURCE = 'https://lolitafetch.com/blogs/lolita-fashion-styles/ouji-shirt-size-guide'
 XL_PROFILE = 'https://lolitafetch.com/pages/chinese-lolita-brands/immortal-thorn'
 XL_TITLE = 'Which Immortal Thorn XL shirt gives me more room?'
@@ -87,6 +94,11 @@ def render(root, folder, base, guide):
     xl=dict(url=base+'#immortal-xl',title=XL_TITLE,answer=XL_NOTE,profile=XL_PROFILE,
             a=retro['url'],b=voyage['url'])
     pair_data['immortal_xl']=xl
+    a, b = by_cut['Retro Ouji','White','M'], by_cut['Eternal Treasure Voyage','White','L']
+    assert [[r['cm'][k] for k in FIELDS] for r in (a,b)] == [[38,92,78,65,61],[38,114,108,67,59]]
+    shoulder = dict(url=base+'#immortal-38',title=SHOULDERS,answer=SHOULDER_NOTE,
+                    collection=THORN_FILTER,a=a['url'],b=b['url'])
+    pair_data['immortal_38']=shoulder
     data = dict(url=base+'#shirts',observed=DATE,source=guide,csv=base+file,title=TITLE,
                 introduction=INTRO,choosing=HOW,notes=LIMITS,pricing=PRICES,comparison=pair_data,
                 chest_120=group,neckwear=NECK,options=rows)
@@ -137,6 +149,8 @@ def render(root, folder, base, guide):
         examples.append(f'<option value="{a.split("=")[-1]},{b.split("=")[-1]}"{selected}>{escape(label)}</option>')
     md.extend(['',f"### [{XL_TITLE}]({xl['url']})",'',XL_NOTE,'',
                f"[Retro Ouji XL]({xl['a']}) · [Eternal Treasure Voyage XL]({xl['b']}) · [Immortal Thorn size notes]({XL_PROFILE})"])
+    md.extend(['',f"### [{SHOULDERS}]({shoulder['url']})",'',SHOULDER_NOTE,'',
+               f"[White Retro Ouji M]({shoulder['a']}) · [White Voyage L]({shoulder['b']}) · [All Immortal Thorn shirts]({THORN_FILTER})"])
     main_a=by_cut['Black Dragon','Red','L']
     main_b=by_cut['Black Dragon','Red','L (Men)']
     assert main_a['usd']==main_b['usd']==25
@@ -150,6 +164,8 @@ def render(root, folder, base, guide):
         title=TITLE, intro=INTRO, how=HOW, notes=escape(LIMITS), neck=escape(NECK), file=file, guide=guide,
         headings=''.join(f'<th scope="col">{name}</th>' for name in NAMES), body='\n'.join(body),
         prices=PRICES, pair_note=PAIR_NOTE, pair_source=PAIR_SOURCE, pair_choices=''.join(examples), comparison=default_rows,
+        shoulder_title=SHOULDERS, shoulder_text=SHOULDER_NOTE, shoulder_url=THORN_FILTER,
+        shoulder_a=shoulder['a'], shoulder_b=shoulder['b'],
         link_a=main_a['url'],link_b=main_b['url'],xl_title=XL_TITLE,xl_note=escape(XL_NOTE),
         xl_a=xl['a'],xl_b=xl['b'],xl_profile=XL_PROFILE)
     return data, view, '\n'.join(md)

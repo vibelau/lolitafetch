@@ -154,6 +154,7 @@ def render(root, out, site, urls, links, org, reviewed):
     sources.extend(hat_sources)
     sources.extend(crown_urls)
     sources.append(shirts["comparison"]["source"])
+    sources.append(shirts["comparison"]["immortal_38"]["collection"])
     sources.append(shirts["chest_120"]["source"])
     sources.extend(o["url"] for o in shirts["options"])
     sources.extend(o["url"] for o in layers["options"])

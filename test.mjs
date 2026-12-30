@@ -1113,6 +1113,29 @@ test('set and shirt comparisons each link to the complete size chart outside the
   }
   assert.ok(readFileSync('docs/ouji/index.md','utf8').includes(']('+url+')'))
 })
+test('Immortal Thorn matches 38 cm shoulders by actual listing and shows both Sonata US price checks', () => {
+  const read=f=>readFileSync('docs/'+f,'utf8')
+  const {shirts,sonata}=JSON.parse(read('lolitafetch.json')).ouji_guide
+  const x=shirts.comparison.immortal_38
+  const html=read('ouji/index.html'), part=html.split('id="immortal-38"')[1].split('</section>')[0]
+  const article=JSON.parse(html.split('<script type="application/ld+json">')[1].split('</script>')[0])['@graph'].find(t=>t['@type']==='Article')
+  const rows=[x.a,x.b].map(url=>shirts.options.find(o=>o.url===url))
+  assert.deepEqual(rows.map(r=>[r.style,r.colour,r.size,r.cm.shoulder,r.cm.bust,r.cm.waist,r.cm.sleeve,r.cm.length]),
+    [['Retro Ouji','White','M',38,92,78,65,61],['Eternal Treasure Voyage','White','L',38,114,108,67,59]])
+  assert.deepEqual(rows.map(r=>r.url.split('variant=')[1]),['46885019156641','46884965318817'])
+  assert.equal(new URL(x.collection).searchParams.get('filter.p.vendor'),'Immortal Thorn')
+  for (const u of [x.a,x.b,x.collection]) {
+    assert.ok(part.includes('href="'+u+'"') && article.citation.includes(u))
+    for (const f of ['ouji/index.md','llms-full.txt'])assert.ok(read(f).includes(u))
+  }
+  for (const text of [shirts.pricing,sonata.scope]) {
+    assert.match(text,/\$64.*10:17 UTC.*\$65.*11:47 UTC/)
+    assert.ok(html.includes(text) && read('ouji/index.md').includes(text))
+  }
+  assert.ok(read('index.html').includes('href="ouji/#immortal-38"'))
+  assert.ok(read('llms.txt').includes(x.url) && part.includes(x.answer))
+})
+
 test('Immortal Thorn XL comparison uses both charted blouses and preserves the brand source without JS', () => {
   const {shirts} = JSON.parse(readFileSync('docs/lolitafetch.json','utf8')).ouji_guide
   const x=shirts.comparison.immortal_xl
