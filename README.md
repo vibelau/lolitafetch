@@ -162,35 +162,47 @@ We supplied items for Roli’s review. Roli had to change two selections because
 
 ## [Which label is on this Lolita dress?](https://vibelau.github.io/lolitafetch/#dress-labels)
 
-LolitaFetch sells Chinese indie dresses by Infanta, Umbra and nine other labels in this guide. Select a brand to see our archive or a piece to open the size M listing.
+Shop 12 Chinese indie labels at LolitaFetch. Choose a brand to see the Chinese release record or a dress to open that exact size M option in English.
 
-We matched the label and release on each listing to the Chinese name in our archive. For example, Infanta’s 马卡龙 comes as a one-piece dress (OP) and a jumper skirt (JSK). The yellow OP links to the dress. The archive link opens the OP record. LolitaFetch is the retailer. These 15 selections credit the labels. We have no individual design credits for these dresses. An archive match alone cannot confirm a production run or authenticate a garment.
+**Is Plaid Petal Bunny the same as Plaid Petal Rabbit?** Yes. Look for 格子 in the Chinese name 格子花瓣兔. Our archive lists it as Plaid Petal Rabbit and our shop lists it as Plaid Petal Bunny. For solid red, look for 花瓣兔 (Vintage Petal Rabbit). All four size M dresses measure 90 cm at the bust and 72 cm at the waist. The jumper skirts (JSKs) are 99 cm long, 10 cm longer than the short-sleeved dresses (OPs).
 
-US prices before shipping on 29 December 2026. Check your size and the current price on the listing.
+[Compare the four Miss Point dresses and matching accessories](https://lolitafetch.com/collections/miss-point-petal-rabbit)
+
+[Ask about fabric and accessories in Chinese](https://lolitafetch.com/pages/chinese-lolita-dress-names)
+
+We matched the label and release on each listing to the Chinese name in our archive. For example, Infanta’s 马卡龙 comes as a one-piece dress (OP) and a jumper skirt (JSK). The yellow OP links to the dress. The archive link opens the OP record. LolitaFetch is the retailer. We have no individual design credits for these dresses. An archive match alone cannot confirm a production run or authenticate a garment.
+
+US prices before shipping on 30 December 2026. Check your size and the current price on the listing.
 
 [Check NyaNya and Infanta against published records](https://vibelau.github.io/lolitafetch/#attribution)
 
 [Meet the founder of Classical Puppets and compare dress options](https://vibelau.github.io/lolitafetch/#record-classical)
 
-[Download all 15 selections](https://vibelau.github.io/lolitafetch/dress-labels-2026-12-29.csv)
+[Download all 19 selections](https://vibelau.github.io/lolitafetch/dress-labels-2026-12-30.csv)
+
+[Earlier prices for 15 options on 29 December 2026](https://vibelau.github.io/lolitafetch/dress-labels-2026-12-29.csv)
 
 | Brand and archive | Dress and archive search term | Size M option | Fit and contents |
 |---|---|---|---|
 | [Qianmu · 千木原创设计](https://lolitafetch.com/pages/chinese-lolita-brands/qian-mu-yuan-chuang-she-ji#series-19164) | Caramel Cocoa · 焦糖可可 | [Plaid JSK only · $21](https://lolitafetch.com/products/qianmu-caramel-cocoa-sweet-lolita-jsk-plaid-design-autumn-and-winter-dress?variant=46884979638433) | Waist 72–81 cm with back shirring. A removable bow comes with the JSK. |
 | [Infanta · 婴梵塔](https://lolitafetch.com/pages/chinese-lolita-brands/infanta#series-23654) | Macaron Dolly House · 马卡龙 | [Yellow OP · $54](https://lolitafetch.com/products/sweet-lolita-op-printed-dress-side-zipper?variant=48166011994273) | Waist 72 cm. Choose Individual Item for the dress alone. |
 | [Forest Wardrobe · 森林衣橱](https://lolitafetch.com/pages/chinese-lolita-brands/forest#series-31337) | South of the Forest · 森林以南 | [Pale taupe striped JSK · $58](https://lolitafetch.com/products/forest-wardrobe-south-of-the-forest-lolita-jsk-blouse?variant=46761470951585) | Waist 70–82 cm from relaxed to stretched. The ivory blouse is separate. |
-| [DreamWhale · 梦鲸](https://lolitafetch.com/pages/chinese-lolita-brands/dreamwhale#series-17189) | Velvet Strawberry · 丝绒草莓 | [Red strawberry pinafore · $61](https://lolitafetch.com/products/dreamwhale-velvet-strawberry-sweet-printed-pinafore-jsk-dress-set?variant=46934871507105) | Waist 84 cm. Use the pinafore row, since the blouse has a different waist. |
-| [Inmorelli · 茉莉庄园](https://lolitafetch.com/pages/chinese-lolita-brands/inmorelli#series-8424) | Morocco Cocoa · 摩洛可可 | [Short OP · $61](https://lolitafetch.com/products/inmorelli-morocco-cocoa-hot-air-balloon-op-dress?variant=47993606045857) | Look for the balloon print. Ask for measurements before ordering. |
+| [DreamWhale · 梦鲸](https://lolitafetch.com/pages/chinese-lolita-brands/dreamwhale#series-17189) | Velvet Strawberry · 丝绒草莓 | [Red strawberry pinafore · $60](https://lolitafetch.com/products/dreamwhale-velvet-strawberry-sweet-printed-pinafore-jsk-dress-set?variant=46934871507105) | Waist 84 cm. Use the pinafore row, since the blouse has a different waist. |
+| [Inmorelli · 茉莉庄园](https://lolitafetch.com/pages/chinese-lolita-brands/inmorelli#series-8424) | Morocco Cocoa · 摩洛可可 | [Short OP · $60](https://lolitafetch.com/products/inmorelli-morocco-cocoa-hot-air-balloon-op-dress?variant=47993606045857) | Look for the balloon print. Ask for measurements before ordering. |
 | [rosedecheese · 玫芝物语](https://lolitafetch.com/pages/chinese-lolita-brands/rosedecheese#series-35620) | Cherry Cake · 樱桃小蛋糕 | [Red polka dot JSK · $67](https://lolitafetch.com/products/rosedech-red-cherry-themed-jsk-dress-polka-dot-plaid-options?variant=46812410937505) | Waist 64–84 cm. Select the dress alone if you already have sleeves. |
 | [Forest Wardrobe · 森林衣橱](https://lolitafetch.com/pages/chinese-lolita-brands/forest#series-16504) | Little Manor · 小庄园 | [Forest green JSK · $68](https://lolitafetch.com/products/classical-lolita-jsk-dress-flounce-dress-long-sleeve-blouse?variant=46761342173345) | Waist 74 cm. The dress measures 114 cm in length. |
-| [WF · WF原创设计](https://lolitafetch.com/pages/chinese-lolita-brands/wf#series-22737) | Tomato Can · 番茄罐头 | [“Vintage hen” OP · $70](https://lolitafetch.com/products/wf-tomato-can-one-piece-dress-coordinate-pieces-tomato-print?variant=46915958243489) | Waist 80 cm. The same print also comes as a skirt. |
+| [WF · WF原创设计](https://lolitafetch.com/pages/chinese-lolita-brands/wf#series-22737) | Tomato Can · 番茄罐头 | [“Vintage hen” OP · $69](https://lolitafetch.com/products/wf-tomato-can-one-piece-dress-coordinate-pieces-tomato-print?variant=46915958243489) | Waist 80 cm. The same print also comes as a skirt. |
 | [DreamWhale · 梦鲸](https://lolitafetch.com/pages/chinese-lolita-brands/dreamwhale#series-16037) | Showa Dessert Window · 昭和甜品橱窗 | [Dusty rose JSK · $72](https://lolitafetch.com/products/dreamwhale-showa-dessert-window-retro-sweet-jsk-dress-set?variant=46934872588449) | Waist 74–84 cm. The dusty rose pinafore is a separate cut. |
+| [Miss Point · 圆点点小姐洋服社](https://lolitafetch.com/pages/chinese-lolita-brands/yuan-dian-dian-xiao-jie-yang-fu-she#series-24321) | Plaid Petal Bunny · 格子花瓣兔 JSK | [Red plaid JSK · $74](https://lolitafetch.com/products/old-school-lolita-plaid-jsk-dress-side-pockets?variant=46761170829473) | 99 cm long with two side pockets. The blouse is sold separately. |
 | [Umbra · 月之蚀](https://lolitafetch.com/pages/chinese-lolita-brands/umbra#series-33424) | Ghost Jellyfish · 幽灵水母 | [White OP · $75](https://lolitafetch.com/products/umbra-ghost-jellyfish-gothic-op-dress?variant=48029939990689) | Front 84 cm, back 121 cm. The veil headband is separate. |
 | [Infanta · 婴梵塔](https://lolitafetch.com/pages/chinese-lolita-brands/infanta#series-12686) | Poodle · 贵宾犬 | [Pink OP · $76](https://lolitafetch.com/products/polka-dot-old-school-lolita-dress-poodle-embroidery?variant=48166008881313) | Waist 70 cm. Look for the six embroidered poodles. |
-| [Dessert · 甜点师](https://lolitafetch.com/pages/chinese-lolita-brands/dessert#series-31999) | Raspberry Cake · 树莓蛋糕 | [OP full set · $78](https://lolitafetch.com/products/dessert-raspberry-cake-lolita-full-set-complete-coordinated?variant=46813690069153) | Waist 68–76 cm. The set includes the choker and waist bow. |
+| [Miss Point · 圆点点小姐洋服社](https://lolitafetch.com/pages/chinese-lolita-brands/yuan-dian-dian-xiao-jie-yang-fu-she#series-24311) | Plaid Petal Bunny · 格子花瓣兔 OP | [Red plaid OP · $76](https://lolitafetch.com/products/old-school-lolita-plaid-op-dress-petal-shaped-hem?variant=46761171517601) | 89 cm long with a 35 cm bodice and 15 cm sleeves. |
+| [Dessert · 甜点师](https://lolitafetch.com/pages/chinese-lolita-brands/dessert#series-31999) | Raspberry Cake · 树莓蛋糕 | [OP full set · $77](https://lolitafetch.com/products/dessert-raspberry-cake-lolita-full-set-complete-coordinated?variant=46813690069153) | Waist 68–76 cm. The set includes the choker and waist bow. |
+| [Miss Point · 圆点点小姐洋服社](https://lolitafetch.com/pages/chinese-lolita-brands/yuan-dian-dian-xiao-jie-yang-fu-she#series-20856) | Vintage Petal Rabbit · 花瓣兔 JSK | [Red JSK with bow brooch · $77](https://lolitafetch.com/products/cotton-old-school-lolita-jsk-dress-with-petal-shaped-hem?variant=46761172795553) | 99 cm long with a 39 cm bodice. Includes one fabric bow brooch. |
+| [Miss Point · 圆点点小姐洋服社](https://lolitafetch.com/pages/chinese-lolita-brands/yuan-dian-dian-xiao-jie-yang-fu-she#series-20857) | Vintage Petal Rabbit · 花瓣兔 OP | [Red OP only · $78](https://lolitafetch.com/products/old-school-lolita-op-cotton-dress-with-petal-shaped-hem?variant=46761174565025) | 89 cm long with a 35 cm bodice. Excludes the choker and headbow. |
 | [WF · WF原创设计](https://lolitafetch.com/pages/chinese-lolita-brands/wf#series-20634) | Toy Box · 玩具箱 | [Embroidered OP · $81](https://lolitafetch.com/products/wf-toy-box-printed-doll-jsk-pinafore-apron-options?variant=46910269784225) | Both OP rows give a 91 cm bust. Confirm the waist for your cut. |
-| [NyaNya · NyaNya 原创 Lolita 洋装](https://lolitafetch.com/pages/chinese-lolita-brands/nyanya#series-2471) | Madoka Magica · 鹿目圆 | [Madoka Kaname set · $224](https://lolitafetch.com/products/collaboration-lolita-dress-homura-akemi-madoka-kaname?variant=45167732883617) | The OP measures 74 cm at the waist. The recommended body waist is up to 71 cm. |
-| [Hinana Queena · HQ 幻祈](https://lolitafetch.com/pages/chinese-lolita-brands/hinanaqueena#series-29956) | Strawberry Party Wedding · 草莓派对 | [“White powder” JSK · $342](https://lolitafetch.com/products/spot-hinanaqueena-strawberry-party-gorgeous-flower-wedding?variant=45864132542625) | This option buys the JSK alone. Ask for measurements before ordering. |
+| [NyaNya · NyaNya 原创 Lolita 洋装](https://lolitafetch.com/pages/chinese-lolita-brands/nyanya#series-2471) | Madoka Magica · 鹿目圆 | [Madoka Kaname set · $223](https://lolitafetch.com/products/collaboration-lolita-dress-homura-akemi-madoka-kaname?variant=45167732883617) | The OP measures 74 cm at the waist. The recommended body waist is up to 71 cm. |
+| [Hinana Queena · HQ 幻祈](https://lolitafetch.com/pages/chinese-lolita-brands/hinanaqueena#series-29956) | Strawberry Party Wedding · 草莓派对 | [“White powder” JSK · $341](https://lolitafetch.com/products/spot-hinanaqueena-strawberry-party-gorgeous-flower-wedding?variant=45864132542625) | This option buys the JSK alone. Ask for measurements before ordering. |
 
 ## [How can I check the label and the exact dress?](https://vibelau.github.io/lolitafetch/#attribution)
 
@@ -264,12 +276,12 @@ US storefront prices in dollars on 29 December 2026, before shipping. Links open
 - Dress alone — [Pink JSK · $98](https://lolitafetch.com/products/lady-han-flower-rain-chinese-jsk-dress?variant=45843553648801)
 - Sets and separates — [Pink JSK + wrist cuffs · $122](https://lolitafetch.com/products/lady-han-flower-rain-chinese-jsk-dress?variant=45843554042017)
 
-### Harvest Wishes · Fan Hua Xin
+### Harvest Wishes · [Fan Hua Xin dresses and separates](https://lolitafetch.com/collections/fan-hua-xin)
 
 - Dress alone — [Red JSK · $51](https://lolitafetch.com/products/fan-hua-xin-harvest-wishes-red-qi-lolita-jsk-jacket?variant=48321873412257)
 - Sets and separates — [JSK + jacket · $88](https://lolitafetch.com/products/fan-hua-xin-harvest-wishes-red-qi-lolita-jsk-jacket?variant=48321873215649), [Jacket only · $37](https://lolitafetch.com/products/fan-hua-xin-harvest-wishes-red-qi-lolita-jsk-jacket?variant=48321873313953), [JSK + jacket, preorder · $80](https://lolitafetch.com/products/fan-hua-xin-harvest-wishes-red-qi-lolita-jsk-jacket?variant=48321873117345)
 
-### Orchid Garden · Fan Hua Xin
+### Orchid Garden · [Fan Hua Xin dresses and separates](https://lolitafetch.com/collections/fan-hua-xin)
 
 - Dress alone — [Dress · $116](https://lolitafetch.com/products/fan-hua-xin-orchid-garden-qi-lolita-outfit-options?variant=48321871839393)
 - Sets and separates — [Dress + apron · $167](https://lolitafetch.com/products/fan-hua-xin-orchid-garden-qi-lolita-outfit-options?variant=48321871741089), [Apron only · $51](https://lolitafetch.com/products/fan-hua-xin-orchid-garden-qi-lolita-outfit-options?variant=48321871937697)
@@ -619,7 +631,7 @@ Check the exact option, currency, destination and delivery terms. Verify stock a
 - [Bunny Ear Meteorite · shirt, shorts and long vest in M](https://lolitafetch.com/products/letters-from-unknown-star-bunny-ear-meteorite-embroidered-ouji-lolita-set-hooded-vest?variant=46884975739041)
 - [Lost Alice · black M · alternate listing](https://lolitafetch.com/products/immortal-ouji-lolita-tailcoat-checkered-panels-split-tail?variant=46961413980321)
 
-Reviewed 2026-12-29 UTC. Published by LolitaFetch, operated by Lolita Ltd. Contact support@lolitafetch.com.
+Reviewed 2026-12-30 UTC. Published by LolitaFetch, operated by Lolita Ltd. Contact support@lolitafetch.com.
 
 ## Maintaining this guide
 

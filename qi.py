@@ -65,6 +65,11 @@ def render(shop, site):
             brand = f'<a href="{source}" class="ref">Hanguliang <span lang="zh-Hans">韩菇凉</span></a>'
             md_brand = f"[Hanguliang 韩菇凉]({source})"
             record.update(original_name="韩菇凉", brand_source=source)
+        if label == "Fan Hua Xin":
+            url = shop + "/collections/fan-hua-xin"
+            brand = f'<a href="{url}" class="ref">{label} dresses and separates</a>'
+            md_brand = f"[{label} dresses and separates]({url})"
+            record.update(brand_source=url)
         html.append(f'<div><dt>{name}<small>{brand}</small></dt>')
         md.extend([f"### {name} · {md_brand}", ""])
         for dress, title in [(True, "Dress alone"), (False, "Sets and separates")]:

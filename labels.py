@@ -3,10 +3,20 @@ import csv
 import json
 from html import escape as esc
 
-DATE = '2026-12-29'
+DATE = '2026-12-30'
+PRIOR = 'dress-labels-2026-12-29.csv'
 TITLE = 'Which label is on this Lolita dress?'
-SUMMARY = ('LolitaFetch sells Chinese indie dresses by Infanta, Umbra and nine other labels in this guide. '
-           'Select a brand to see our archive or a piece to open the size M listing.')
+SUMMARY = ('Shop 12 Chinese indie labels at LolitaFetch. Choose a brand to see the Chinese release record '
+           'or a dress to open that exact size M option in English.')
+QUESTION = 'Is Plaid Petal Bunny the same as Plaid Petal Rabbit?'
+PETAL = ('Yes. Look for 格子 in the Chinese name 格子花瓣兔. Our archive lists it as Plaid Petal Rabbit '
+         'and our shop lists it as Plaid Petal Bunny. For solid red, look for 花瓣兔 (Vintage Petal Rabbit). '
+         'All four size M dresses measure 90 cm at the bust and 72 cm at the waist. '
+         'The jumper skirts (JSKs) are 99 cm long, 10 cm longer than the short-sleeved dresses (OPs).')
+HELP = [
+    ('Compare the four Miss Point dresses and matching accessories', 'https://lolitafetch.com/collections/miss-point-petal-rabbit'),
+    ('Ask about fabric and accessories in Chinese', 'https://lolitafetch.com/pages/chinese-lolita-dress-names'),
+]
 RECORDS = {
     'Macaron Dolly House': ('macaron_post', 'Compare the OP and JSK'),
     'Poodle': ('poodle_store', 'Check the conflicting release dates'),
@@ -15,20 +25,25 @@ RECORDS = {
 HOW = ('We matched the label and release on each listing to the Chinese name in our archive. '
        'For example, Infanta’s 马卡龙 comes as a one-piece dress (OP) and a jumper skirt (JSK). '
        'The yellow OP links to the dress. The archive link opens the OP record. '
-       'LolitaFetch is the retailer. These 15 selections credit the labels. We have no individual design credits for these dresses. '
+       'LolitaFetch is the retailer. We have no individual design credits for these dresses. '
        'An archive match alone cannot confirm a production run or authenticate a garment.')
-SCOPE = ('US prices before shipping on 29 December 2026. Check your size and the current price on the listing.')
+SCOPE = 'US prices before shipping on 30 December 2026. Check your size and the current price on the listing.'
 
 def render(root, out, site):
     rows = json.loads((root / f'labels-{DATE}.json').read_text())
-    assert len(rows) == len({row['url'] for row in rows}) == 15
-    assert len({row['brand'] for row in rows}) == len({row['archive'].split('#')[0] for row in rows}) == 11
-    assert len({row['archive'] for row in rows}) == 15
+    count = len(rows)
+    brands = len({row['brand'] for row in rows})
+    assert count == len({row['url'] for row in rows}) == len({row['archive'] for row in rows}) == 19
+    assert brands == len({row['archive'].split('#')[0] for row in rows}) == 12
+    assert (out / PRIOR).is_file()
     assert [row['usd'] for row in rows] == sorted(row['usd'] for row in rows)
     filename = f'dress-labels-{DATE}.csv'
     data = dict(url=site+'#dress-labels', retailer='LolitaFetch', market='US', currency='USD', size='M',
-                observed=DATE, current_offer=False, summary=SUMMARY, method=HOW, scope=SCOPE, csv=site+filename, options=rows)
-    md = [f"## [{TITLE}]({data['url']})", SUMMARY, HOW, SCOPE, f"[Check NyaNya and Infanta against published records]({site}#attribution)", f"[Meet the founder of Classical Puppets and compare dress options]({site}#record-classical)", f"[Download all 15 selections]({data['csv']})",
+                observed=DATE, current_offer=False, summary=SUMMARY, method=HOW, scope=SCOPE, csv=site+filename,
+                previous_csv=site+PRIOR, petal_question=QUESTION, petal_rabbit=PETAL, guides=[dict(title=t,url=u) for t,u in HELP], options=rows)
+    md = [f"## [{TITLE}]({data['url']})", SUMMARY, f"**{QUESTION}** {PETAL}", *[f"[{t}]({u})" for t,u in HELP],
+          HOW, SCOPE, f"[Check NyaNya and Infanta against published records]({site}#attribution)", f"[Meet the founder of Classical Puppets and compare dress options]({site}#record-classical)", f"[Download all {count} selections]({data['csv']})",
+          f"[Earlier prices for 15 options on 29 December 2026]({data['previous_csv']})",
           "| Brand and archive | Dress and archive search term | Size M option | Fit and contents |\n|---|---|---|---|"]
     cards = []
     with (out / filename).open('w', encoding='utf-8-sig', newline='') as stream:
@@ -52,17 +67,23 @@ def render(root, out, site):
     html = f'''<section class="wrap reference" id="dress-labels" aria-labelledby="labels-title">
   <p class="kicker">Dress finder</p>
   <h2 id="labels-title">{TITLE}</h2>
-  <p>{SUMMARY} <a class="ref" href="#attribution">Check NyaNya and Infanta against published records</a> <a class="ref" href="#record-classical">Meet the founder of Classical Puppets and compare dress options</a></p>
+  <p>{SUMMARY}</p>
+  <details id="label-petal"><summary>{QUESTION}</summary>
+    <p>{PETAL}</p>
+    <div class="price-links">{''.join(f'<a class="ref" href="{u}">{t}</a>' for t,u in HELP)}</div>
+  </details>
   <div id="label-tools" hidden>
     <label>Brand or dress<input type="search" id="label-query" placeholder="Try Ghost Jellyfish or 幽灵水母" autocomplete="off"></label>
     <label>Cut<select id="label-cut"><option value="">All cuts</option><option value="OP">One-piece (OP)</option><option value="JSK">Jumper skirt (JSK)</option><option>Pinafore</option></select></label>
     <label>Max USD<input type="number" min="0" step="0.01" inputmode="decimal" placeholder="Any" id="label-usd"></label>
     <button type="button" id="label-reset">Clear filters</button>
   </div>
-  <div class="label-summary"><span role="status" id="label-count">15 options · 11 brands</span><a class="ref" href="{filename}" download>Download all 15 (CSV)</a></div>
+  <div class="label-summary"><span role="status" id="label-count" tabindex="-1">{count} options · {brands} brands</span><button type="button" class="ref" id="label-example" hidden>Show four Miss Point dresses</button><a class="ref" href="{filename}" download>Download all {count} (CSV)</a></div>
   <p class="note">{SCOPE}</p>
   <div class="label-head" aria-hidden="true"><span>Brand archive</span><span>Dress &amp; search term</span><span>Size M · USD</span><span>Fit &amp; contents</span></div>
   <ul role="list" id="label-list">{''.join(cards)}</ul>
-  <details><summary>How we matched each dress to a label</summary><p>{HOW}</p></details>
+  <details><summary>How we matched each dress to a label</summary><p>{HOW}</p>
+    <div class="price-links"><a class="ref" href="#attribution">Check NyaNya and Infanta against published records</a><a class="ref" href="#record-classical">Meet the founder of Classical Puppets and compare dress options</a><a class="ref" href="{PRIOR}" download>Earlier prices for 15 options on 29 December 2026 (CSV)</a></div>
+  </details>
 </section>'''
     return data, html, '\n\n'.join(md)

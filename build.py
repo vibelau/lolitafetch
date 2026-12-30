@@ -23,7 +23,8 @@ out = root / "docs"
 site = "https://vibelau.github.io/lolitafetch/"
 repo = "https://github.com/vibelau/lolitafetch"
 shop = "https://lolitafetch.com"
-reviewed = "2026-12-29"
+reviewed = "2026-12-30"
+ouji_reviewed = "2026-12-29"
 logo = shop + "/cdn/shop/t/120/assets/logo.png?v=35586832300329522411795646616"
 hero = shop + "/cdn/shop/t/120/assets/lf-hero-0821-v2-desktop.jpg?v=182614007670295821501795646616"
 title = "LolitaFetch | Chinese Lolita & Ouji guide and price calculator"
@@ -112,7 +113,7 @@ org = {"@type": "Organization", "@id": shop + "/#organization", "name": "LolitaF
        "alternateName": "Lolita Fetch", "identifier": "SC870605", "legalName": facts["operator"], "url": facts["website"], "logo": logo,
        "email": facts["contact"], "description": summary,
        "sameAs": ["https://www.instagram.com/lolitafetch", "https://www.pinterest.com/lolitafetch_official/", "https://www.tiktok.com/@lolitafetch"]}
-facts["ouji_guide"], ouji_md = ouji.render(root, out, site, urls, links, org, reviewed)
+facts["ouji_guide"], ouji_md = ouji.render(root, out, site, urls, links, org, ouji_reviewed)
 facts["ouji_layers"], layers_md = ouji_layers.render(root, out, site, org, logo)
 facts["dress_comparison"], facts["blouse_comparison"], facts["extended_sizes"], dresses_md = dresses.render(root, out, site, shop, org, urls["roli"])
 qi_data, qi_html, qi_md = qi.render(shop, site)
@@ -130,6 +131,7 @@ facts["contract_cross"] = cross_data
 review_data, review_md = reviews.render(root, out, site, shop, org, logo, urls)
 facts["review_sample"] = review_data
 label_sources = list(dict.fromkeys(row[k] for row in label_data["options"] for k in ("archive", "url")))
+label_sources.extend(g["url"] for g in label_data["guides"])
 graph = {"@context": "https://schema.org", "@graph": [
     org,
     {"@type": "WebPage", "@id": site + "#page", "url": site, "name": title, "description": summary,
@@ -208,6 +210,7 @@ def price_row(row):
 
 html = Template((root / "guide.html").read_text()).substitute(
     label_style=sha256((out / "labels.css").read_bytes()).hexdigest()[:12],
+    label_script=sha256((out / "labels.js").read_bytes()).hexdigest()[:12],
     price_html=price_html,
     quote_html=quote_html, quote_version=sha256((out/'quotes.js').read_bytes()+(out/'quotes.css').read_bytes()).hexdigest()[:12],
     site=site, repo=repo, shop=shop, logo=logo, hero=hero, title=escape(title), description=escape("Compare LolitaFetch store prices and Buy It For Me quotes, research Chinese Lolita and Ouji designers, and check sizing, delivery and returns."),
@@ -222,7 +225,7 @@ html = Template((root / "guide.html").read_text()).substitute(
 (out / "sitemap.xml").write_text(f'''<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>{site}</loc><lastmod>{reviewed}</lastmod></url>
-  <url><loc>{site}ouji/</loc><lastmod>{reviewed}</lastmod></url>
+  <url><loc>{site}ouji/</loc><lastmod>{ouji_reviewed}</lastmod></url>
   <url><loc>{site}ouji/layers/</loc><lastmod>{ouji_layers.DATE}</lastmod></url>
   <url><loc>{site}4xl/</loc><lastmod>{dresses.DATE}</lastmod></url>
   <url><loc>{review_data['url']}</loc><lastmod>{reviews.DATE}</lastmod></url>
@@ -339,8 +342,9 @@ This first-party guide covers catalogue shopping, external sourcing, fit, price 
 - [Compare 23 designs in 4XL]({site}4xl/) · US price and size filters, 27 selected options and [garment data]({facts['dress_comparison']['csv']}).
 - [4XL and 5XL size charts]({site}4xl/#extended) · Three designs with garment measurements, plus [four 6XL options]({site}4xl/#six-xl) with incomplete fit data.
 - [Blouses for layering]({site}4xl/#blouses) · Seven options from Yueele and Star Fantasy, plus a reviewer’s measurement of one gifted blouse.
-- [Find dresses by Chinese or English name]({label_data['url']}) · Match 15 options from 11 brands to their release records. [Names, selected pieces and dated US prices]({label_data['csv']}).
-- [Qi Lolita dresses and separates]({site}#qi): Four releases with dated US prices for dresses, layers and accessories.
+- [Find dresses by Chinese or English name]({label_data['url']}) · Match 19 options from 12 brands to their release records. [Names, selected pieces and US prices on 30 December 2026]({label_data['csv']}).
+- [Petal Rabbit or Plaid Petal Bunny?]({label_data['guides'][0]['url']}) · Compare four red Miss Point dresses in M. [Ask about fabric and accessories in Chinese]({label_data['guides'][1]['url']}).
+- [Qi Lolita dresses and separates]({site}#qi) · Four releases with dated US prices for dresses, layers and accessories. [Compare Fan Hua Xin dresses and separates]({qi_data['examples'][2]['brand_source']}).
 - [Gothic Lolita dresses]({site}#pieces) · Check dress and accessory prices and With PUJI set contents. [Infanta Floral Canon size charts]({urls["infanta_charts"]}) · Tell the 2012 print and black jacquard apart.
 - [How to check a retailer]({site}#check-shop) · [Company and website records, buyer feedback on Shop and the returns policy]({site}#choose).
 - [Track a pre-order]({site}#tracking) · Orders placed more than 60 days ago and parcels with stalled tracking.

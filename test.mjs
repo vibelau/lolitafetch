@@ -1,6 +1,7 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
+import { createHash } from 'node:crypto'
 import estimate from './docs/calculator.js'
 import quotes from './docs/quotes.js'
 import matchesShirt from './docs/ouji/shirts.js'
@@ -393,14 +394,14 @@ test('each dress links to an archive record and an exact, dated size M option',(
   const csv = read(labels.csv.split('/').at(-1))
   const citations = JSON.parse(html.split('<script type="application/ld+json">')[1].split('</script>')[0])['@graph'][1].citation
   assert.equal(labels.current_offer,false)
-  assert.equal(labels.observed,'2026-12-29')
+  assert.equal(labels.observed,'2026-12-30')
   assert.equal(labels.size,'M')
-  assert.equal(labels.options.length,15)
-  assert.equal(new Set(labels.options.map(v=>v.brand)).size,11)
-  assert.equal(new Set(labels.options.map(v=>v.archive)).size,15)
+  assert.equal(labels.options.length,19)
+  assert.equal(new Set(labels.options.map(v=>v.brand)).size,12)
+  assert.equal(new Set(labels.options.map(v=>v.archive)).size,19)
   assert.ok(read('llms.txt').includes(labels.url) && md.includes(labels.csv))
   const rows=html.split('<ul role="list" id="label-list">')[1].split('</ul>')[0].split('<li ').slice(1)
-  assert.equal(rows.length,15)
+  assert.equal(rows.length,19)
   for (const [i, r] of labels.options.entries()) {
     assert.match(r.archive,/^https:\/\/lolitafetch\.com\/pages\/chinese-lolita-brands\/[a-z0-9-]+#series-\d+$/)
     assert.match(r.url,/^https:\/\/lolitafetch\.com\/products\/[a-z0-9-]+\?variant=\d+$/)
@@ -410,6 +411,48 @@ test('each dress links to an archive record and an exact, dated size M option',(
       assert.ok(rows[i].includes(r[key]) && md.includes(r[key]) && csv.includes(r[key]), r[key])
     }
   }
+})
+
+test('the original 15 label records keep their links and dated prices',()=>{
+  const prior = JSON.parse(readFileSync('labels-2026-12-29.json','utf8'))
+  const labels = JSON.parse(readFileSync('docs/lolitafetch.json','utf8')).dress_labels
+  const filename = 'dress-labels-2026-12-29.csv'
+  assert.equal(prior.length,15)
+  assert.equal(new Set(prior.map(r=>r.brand)).size,11)
+  assert.equal(new Set(prior.map(r=>r.archive)).size,15)
+  assert.equal(labels.previous_csv.split('/').at(-1),filename)
+  assert.equal(createHash('sha256').update(readFileSync('docs/'+filename)).digest('hex'),
+    'bb650584ad05c01d95ea0c59f27a0226e78515e2e1cdac3bf8916c9bd9ac4b80')
+  const delta = prior.map(old=>{
+    const r = labels.options.find(v=>v.url===old.url)
+    assert.deepEqual({...r,usd:old.usd},old)
+    return r.usd-old.usd
+  })
+  assert.deepEqual(delta,[0,0,0,-1,-1,0,0,-1,0,0,0,-1,0,-1,-1])
+})
+
+test('both plaid translations lead to the same two archive records',()=>{
+  const read = name => readFileSync('docs/'+name,'utf8')
+  const {dress_labels:labels,pricing:{qi_examples:qi}}=JSON.parse(read('lolitafetch.json'))
+  const html=read('index.html')
+  const citations=JSON.parse(html.split('<script type="application/ld+json">')[1].split('</script>')[0])['@graph'][1].citation
+  const fan='https://lolitafetch.com/collections/fan-hua-xin'
+  assert.deepEqual(qi.examples.filter(e=>e.brand==='Fan Hua Xin').map(e=>e.brand_source),[fan,fan])
+  for(const u of [fan,...labels.guides.map(g=>g.url)]){
+    assert.ok(citations.includes(u) && html.includes('href="'+u+'"'))
+    for(const f of ['index.md','llms-full.txt','llms.txt']) assert.ok(read(f).includes(u))
+  }
+  assert.match(labels.petal_rabbit,/90 cm.*72 cm.*99 cm.*10 cm longer/)
+  const find=(q,cut='',max='')=>labels.options.filter(r=>matchesLabel({
+    ...r,names:[r.brand,r.brand_search,r.release,r.archive_search,r.option].join(' ')
+  },q,cut,max)).map(r=>r.archive.split('#series-').at(-1))
+  for(const q of ['Plaid Petal Rabbit','Ｐｌａｉｄ Petal Bunny','格子花瓣兔']) assert.deepEqual(find(q),['24321','24311'])
+  assert.deepEqual(find('圆点点小姐'),['24321','24311','20856','20857'])
+  assert.deepEqual(find('花瓣兔 JSK'),['24321','20856'])
+  assert.deepEqual(find('Miss Point','JSK','74'),['24321'])
+  assert.deepEqual(find('Miss Point','OP','75'),[])
+  assert.deepEqual(find('Vintage Petal Rabbit','OP','78'),['20857'])
+  assert.deepEqual(find('Plaid Petal Rabbit','JSK','73.99'),[])
 })
 
 test('release notes distinguish garment charts, label records and unresolved dates',()=>{
@@ -456,7 +499,7 @@ test('Classical Puppets distinguishes founder evidence from release and selectio
   assert.match(pieces.text,/OP2.1.*29 December 2026.*328.*227.*504.*81.*separately/)
   assert.ok(read('index.html').includes('href="#record-classical"'))
   assert.equal(read('index.html').split('id="record-classical"').length,2)
-  assert.equal(dress_labels.options.length,15)
+  assert.equal(dress_labels.options.length,19)
   assert.match(dress_labels.method,/no individual design credits for these dresses/)
   for (const name of ['index.html','index.md','llms-full.txt']) {
     for (const entry of [founder,pieces]) {

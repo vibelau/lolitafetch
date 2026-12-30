@@ -4,7 +4,7 @@ function matchesLabel(row, query, cut, maximum) {
   if (maximum !== '' && row.usd > Number(maximum)) return false
   const normalize = s => s.normalize('NFKC').toLowerCase().replace(/[\s·-]+/gu, '')
   const words = query.trim().split(/\s+/u)
-  const names = normalize(row.names)
+  const names = normalize(row.names).replace('plaidpetalbunny','plaidpetalbunny plaidpetalrabbit')
   return words.every(word => names.includes(normalize(word)))
 }
 
@@ -29,16 +29,27 @@ if (typeof document !== 'undefined') {
     }
     field('count').textContent = !valid ? 'Enter a non-negative price with up to two decimal places.' :
       count ? count + (count === 1 ? ' option' : ' options') + ' · ' + brands.size + (brands.size === 1 ? ' brand' : ' brands') :
-      'No matches in these 15 examples. Try a shorter name or clear the filters.'
+      'No matches in these ' + rows.length + ' examples. Try a shorter name or clear the filters.'
     document.querySelector('.label-head').hidden = count === 0
   }
   field('tools').addEventListener('input', refresh)
   field('tools').addEventListener('change', refresh)
-  field('reset').addEventListener('click', () => {
-    for (const id of ['query','cut','usd']) field(id).value = ''
+  function show(query) {
+    field('query').value = query
+    for (const id of ['cut','usd']) field(id).value = ''
     refresh()
+  }
+  field('reset').addEventListener('click', () => {
+    show('')
     field('query').focus()
   })
+  field('example').addEventListener('click', () => {
+    show('Miss Point')
+    field('petal').open = true
+    field('count').focus({preventScroll:true})
+    field('count').scrollIntoView({block:'start'})
+  })
+  field('example').hidden = false
   window.addEventListener('pageshow', refresh)
   refresh()
   field('tools').hidden = false
