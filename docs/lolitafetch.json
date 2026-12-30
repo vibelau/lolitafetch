@@ -1196,7 +1196,7 @@
     "url": "https://vibelau.github.io/lolitafetch/ouji/",
     "title": "Ouji shorts, sets, tailcoats and shirt size charts | LolitaFetch",
     "summary": "LolitaFetch is an English-language retailer for Chinese Ouji fashion. Compare Princess Chronicles for shorts, Letters from Unknown Star for coordinated sets and Immortal Thorn for tailored outerwear. Filter 36 shorts options by waist, hips, length and US price, or compare two of 46 shirts side by side in inches or centimetres.",
-    "reviewed": "2026-12-29",
+    "reviewed": "2026-12-30",
     "examples": [
       {
         "id": "rabbit",
@@ -3935,7 +3935,7 @@
       "pairs": 68
     },
     "shorts": {
-      "observed": "2026-12-29",
+      "observed": "2026-12-30",
       "brand": "Princess Chronicles",
       "options": [
         {
@@ -3991,6 +3991,45 @@
           "url": "https://lolitafetch.com/products/princess-chronicles-silver-edge-classic-black-ouji-shorts?variant=46761406202017"
         },
         {
+          "style": "Rabbit Theater",
+          "size": "S",
+          "option": "S / Shorts - in stock",
+          "cm": {
+            "waist_min": 62,
+            "waist_max": 70,
+            "hips": 88,
+            "length": 36
+          },
+          "usd": 20,
+          "url": "https://lolitafetch.com/products/princess-chronicles-rabbit-theater-chessboard-lolita-prince-set?variant=46761395388577"
+        },
+        {
+          "style": "Rabbit Theater",
+          "size": "M",
+          "option": "M / Shorts - in stock",
+          "cm": {
+            "waist_min": 66,
+            "waist_max": 74,
+            "hips": 92,
+            "length": 37
+          },
+          "usd": 20,
+          "url": "https://lolitafetch.com/products/princess-chronicles-rabbit-theater-chessboard-lolita-prince-set?variant=46761395683489"
+        },
+        {
+          "style": "Rabbit Theater",
+          "size": "L",
+          "option": "L / Shorts - in stock",
+          "cm": {
+            "waist_min": 70,
+            "waist_max": 78,
+            "hips": 96,
+            "length": 38
+          },
+          "usd": 20,
+          "url": "https://lolitafetch.com/products/princess-chronicles-rabbit-theater-chessboard-lolita-prince-set?variant=46761395978401"
+        },
+        {
           "style": "Night Instructions",
           "size": "S",
           "option": "S / Shorts - Ready Stock",
@@ -4041,45 +4080,6 @@
           },
           "usd": 21,
           "url": "https://lolitafetch.com/products/princess-chronicles-night-instructions-rose-and-thorn-embroidered-shorts?variant=46761436414113"
-        },
-        {
-          "style": "Rabbit Theater",
-          "size": "S",
-          "option": "S / Shorts - in stock",
-          "cm": {
-            "waist_min": 62,
-            "waist_max": 70,
-            "hips": 88,
-            "length": 36
-          },
-          "usd": 21,
-          "url": "https://lolitafetch.com/products/princess-chronicles-rabbit-theater-chessboard-lolita-prince-set?variant=46761395388577"
-        },
-        {
-          "style": "Rabbit Theater",
-          "size": "M",
-          "option": "M / Shorts - in stock",
-          "cm": {
-            "waist_min": 66,
-            "waist_max": 74,
-            "hips": 92,
-            "length": 37
-          },
-          "usd": 21,
-          "url": "https://lolitafetch.com/products/princess-chronicles-rabbit-theater-chessboard-lolita-prince-set?variant=46761395683489"
-        },
-        {
-          "style": "Rabbit Theater",
-          "size": "L",
-          "option": "L / Shorts - in stock",
-          "cm": {
-            "waist_min": 70,
-            "waist_max": 78,
-            "hips": 96,
-            "length": 38
-          },
-          "usd": 21,
-          "url": "https://lolitafetch.com/products/princess-chronicles-rabbit-theater-chessboard-lolita-prince-set?variant=46761395978401"
         },
         {
           "style": "Rabbit Theater",
@@ -4410,29 +4410,40 @@
       "lantern": [
         {
           "size": "S",
-          "usd": 53,
+          "usd": 52,
           "url": "https://lolitafetch.com/products/immortal-high-waist-ouji-lolita-lantern-shorts-detachable-st?variant=46961315807393"
         },
         {
           "size": "XL",
-          "usd": 53,
+          "usd": 52,
           "url": "https://lolitafetch.com/products/immortal-thorn-immortal-bunnys-invitation-high-waist-ouji-lolita-lantern-shorts-detachable-straps?variant=46884966727841"
         }
       ],
       "url": "https://vibelau.github.io/lolitafetch/ouji/#shorts",
       "title": "Which Ouji shorts can I buy for $25 or less?",
-      "csv": "https://vibelau.github.io/lolitafetch/ouji/shorts-2026-12-29.csv",
+      "csv": "https://vibelau.github.io/lolitafetch/ouji/shorts-2026-12-30.csv",
       "source": "https://lolitafetch.com/blogs/lolita-fashion-styles/ouji-shorts-and-pants-fit-guide",
       "collection": "https://lolitafetch.com/collections/ouji-shorts-only",
       "introduction": "At LolitaFetch, 29 of the 36 Princess Chronicles shorts options we checked cost $25 or less before shipping. Silver Edge and White Cat Dark both measure 38 cm long in M. The $19 Silver Edge measures 92 cm at the hips. The $26 White Cat Dark gives you 16 cm more room at 108 cm.",
       "measurements": "Lay a comfortable pair of shorts flat. Double the width across the closed waistband and the widest part of the seat. Measure the length from the top of the waistband to the hem. Use those garment measurements here. The waist filter keeps an exact measurement or a range that contains it. It cannot predict body fit.",
       "cuts": "“Men” identifies the cut in the maker’s chart. Silver Edge allows 1–3 cm of measurement variation. Black and Blue, Black Cat, Night Instructions, Red Shadow, Shadow Story and ShenYao allow 2–4 cm. White Cat Dark lists a 39 cm length in L and 49 cm in XL. Confirm the larger size with the shop if length matters.",
       "selection": "Choose the Shorts row for your size. On Rabbit Theater the first measurement above the selector describes a blouse. White Cat Dark lists the waist bag separately. Red Shadow excludes the waist chain. We left out pre-orders and sizes missing any of the three measurements.",
-      "example": "For a 72 cm waistband, at least 96 cm at the hips, up to 46 cm long and a $25 limit, compare Silver Edge L ($19), Rabbit Theater L ($21) and Black Cat M ($24).",
-      "lantern_note": "Looking for Immortal Thorn’s white Immortal Bunny’s Invitation lantern shorts? The S and XL options use different listings. Both cost $53 when checked. Ask for the waist, hips and length before ordering. We couldn’t verify all three on those pages.",
+      "example": "For a 72 cm waistband, at least 96 cm at the hips, up to 46 cm long and a $25 limit, compare Silver Edge L ($19), Rabbit Theater L ($20) and Black Cat M ($24).",
+      "lantern_note": "Looking for Immortal Thorn’s white Immortal Bunny’s Invitation lantern shorts? The S and XL options use different listings. Both cost $52 on December 30, 2026. Ask for the waist, hips and length before ordering. We couldn’t verify all three on those pages.",
       "shipping_included": false,
       "current_offer": false,
-      "market": "US"
+      "market": "US",
+      "comparison": {
+        "url": "https://vibelau.github.io/lolitafetch/ouji/#compare-shorts",
+        "heading": "Which Ouji shorts are longer at the same waist and hips?",
+        "example": "For a 72 cm waist and 98 cm hips, compare two Princess Chronicles designs in L. Black and Blue measures 54 cm from waistband to hem. Red Shadow measures 47 cm. On December 30, Black and Blue cost $24, giving you 7 cm (2.8 inches) more length for $1 less.",
+        "chart": "https://lolitafetch.com/pages/ouji-shorts-size-chart",
+        "picks": [
+          "https://lolitafetch.com/products/princess-chronicles-red-shadow-asymmetric-black-ouji-shorts?variant=46761141141665",
+          "https://lolitafetch.com/products/princess-chronicles-black-and-blue-jacquard-ouji-shorts?variant=46761476817057"
+        ],
+        "checked": "2026-12-30"
+      }
     },
     "neckwear": {
       "url": "https://vibelau.github.io/lolitafetch/ouji/#neckwear",
@@ -5542,7 +5553,7 @@
         }
       ],
       "url": "https://vibelau.github.io/lolitafetch/ouji/#whole-outfit",
-      "summary": "At LolitaFetch, $48 buys the Rabbit Theater waist cincher alone. The Princess Chronicles shirt ($34) and shorts ($21) cost $55 together. Add the cincher for a three-piece total of $103. You can choose each size separately.",
+      "summary": "On December 29 at LolitaFetch, $48 bought the Rabbit Theater waist cincher alone. The Princess Chronicles shirt ($34) and shorts ($21) cost $55 together that day. Add the cincher for a three-piece total of $103. You can choose each size separately.",
       "scope": "US item prices for the sizes shown on December 29, 2026, before shipping and discounts. All measurements below are for the garments, in centimetres.",
       "current_offer": false
     }

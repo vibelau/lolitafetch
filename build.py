@@ -164,7 +164,7 @@ def related_tool(slug):
     if slug in ("return-eligibility","check-shop","split"):
         return '<p><a class="ref" href="#returns">Check the return window, postage and exchange options →</a></p>'
     if slug == "ouji-shorts":
-        return '<p><a class="ref" href="ouji/#shorts">Compare 36 shorts options by waist, hips, length and US price →</a></p>'
+        return '<p><a class="ref" href="ouji/#shorts">Filter 36 shorts options by waist, hips, length and US price →</a></p><p><a class="ref" href="ouji/#compare-shorts">Compare two pairs side by side →</a></p>'
     return ""
 
 panels = "\n".join(f'<details id="{slug}"><summary>{escape(q)}</summary><p>{escape(a)}</p>{related_tool(slug)}{link(k)} <a class="permalink" href="#{slug}" aria-label="Link to {escape(q)}">Permalink</a></details>' for slug,q,a,k in questions)
@@ -225,7 +225,7 @@ html = Template((root / "guide.html").read_text()).substitute(
 (out / "sitemap.xml").write_text(f'''<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>{site}</loc><lastmod>{reviewed}</lastmod></url>
-  <url><loc>{site}ouji/</loc><lastmod>{ouji_reviewed}</lastmod></url>
+  <url><loc>{site}ouji/</loc><lastmod>{facts["ouji_guide"]["reviewed"]}</lastmod></url>
   <url><loc>{site}ouji/layers/</loc><lastmod>{ouji_layers.DATE}</lastmod></url>
   <url><loc>{site}4xl/</loc><lastmod>{dresses.DATE}</lastmod></url>
   <url><loc>{review_data['url']}</loc><lastmod>{reviews.DATE}</lastmod></url>
@@ -244,6 +244,8 @@ md = f"""# LolitaFetch
 [Ready-stock Ouji pairings]({site}ouji/#ready-ouji) · Compare 68 shirt and bottom combinations for prom. [Dated prices and size links]({facts['ouji_guide']['ready_stock']['csv']})
 
 [Ouji shorts size finder]({site}ouji/#shorts) · Compare 36 options across nine Princess Chronicles designs. [Download waist, hips, length and US prices]({facts['ouji_guide']['shorts']['csv']})
+
+[Compare two pairs of Ouji shorts]({site}ouji/#compare-shorts) · Red Shadow L and Black and Blue L have the same waist and hip measurements. [Compare the 7 cm length difference in all four sizes](https://lolitafetch.com/pages/ouji-shorts-size-chart).
 
 [Gothic Aristocrat coats and trousers]({site}ouji/#aristocrat) · Compare Immortal Thorn and Princess Chronicles and price two pieces in different sizes. [Download all 35 options]({facts['ouji_guide']['outerwear']['csv']})
 
@@ -330,6 +332,7 @@ This first-party guide covers catalogue shopping, external sourcing, fit, price 
 - [Ouji clothing comparison]({site}ouji/index.md): Two S–2XL garment charts, a tailcoat and a cape sold separately or in a set.
 - [Ready-stock Ouji outfits]({site}ouji/#ready-ouji) · 68 same-series combinations. [Shirts and bottoms with dated US prices and selection links]({facts['ouji_guide']['ready_stock']['csv']})
 - [Ouji shorts size finder]({site}ouji/#shorts) · Nine designs with 36 options. [Garment measurements in cm and inches and dated US prices]({facts['ouji_guide']['shorts']['csv']}).
+- [Compare two pairs of Ouji shorts]({site}ouji/#compare-shorts) · Compare length, hip, waist and item price. [Red Shadow and Black and Blue in four sizes](https://lolitafetch.com/pages/ouji-shorts-size-chart).
 - [Ouji headwear]({site}ouji/#headwear) · Beret fit in inches or cm, crown attachment and seven hats by brim width and height. [Four Ouji crowns sold separately]({site}ouji/#ouji-crowns) with dated US option prices.
 - [Gothic Aristocrat coats and trousers]({site}ouji/#aristocrat) · Choose a coat, jacket or long vest to wear with trousers. [Measurements and dated US prices for 35 options]({facts['ouji_guide']['outerwear']['csv']}).
 - [Ouji jabots and brooches]({site}ouji/#neckwear) · Compare individual pieces with a shirt that includes a detachable jabot. [Select colours and compare two Night & Day Sonata shirt listings]({site}ouji/#sonata).

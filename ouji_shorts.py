@@ -7,7 +7,7 @@ from urllib.parse import urlsplit
 
 from ouji_shirts import inches
 
-DATE = "2026-12-29"
+DATE = "2026-12-30"
 TITLE = "Which Ouji shorts can I buy for $25 or less?"
 LEAD = ("At LolitaFetch, 29 of the 36 Princess Chronicles shorts options we checked cost $25 or less "
         "before shipping. Silver Edge and White Cat Dark both measure 38 cm long in M. "
@@ -22,14 +22,32 @@ CHECK = ("Choose the Shorts row for your size. On Rabbit Theater the first measu
          "a blouse. White Cat Dark lists the waist bag separately. Red Shadow excludes the waist chain. "
          "We left out pre-orders and sizes missing any of the three measurements.")
 LANTERN = ("Looking for Immortal Thorn’s white Immortal Bunny’s Invitation lantern shorts? "
-           "The S and XL options use different listings. Both cost $53 when checked. "
+           "The S and XL options use different listings. Both cost $52 on December 30, 2026. "
            "Ask for the waist, hips and length before ordering. We couldn’t verify all three on those pages.")
 SAMPLE = ("For a 72 cm waistband, at least 96 cm at the hips, up to 46 cm long and a $25 limit, "
-          "compare Silver Edge L ($19), Rabbit Theater L ($21) and Black Cat M ($24).")
+          "compare Silver Edge L ($19), Rabbit Theater L ($20) and Black Cat M ($24).")
 FIELDS = ("waist_min", "waist_max", "hips", "length")
 STORE = "https://lolitafetch.com"
 GUIDE = STORE + "/blogs/lolita-fashion-styles/ouji-shorts-and-pants-fit-guide"
 COLLECTION = STORE + "/collections/ouji-shorts-only"
+SIZE_GUIDE = STORE + "/pages/ouji-shorts-size-chart"
+PAIR_TITLE = "Which Ouji shorts are longer at the same waist and hips?"
+PAIR_TEXT = ("For a 72 cm waist and 98 cm hips, compare two Princess Chronicles designs in L. "
+             "Black and Blue measures 54 cm from waistband to hem. Red Shadow measures 47 cm. "
+             "On December 30, Black and Blue cost $24, giving you 7 cm (2.8 inches) more length for $1 less.")
+
+def compare(rows, base):
+    choices = []
+    for style, length, price in [("Red Shadow", 47, 25),("Black and Blue", 54, 24)]:
+        r, = [r for r in rows if r['style']==style and r['size']=='L']
+        assert r['cm']==dict(waist_min=72,waist_max=72,hips=98,length=length) and r['usd']==price
+        choices.append(r)
+    for size in ('S','M','L','XL (Men)'):
+        a,b = [next(r['cm'] for r in rows if r['style']==style and r['size']==size)
+               for style in ('Red Shadow','Black and Blue')]
+        assert dict(a,length=a["length"]+7)==b
+    return dict(url=base+"#compare-shorts", heading=PAIR_TITLE, example=PAIR_TEXT, chart=SIZE_GUIDE,
+                picks=[r['url'] for r in choices], checked="2026-12-30")
 
 def render(root, folder, base):
     data = json.loads((root / f"shorts-{DATE}.json").read_text())
@@ -39,7 +57,7 @@ def render(root, folder, base):
     assert len({r["url"] for r in rows + lights}) == 38
     assert len(rows) == 36 and len({r["style"] for r in rows}) == 9
     assert sum(r["usd"] <= 25 for r in rows) == 29
-    assert [(r["size"],r["usd"]) for r in lights] == [("S",53),("XL",53)]
+    assert [(r["size"],r["usd"]) for r in lights] == [("S",52),("XL",52)]
     for r in rows + lights:
         parsed = urlsplit(r["url"])
         assert parsed.scheme == "https" and parsed.netloc == "lolitafetch.com" and parsed.path.startswith("/products/")
@@ -47,9 +65,13 @@ def render(root, folder, base):
     file = f"shorts-{DATE}.csv"
     data.update(url=base+"#shorts", title=TITLE, csv=base+file, source=GUIDE, collection=COLLECTION,
                 introduction=LEAD, measurements=HOW, cuts=CUT, selection=CHECK, example=SAMPLE,
-                lantern_note=LANTERN, shipping_included=False, current_offer=False, market="US")
+                lantern_note=LANTERN, shipping_included=False, current_offer=False, market="US",
+                comparison=compare(rows,base))
+    pair = data["comparison"]
     md = [f'## [{TITLE}]({data["url"]})', "", LEAD, "", SAMPLE, "", HOW, "", CUT, "", CHECK, "",
           f"US item prices checked {DATE}. [Download the size chart and US prices]({base+file})", "",
+          "Rabbit Theater shorts in S, M and L went from $21 on December 29 to $20 on December 30. "
+          f"[Earlier price table]({base}shorts-2026-12-29.csv)", "",
           "| Princess Chronicles shorts · size and cut | Waist cm / in | Hips cm / in | Length cm / in | USD |",
           "| --- | ---: | ---: | ---: | ---: |"]
     table = []
@@ -79,7 +101,13 @@ def render(root, folder, base):
                          f'<td><span aria-hidden="true">USD</span><b>${usd}</b></td></tr>')
     md.extend(["",LANTERN,""," · ".join(f'[White {r["size"]}]({r["url"]})' for r in lights),"",
                f"[Shorts collection]({COLLECTION}) · [Compare shorts and trousers]({GUIDE})"])
+    md.extend(["",f'## [{PAIR_TITLE}]({pair["url"]})',"",PAIR_TEXT,"",
+               f'[Red Shadow L ($25)]({pair["picks"][0]}) · [Black and Blue L ($24)]({pair["picks"][1]})',
+               "US item prices for this pair checked on 30 December 2026, excluding shipping.",
+               f"[Compare the two lengths in S through XL]({SIZE_GUIDE}) · "
+               f"[Three cuts with 96 cm hips]({SIZE_GUIDE}#hip-96) · [Two XL cuts]({SIZE_GUIDE}#more-room)"])
     view = Template((root/"shorts.html").read_text()).substitute(
+        pair_title=PAIR_TITLE, pair_text=PAIR_TEXT, guide=SIZE_GUIDE, first=pair["picks"][0], second=pair["picks"][1],
         title=TITLE, lead=LEAD, how=HOW, cut=CUT, selection=CHECK, sample=SAMPLE, lantern=LANTERN, file=file,
         small=lights[0]["url"], xl=lights[1]["url"], chart="\n".join(table), collection=COLLECTION, source=GUIDE)
     return data, view, "\n".join(md)

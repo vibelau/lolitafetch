@@ -331,6 +331,58 @@ test('shorts data and size-specific links agree across the static table, CSV, JS
   }
 })
 
+test('two-pair comparison keeps every selector tied to its individual USD offer and chart',()=>{
+  const read = name=>readFileSync('docs/'+name,'utf8')
+  const guide = JSON.parse(read('lolitafetch.json')).ouji_guide
+  const {shorts} = guide
+  const html = read('ouji/index.html')
+  const example = html.split('id="compare-shorts"')[1].split('</section>')[0]
+  const rows = shorts.options.map(r=>({...r,...r.cm}))
+  const pair = shorts.comparison
+  assert.equal(shorts.observed,'2026-12-30')
+  assert.equal(pair.url,guide.url+'#compare-shorts')
+  assert.ok(example.includes(pair.example) && read('ouji/index.md').includes(pair.example))
+  assert.ok(read('llms.txt').includes(pair.url) && read('index.html').includes('ouji/#compare-shorts'))
+  assert.ok(read('sitemap.xml').includes('<loc>'+guide.url+'</loc><lastmod>'+shorts.observed+'</lastmod>'))
+  for (const suffix of ['','#more-room','#hip-96'])assert.ok(example.includes('href="'+pair.chart+suffix+'"'))
+  const picks = pair.picks.map(url=>rows.find(r=>r.url===url))
+  assert.ok(picks.every(r=>example.includes('href="'+r.url+'"')))
+  const sample=matchesShorts.compare(...picks,'cm')
+  assert.deepEqual(sample.columns,[['72','98','47','$25'],['72','98','54','$24']])
+  assert.match(sample.text,/7 cm longer and costs \$1 less/)
+  assert.match(matchesShorts.compare(picks[1],picks[0],'in').text,/2.8 in shorter and costs \$1 more/)
+  for (const a of rows) for (const b of rows) for (const unit of ['cm','in']) {
+    const res = matchesShorts.compare(a,b,unit)
+    const measure = n=>unit==='cm'?String(n):(n/2.54).toFixed(1)
+    for(const [i,p] of [a,b].entries()){
+      const waist=p.waist_min===p.waist_max?measure(p.waist_min):measure(p.waist_min)+'–'+measure(p.waist_max)
+      assert.deepEqual(res.columns[i],[waist,measure(p.hips),measure(p.length),'$'+p.usd])
+    }
+    if (a===b) assert.match(res.text,/same option/)
+    else {
+      assert.ok(res.text.includes(a.length===b.length?'same length':a.length>b.length?'shorter':'longer'))
+      assert.ok(res.text.includes(a.usd===b.usd?'costs the same':a.usd>b.usd?'less':'more'))
+      assert.equal(res.text.includes('same waist and hip'),a.waist_min===b.waist_min&&a.waist_max===b.waist_max&&a.hips===b.hips)
+    }
+  }
+})
+
+test('both dated shorts files remain available with the same option URLs and their original prices',()=>{
+  const previous=JSON.parse(readFileSync('shorts-2026-12-29.json','utf8'))
+  const now=JSON.parse(readFileSync('shorts-2026-12-30.json','utf8'))
+  const original=[...previous.options,...previous.lantern]
+  const current=[...now.options,...now.lantern]
+  for(const r of original) {
+    const later=current.find(p=>p.url===r.url)
+    const updated=r.style==='Rabbit Theater'&&['S','M','L'].includes(r.size)||!r.style
+    assert.deepEqual(later,{...r,usd:r.usd-Number(updated)})
+  }
+  for(const d of [previous,now]) {
+    const csv=readFileSync('docs/ouji/shorts-'+d.observed+'.csv','utf8')
+    for(const r of d.options)assert.ok(csv.includes(','+r.usd+','+r.url+'\n'))
+  }
+})
+
 test('shorts filters handle exact waists, ranges, cuts, length and price inclusively',()=>{
   const {shorts} = JSON.parse(readFileSync('docs/lolitafetch.json','utf8')).ouji_guide
   const rows = shorts.options.map(r=>({...r,...r.cm}))
@@ -342,7 +394,7 @@ test('shorts filters handle exact waists, ranges, cuts, length and price inclusi
   assert.equal(selected({size:'2XL'}).length,1)
   assert.equal(selected({hips:'116',usd:'25'}).length,0)
   assert.deepEqual(selected({waist:'72',hips:'96',length:'46',usd:'25'}).map(r=>[r.style,r.size,r.usd]),
-    [['Silver Edge','L',19],['Rabbit Theater','L',21],['Black Cat','M',24]])
+    [['Silver Edge','L',19],['Rabbit Theater','L',20],['Black Cat','M',24]])
   for (const r of rows) {
     for(let n=61;n<=89;n++) assert.equal(matchesShorts(r,{waist:String(n)}),n>=r.waist_min && n<=r.waist_max)
     assert.ok(matchesShorts(r,{hips:r.hips,length:r.length,usd:r.usd}))

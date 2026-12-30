@@ -133,13 +133,14 @@ def render(root, out, site, urls, links, org, reviewed):
     data["mix_sizes"] = mix
     data["ready_stock"] = ready
     data["shorts"] = shorts
+    data["reviewed"] = max(reviewed, shorts["observed"])
     data["neckwear"] = neckwear
     data["sonata"] = sonata
     data["outerwear"] = layers
     data["outfit_choices"] = outfits
     data["questions"].extend(neck_questions)
     sources = [o["url"] for e in entries for o in e["options"]]
-    sources.extend([shorts["source"], shorts["collection"]])
+    sources.extend([shorts["source"], shorts["collection"], shorts["comparison"]["chart"]])
     sources.extend(o["url"] for o in shorts["options"] + shorts["lantern"])
     sources.append(sets["source"])
     sources.extend([ready['source'],ready['shipping'],ready['faq']])
@@ -162,7 +163,7 @@ def render(root, out, site, urls, links, org, reviewed):
     ld = {"@context":"https://schema.org","@graph":[org,
           {"@type":"Article","headline":title,"url":base,"@id":base+"#guide","inLanguage":"en",
            "description":intro,"author":{"@id":org["@id"]},"publisher":{"@id":org["@id"]},
-           "dateModified":reviewed,"datePublished":"2026-12-27","isPartOf":{"@id":site+"#page"},
+           "dateModified":data["reviewed"],"datePublished":"2026-12-27","isPartOf":{"@id":site+"#page"},
            "image":[org["url"]+"cdn/shop/files/"+p["photo"]+"&width=720" for p in pieces]+hat_images,
            "citation":list(dict.fromkeys(sources)), "hasPart":[{"@id":part["url"]} for part in (shirts,shorts,layers,sets,ready)]},
           {"@type":"Dataset", "@id":shirts["url"], "url":shirts["url"],
@@ -210,6 +211,7 @@ def render(root, out, site, urls, links, org, reviewed):
     page = Template((root/"ouji.html").read_text()).substitute(
         title=title, base=base, logo=org["logo"], description=intro, cover=escape(ld["@graph"][1]["image"][0]),
         shirt_version=sha256((folder/"shirts.js").read_bytes()+(folder/"shirts.css").read_bytes()).hexdigest()[:12],
+        short_version=sha256((folder/"shorts.js").read_bytes()).hexdigest()[:12],
         schema=json.dumps(ld,ensure_ascii=False,indent=2), cards="".join(cards), notes=notes,
         collection=urls["ouji_store"], reviewed=reviewed, headwear=headwear, shirts=shirt_html, sets=set_html, shorts=short_html,
         ready=ready_html, ready_version=sha256((folder/"ready.js").read_bytes()+(folder/"ready.css").read_bytes()).hexdigest()[:12],
@@ -217,6 +219,6 @@ def render(root, out, site, urls, links, org, reviewed):
         sonata=sonata_html, sonata_version=sha256((folder/"sonata.js").read_bytes()+(folder/"sonata.css").read_bytes()).hexdigest()[:12],
         outerwear=layer_html, outfits=outfit_html)
     (folder/"index.html").write_text(page)
-    md = f"# {title}\n\n> {intro}\n\n" + "\n\n".join(markdown) + f"\n\nChecked {reviewed}. [Ouji collection]({urls['ouji_store']}) · [LolitaFetch guide]({site})\n"
+    md = f"# {title}\n\n> {intro}\n\n" + "\n\n".join(markdown) + f"\n\nListings checked {reviewed}. Shorts rechecked {shorts['observed']}. [Ouji collection]({urls['ouji_store']}) · [LolitaFetch guide]({site})\n"
     (folder/"index.md").write_text(md)
     return data, md

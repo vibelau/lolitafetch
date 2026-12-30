@@ -7,7 +7,26 @@ function matchesShorts(row, filters) {
     (!filters.usd || row.usd <= +filters.usd)
 }
 
-if (typeof module !== 'undefined') module.exports = matchesShorts
+// Compare garment dimensions. A range is never converted to a midpoint.
+function compareShorts(a,b,unit) {
+  const measure = value => unit === 'in' ? (value/2.54).toFixed(1) : String(value)
+  const column = row => [
+    [...new Set([row.waist_min,row.waist_max])].map(measure).join('–'),
+    measure(row.hips),measure(row.length),'$'+row.usd
+  ]
+  const delta = b.length - a.length
+  const price = b.usd - a.usd
+  const same = a.waist_min===b.waist_min && a.waist_max===b.waist_max && a.hips===b.hips
+  const length = delta ? 'is '+measure(Math.abs(delta))+' '+unit+(delta>0?' longer':' shorter') : 'is the same length'
+  const cost = price ? 'costs $'+Math.abs(price)+(price>0?' more':' less') : 'costs the same'
+  const text = a.url===b.url ? 'Both columns show the same option. Choose another size or design.' :
+    'The second pair '+length+' and '+cost+'.'+(same?' Both pairs have the same waist and hip measurements.':'')
+  return {columns:[column(a),column(b)],text}
+}
+if (typeof module !== 'undefined') {
+  module.exports = matchesShorts
+  module.exports.compare = compareShorts
+}
 if (typeof document !== 'undefined') {
   const field = key => document.getElementById('short-'+key)
   const rows = Array.from(field('chart').tBodies[0].rows, tr => {
@@ -55,4 +74,34 @@ if (typeof document !== 'undefined') {
   field('clear').addEventListener('click',()=>choose({}))
   update()
   field('controls').hidden = false
+  const chooser = field('pair-controls')
+  if (chooser) {
+    const table = field('pair-chart')
+    const picks = [field('a'),field('b')]
+    const links = [...table.querySelectorAll('thead a')]
+    const options = rows.map(row=>{
+      const link = row.tr.querySelector('th a')
+      return {...row,url:link.href,label:link.textContent.replace(/\s*↗$/,'')}
+    }).sort((a,b)=>a.label.split(' · ')[0].localeCompare(b.label.split(' · ')[0],'en'))
+    const byUrl = new Map(options.map(o=>[o.url,o]))
+    picks.forEach((select,i)=>{
+      for(const o of options) select.add(new Option(o.label+' · $'+o.usd,o.url))
+      select.value=links[i].href
+    })
+    function compare() {
+      const pair=picks.map(p=>byUrl.get(p.value))
+      const unit=field('pair-unit').value
+      const result=compareShorts(...pair,unit)
+      field('pair-units').textContent=unit==='cm'?'cm':'inches (rounded to 0.1 in)'
+      field('pair-result').textContent=result.text
+      pair.forEach((o,i)=>{
+        links[i].textContent=o.label+' ↗'
+        links[i].href=o.url
+        result.columns[i].forEach((v,j)=>{table.tBodies[0].rows[j].cells[i+1].textContent=v})
+      })
+    }
+    chooser.addEventListener('change',compare)
+    compare()
+    chooser.hidden=false
+  }
 }

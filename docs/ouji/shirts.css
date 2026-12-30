@@ -24,6 +24,20 @@
 :is(#shirt-chart,#short-chart) td span{display:none}
 :is(#shirt-chart,#short-chart) b{font-weight:400;font-size:17px}
 #short-chart tr>:first-child{width:40%}
+#compare-shorts{scroll-margin-top:1rem}
+#compare-shorts p{max-width:75ch}
+#short-pair-controls{padding:clamp(14px,2vw,24px);background:var(--soft);border-radius:8px}
+#short-pair-controls .shirt-filters{grid-template-columns:2fr 2fr 1fr}
+#short-pair-result{margin:16px 0 0}
+#short-pair-chart{table-layout:fixed;width:100%;font-variant-numeric:tabular-nums}
+#short-pair-chart :is(td,th){padding:9px 6px;text-align:center;overflow-wrap:anywhere}
+#short-pair-chart tr>:first-child{width:22%;text-align:left;padding-left:0}
+#short-pair-chart thead a{display:flex;justify-content:center;align-items:center;min-height:46px;line-height:1.4}
+#short-pair-chart tr>:last-child{background:var(--soft);color:var(--rose)}
+#short-pair-chart caption,#compare-shorts .shirt-tip{font-size:16px;color:var(--muted)}
+#compare-shorts .shirt-tip a{color:var(--rose);text-decoration:underline;text-underline-offset:3px}
+@media(max-width:880px){#short-pair-controls .shirt-filters{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:450px){#short-pair-chart :is(td,th){font-size:14px;padding:8px 2px}}
 #short-chart tr>:not(:first-child){width:15%}
 #short-chart tr>:nth-child(2){width:19%}
 #short-chart tr>:last-child{width:11%}

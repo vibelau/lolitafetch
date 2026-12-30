@@ -13,8 +13,8 @@ def render(root, base, prom):
         ('alice','Alice in Time','One size choice for both garments','S M L',81),
         ('knight','Knight’s Code','Vest chest / shorts waist','S M L XL',94),
         ('jabot','White jabot','Night & Day Sonata','One Size',14)]
-    summary=('At LolitaFetch, $48 buys the Rabbit Theater waist cincher alone. '
-             'The Princess Chronicles shirt ($34) and shorts ($21) cost $55 together. '
+    summary=('On December 29 at LolitaFetch, $48 bought the Rabbit Theater waist cincher alone. '
+             'The Princess Chronicles shirt ($34) and shorts ($21) cost $55 together that day. '
              'Add the cincher for a three-piece total of $103. You can choose each size separately.')
     scope=('US item prices for the sizes shown on December 29, 2026, before shipping and discounts. '
            'All measurements below are for the garments, in centimetres.')
@@ -57,7 +57,7 @@ def render(root, base, prom):
     md.extend([tip,event+f' [Plan around your event date]({prom})'])
     html=f"""<section class="wrap" id="whole-outfit" aria-labelledby="whole-title">
 <p class="kicker">Ouji sets and separates</p><h2 id="whole-title">{title}</h2>
-<p>{summary}</p><p class="note">{scope}</p>
+<p>{summary}</p><p class="note">{scope} On December 30 the <a href="#shorts">shorts in S, M and L</a> were $20 each.</p>
 <div class="routes"><div><h3>Pick each piece</h3>{first}<p>{tip}</p></div>
 <div><h3>Choose a set or just the jabot</h3>{second}</div></div>
 <p>{event} <a class="ref" href="{escape(prom)}">Plan around your event date ↗</a></p></section>"""

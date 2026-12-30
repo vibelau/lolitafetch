@@ -1,7 +1,8 @@
 <section id="shorts" class="wrap reference" aria-labelledby="short-heading">
-  <p class="kicker">Ouji shorts · Nine designs · US prices on 29 December 2026</p>
+  <p class="kicker">Ouji shorts · Nine designs · US prices on 30 December 2026</p>
   <h2 id="short-heading">$title</h2>
   <p>$lead</p>
+  <p><a class="ref" href="#compare-shorts">Compare two pairs side by side ↓</a></p>
   <details>
     <summary>How to measure shorts and compare sizes</summary>
     <p>$how</p>
@@ -9,6 +10,7 @@
     <p>$cut</p>
   </details>
   <p>$selection</p>
+  <p class="shirt-tip">Rabbit Theater shorts in S, M and L went from $$21 on <a href="shorts-2026-12-29.csv" download>December 29</a> to $$20 on December 30. The outfit example uses the earlier prices.</p>
   <div id="short-controls" hidden>
     <div class="shirt-filters" role="group" aria-label="Compare shorts with a pair you own">
       <label>Units<select id="short-unit"><option value="cm">Centimetres</option><option value="in">Inches</option></select></label>
@@ -41,5 +43,35 @@
   </div>
   <div class="shirt-actions">
     <a class="ref" href="$collection">Browse Ouji shorts ↗</a><a class="ref" href="$source">Compare shorts and trousers ↗</a>
+  </div>
+</section>
+<section id="compare-shorts" class="wrap reference" aria-labelledby="short-pair-heading">
+  <p class="kicker">Princess Chronicles · Ouji shorts</p>
+  <h2 id="short-pair-heading">$pair_title</h2>
+  <p>$pair_text</p>
+  <p class="shirt-tip">The same 7 cm difference holds from S through XL. <a href="$guide">Check all four sizes and see both cuts ↗</a></p>
+  <div id="short-pair-controls" hidden>
+    <div class="shirt-filters" role="group" aria-label="Compare any two shorts options">
+      <label>First pair<select id="short-a"></select></label>
+      <label>Second pair<select id="short-b"></select></label>
+      <label>Units<select id="short-pair-unit"><option value="cm">Centimetres</option><option value="in">Inches</option></select></label>
+    </div>
+    <p id="short-pair-result" role="status" aria-atomic="true"></p>
+  </div>
+  <table id="short-pair-chart">
+    <caption>Garment measurements in <span id="short-pair-units">cm</span> · US prices on 30 December 2026, before shipping</caption>
+    <thead><tr><td></td><th scope="col"><a class="ref" href="$first">Red Shadow · L ↗</a></th><th scope="col"><a class="ref" href="$second">Black and Blue · L ↗</a></th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Waist</th><td>72</td><td>72</td></tr>
+      <tr><th scope="row">Hips</th><td>98</td><td>98</td></tr>
+      <tr><th scope="row">Length</th><td>47</td><td>54</td></tr>
+      <tr><th scope="row">USD</th><td>$$25</td><td>$$24</td></tr>
+    </tbody>
+  </table>
+  <p class="shirt-tip">Open the linked size to confirm today’s price and dispatch timing. Compare with a pair you own, measured flat and fastened. Double the widths at the waist and hips.</p>
+  <div class="shirt-actions">
+    <a class="ref" href="$guide#hip-96">Three cuts with 96 cm hips ↗</a>
+    <a class="ref" href="$guide#more-room">Two XL cuts at an 80 cm waist ↗</a>
+    <a class="ref" href="#shorts">Filter all 36 options ↑</a>
   </div>
 </section>
