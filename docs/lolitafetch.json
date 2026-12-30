@@ -2966,6 +2966,18 @@
         ]
       },
       {
+        "question": "Which brooch can I move from my vest to my hair?",
+        "answer": "Infanta’s coffee-brown Gemstone Bow and red Cream Rose each have a hair clip and a brooch pin. Strange Sugar’s Gothic Moon hangs a crescent and fine chain from a safety-pin-style clasp. Infanta’s Candy Town links two bows with a chain. Ask for the span and clasp type before matching it to your lapels. For a single bow at the collar or waist, try Infanta’s Floral Ribbon.",
+        "source": "https://lolitafetch.com/collections/lolita-brooches",
+        "options": [
+          "https://lolitafetch.com/products/strange-sugar-gothic-moon-alloy-brooch",
+          "https://lolitafetch.com/products/infanta-gemstone-bow-lace-brooch-hair-clip",
+          "https://lolitafetch.com/products/infanta-cream-rose-red-bow-hair-clip-brooch",
+          "https://lolitafetch.com/products/infanta-candy-town-double-bow-chain-brooch",
+          "https://lolitafetch.com/products/infanta-floral-ribbon-beaded-bow-brooch"
+        ]
+      },
+      {
         "question": "Does $25 include the shirt?",
         "answer": "A Night & Day Sonata jabot and chain brooch cost $25 together. You supply the shirt. The $25 Dawn of Arrival shirt from Princess Chronicles comes with a detachable jabot. The brooch is separate.",
         "source": "https://lolitafetch.com/pages/ouji-brooches-and-jabots",
@@ -5269,7 +5281,89 @@
           }
         }
       },
-      "blue_vest": "https://lolitafetch.com/pages/princess-chronicles-black-and-blue"
+      "blue_vest": "https://lolitafetch.com/pages/princess-chronicles-black-and-blue",
+      "vest_pins": {
+        "url": "https://vibelau.github.io/lolitafetch/ouji/#vest-pins",
+        "collection": "https://lolitafetch.com/collections/lolita-brooches",
+        "scope": "All five listings sell the accessory on its own. Choose a colour on the product page where available. US prices on December 30, 2026, before discounts and shipping.",
+        "products": [
+          {
+            "name": "Gothic Moon",
+            "brand": "Strange Sugar",
+            "url": "https://lolitafetch.com/products/strange-sugar-gothic-moon-alloy-brooch",
+            "usd": 8,
+            "options": [
+              {
+                "variant": "48323144679585",
+                "option": "Default Title",
+                "checked_utc": "2026-12-30T11:55:55.734023+00:00"
+              }
+            ]
+          },
+          {
+            "name": "Gemstone Bow",
+            "brand": "Infanta",
+            "url": "https://lolitafetch.com/products/infanta-gemstone-bow-lace-brooch-hair-clip",
+            "usd": 6,
+            "options": [
+              {
+                "variant": "48164601921697",
+                "option": "Coffee Brown",
+                "checked_utc": "2026-12-30T11:55:48.985147+00:00"
+              }
+            ]
+          },
+          {
+            "name": "Cream Rose",
+            "brand": "Infanta",
+            "url": "https://lolitafetch.com/products/infanta-cream-rose-red-bow-hair-clip-brooch",
+            "usd": 11,
+            "options": [
+              {
+                "variant": "48164152443041",
+                "option": "Red - Hair Clip and Brooch",
+                "checked_utc": "2026-12-30T11:55:39.362884+00:00"
+              }
+            ]
+          },
+          {
+            "name": "Candy Town",
+            "brand": "Infanta",
+            "url": "https://lolitafetch.com/products/infanta-candy-town-double-bow-chain-brooch",
+            "usd": 11,
+            "options": [
+              {
+                "variant": "48164156309665",
+                "option": "Cream Apricot",
+                "checked_utc": "2026-12-30T11:55:45.401110+00:00"
+              },
+              {
+                "variant": "48164156342433",
+                "option": "Light Green",
+                "checked_utc": "2026-12-30T11:57:02.023725+00:00"
+              }
+            ]
+          },
+          {
+            "name": "Floral Ribbon",
+            "brand": "Infanta",
+            "url": "https://lolitafetch.com/products/infanta-floral-ribbon-beaded-bow-brooch",
+            "usd": 11,
+            "options": [
+              {
+                "variant": "48164602151073",
+                "option": "Wine Red",
+                "checked_utc": "2026-12-30T11:55:52.451696+00:00"
+              },
+              {
+                "variant": "48164602183841",
+                "option": "Champagne Gold",
+                "checked_utc": "2026-12-30T11:57:07.776642+00:00"
+              }
+            ]
+          }
+        ]
+      }
     },
     "sonata": {
       "url": "https://vibelau.github.io/lolitafetch/ouji/#sonata",

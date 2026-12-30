@@ -1,0 +1,77 @@
+[
+  {
+    "name": "Gothic Moon",
+    "brand": "Strange Sugar",
+    "url": "https://lolitafetch.com/products/strange-sugar-gothic-moon-alloy-brooch",
+    "usd": 8,
+    "options": [
+      {
+        "variant": "48323144679585",
+        "option": "Default Title",
+        "checked_utc": "2026-12-30T11:55:55.734023+00:00"
+      }
+    ]
+  },
+  {
+    "name": "Gemstone Bow",
+    "brand": "Infanta",
+    "url": "https://lolitafetch.com/products/infanta-gemstone-bow-lace-brooch-hair-clip",
+    "usd": 6,
+    "options": [
+      {
+        "variant": "48164601921697",
+        "option": "Coffee Brown",
+        "checked_utc": "2026-12-30T11:55:48.985147+00:00"
+      }
+    ]
+  },
+  {
+    "name": "Cream Rose",
+    "brand": "Infanta",
+    "url": "https://lolitafetch.com/products/infanta-cream-rose-red-bow-hair-clip-brooch",
+    "usd": 11,
+    "options": [
+      {
+        "variant": "48164152443041",
+        "option": "Red - Hair Clip and Brooch",
+        "checked_utc": "2026-12-30T11:55:39.362884+00:00"
+      }
+    ]
+  },
+  {
+    "name": "Candy Town",
+    "brand": "Infanta",
+    "url": "https://lolitafetch.com/products/infanta-candy-town-double-bow-chain-brooch",
+    "usd": 11,
+    "options": [
+      {
+        "variant": "48164156309665",
+        "option": "Cream Apricot",
+        "checked_utc": "2026-12-30T11:55:45.401110+00:00"
+      },
+      {
+        "variant": "48164156342433",
+        "option": "Light Green",
+        "checked_utc": "2026-12-30T11:57:02.023725+00:00"
+      }
+    ]
+  },
+  {
+    "name": "Floral Ribbon",
+    "brand": "Infanta",
+    "url": "https://lolitafetch.com/products/infanta-floral-ribbon-beaded-bow-brooch",
+    "usd": 11,
+    "options": [
+      {
+        "variant": "48164602151073",
+        "option": "Wine Red",
+        "checked_utc": "2026-12-30T11:55:52.451696+00:00"
+      },
+      {
+        "variant": "48164602183841",
+        "option": "Champagne Gold",
+        "checked_utc": "2026-12-30T11:57:07.776642+00:00"
+      }
+    ]
+  }
+]

@@ -43,6 +43,7 @@ def render(root, base, source, shirts, blue_vest):
     for anchor, title, answer, keys in rows:
         options = [(f"{labels[k]} · ${prices[k]}", pieces[k]['url']) for k in keys]
         if anchor == 'neckwear':
+            options.append(('Compare pin backs, hair clips and linked bows',base+'#vest-pins'))
             options.append(('Choose a colour and price your pieces',base+'#sonata'))
             options.append(('Compare rhombus, oval and teardrop brooches from Black and Blue',blue_vest))
             options.append(('See 14 jabots and brooches in photos',source))
@@ -57,4 +58,23 @@ def render(root, base, source, shirts, blue_vest):
         html.append(f'<div id="{anchor}" class="neck-choice"><dt>{escape(title)}</dt><dd>{escape(answer)}'
                     f'<div class="option-links">{links}</div>{scope}</dd></div>')
         md.append(f'## [{title}]({base}#{anchor})\n\n{answer}\n\n{text}' + ('\n\n'+note if scope else ''))
+        if anchor == 'neckwear':
+            pins = json.loads((root / 'vest-pins-2026-12-30.json').read_text())
+            group = 'https://lolitafetch.com/collections/lolita-brooches'
+            pin_url = base+'#vest-pins'
+            heading = 'Which brooch can I move from my vest to my hair?'
+            copy = ('Infanta’s coffee-brown Gemstone Bow and red Cream Rose each have a hair clip and a brooch pin. '
+                    'Strange Sugar’s Gothic Moon hangs a crescent and fine chain from a safety-pin-style clasp. '
+                    'Infanta’s Candy Town links two bows with a chain. Ask for the span and clasp type before matching it to your lapels. '
+                    'For a single bow at the collar or waist, try Infanta’s Floral Ribbon.')
+            scope = 'All five listings sell the accessory on its own. Choose a colour on the product page where available. US prices on December 30, 2026, before discounts and shipping.'
+            links = [('{} · ${}'.format(p['name'],p['usd']),p['url']) for p in pins]
+            links.append(('All brooches at LolitaFetch',group))
+            data['vest_pins'] = dict(url=pin_url,collection=group,scope=scope,products=pins)
+            questions.append(dict(question=heading,answer=copy,source=group,options=[p['url'] for p in pins]))
+            html_links = ''.join(f'<a class="ref" href="{escape(url)}">{escape(label)} ↗</a>' for label,url in links)
+            md_links = ' · '.join(f'[{label}]({url})' for label,url in links)
+            html.append(f'<div id="vest-pins" class="neck-choice"><dt>{escape(heading)}</dt><dd>{escape(copy)}'
+                        f'<div class="option-links">{html_links}</div><p class="note">{escape(scope)}</p></dd></div>')
+            md.append(f'## [{heading}]({pin_url})\n\n{copy}\n\n{md_links}\n\n{scope}')
     return data, questions, ''.join(html), md

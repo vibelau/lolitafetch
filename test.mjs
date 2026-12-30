@@ -364,6 +364,31 @@ test('returns keep the notice, posting and refund periods separate and link to t
   }
 })
 
+test('standalone vest pins link to accessory-only listings across formats',()=>{
+  const read = name=>readFileSync('docs/'+name,'utf8')
+  const guide = JSON.parse(read('lolitafetch.json')).ouji_guide
+  const pins = guide.neckwear.vest_pins
+  const html = read('ouji/index.html')
+  const section = html.split('id="vest-pins"')[1].split('</dd>')[0]
+  const cited = JSON.parse(html.split('<script type="application/ld+json">')[1].split('</script>')[0])['@graph'].find(v=>v['@type']==='Article').citation
+  assert.ok(html.includes('href="#vest-pins"') && pins.url===guide.url+'#vest-pins')
+  assert.ok(section.includes(pins.scope) && section.includes('span and clasp type'))
+  assert.deepEqual(pins.products.map(p=>p.usd),[8,6,11,11,11])
+  assert.deepEqual(pins.products.map(p=>p.options.length),[1,1,1,2,2])
+  const options=pins.products.flatMap(p=>p.options)
+  assert.equal(new Set(options.map(o=>o.variant)).size,7)
+  assert.ok(options.every(o=>o.checked_utc.startsWith(guide.neckwear.observed)))
+  for(const url of [pins.collection,...pins.products.map(p=>p.url)]){
+    assert.equal(new URL(url).hostname,'lolitafetch.com')
+    assert.ok(section.includes('href="'+url+'"') && cited.includes(url))
+    for(const file of ['ouji/index.md','llms-full.txt']) assert.ok(read(file).includes(']('+url+')'))
+  }
+  for(const p of pins.products){
+    assert.ok(p.url.includes('/products/') && p.url.includes('brooch'))
+    assert.ok(section.includes(p.name+' · $'+p.usd+' ↗'))
+  }
+})
+
 test('jabots, brooches and two shirts lead to the verified US option in every format',()=>{
   const read = name=>readFileSync('docs/'+name,'utf8')
   const guide=JSON.parse(read('lolitafetch.json')).ouji_guide

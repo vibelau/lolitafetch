@@ -161,6 +161,7 @@ def render(root, out, site, urls, links, org, reviewed):
     sources.extend(layers['separate_coat_example'][key] for key in ('profile','selection'))
     sources.extend(o["url"] for o in outfits["options"])
     sources.extend(o["url"] for o in neckwear["options"].values())
+    sources.extend(p["url"] for p in neckwear["vest_pins"]["products"])
     sources.append(neckwear["blue_vest"])
     sources.extend(o["url"] for o in sonata["options"].values())
     sources.extend(q["source"] for q in data["questions"])
