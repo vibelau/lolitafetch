@@ -1,5 +1,9 @@
 """Curated, source-attributed facts shared by the HTML, Markdown and JSON guide."""
 sources = {
+    "hem_guide": ("Compare dress hems and skirt lengths", "/pages/lolita-dress-hem-circumference"),
+    "dark_bat_m": ("Ocelot Dark Bat Motion JSK · M", "/products/ocelot-dark-bat-motion-gothic-lolita-jsk-black-red-goth-jumper-dress?variant=46885057429665"),
+    "candle_m": ("Thorn Rose Candle Doll OP · M", "/products/thorn-rose-candle-doll-gothic-lolita-op-jsk?variant=48198466011297"),
+    "solo_m": ("With PUJI Solo Moments JSK · M", "/products/with-puji-solo-moments-lolita-jsk-dress-print-and-ruffle-trim?variant=47951448932513"),
     "krad": ("Krad Lanrete brand archive", "/pages/chinese-lolita-brands/krad-lanrete-lolita-kl"),
     "kl_origin": ("About the Shanghai label", "https://kradlanrete.official.ec/about"),
     "kl_founder": ("YiMagazine interview on Sohu", "https://www.sohu.com/a/313408944_465303"),
@@ -163,6 +167,8 @@ chapters = [
          "NiuNiu’s black Cross Ribbon in 4XL also measures 124 cm at the bust. At 108 cm in the waist and 45 cm across the shoulders, it is 4 cm narrower at the waist and 2 cm narrower at the shoulders than Crimson Nocturne. Both makers allow 1–3 cm of measurement variation.", "cross_4xl"),
         ("Which petticoat goes under my dress?",
          "Match the skirt’s shape first. A-line skirts widen towards the hem, while bell or cupcake skirts need volume higher up. Measure from where the petticoat waistband sits to the shortest opaque hem. A shoulder-to-hem dress length includes the bodice and will overestimate the space available.", "shape"),
+        ("Is the ruffle measurement the hem circumference?",
+         "On With PUJI’s Solo Moments JSK in M, the hem measures 240 cm around. The 458 cm figure measures the ruffle. Before picking a petticoat, check whether a narrower lining limits the space inside the skirt.", "hem_guide", "solo_m"),
     ]),
     ("delivery", "How long will my order take?", "Order stage", [
         ("Available items",
@@ -231,6 +237,8 @@ sources.update({
 })
 before_fit = next(i for i, section in enumerate(chapters) if section[0] == "fit")
 chapters.insert(before_fit, ("pieces", "Where can I find Gothic Lolita clothing and accessories?", "Shop by piece", [
+    ("Which Gothic Lolita dress has the wider hem?",
+     "In M, Ocelot’s Dark Bat Motion JSK has a 280 cm hem. The hem of Thorn Rose’s Candle Doll OP measures about 245 cm. Compare the length labels carefully. Ocelot gives 80 cm for the dress, while Thorn Rose gives about 55 cm for the skirt below the bodice.", "hem_guide", "dark_bat_m", "candle_m"),
     ("Gothic dresses and capes",
      "LolitaFetch’s Gothic collection includes designs from With PUJI, LACE GARDEN and BLOOD SUPPLY. On a listing like Nocturne Song, the cape, dress and combination have separate options. Choose the combination if you want both layers, then check which accessories are extra.", "gothic"),
     ("Infanta · which Floral Canon?",

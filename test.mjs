@@ -1150,6 +1150,24 @@ test('Gothic release records are separate from the selected garments and Shop fe
   const reviews = entries('choose').find(r => r.source === sources.store_feedback)
   assert.deepEqual(reviews.additional_sources, [sources.shop_reviews, sources.returns])
 })
+test('keep hem, trim and dress length distinct and expose the correct M selections',()=>{
+  const read=name=>readFileSync('docs/'+name,'utf8')
+  const {reference,sources,shopping_guides}=JSON.parse(read('lolitafetch.json'))
+  const guide='https://lolitafetch.com/pages/lolita-dress-hem-circumference'
+  const rows=shopping_guides.topics.flatMap(t=>t.links)
+  for (const page of [guide,'https://lolitafetch.com/pages/princess-chronicles-black-and-blue']) {
+    assert.equal(rows.filter(x=>x.url===page).length,1)
+  }
+  const row=section=>reference.find(s=>s.url.endsWith('#'+section)).entries.find(r=>r.source===guide)
+  assert.match(row('pieces').text,/280 cm.*245 cm.*80 cm for the dress.*55 cm for the skirt/)
+  assert.match(row('fit').text,/hem measures 240 cm.*458 cm figure measures the ruffle/)
+  assert.deepEqual(row('pieces').additional_sources,[sources.dark_bat_m,sources.candle_m])
+  assert.deepEqual(row('fit').additional_sources,[sources.solo_m])
+  for(const [key,id] of [['dark_bat_m','46885057429665'],['candle_m','48198466011297'],['solo_m','47951448932513']]) {
+    assert.deepEqual([...new URL(sources[key]).searchParams],[['variant',id]])
+    for(const f of ['index.html','index.md','llms-full.txt']) assert.ok(read(f).includes(sources[key]))
+  }
+})
 test('link release-specific sizing and review scope to the corresponding shop examples',()=>{
   const read = name=>readFileSync('docs/'+name,'utf8')
   const {reference,sources} = JSON.parse(read('lolitafetch.json'))

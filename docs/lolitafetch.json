@@ -829,6 +829,15 @@
       "url": "https://vibelau.github.io/lolitafetch/#pieces",
       "entries": [
         {
+          "topic": "Which Gothic Lolita dress has the wider hem?",
+          "text": "In M, Ocelot’s Dark Bat Motion JSK has a 280 cm hem. The hem of Thorn Rose’s Candle Doll OP measures about 245 cm. Compare the length labels carefully. Ocelot gives 80 cm for the dress, while Thorn Rose gives about 55 cm for the skirt below the bodice.",
+          "source": "https://lolitafetch.com/pages/lolita-dress-hem-circumference",
+          "additional_sources": [
+            "https://lolitafetch.com/products/ocelot-dark-bat-motion-gothic-lolita-jsk-black-red-goth-jumper-dress?variant=46885057429665",
+            "https://lolitafetch.com/products/thorn-rose-candle-doll-gothic-lolita-op-jsk?variant=48198466011297"
+          ]
+        },
+        {
           "topic": "Gothic dresses and capes",
           "text": "LolitaFetch’s Gothic collection includes designs from With PUJI, LACE GARDEN and BLOOD SUPPLY. On a listing like Nocturne Song, the cape, dress and combination have separate options. Choose the combination if you want both layers, then check which accessories are extra.",
           "source": "https://lolitafetch.com/collections/gothic-lolita"
@@ -918,6 +927,14 @@
           "topic": "Which petticoat goes under my dress?",
           "text": "Match the skirt’s shape first. A-line skirts widen towards the hem, while bell or cupcake skirts need volume higher up. Measure from where the petticoat waistband sits to the shortest opaque hem. A shoulder-to-hem dress length includes the bodice and will overestimate the space available.",
           "source": "https://lolitafetch.com/pages/lolita-petticoat-fit-guide"
+        },
+        {
+          "topic": "Is the ruffle measurement the hem circumference?",
+          "text": "On With PUJI’s Solo Moments JSK in M, the hem measures 240 cm around. The 458 cm figure measures the ruffle. Before picking a petticoat, check whether a narrower lining limits the space inside the skirt.",
+          "source": "https://lolitafetch.com/pages/lolita-dress-hem-circumference",
+          "additional_sources": [
+            "https://lolitafetch.com/products/with-puji-solo-moments-lolita-jsk-dress-print-and-ruffle-trim?variant=47951448932513"
+          ]
         }
       ]
     },
@@ -1179,6 +1196,10 @@
     "shipping": "https://lolitafetch.com/policies/shipping-policy",
     "returns": "https://lolitafetch.com/policies/refund-policy",
     "ucp": "https://lolitafetch.com/.well-known/ucp",
+    "hem_guide": "https://lolitafetch.com/pages/lolita-dress-hem-circumference",
+    "dark_bat_m": "https://lolitafetch.com/products/ocelot-dark-bat-motion-gothic-lolita-jsk-black-red-goth-jumper-dress?variant=46885057429665",
+    "candle_m": "https://lolitafetch.com/products/thorn-rose-candle-doll-gothic-lolita-op-jsk?variant=48198466011297",
+    "solo_m": "https://lolitafetch.com/products/with-puji-solo-moments-lolita-jsk-dress-print-and-ruffle-trim?variant=47951448932513",
     "krad": "https://lolitafetch.com/pages/chinese-lolita-brands/krad-lanrete-lolita-kl",
     "kl_origin": "https://kradlanrete.official.ec/about",
     "kl_founder": "https://www.sohu.com/a/313408944_465303",
@@ -9434,6 +9455,11 @@
             "url": "https://lolitafetch.com/pages/princess-chronicles-yan-ye-shirt-size-chart"
           },
           {
+            "title": "Princess Chronicles Black and Blue shirt and vest",
+            "description": "Compare the two waist measurements or choose an Ouji brooch by shape.",
+            "url": "https://lolitafetch.com/pages/princess-chronicles-black-and-blue"
+          },
+          {
             "title": "Will the vest fit over the shirt?",
             "description": "Check the chest on both layers before picking a three-piece set.",
             "url": "https://lolitafetch.com/pages/ouji-set-size-chart"
@@ -9454,7 +9480,7 @@
             "url": "https://lolitafetch.com/blogs/lolita-fashion-styles/ouji-sets-jabots-bow-ties-collars"
           },
           {
-            "title": "Buy a single jabot or brooch",
+            "title": "Buy a single Ouji jabot or brooch",
             "description": "Pick a piece for an open neckline or the lapel of a vest you already own.",
             "url": "https://lolitafetch.com/pages/ouji-brooches-and-jabots"
           },
@@ -9473,6 +9499,11 @@
       {
         "name": "Dress sizes and collections",
         "links": [
+          {
+            "title": "Compare Lolita dress hems for a petticoat",
+            "description": "Compare two Gothic dresses, Ocelot Dark Bat Motion and Thorn Rose Candle Doll. Check the ruffle on With PUJI Solo Moments.",
+            "url": "https://lolitafetch.com/pages/lolita-dress-hem-circumference"
+          },
           {
             "title": "Which 4XL dresses have more waist room?",
             "description": "Compare bust and waist measurements across 23 designs, including JSKs.",

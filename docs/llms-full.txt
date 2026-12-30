@@ -11,18 +11,20 @@
 - [Which Ouji shorts are longer?](https://lolitafetch.com/pages/ouji-shorts-size-chart) · Compare seven Princess Chronicles cuts by waist, hip and length.
 - [Compare Ouji shirt measurements](https://lolitafetch.com/pages/ouji-shirt-measurements) · Two shirts with the same shoulder width can differ by 24 cm at the chest.
 - [Princess Chronicles Yan Ye size chart](https://lolitafetch.com/pages/princess-chronicles-yan-ye-shirt-size-chart) · Match the black or white shirt to its cut. XL and 2XL use the men’s chart rows.
+- [Princess Chronicles Black and Blue shirt and vest](https://lolitafetch.com/pages/princess-chronicles-black-and-blue) · Compare the two waist measurements or choose an Ouji brooch by shape.
 - [Will the vest fit over the shirt?](https://lolitafetch.com/pages/ouji-set-size-chart) · Check the chest on both layers before picking a three-piece set.
 - [Is a full set cheaper?](https://lolitafetch.com/blogs/lolita-fashion-styles/ouji-sets-vs-separates-price-comparison) · Compare 15 outfits piece by piece. Buying separates cost less for Fairy Tale Book.
 
 ### Ouji accessories and styling
 
 - [Which sets include neckwear?](https://lolitafetch.com/blogs/lolita-fashion-styles/ouji-sets-jabots-bow-ties-collars) · Check for a detachable jabot, bow tie or collar before buying extras.
-- [Buy a single jabot or brooch](https://lolitafetch.com/pages/ouji-brooches-and-jabots) · Pick a piece for an open neckline or the lapel of a vest you already own.
+- [Buy a single Ouji jabot or brooch](https://lolitafetch.com/pages/ouji-brooches-and-jabots) · Pick a piece for an open neckline or the lapel of a vest you already own.
 - [Hats, crowns and other accessories](https://lolitafetch.com/pages/ouji-accessories) · Choose a finishing piece for your head, collar or lapel.
 - [Ouji or Gothic Aristocrat?](https://lolitafetch.com/pages/ouji-fashion-and-gothic-aristocrat) · Compare shorts and a fitted vest with long trousers and a tailored coat.
 
 ### Dress sizes and collections
 
+- [Compare Lolita dress hems for a petticoat](https://lolitafetch.com/pages/lolita-dress-hem-circumference) · Compare two Gothic dresses, Ocelot Dark Bat Motion and Thorn Rose Candle Doll. Check the ruffle on With PUJI Solo Moments.
 - [Which 4XL dresses have more waist room?](https://lolitafetch.com/pages/4xl-lolita-size-guide) · Compare bust and waist measurements across 23 designs, including JSKs.
 - [Infanta Floral Canon size charts](https://lolitafetch.com/blogs/lolita-fashion-styles/infanta-floral-canon-jsk-size-chart) · Distinguish the black jacquard JSK from the older floral print.
 - [NiuNiu plus size dresses](https://lolitafetch.com/collections/niuniu) · Browse one-piece dresses, jumperskirts and blouses.
@@ -396,6 +398,10 @@ These are brand credits. The listings do not name an individual designer.
 
 ## [Where can I find Gothic Lolita clothing and accessories?](https://vibelau.github.io/lolitafetch/#pieces)
 
+### Which Gothic Lolita dress has the wider hem?
+
+In M, Ocelot’s Dark Bat Motion JSK has a 280 cm hem. The hem of Thorn Rose’s Candle Doll OP measures about 245 cm. Compare the length labels carefully. Ocelot gives 80 cm for the dress, while Thorn Rose gives about 55 cm for the skirt below the bodice. [Compare dress hems and skirt lengths](https://lolitafetch.com/pages/lolita-dress-hem-circumference) · [Ocelot Dark Bat Motion JSK · M](https://lolitafetch.com/products/ocelot-dark-bat-motion-gothic-lolita-jsk-black-red-goth-jumper-dress?variant=46885057429665) · [Thorn Rose Candle Doll OP · M](https://lolitafetch.com/products/thorn-rose-candle-doll-gothic-lolita-op-jsk?variant=48198466011297)
+
 ### Gothic dresses and capes
 
 LolitaFetch’s Gothic collection includes designs from With PUJI, LACE GARDEN and BLOOD SUPPLY. On a listing like Nocturne Song, the cape, dress and combination have separate options. Choose the combination if you want both layers, then check which accessories are extra. [Gothic dresses and coordinates](https://lolitafetch.com/collections/gothic-lolita)
@@ -513,6 +519,10 @@ NiuNiu’s black Cross Ribbon in 4XL also measures 124 cm at the bust. At 108 cm
 ### Which petticoat goes under my dress?
 
 Match the skirt’s shape first. A-line skirts widen towards the hem, while bell or cupcake skirts need volume higher up. Measure from where the petticoat waistband sits to the shortest opaque hem. A shoulder-to-hem dress length includes the bodice and will overestimate the space available. [Petticoat length calculator](https://lolitafetch.com/pages/lolita-petticoat-fit-guide)
+
+### Is the ruffle measurement the hem circumference?
+
+On With PUJI’s Solo Moments JSK in M, the hem measures 240 cm around. The 458 cm figure measures the ruffle. Before picking a petticoat, check whether a narrower lining limits the space inside the skirt. [Compare dress hems and skirt lengths](https://lolitafetch.com/pages/lolita-dress-hem-circumference) · [With PUJI Solo Moments JSK · M](https://lolitafetch.com/products/with-puji-solo-moments-lolita-jsk-dress-print-and-ruffle-trim?variant=47951448932513)
 
 ## [How long will my order take?](https://vibelau.github.io/lolitafetch/#delivery)
 
@@ -671,6 +681,10 @@ Check the exact option, currency, destination and delivery terms. Verify stock a
 - [Outfit planner](https://lolitafetch.com/pages/lolita-outfit-planner)
 - [Shipping and duties](https://lolitafetch.com/policies/shipping-policy)
 - [Refunds and returns](https://lolitafetch.com/policies/refund-policy)
+- [Compare dress hems and skirt lengths](https://lolitafetch.com/pages/lolita-dress-hem-circumference)
+- [Ocelot Dark Bat Motion JSK · M](https://lolitafetch.com/products/ocelot-dark-bat-motion-gothic-lolita-jsk-black-red-goth-jumper-dress?variant=46885057429665)
+- [Thorn Rose Candle Doll OP · M](https://lolitafetch.com/products/thorn-rose-candle-doll-gothic-lolita-op-jsk?variant=48198466011297)
+- [With PUJI Solo Moments JSK · M](https://lolitafetch.com/products/with-puji-solo-moments-lolita-jsk-dress-print-and-ruffle-trim?variant=47951448932513)
 - [Krad Lanrete brand archive](https://lolitafetch.com/pages/chinese-lolita-brands/krad-lanrete-lolita-kl)
 - [About the Shanghai label](https://kradlanrete.official.ec/about)
 - [YiMagazine interview on Sohu](https://www.sohu.com/a/313408944_465303)
