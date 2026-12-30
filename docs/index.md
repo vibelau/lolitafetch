@@ -45,6 +45,7 @@
 - [Ready stock by Ouji size](https://lolitafetch.com/pages/ready-stock-ouji) · Pair a shirt with shorts in a different size and recheck both selections.
 - [Will my Ouji outfit be ready for prom?](https://lolitafetch.com/blogs/lolita-fashion-styles/ready-stock-ouji-outfits-for-prom) · Check ready stock for each piece, your dress code and the time left for delivery.
 - [US shipping together or separately?](https://lolitafetch.com/pages/us-shipping-cost-examples) · See how postage for a jabot and brooch differs in San Francisco and Honolulu.
+- [Why does my tracking say USPS Awaiting Item?](https://lolitafetch.com/pages/usps-awaiting-item) · Compare pre-shipment with “Departed Shipping Partner Facility” and check a missing delivery scan.
 - [How many reviews support the rating?](https://lolitafetch.com/pages/product-review-ratings) · Look up the review count beside each product score.
 - [Where can I check shop reviews?](https://lolitafetch.com/blogs/lolita-fashion-styles/how-to-read-lolita-shop-reviews) · Compare seller records with buyer accounts of the item and delivery.
 
@@ -551,6 +552,10 @@ If you placed the order more than 60 days ago, use the link in your original con
 
 If tracking stalls or shows a delivery problem, contact us now with your order number. Some carriers show few updates until the local handoff. Even if tracking is moving, get in touch if the parcel is more than 20 business days past the estimated transit time. [Shipping and duties](https://lolitafetch.com/policies/shipping-policy) · [Contact LolitaFetch](https://lolitafetch.com/pages/contact)
 
+### My parcel says USPS Awaiting Item. Has it moved?
+
+Read the start of the update. A label alone cannot confirm pickup. If the parcel left a shipping partner’s facility, that partner handled it before the handoff to USPS. Follow the link in the dispatch email for carrier tracking. Keep your order number for the LolitaFetch lookup. [US tracking numbers and scans](https://lolitafetch.com/pages/usps-awaiting-item) · [USPS tracking status help](https://faq.usps.com/articles/FAQ/Where-is-my-package) · [Track your order](https://lolitafetch.com/apps/circle/track)
+
 ### What will US shipping cost?
 
 The dated rate table lists the US mainland separately from Alaska, Hawaii, territories and military addresses. For a current price, select the exact items and enter your delivery address at checkout. Before paying, check the shipping charge in your currency, whether the service includes duties and whether any shipping reward applied. [Shipping and duties](https://lolitafetch.com/policies/shipping-policy)
@@ -735,6 +740,8 @@ Check the exact option, currency, destination and delivery terms. Verify stock a
 - [Contact LolitaFetch](https://lolitafetch.com/pages/contact)
 - [Verify our checkout](https://lolitafetch.com/pages/business-verification)
 - [Track your order](https://lolitafetch.com/apps/circle/track)
+- [US tracking numbers and scans](https://lolitafetch.com/pages/usps-awaiting-item)
+- [USPS tracking status help](https://faq.usps.com/articles/FAQ/Where-is-my-package)
 - [Official store index](https://lolitafetch.com/llms.txt)
 - [Shopify agent guide](https://lolitafetch.com/agents.md)
 - [Compare three dress labels and six options](https://lolitafetch.com/pages/chinese-lolita-dress-labels)

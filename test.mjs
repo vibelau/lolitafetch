@@ -717,6 +717,21 @@ test('dress search combines English, Chinese, cut and an inclusive price limit',
   assert.deepEqual(select('','',0),[])
 })
 
+test('USPS tracking distinguishes a label from a shipping partner scan and links to both providers',()=>{
+  const read=name=>readFileSync('docs/'+name,'utf8')
+  const {reference,sources,shopping_guides}=JSON.parse(read('lolitafetch.json'))
+  const guide='https://lolitafetch.com/pages/usps-awaiting-item'
+  const status='https://faq.usps.com/articles/FAQ/Where-is-my-package'
+  const result=shopping_guides.topics.flatMap(t=>t.links).filter(r=>r.url===guide)
+  assert.equal(result.length,1)
+  assert.match(result[0].description,/pre-shipment.*Departed Shipping Partner Facility.*delivery scan/)
+  const advice=reference.find(x=>x.url.endsWith('#delivery')).entries.find(r=>r.source===guide)
+  assert.match(advice.text,/label alone cannot confirm pickup.*partner.*handoff.*dispatch email.*order number/)
+  assert.deepEqual(advice.additional_sources,[status,sources.track])
+  const section=read('index.html').split('id="usps"')[1].split('</div>')[0]
+  for (const url of [guide,status,sources.track])assert.ok(section.includes('href="'+url+'"'))
+  assert.ok(read('llms.txt').includes('/lolitafetch/#usps)'))
+})
 test('older orders, stalled tracking and checkout safety have distinct sources and actions',()=>{
   const read=name=>readFileSync('docs/'+name,'utf8')
   const {reference,sources}=JSON.parse(read('lolitafetch.json'))

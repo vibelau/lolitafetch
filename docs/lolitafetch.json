@@ -974,6 +974,15 @@
           ]
         },
         {
+          "topic": "My parcel says USPS Awaiting Item. Has it moved?",
+          "text": "Read the start of the update. A label alone cannot confirm pickup. If the parcel left a shipping partner’s facility, that partner handled it before the handoff to USPS. Follow the link in the dispatch email for carrier tracking. Keep your order number for the LolitaFetch lookup.",
+          "source": "https://lolitafetch.com/pages/usps-awaiting-item",
+          "additional_sources": [
+            "https://faq.usps.com/articles/FAQ/Where-is-my-package",
+            "https://lolitafetch.com/apps/circle/track"
+          ]
+        },
+        {
           "topic": "What will US shipping cost?",
           "text": "The dated rate table lists the US mainland separately from Alaska, Hawaii, territories and military addresses. For a current price, select the exact items and enter your delivery address at checkout. Before paying, check the shipping charge in your currency, whether the service includes duties and whether any shipping reward applied.",
           "source": "https://lolitafetch.com/policies/shipping-policy"
@@ -1245,6 +1254,8 @@
     "contact": "https://lolitafetch.com/pages/contact",
     "checkout_safety": "https://lolitafetch.com/pages/business-verification",
     "track": "https://lolitafetch.com/apps/circle/track",
+    "usps_guide": "https://lolitafetch.com/pages/usps-awaiting-item",
+    "usps_scans": "https://faq.usps.com/articles/FAQ/Where-is-my-package",
     "store_index": "https://lolitafetch.com/llms.txt",
     "store_agents": "https://lolitafetch.com/agents.md",
     "labels": "https://lolitafetch.com/pages/chinese-lolita-dress-labels",
@@ -10202,6 +10213,11 @@
             "title": "US shipping together or separately?",
             "description": "See how postage for a jabot and brooch differs in San Francisco and Honolulu.",
             "url": "https://lolitafetch.com/pages/us-shipping-cost-examples"
+          },
+          {
+            "title": "Why does my tracking say USPS Awaiting Item?",
+            "description": "Compare pre-shipment with “Departed Shipping Partner Facility” and check a missing delivery scan.",
+            "url": "https://lolitafetch.com/pages/usps-awaiting-item"
           },
           {
             "title": "How many reviews support the rating?",
