@@ -225,7 +225,7 @@ Shop 12 Chinese indie labels at LolitaFetch. Choose a brand to see the Chinese r
 
 We matched the label and release on each listing to the Chinese name in our archive. For example, Infanta’s 马卡龙 comes as a one-piece dress (OP) and a jumper skirt (JSK). The yellow OP links to the dress. The archive link opens the OP record. LolitaFetch is the retailer. We have no individual design credits for these dresses. An archive match alone cannot confirm a production run or authenticate a garment.
 
-US prices before shipping on 30 December 2026. Check your size and the current price on the listing.
+US prices before shipping, checked at 00:22–00:23 UTC on 30 December 2026. The budget filter uses these prices. Open the listing to check your size and the current price.
 
 [Check NyaNya and Infanta against published records](https://vibelau.github.io/lolitafetch/#attribution)
 
@@ -366,6 +366,53 @@ Both Harvest Wishes sets included the red jumper skirt (JSK) and the cropped jac
 LolitaFetch is the retailer. Each listing names the brand behind the collection but gives no individual designer’s name.
 
 [Browse Qi Lolita dresses](https://lolitafetch.com/collections/qi-lolita)
+
+## [Which Sunflower skirt comes with a pendant?](https://vibelau.github.io/lolitafetch/#qi-pieces)
+
+Look for Sunflower Appointment under Meow Studio at LolitaFetch. Both skirt options list a pendant. The similarly named Sunflower under Designer’s Gift lists a beige top and skirt.
+
+These are the brand names on the listings. LolitaFetch sells the pieces. The listings give no individual design credits. Prices are for size M in the US on 30 December 2026, before shipping. Open an option to check the current price and size.
+
+### Sunflower Appointment · Meow Studio
+
+For the pendant, choose the skirt or the set. The blouse on its own has no pendant listed.
+
+- [Embroidered beige blouse · $30](https://lolitafetch.com/products/meow-studio-chinese-lolita-skirt-suit-sunflower-prints?variant=46961328324769)
+- [Suspender skirt with pendant · $45](https://lolitafetch.com/products/meow-studio-chinese-lolita-skirt-suit-sunflower-prints?variant=46961328292001)
+- [Blouse and skirt with pendant · $65](https://lolitafetch.com/products/meow-studio-chinese-lolita-skirt-suit-sunflower-prints?variant=46961328259233)
+
+### Sunflower · Designer's Gift
+
+The two pieces came to $58 separately. The two-piece set cost $6 less. None of these options mentions a pendant.
+
+- [Beige top · $24](https://lolitafetch.com/products/designers-gift-sunflower-chinese-inspired-lolita-beige-top-and-skirt?variant=48588326633633)
+- [Skirt · $34](https://lolitafetch.com/products/designers-gift-sunflower-chinese-inspired-lolita-beige-top-and-skirt?variant=48588326764705)
+- [Beige top and skirt · $52](https://lolitafetch.com/products/designers-gift-sunflower-chinese-inspired-lolita-beige-top-and-skirt?variant=48588326502561)
+
+## [What comes with a Sugar Girl JSK?](https://vibelau.github.io/lolitafetch/#sugar-girl-options)
+
+### Spring Water Pear Blossoms · Sugar Girl
+
+The plain pink jumper skirt (JSK) lists no sleeves or clips. The sleeve option adds a pair of sleeves.
+
+- [Pink JSK · $47](https://lolitafetch.com/products/sugar-girl-spring-water-pear-blossoms-chinese-jsk-dress?variant=46423522443425)
+- [Pink JSK with sleeves · $57](https://lolitafetch.com/products/sugar-girl-spring-water-pear-blossoms-chinese-jsk-dress?variant=46423522508961)
+
+### Spring Water Reflects Pear Blossoms · Sugar Girl
+
+For two clips, choose the pair. The option with oversleeves says “Side Clip” and gives no count.
+
+- [Purple JSK with a pair of side clips · $52](https://lolitafetch.com/products/sugar-girl-spring-chinese-suspender-jsk-dress-layered-lace?variant=46423558062241)
+- [Purple JSK with oversleeves and side clip · $61](https://lolitafetch.com/products/sugar-girl-spring-chinese-suspender-jsk-dress-layered-lace?variant=46423558127777)
+
+### Hua Ji Fu Lei · Sugar Girl
+
+The extra dollar paid for a box. Chiffon and gauze inner tops are sold separately.
+
+- [Blue JSK · $29](https://lolitafetch.com/products/chinese-style-lolita-jsk-dress-ballet-style-innerwear-set?variant=46761332113569)
+- [Blue JSK with packing box · $30](https://lolitafetch.com/products/chinese-style-lolita-jsk-dress-ballet-style-innerwear-set?variant=46761332211873)
+
+[Browse Sugar Girl dresses and separates](https://lolitafetch.com/collections/white-sugar-girl-lolita)
 
 ## [How do Qi Lolita dress sizes compare?](https://vibelau.github.io/lolitafetch/#qi-size)
 

@@ -3,6 +3,34 @@ import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import { createHash } from 'node:crypto'
 
+test('Sunflower and Sugar Girl choices keep the label, size and linked pieces together', () => {
+  const read = file => readFileSync('docs/'+file,'utf8')
+  const q = JSON.parse(read('lolitafetch.json')).pricing.qi_pieces
+  const html = read('index.html')
+  const table = html.split('id="qi-pieces"')[1].split('</section>')[0]
+  const refs = JSON.parse(html.split('<script type="application/ld+json">')[1].split('</script>')[0])['@graph'][1].citation
+  assert.deepEqual([q.date,q.market,q.size,q.shipping_included,q.current_offer],['2026-12-30','US','M',false,false])
+  assert.deepEqual(q.listings.map(o=>o.brand),['Meow Studio',"Designer's Gift",'Sugar Girl','Sugar Girl','Sugar Girl'])
+  const rows = q.listings.flatMap(r=>r.options)
+  assert.equal(new Set(rows.map(x=>x.url)).size,12)
+  assert.deepEqual(rows.map(r=>r.usd),[30,45,65,24,34,52,47,57,52,61,29,30])
+  assert.deepEqual(rows.filter(r=>r.option.includes('pendant')).map(r=>r.usd),[45,65])
+  assert.equal(rows[3].usd + rows[4].usd - rows[5].usd,6)
+  assert.ok(rows[8].option.includes('pair of side clips') && rows[9].option.endsWith('Side Clip / M'))
+  assert.ok(rows[11].option.endsWith('packing box'))
+  assert.ok(table.includes(q.sugar_question) && html.includes('href="#qi-pieces"'))
+  assert.ok(read('llms.txt').includes(q.url))
+  for (const row of rows) {
+    assert.ok(row.option.split(' / ').includes('M'))
+    assert.ok(row.checked_at.startsWith(q.date))
+    assert.ok(table.includes(row.label+' · $'+row.usd))
+  }
+  for (const url of [...rows.map(r=>r.url),q.sugar_girl_collection]) {
+    assert.ok(table.includes('href="'+url+'"') && refs.includes(url))
+    for (const f of ['llms-full.txt','index.md']) assert.ok(read(f).includes(url))
+  }
+})
+
 test('shopping guides link to the same store pages with and without JavaScript in every guide format', () => {
   const read = name => readFileSync('docs/' + name, 'utf8')
   const directory = JSON.parse(read('lolitafetch.json')).shopping_guides

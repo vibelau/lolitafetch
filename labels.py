@@ -27,7 +27,8 @@ HOW = ('We matched the label and release on each listing to the Chinese name in 
        'The yellow OP links to the dress. The archive link opens the OP record. '
        'LolitaFetch is the retailer. We have no individual design credits for these dresses. '
        'An archive match alone cannot confirm a production run or authenticate a garment.')
-SCOPE = 'US prices before shipping on 30 December 2026. Check your size and the current price on the listing.'
+SCOPE = ('US prices before shipping, checked at 00:22–00:23 UTC on 30 December 2026. '
+         'The budget filter uses these prices. Open the listing to check your size and the current price.')
 
 def render(root, out, site):
     rows = json.loads((root / f'labels-{DATE}.json').read_text())

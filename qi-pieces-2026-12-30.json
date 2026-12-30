@@ -1,0 +1,121 @@
+[
+  {
+    "brand": "Meow Studio",
+    "listing": "Sunflower Appointment",
+    "note": "For the pendant, choose the skirt or the set. The blouse on its own has no pendant listed.",
+    "options": [
+      {
+        "label": "Embroidered beige blouse",
+        "option": "M / Beige Embroidered Blouse Only",
+        "usd": 30,
+        "url": "https://lolitafetch.com/products/meow-studio-chinese-lolita-skirt-suit-sunflower-prints?variant=46961328324769",
+        "checked_at": "2026-12-30T11:21:18.104003+00:00"
+      },
+      {
+        "label": "Suspender skirt with pendant",
+        "option": "M / Suspender Skirt Only (with a free pendant)",
+        "usd": 45,
+        "url": "https://lolitafetch.com/products/meow-studio-chinese-lolita-skirt-suit-sunflower-prints?variant=46961328292001",
+        "checked_at": "2026-12-30T11:21:22.070793+00:00"
+      },
+      {
+        "label": "Blouse and skirt with pendant",
+        "option": "M / Beige Blouse+Suspender Skirt (with a free pendant)",
+        "usd": 65,
+        "url": "https://lolitafetch.com/products/meow-studio-chinese-lolita-skirt-suit-sunflower-prints?variant=46961328259233",
+        "checked_at": "2026-12-30T11:21:27.658766+00:00"
+      }
+    ]
+  },
+  {
+    "brand": "Designer's Gift",
+    "listing": "Sunflower",
+    "note": "The two pieces came to $58 separately. The two-piece set cost $6 less. None of these options mentions a pendant.",
+    "options": [
+      {
+        "label": "Beige top",
+        "option": "Beige Top / M",
+        "usd": 24,
+        "url": "https://lolitafetch.com/products/designers-gift-sunflower-chinese-inspired-lolita-beige-top-and-skirt?variant=48588326633633",
+        "checked_at": "2026-12-30T11:21:05.916818+00:00"
+      },
+      {
+        "label": "Skirt",
+        "option": "Skirt / M",
+        "usd": 34,
+        "url": "https://lolitafetch.com/products/designers-gift-sunflower-chinese-inspired-lolita-beige-top-and-skirt?variant=48588326764705",
+        "checked_at": "2026-12-30T11:21:09.536792+00:00"
+      },
+      {
+        "label": "Beige top and skirt",
+        "option": "2-Piece Set (Beige Top + Skirt) / M",
+        "usd": 52,
+        "url": "https://lolitafetch.com/products/designers-gift-sunflower-chinese-inspired-lolita-beige-top-and-skirt?variant=48588326502561",
+        "checked_at": "2026-12-30T11:21:14.120246+00:00"
+      }
+    ]
+  },
+  {
+    "brand": "Sugar Girl",
+    "listing": "Spring Water Pear Blossoms",
+    "note": "The plain pink jumper skirt (JSK) lists no sleeves or clips. The sleeve option adds a pair of sleeves.",
+    "options": [
+      {
+        "label": "Pink JSK",
+        "option": "Pink jsk Suspender / M",
+        "usd": 47,
+        "url": "https://lolitafetch.com/products/sugar-girl-spring-water-pear-blossoms-chinese-jsk-dress?variant=46423522443425",
+        "checked_at": "2026-12-30T11:21:31.658538+00:00"
+      },
+      {
+        "label": "Pink JSK with sleeves",
+        "option": "Pink jsk Suspender Skirt+A pair of sleeves / M",
+        "usd": 57,
+        "url": "https://lolitafetch.com/products/sugar-girl-spring-water-pear-blossoms-chinese-jsk-dress?variant=46423522508961",
+        "checked_at": "2026-12-30T11:21:36.358796+00:00"
+      }
+    ]
+  },
+  {
+    "brand": "Sugar Girl",
+    "listing": "Spring Water Reflects Pear Blossoms",
+    "note": "For two clips, choose the pair. The option with oversleeves says “Side Clip” and gives no count.",
+    "options": [
+      {
+        "label": "Purple JSK with a pair of side clips",
+        "option": "purple jsk Suspender Skirt+A pair of side clips / M",
+        "usd": 52,
+        "url": "https://lolitafetch.com/products/sugar-girl-spring-chinese-suspender-jsk-dress-layered-lace?variant=46423558062241",
+        "checked_at": "2026-12-30T11:21:40.792091+00:00"
+      },
+      {
+        "label": "Purple JSK with oversleeves and side clip",
+        "option": "purple jsk Suspender Skirt+Oversleeves+Side Clip / M",
+        "usd": 61,
+        "url": "https://lolitafetch.com/products/sugar-girl-spring-chinese-suspender-jsk-dress-layered-lace?variant=46423558127777",
+        "checked_at": "2026-12-30T11:21:44.554486+00:00"
+      }
+    ]
+  },
+  {
+    "brand": "Sugar Girl",
+    "listing": "Hua Ji Fu Lei",
+    "note": "The extra dollar paid for a box. Chiffon and gauze inner tops are sold separately.",
+    "options": [
+      {
+        "label": "Blue JSK",
+        "option": "M / blue JSK",
+        "usd": 29,
+        "url": "https://lolitafetch.com/products/chinese-style-lolita-jsk-dress-ballet-style-innerwear-set?variant=46761332113569",
+        "checked_at": "2026-12-30T11:21:48.384816+00:00"
+      },
+      {
+        "label": "Blue JSK with packing box",
+        "option": "M / blue JSK + packing box",
+        "usd": 30,
+        "url": "https://lolitafetch.com/products/chinese-style-lolita-jsk-dress-ballet-style-innerwear-set?variant=46761332211873",
+        "checked_at": "2026-12-30T11:21:58.117912+00:00"
+      }
+    ]
+  }
+]
