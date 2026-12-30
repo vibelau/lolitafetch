@@ -1,12 +1,13 @@
 """One headwear comparison shared by the public HTML, text guide and JSON."""
 from html import escape
+import bow_berets
 
 LABEL = "Princess Chronicles"
 HEADING = "Ouji berets, crowns and hat sizes"
 INTRO = ("LolitaFetch sells the Secret Morning News beret and the Hare Hunter crown separately. "
          "For the beret, measure around your head where the band will sit, over your wig if you plan to wear one. "
          "For the crown, check where you can anchor the clips.")
-EXAMPLE = "At 22.5 inches (57.15 cm) you are within the beret range. At 23 inches (58.42 cm) you are above it."
+EXAMPLE = "At 22.5 inches (57.15 cm) you are within the Secret Morning News range. At 23 inches (58.42 cm) you are above it."
 NOTE = ("All seven hats list a head circumference of 57.5 cm. This is a single measurement with no stated stretch range. "
         "Measure height from the brim to the top. Floating Phantom 2.0 and Crimson Ash Zero are both 5 cm high. "
         "The brim on Floating Phantom 2.0 is 3.5 cm wider.")
@@ -63,7 +64,8 @@ def render(shop, base, date):
         cards.append(f"""<div class="headpiece"><img loading="lazy" width="480" height="480" src="{escape(src)}" alt="{row['name']} by {LABEL}">
 <div><h3>{row['name']}</h3><p>{row['note']}</p>{choices(row)}</div></div>""")
         md.extend([f"### {row['name']}", "",row["note"],"",text_links(row),""])
-    md.extend([EXAMPLE,"","### Seven hats with the same listed circumference","",NOTE,"",
+    bows, bow_urls, bow_html, bow_md = bow_berets.render(base,beret,crown)
+    md.extend([EXAMPLE,"",bow_md,"","### Seven hats with the same listed circumference","",NOTE,"",
                "| Hat and option | Brim (cm) | Height (cm) |","| --- | ---: | ---: |"])
     table = []
     for row in hats:
@@ -78,16 +80,11 @@ def render(shop, base, date):
 <p class="kicker">{LABEL} · <time datetime="{date}">{date}</time></p>
 <h2 id="hat-heading">{HEADING}</h2><p>{INTRO}</p>
 <div class="headpieces">{''.join(cards)}</div>
-<div id="band-check" hidden>
-<div><label for="head-measure">Your head circumference</label>
-<div class="measure-field"><input id="head-measure" type="text" inputmode="decimal" autocomplete="off" maxlength="8" placeholder="e.g. 57" aria-describedby="head-note">
-<select id="head-unit" aria-label="Measurement unit"><option value="cm">cm</option><option value="in">inches</option></select></div></div>
-<output for="head-measure head-unit" id="head-result" aria-live="polite"></output>
-</div>
-<p id="head-note" class="note">{EXAMPLE}</p><div class="option-links">{more}</div>
+<p class="note">{EXAMPLE}</p><div class="option-links">{more}</div>
+{bow_html}
 <div class="hat-specs"><div><h3>Seven hats with the same listed circumference</h3><p>{NOTE}</p></div>
 <table><caption>Princess Chronicles · measurements in cm</caption>
 <thead><tr><th scope="col">Hat and option</th><th scope="col">Brim</th><th scope="col">Height</th></tr></thead>
 <tbody>{''.join(table)}</tbody></table></div></section>"""
     sources = [o["url"] for row in (beret,crown,*hats) for o in row["options"]]
-    return data, sources+[o['url'] for o in related], images, html, "\n".join(md)
+    return data, sources+[o['url'] for o in related]+bow_urls, images, html, "\n".join(md), bows

@@ -1436,6 +1436,61 @@ test('guide links identify the cited garment, size and piece', () => {
 })
 
 import checkBeret from './docs/ouji/fit.js'
+test('different beret bands, two measurements, mixed units and unrounded limits', () => {
+  const compare=checkBeret.compare
+  const inputs = (a,b='',u='cm',w='cm') => compare([[a,u],[b,w]])
+  assert.deepEqual(inputs('', ''), {cm:[]})
+  assert.deepEqual(inputs('55','22,5','cm','in'), {cm:[55,57.15],lace:true,sweet:false})
+  assert.deepEqual(inputs('', '57'), {cm:[57],lace:true,sweet:true})
+  for(const [n,unit,l,s] of [
+    ['53.99','cm',false,false],['54','cm',true,false],['55.99','cm',true,false],
+    ['56','cm',true,true],['58','cm',true,true],['58.01','cm',false,false],
+    ['21.25','in',false,false],['21.26','in',true,false],['22.83','in',true,true],['22.84','in',false,false]
+  ]){
+    for (const r of [inputs(n,'57',unit),inputs('57',n,'cm',unit)]) {
+      assert.equal(r.lace,l)
+      assert.equal(r.sweet,s)
+    }
+  }
+  for (const bad of ['-1','0','12.345','x',' NaN ','.','57 cm']) {
+    assert.deepEqual(inputs(bad, '57'),{error:true})
+    assert.deepEqual(inputs('55', bad),{error:true})
+  }
+})
+test('Xiaogui photos, ranges and exact selections match the dated public guide', () => {
+  const read = name=>readFileSync('docs/'+name,'utf8')
+  const {headwear:h,bow_berets:b}=JSON.parse(read('lolitafetch.json')).ouji_guide
+  assert.equal(b.url,'https://vibelau.github.io/lolitafetch/ouji/#bow-berets')
+  assert.equal(b.secret_morning_news_black,h.beret.options[0].url)
+  assert.equal(b.hare_hunter_red,h.crown.options[0].url)
+  assert.deepEqual(b.styles.map(s=>s.head_cm),[[54,58],[56,58]])
+  assert.deepEqual(b.styles.map(s=>s.options.length),[11,14])
+  const html=read('ouji/index.html')
+  const block=html.split('id="bow-berets"')[1].split('class="hat-specs"')[0]
+  const citations=JSON.parse(html.split('<script type="application/ld+json">')[1].split('</script>')[0])['@graph'][1].citation
+  const md=read('ouji/index.md')
+  for(const file of ['index.md','ouji/index.md','llms.txt','llms-full.txt']) assert.ok(read(file).includes(b.url))
+  assert.ok(read('index.html').includes('href="ouji/#bow-berets"'))
+  for (const t of [b.answer,b.method,b.price_note]) assert.ok(block.includes(t)&&md.includes(t))
+  const seen=new Set()
+  for (const style of b.styles){
+    assert.equal(style.usd,9)
+    assert.deepEqual(new Set(style.options.map(o=>o.group)),new Set(['black','blue','red','pink','white','earth']))
+    for(const o of style.options){
+      const link=new URL(o.url), id=link.searchParams.get('variant')
+      assert.equal(link.origin,'https://lolitafetch.com')
+      assert.match(id,/^\d+$/)
+      assert.ok(!seen.has(id))
+      seen.add(id)
+      assert.ok(block.includes('href="'+o.url+'"') && md.includes(']('+o.url+')') && citations.includes(o.url))
+      assert.equal(new URL(o.photo).host,'cdn.shopify.com')
+      assert.ok(block.includes(o.photo+'&amp;width=320'))
+      assert.ok(md.includes('| '+o.hat+' | '+o.bow+' |'))
+    }
+  }
+  assert.equal(seen.size,25)
+  assert.equal((block.match(/class="bow-option"/g)||[]).length,25)
+})
 test('beret range uses the exact input before rounding or converting', () => {
   assert.deepEqual(checkBeret('22,5','in'),{cm:57.15,band:'within'})
   assert.deepEqual(checkBeret('23','in'),{cm:58.42,band:'above'})

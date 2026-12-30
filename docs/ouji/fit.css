@@ -1,0 +1,43 @@
+/* Beret comparison uses the storefront guide's type, colour and measure controls. */
+#bow-berets{margin-top:30px;padding-top:34px;border-top:1px solid var(--line);scroll-margin-top:16px}
+#bow-berets>p{max-width:78ch}
+#bow-berets #head-note{margin:12px 0 24px}
+#bow-berets #band-check{grid-template-columns:minmax(420px,1.6fr) minmax(0,1fr);gap:28px}
+.bow-measures,.bow-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.bow-measures label,.bow-toolbar label{font-size:16px;font-weight:500}
+.bow-measures input[aria-invalid=true]{border-color:var(--rose);box-shadow:0 0 0 1px var(--rose)}
+#bow-berets #head-result{font-size:16px;line-height:1.5}
+.bow-toolbar{display:flex;gap:12px 18px;align-items:center;flex-wrap:wrap;margin:22px 0}
+.bow-toolbar select{font:inherit;max-width:100%;padding:8px 14px;color:var(--ink);border:1px solid var(--muted);border-radius:5px;min-height:44px;background:white}
+#bow-count{color:var(--muted);font-size:15px}
+.bow-grid{gap:26px 5%;margin-block:24px}
+.bow-style{display:grid;grid-template-rows:auto auto auto 1fr;align-content:start;min-width:0}
+.bow-style h4{font:400 clamp(22px,2vw,29px)/1.18 Georgia,serif;letter-spacing:-.025em;margin:0}
+.bow-style p{margin:8px 0 16px;font-size:16px}
+.bow-style .bow-range{display:flex;align-items:center;flex-wrap:wrap;gap:6px 14px;font-size:19px;font-weight:500;color:var(--rose);margin:6px 0 0}
+.band-match{font-size:14px;color:var(--muted)}
+.band-match.fits{color:#405e31}
+.bow-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 12px;align-content:start}
+.bow-option{display:flex;flex-direction:column;gap:8px;border-radius:6px;min-width:0;line-height:1.35}
+.bow-option img{display:block;border-radius:6px;width:100%;height:auto;object-fit:contain;aspect-ratio:1;background:white}
+.bow-option strong,.bow-option small{display:block;font-size:16px;font-weight:500;overflow-wrap:anywhere}
+.bow-option small{font-weight:400;font-size:15px;color:var(--rose);text-decoration:underline;text-underline-offset:4px}
+.bow-option:hover img,.bow-option:focus-visible img{box-shadow:0 0 0 2px var(--rose)}
+.bow-options.single{grid-template-columns:1fr}
+.bow-options.single .bow-option{flex-direction:row;align-items:center;gap:6%}
+.bow-options.single img{width:50%;max-width:255px}
+@media(max-width:900px){
+ #bow-berets #band-check{grid-template-columns:1fr;gap:14px}
+ #bow-berets #head-result{max-width:none}
+}
+@media(max-width:720px){
+ .bow-grid{grid-template-columns:1fr}
+ .bow-style+.bow-style{padding-top:22px;border-top:1px solid var(--line)}
+ .bow-style p{margin-bottom:12px}
+}
+@media(max-width:530px){
+ .bow-measures{grid-template-columns:1fr;gap:10px}
+ .bow-toolbar{gap:8px 10px}
+ #bow-count{flex-basis:100%}
+ .bow-toolbar select{font-size:16px}
+}

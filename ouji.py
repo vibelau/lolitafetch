@@ -93,7 +93,7 @@ def render(root, out, site, urls, links, org, reviewed):
 <p>{p['includes']}</p>{chart}<p>{p['fit']}</p><div class="option-links">{option_links}</div></div></article>""")
         comparison = chart_md + "\n\n" if chart_md else ""
         markdown.append(f"## [{p['label']} · {p['name']}]({base}#{key})\n\n{p['kind']}. {p['includes']}\n\n{comparison}{p['fit']}\n\n{option_md}")
-    hats, hat_sources, hat_images, headwear, hat_md = ouji_hats.render(org["url"], base, reviewed)
+    hats, hat_sources, hat_images, headwear, hat_md, bows = ouji_hats.render(org["url"], base, reviewed)
     markdown.append(hat_md)
     crowns, crown_urls, crown_html, crown_md = ouji_crowns.render(base)
     headwear += "\n" + crown_html
@@ -130,10 +130,11 @@ def render(root, out, site, urls, links, org, reviewed):
             "headwear":hats,"questions":[{"question":q,"answer":a,"source":urls[k]} for q,a,k in tips]}
     data["set_prices"] = sets
     data["crown_choices"] = crowns
+    data["bow_berets"] = bows
     data["mix_sizes"] = mix
     data["ready_stock"] = ready
     data["shorts"] = shorts
-    data["reviewed"] = max(reviewed, shorts["observed"])
+    data["reviewed"] = max(reviewed, shorts["observed"], bows["checked_utc"])
     data["neckwear"] = neckwear
     data["sonata"] = sonata
     data["outerwear"] = layers
@@ -213,6 +214,7 @@ def render(root, out, site, urls, links, org, reviewed):
         title=title, base=base, logo=org["logo"], description=intro, cover=escape(ld["@graph"][1]["image"][0]),
         shirt_version=sha256((folder/"shirts.js").read_bytes()+(folder/"shirts.css").read_bytes()).hexdigest()[:12],
         short_version=sha256((folder/"shorts.js").read_bytes()).hexdigest()[:12],
+        fit_version=sha256((folder/"fit.js").read_bytes()+(folder/"fit.css").read_bytes()).hexdigest()[:12],
         schema=json.dumps(ld,ensure_ascii=False,indent=2), cards="".join(cards), notes=notes,
         collection=urls["ouji_store"], reviewed=reviewed, headwear=headwear, shirts=shirt_html, sets=set_html, shorts=short_html,
         ready=ready_html, ready_version=sha256((folder/"ready.js").read_bytes()+(folder/"ready.css").read_bytes()).hexdigest()[:12],

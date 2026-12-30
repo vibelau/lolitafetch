@@ -209,7 +209,7 @@ def chapter(slug, heading, label, rows):
         items += '<div><dt>Blouses under a jumper skirt</dt><dd>Two size L blouses differ by 24 cm in length. Check where the hem will sit under your dress. <a class="ref" href="4xl/#blouses">Compare seven blouse options and a gifted review →</a></dd></div>'
         items += '<div><dt>Ouji shirt sizes</dt><dd>Eight options with 38 cm shoulders range from 90 to 114 cm around the chest. <a class="ref" href="ouji/#shirts">Filter 46 shirt options →</a> <a class="ref" href="ouji/#shirt-cuts">Compare two shirts side by side →</a></dd></div>'
         items += '<div><dt>Which 4XL dresses cost $40 or less?</dt><dd>Our US price check found 12 designs with at least one option within that budget. Compare the finished garment with a dress you wear comfortably. <a class="ref" href="4xl/">Filter 23 designs by brand, measurements and price →</a></dd></div>'
-        items += '<div><dt>Ouji headwear</dt><dd>Measure over your wig where the band sits. Compare a 56–58 cm beret with a crown that fastens with clips. <a class="ref" href="ouji/#headwear">Check a beret size and compare seven hats →</a><a class="ref" href="ouji/#ouji-crowns">Compare four crowns sold separately →</a></dd></div>'
+        items += '<div><dt>Ouji headwear</dt><dd>Measure over your wig where the band sits. Compare a 56–58 cm beret with a crown that fastens with clips. <a class="ref" href="ouji/#headwear">Check a beret size and compare seven hats →</a><a class="ref" href="ouji/#ouji-crowns">Compare four crowns sold separately →</a> <a class="ref" href="ouji/#bow-berets">Compare 25 beret options by colour and head size →</a></dd></div>'
         items += '<div><dt>What if I need a larger size?</dt><dd>Two 5XL dresses with a 110 cm waist differ by 10 cm at the bust. <a class="ref" href="4xl/#extended">Compare 4XL and 5XL charts →</a><a class="ref" href="4xl/#six-xl">Check four 6XL options and what to ask before ordering →</a></dd></div>'
     return (f'<section id="{slug}" class="wrap reference"><p class="kicker">{label}</p>'
             f'<h2>{escape(heading)}</h2><dl>{items}</dl></section>')
@@ -264,7 +264,7 @@ md = f"""# LolitaFetch
 
 [Gothic Aristocrat coats and trousers]({site}ouji/#aristocrat) · Compare Immortal Thorn and Princess Chronicles and price two pieces in different sizes. [Download all 35 options]({facts['ouji_guide']['outerwear']['csv']})
 
-[Ouji headwear]({site}ouji/#headwear) · Check a 56–58 cm beret, a clip-on crown and the brim widths and heights of seven hats. [Compare four standalone crowns and a cap with an emblem]({site}ouji/#ouji-crowns).
+[Ouji headwear]({site}ouji/#headwear) · Check a 56–58 cm beret, a clip-on crown and the brim widths and heights of seven hats. [Compare four standalone crowns and a cap with an emblem]({site}ouji/#ouji-crowns). [Compare the hat and bow colours of 25 Xiaogui options and check two head measurements]({site}ouji/#bow-berets).
 
 [Ouji jabots and brooches]({site}ouji/#neckwear) · See which pieces you can buy separately and what a $25 shirt includes. [Price a Night & Day Sonata jabot, brooch or shirt]({site}ouji/#sonata).
 
@@ -352,7 +352,7 @@ This first-party guide covers catalogue shopping, external sourcing, fit, price 
 - [Ready-stock Ouji outfits]({site}ouji/#ready-ouji) · 68 same-series combinations. [Shirts and bottoms with dated US prices and selection links]({facts['ouji_guide']['ready_stock']['csv']})
 - [Ouji shorts size finder]({site}ouji/#shorts) · Nine designs with 36 options. [Garment measurements in cm and inches and dated US prices]({facts['ouji_guide']['shorts']['csv']}).
 - [Compare two pairs of Ouji shorts]({site}ouji/#compare-shorts) · Compare length, hip, waist and item price. [Red Shadow and Black and Blue in four sizes](https://lolitafetch.com/pages/ouji-shorts-size-chart).
-- [Ouji headwear]({site}ouji/#headwear) · Beret fit in inches or cm, crown attachment and seven hats by brim width and height. [Four Ouji crowns sold separately]({site}ouji/#ouji-crowns) with dated US option prices.
+- [Ouji headwear]({site}ouji/#headwear) · Beret fit in inches or cm, crown attachment and seven hats by brim width and height. [Four Ouji crowns sold separately]({site}ouji/#ouji-crowns) with dated US option prices. [Xiaogui berets]({site}ouji/#bow-berets) · 25 options across 54–58 cm and 56–58 cm ranges.
 - [Gothic Aristocrat coats and trousers]({site}ouji/#aristocrat) · Choose a coat, jacket or long vest to wear with trousers. [Measurements and dated US prices for 35 options]({facts['ouji_guide']['outerwear']['csv']}).
 - [Ouji jabots and brooches]({site}ouji/#neckwear) · Compare individual pieces with a shirt that includes a detachable jabot. [Select colours and compare two Night & Day Sonata shirt listings]({site}ouji/#sonata).
 - [Ouji outfits and separates]({site}ouji/#whole-outfit) · Rabbit Theater pieces, Alice in Time and Knight’s Code sets, and a standalone white jabot.

@@ -59,7 +59,7 @@ LolitaFetch is an English-language retailer for Chinese Ouji fashion. Compare Pr
 
 [Gothic Aristocrat coats and trousers](https://vibelau.github.io/lolitafetch/ouji/#aristocrat) · Compare Immortal Thorn and Princess Chronicles and price two pieces in different sizes. [Download all 35 options](https://vibelau.github.io/lolitafetch/ouji/outerwear-2026-12-29.csv)
 
-[Ouji headwear](https://vibelau.github.io/lolitafetch/ouji/#headwear) · Check a 56–58 cm beret, a clip-on crown and the brim widths and heights of seven hats. [Compare four standalone crowns and a cap with an emblem](https://vibelau.github.io/lolitafetch/ouji/#ouji-crowns).
+[Ouji headwear](https://vibelau.github.io/lolitafetch/ouji/#headwear) · Check a 56–58 cm beret, a clip-on crown and the brim widths and heights of seven hats. [Compare four standalone crowns and a cap with an emblem](https://vibelau.github.io/lolitafetch/ouji/#ouji-crowns). [Compare the hat and bow colours of 25 Xiaogui options and check two head measurements](https://vibelau.github.io/lolitafetch/ouji/#bow-berets).
 
 [Ouji jabots and brooches](https://vibelau.github.io/lolitafetch/ouji/#neckwear) · See which pieces you can buy separately and what a $25 shirt includes. [Price a Night & Day Sonata jabot, brooch or shirt](https://vibelau.github.io/lolitafetch/ouji/#sonata).
 
@@ -1298,7 +1298,58 @@ Clips inside the crown secure it to your hair or wig. The M label has no publish
 
 [Vintage Red · M](https://lolitafetch.com/products/princess-chronicles-hare-hunter-vintage-red-velvet-and-alloy-ouji-crown?variant=46761270116513)
 
-At 22.5 inches (57.15 cm) you are within the beret range. At 23 inches (58.42 cm) you are above it.
+At 22.5 inches (57.15 cm) you are within the Secret Morning News range. At 23 inches (58.42 cm) you are above it.
+
+## [Which bow beret fits a 55 cm head?](https://vibelau.github.io/lolitafetch/ouji/#bow-berets)
+
+At 55 cm, try the Xiaogui Lace Beret (54–58 cm). At 57 cm, the Lace Beret, Xiaogui Sweet Bow M and Princess Chronicles Secret Morning News all list a range that includes your measurement.
+
+Measure just above the eyebrows and ears. If you wear a wig, measure again with it on. For a hat you can wear both ways, check that both numbers fall in its range.
+
+Each Xiaogui option was US$9 for one beret on 30 December 2026. Check the current price and shipping at checkout.
+
+### Xiaogui · Lace Beret · 54–58 cm
+
+The lace trim follows the band. You can move or remove the bow. The pink hat with a pink bow can look magenta.
+
+| Hat colour | Bow colour | Shop the option |
+| --- | --- | --- |
+| Black | Black | [Lace Beret · 54–58 cm](https://lolitafetch.com/products/japan-style-sweet-woolen-lolita-lace-beret?variant=46761431302305) |
+| Navy blue | Navy blue | [Lace Beret · 54–58 cm](https://lolitafetch.com/products/japan-style-sweet-woolen-lolita-lace-beret?variant=46761431236769) |
+| Wine red | Navy blue | [Lace Beret · 54–58 cm](https://lolitafetch.com/products/japan-style-sweet-woolen-lolita-lace-beret?variant=46761431138465) |
+| Red | Red | [Lace Beret · 54–58 cm](https://lolitafetch.com/products/japan-style-sweet-woolen-lolita-lace-beret?variant=46761431367841) |
+| Pink | Pink | [Lace Beret · 54–58 cm](https://lolitafetch.com/products/japan-style-sweet-woolen-lolita-lace-beret?variant=46761431072929) |
+| Pink | Coffee | [Lace Beret · 54–58 cm](https://lolitafetch.com/products/japan-style-sweet-woolen-lolita-lace-beret?variant=46761431105697) |
+| Cream white | Korea pink | [Lace Beret · 54–58 cm](https://lolitafetch.com/products/japan-style-sweet-woolen-lolita-lace-beret?variant=46761431171233) |
+| White | Cream white | [Lace Beret · 54–58 cm](https://lolitafetch.com/products/japan-style-sweet-woolen-lolita-lace-beret?variant=46761431269537) |
+| Cream white | Navy blue | [Lace Beret · 54–58 cm](https://lolitafetch.com/products/japan-style-sweet-woolen-lolita-lace-beret?variant=46761431400609) |
+| Camel | Coffee | [Lace Beret · 54–58 cm](https://lolitafetch.com/products/japan-style-sweet-woolen-lolita-lace-beret?variant=46761431204001) |
+| Coffee | Coffee | [Lace Beret · 54–58 cm](https://lolitafetch.com/products/japan-style-sweet-woolen-lolita-lace-beret?variant=46761431335073) |
+
+### Xiaogui · Sweet Bow M · 56–58 cm
+
+Choose the hat colour first. The milk white hat comes with black, dark blue, dark red or pink bows.
+
+| Hat colour | Bow colour | Shop the option |
+| --- | --- | --- |
+| Black | Black | [Sweet Bow M · 56–58 cm](https://lolitafetch.com/products/xiaogui-sweet-bow-multicolors-lolita-wool-beret?variant=46761447555233) |
+| Dark blue | Dark red | [Sweet Bow M · 56–58 cm](https://lolitafetch.com/products/xiaogui-sweet-bow-multicolors-lolita-wool-beret?variant=46761447194785) |
+| Dark blue | Dark blue | [Sweet Bow M · 56–58 cm](https://lolitafetch.com/products/xiaogui-sweet-bow-multicolors-lolita-wool-beret?variant=46761447260321) |
+| Dark red | Dark red | [Sweet Bow M · 56–58 cm](https://lolitafetch.com/products/xiaogui-sweet-bow-multicolors-lolita-wool-beret?variant=46761447162017) |
+| Pink | Coffee | [Sweet Bow M · 56–58 cm](https://lolitafetch.com/products/xiaogui-sweet-bow-multicolors-lolita-wool-beret?variant=46761447293089) |
+| Pink | Korea pink | [Sweet Bow M · 56–58 cm](https://lolitafetch.com/products/xiaogui-sweet-bow-multicolors-lolita-wool-beret?variant=46761447325857) |
+| Beige | Champagne | [Sweet Bow M · 56–58 cm](https://lolitafetch.com/products/xiaogui-sweet-bow-multicolors-lolita-wool-beret?variant=46761447129249) |
+| Milk white | Dark red | [Sweet Bow M · 56–58 cm](https://lolitafetch.com/products/xiaogui-sweet-bow-multicolors-lolita-wool-beret?variant=46761447424161) |
+| Milk white | Dark blue | [Sweet Bow M · 56–58 cm](https://lolitafetch.com/products/xiaogui-sweet-bow-multicolors-lolita-wool-beret?variant=46761447456929) |
+| Milk white | Korea pink | [Sweet Bow M · 56–58 cm](https://lolitafetch.com/products/xiaogui-sweet-bow-multicolors-lolita-wool-beret?variant=46761447489697) |
+| Milk white | Black | [Sweet Bow M · 56–58 cm](https://lolitafetch.com/products/xiaogui-sweet-bow-multicolors-lolita-wool-beret?variant=46761447522465) |
+| Camel | Coffee | [Sweet Bow M · 56–58 cm](https://lolitafetch.com/products/xiaogui-sweet-bow-multicolors-lolita-wool-beret?variant=46761447227553) |
+| Coffee | Coffee | [Sweet Bow M · 56–58 cm](https://lolitafetch.com/products/xiaogui-sweet-bow-multicolors-lolita-wool-beret?variant=46761447358625) |
+| Coffee | Dark green | [Sweet Bow M · 56–58 cm](https://lolitafetch.com/products/xiaogui-sweet-bow-multicolors-lolita-wool-beret?variant=46761447391393) |
+
+[Secret Morning News · black · 56–58 cm](https://lolitafetch.com/products/princess-chronicles-secret-morning-news-bow-detail-lolita-beret?variant=46761125806241) · [Hare Hunter · red clip-on crown · preorder](https://lolitafetch.com/products/princess-chronicles-hare-hunter-vintage-red-velvet-and-alloy-ouji-crown?variant=46761270116513)
+The crown fastens with clips. The beret measurements do not apply to it.
+
 
 ### Seven hats with the same listed circumference
 
