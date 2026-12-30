@@ -657,6 +657,21 @@ test('delivery guidance cites the current policy and keeps individual buyer acco
   }
 })
 
+test('dated US shipping examples stay separate from policy and current checkout amounts',()=>{
+  const read=name=>readFileSync('docs/'+name,'utf8')
+  const {reference,sources}=JSON.parse(read('lolitafetch.json'))
+  const us=reference.find(x=>x.url.endsWith('#delivery')).entries.find(r=>r.source===sources.us_costs)
+  assert.equal(us.source,'https://lolitafetch.com/pages/us-shipping-cost-examples')
+  assert.deepEqual(us.additional_sources,[sources.shipping])
+  assert.match(us.text,/30 December 2026.*estimate.*\$53.*94103.*\$26.*\$79.*\$92.*96813.*\$87.*\$101.*without discounts.*checkout/)
+  for (const file of ['index.html','index.md','llms-full.txt']) {
+    const output=read(file)
+    assert.ok(output.includes(us.source)&&output.includes(us.text))
+  }
+  assert.ok(read('index.html').includes('id="us-shipping"'))
+  assert.ok(read('llms.txt').includes('#us-shipping'))
+})
+
 test('the earlier outfit comparison and all 58 current choices can be checked independently',()=>{
   const read=name=>readFileSync('docs/'+name,'utf8')
   const sets=JSON.parse(read('lolitafetch.json')).ouji_guide.set_prices

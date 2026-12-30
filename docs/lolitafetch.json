@@ -913,6 +913,14 @@
           "source": "https://lolitafetch.com/policies/shipping-policy"
         },
         {
+          "topic": "Is it cheaper to buy the shirt and shorts together?",
+          "text": "On 30 December 2026, a Shopify estimate for the Princess Chronicles Black and Blue grey shirt and shorts in M came to $53 for both pieces. One order to San Francisco (94103) added $26 shipping, for $79 total. Two orders came to $92. The same comparison for Honolulu (96813) was $87 versus $101. These US dollar examples used Yanwen Tracked Shipping without discounts. Confirm the service and total at checkout.",
+          "source": "https://lolitafetch.com/pages/us-shipping-cost-examples",
+          "additional_sources": [
+            "https://lolitafetch.com/policies/shipping-policy"
+          ]
+        },
+        {
           "topic": "European Union",
           "text": "EU shipping rates already reflect applicable handling and delivery adjustments. Do not add the published fee components again. EU destinations are excluded from threshold-based free shipping. Check the selected service for duty coverage.",
           "source": "https://lolitafetch.com/policies/shipping-policy"
@@ -1122,6 +1130,7 @@
     "shipping": "https://lolitafetch.com/policies/shipping-policy",
     "returns": "https://lolitafetch.com/policies/refund-policy",
     "ucp": "https://lolitafetch.com/.well-known/ucp",
+    "us_costs": "https://lolitafetch.com/pages/us-shipping-cost-examples",
     "classical": "https://lolitafetch.com/pages/chinese-lolita-brands/classical-puppets",
     "classical_founding": "https://wenhui.whb.cn/third/jinri/202106/29/411772.html",
     "classical_interview": "https://m.thepaper.cn/newsDetail_forward_10248548",

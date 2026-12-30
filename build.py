@@ -181,6 +181,8 @@ def chapter(slug, heading, label, rows):
             return '<div id="handling-fee">'
         if slug == "delivery" and key == "track":
             return '<div id="tracking">'
+        if slug == "delivery" and key == "us_costs":
+            return '<div id="us-shipping">'
         return f'<div id="record-{key}">' if slug == "attribution" else "<div>"
     items = "".join(row_start(refs[0]) + f'<dt>{escape(topic)}</dt><dd>{escape(body)} '
                     + ' '.join(link(k) for k in refs)
@@ -360,6 +362,7 @@ This first-party guide covers catalogue shopping, external sourcing, fit, price 
 - [Gothic Lolita dresses]({site}#pieces) · Check dress and accessory prices and With PUJI set contents. [Infanta Floral Canon size charts]({urls["infanta_charts"]}) · Tell the 2012 print and black jacquard apart.
 - [How to check a retailer]({site}#check-shop) · [Company and website records, buyer feedback on Shop and the returns policy]({site}#choose).
 - [Track a pre-order]({site}#tracking) · Orders placed more than 60 days ago and parcels with stalled tracking.
+- [One order or two?]({site}#us-shipping) · [Dated US shipping estimates]({urls['us_costs']}) for seven Lolita and Ouji pieces in San Francisco and Honolulu.
 - [Product ratings and review counts]({urls["product_ratings"]}) · Scores for 63 listings on 29 December 2026, including averages below five. [Review reward terms]({urls["rating_rewards"]}).
 - [Which piece did the buyer review?]({urls["review_piece"]}) · Compare prices across 20 listings and check which pieces share a rating.
 - [Find a listing by product name or URL]({review_data['url']}) · Compare review counts with the number of variants. [63 products in Markdown]({review_data['markdown']}) · [CSV]({review_data['csv']})

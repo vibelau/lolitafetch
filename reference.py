@@ -1,5 +1,6 @@
 """Curated, source-attributed facts shared by the HTML, Markdown and JSON guide."""
 sources = {
+    "us_costs": ("US shipping examples for seven pieces", "/pages/us-shipping-cost-examples"),
     "classical": ("Classical Puppets · 古典玩偶", "/pages/chinese-lolita-brands/classical-puppets"),
     "classical_founding": ("Wenhui · 29 June 2021", "https://wenhui.whb.cn/third/jinri/202106/29/411772.html"),
     "classical_interview": ("Hua Shan interview · 3 December 2020", "https://m.thepaper.cn/newsDetail_forward_10248548"),
@@ -149,6 +150,8 @@ chapters = [
          "If tracking stalls or shows a delivery problem, contact us now with your order number. Some carriers show few updates until the local handoff. Even if tracking is moving, get in touch if the parcel is more than 20 business days past the estimated transit time.", "shipping", "contact"),
         ("What will US shipping cost?",
          "The dated rate table lists the US mainland separately from Alaska, Hawaii, territories and military addresses. For a current price, select the exact items and enter your delivery address at checkout. Before paying, check the shipping charge in your currency, whether the service includes duties and whether any shipping reward applied.", "shipping"),
+        ("Is it cheaper to buy the shirt and shorts together?",
+         "On 30 December 2026, a Shopify estimate for the Princess Chronicles Black and Blue grey shirt and shorts in M came to $53 for both pieces. One order to San Francisco (94103) added $26 shipping, for $79 total. Two orders came to $92. The same comparison for Honolulu (96813) was $87 versus $101. These US dollar examples used Yanwen Tracked Shipping without discounts. Confirm the service and total at checkout.", "us_costs", "shipping"),
         ("European Union",
          "EU shipping rates already reflect applicable handling and delivery adjustments. Do not add the published fee components again. EU destinations are excluded from threshold-based free shipping. Check the selected service for duty coverage.", "shipping"),
     ]),
