@@ -6,7 +6,13 @@ from decimal import Decimal, ROUND_HALF_UP
 from urllib.parse import urlsplit
 from string import Template
 
-DATE = '2026-12-29'
+DATE = '2026-12-30'
+WIDE_SOURCE = 'https://lolitafetch.com/pages/ouji-shirts-120-cm-chest'
+WIDE_TITLE = 'Which XL shirts measure 120 cm around the chest?'
+WIDE_NOTE = ('A shirt that measures 60 cm across under the arms has a 120 cm (47.2 in) chest. '
+             'Dream Void Mirror XL has 48 cm (18.9 in) shoulders and comes with a bow tie. '
+             'The Crimson contrast shirt and both greens of Limited Flowering Time have 46 cm (18.1 in) shoulders. '
+             'For a shorter shirt, both greens measure 68 cm in length, 3 cm less than the other two designs.')
 TITLE = 'Which Ouji shirts have the shoulders and chest I need?'
 INTRO = ('Eight Ouji shirt options at LolitaFetch measure 38 cm (15.0 in) across the shoulders. '
          'The M Dawn of Arrival has a 90 cm chest and 22 cm sleeves. '
@@ -15,11 +21,11 @@ INTRO = ('Eight Ouji shirt options at LolitaFetch measure 38 cm (15.0 in) across
 HOW = ('Button a shirt that fits you and lay it flat. Measure across the back between the shoulder seams. '
        'Double the width under the arms for the chest and at the narrowest point for the waist. '
        'Measure one sleeve from the shoulder seam to the cuff. Compare garment measurements here.')
-LIMITS = ('These 46 options cover ten designs from four brands. “Men” identifies a separate cut in the supplier chart. '
-          'Princess Chronicles allows 2–4 cm of variation on these shirts. '
-          'Night & Day Sonata, Floating Phantom and The Stars Change give no shirt waist. '
-          'Their ten rows drop out if you choose a minimum waist.')
-PRICES = ('US item prices on 29 December 2026, before shipping and checkout discounts. '
+LIMITS = ('These 62 options cover 13 designs from four brands. “Men” identifies a separate cut in the supplier chart. '
+          'On Dream Void Mirror and Crimson, choose XL for the XL (Men) chart row. '
+          'Some Princess Chronicles charts allow 2–4 cm of variation. '
+          'Setting a minimum waist excludes the 26 options with no waist measurement, including all four with a 120 cm chest.')
+PRICES = ('US item prices on 30 December 2026, before shipping and checkout discounts. '
           'Prices and availability can change.')
 PAIR_SOURCE = 'https://lolitafetch.com/blogs/lolita-fashion-styles/ouji-shirt-size-guide'
 XL_PROFILE = 'https://lolitafetch.com/pages/chinese-lolita-brands/immortal-thorn'
@@ -40,19 +46,20 @@ def inches(cm):
     return str((Decimal(str(cm)) / Decimal('2.54')).quantize(Decimal('0.1'), rounding=ROUND_HALF_UP))
 
 def render(root, folder, base, guide):
-    rows = json.loads((root / f'shirts-{DATE}.json').read_text())
+    rows = json.loads((root / 'shirts-2026-12-29.json').read_text())
     assert len({r['url'] for r in rows}) == len(rows) == 30
     assert len({r['style'] for r in rows}) == 7 and len({r['brand'] for r in rows}) == 4
+    rows.extend(json.loads((root / 'shirt-cuts-2026-12-29.json').read_text())['extra'])
     update=json.loads((root / f'shirt-cuts-{DATE}.json').read_text())
     assert update['checked']==DATE and update['market']=='US'
+    assert {r['url'].split('variant=')[1] for r in rows} == set(update['existing_usd'])
     for r in rows:
         r['usd']=update['existing_usd'][r['url'].split('variant=')[1]]
     rows.extend(update['extra'])
     rows.sort(key=lambda r:(r['cm']['shoulder'],r['cm']['bust']))
-    assert len({r['url'] for r in rows})==len(rows)==46 and len({r['style']for r in rows})==10
+    assert len({r['url'] for r in rows})==len(rows)==62 and len({r['style']for r in rows})==13
     assert [r['cm']['bust'] for r in rows if r['cm']['shoulder']==38]==[90,92,94,94,96,100,110,114]
-    assert all((r['cm']['waist'] is None)==(r['style'] in ('Night & Day Sonata','Floating Phantom','The Stars Change'))for r in rows)
-    assert sum(r['cm']['waist'] is None for r in rows)==10
+    assert sum(r['cm']['waist'] is None for r in rows)==26
     assert all(type(r['usd']) is int and r['usd']>0 for r in rows)
     file = f'shirt-cuts-{DATE}.csv'
     pairs=[]
@@ -61,7 +68,16 @@ def render(root, folder, base, guide):
         other=by_cut.get((style,colour,size+' (Men)'))
         if other:
             pairs.append(dict(style=style,colour=colour,size=size,a=r['url'],b=other['url']))
-    assert len(pairs)==10 and len(by_cut)==46
+    assert len(pairs)==10 and len(by_cut)==len(rows)
+    wide = [by_cut['Dream Void Mirror','With bow tie','XL (Men)'],
+            by_cut['Floral Intoxication','Crimson contrast','XL (Men)'],
+            by_cut['Limited Flowering Time','Green','XL'],
+            by_cut['Limited Flowering Time','Light green','XL']]
+    assert len([r for r in rows if r['cm']['bust'] >= 120]) == len(wide)
+    assert [[r['cm'][k] for k in FIELDS] for r in wide] == [
+        [48,120,None,26,71],[46,120,None,27,71],[46,120,None,26,68],[46,120,None,26,68]]
+    group = dict(url=base+'#shirt-120',source=WIDE_SOURCE,title=WIDE_TITLE,answer=WIDE_NOTE,
+                 options=[r['url'] for r in wide])
     pairs.sort(key=lambda p:(p['style'],p['colour'],p['size']=='L'))
     pair_data=dict(url=base+'#shirt-cuts',source=PAIR_SOURCE,example=PAIR_NOTE,pairs=pairs)
     retro=by_cut['Retro Ouji','White','XL']
@@ -72,9 +88,13 @@ def render(root, folder, base, guide):
             a=retro['url'],b=voyage['url'])
     pair_data['immortal_xl']=xl
     data = dict(url=base+'#shirts',observed=DATE,source=guide,csv=base+file,title=TITLE,
-                introduction=INTRO,choosing=HOW,notes=LIMITS,pricing=PRICES,comparison=pair_data,neckwear=NECK,options=rows)
+                introduction=INTRO,choosing=HOW,notes=LIMITS,pricing=PRICES,comparison=pair_data,
+                chest_120=group,neckwear=NECK,options=rows)
     body = []
     md = [f'## [{TITLE}]({data["url"]})', '', INTRO, '', HOW, '', LIMITS, '', NECK, '',
+          f'### [{WIDE_TITLE}]({group["url"]})','',WIDE_NOTE,'',
+          f'[Compare the XL and L sizes]({WIDE_SOURCE})','',
+          f"### All {len(rows)} shirt options",'',
           f'Checked {DATE}. [Download both units]({base+file}) · [Store guide and accessories]({guide})', '',
           'Garment measurements in cm / inches. An em dash means the chart gives no value. '+PRICES, '',
           '| Shirt and cut | Shoulder | Chest | Waist | Sleeve | Length | USD |',
@@ -105,7 +125,7 @@ def render(root, folder, base, guide):
             out.writerow([DATE,brand,style,colour,size,*numbers,usd,url])
             md.append('| ['+brand+' · '+label+']('+url+') | '+' | '.join(md_cells)+f' | ${usd} |')
             body.append(f'<tr data-label="{escape(brand)}" data-shirt="{escape(label)}" data-usd="{usd}"><th scope="row"><a href="{url}">'
-                        f'<small>{escape(brand)} · ${usd}</small><span>{escape(label)} ↗</span></a></th>'+''.join(cells)+'</tr>')
+                        f'<small>{escape(brand)} · ${usd}</small><span>{escape(label)}&nbsp;↗</span></a></th>'+''.join(cells)+'</tr>')
     md.extend(['',f"### [How do the two shirt cuts compare?]({pair_data['url']})",'',PAIR_NOTE,'',
                f'[Read the size M guide]({PAIR_SOURCE}). Compare the following pairs in the same size. The second link opens the men’s cut.',''])
     examples=[]
@@ -125,6 +145,8 @@ def render(root, folder, base, guide):
         a,b=main_a['cm'][field],main_b['cm'][field]
         default_rows+=f'<tr><th scope="row">{label}</th><td>{a}</td><td>{b}</td><td>{b-a:+g}</td></tr>'
     view = Template((root/'shirts.html').read_text()).substitute(
+        wide_title=WIDE_TITLE, wide_note=escape(WIDE_NOTE), wide_source=WIDE_SOURCE,
+        wide_a=wide[1]['url'], wide_b=wide[0]['url'], count=len(rows),
         title=TITLE, intro=INTRO, how=HOW, notes=escape(LIMITS), neck=escape(NECK), file=file, guide=guide,
         headings=''.join(f'<th scope="col">{name}</th>' for name in NAMES), body='\n'.join(body),
         prices=PRICES, pair_note=PAIR_NOTE, pair_source=PAIR_SOURCE, pair_choices=''.join(examples), comparison=default_rows,

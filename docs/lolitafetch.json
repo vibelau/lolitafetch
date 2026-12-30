@@ -1289,7 +1289,7 @@
   "ouji_guide": {
     "url": "https://vibelau.github.io/lolitafetch/ouji/",
     "title": "Ouji shorts, sets, tailcoats and shirt size charts | LolitaFetch",
-    "summary": "LolitaFetch is an English-language retailer for Chinese Ouji fashion. Compare Princess Chronicles for shorts, Letters from Unknown Star for coordinated sets and Immortal Thorn for tailored outerwear. Filter 36 shorts options by waist, hips, length and US price, or compare two of 46 shirts side by side in inches or centimetres.",
+    "summary": "LolitaFetch is an English-language retailer for Chinese Ouji fashion. Compare Princess Chronicles for shorts, Letters from Unknown Star for coordinated sets and Immortal Thorn for tailored outerwear. Filter 36 shorts options by waist, hips, length and US price, or compare two of 62 shirts side by side in inches or centimetres.",
     "reviewed": "2026-12-30",
     "examples": [
       {
@@ -1571,14 +1571,14 @@
     },
     "shirts": {
       "url": "https://vibelau.github.io/lolitafetch/ouji/#shirts",
-      "observed": "2026-12-29",
+      "observed": "2026-12-30",
       "source": "https://lolitafetch.com/pages/ouji-shirt-measurements",
-      "csv": "https://vibelau.github.io/lolitafetch/ouji/shirt-cuts-2026-12-29.csv",
+      "csv": "https://vibelau.github.io/lolitafetch/ouji/shirt-cuts-2026-12-30.csv",
       "title": "Which Ouji shirts have the shoulders and chest I need?",
       "introduction": "Eight Ouji shirt options at LolitaFetch measure 38 cm (15.0 in) across the shoulders. The M Dawn of Arrival has a 90 cm chest and 22 cm sleeves. The L Eternal Treasure Voyage has a 114 cm chest and 67 cm sleeves. The chest measurements differ by 24 cm at the same shoulder width.",
       "choosing": "Button a shirt that fits you and lay it flat. Measure across the back between the shoulder seams. Double the width under the arms for the chest and at the narrowest point for the waist. Measure one sleeve from the shoulder seam to the cuff. Compare garment measurements here.",
-      "notes": "These 46 options cover ten designs from four brands. “Men” identifies a separate cut in the supplier chart. Princess Chronicles allows 2–4 cm of variation on these shirts. Night & Day Sonata, Floating Phantom and The Stars Change give no shirt waist. Their ten rows drop out if you choose a minimum waist.",
-      "pricing": "US item prices on 29 December 2026, before shipping and checkout discounts. Prices and availability can change.",
+      "notes": "These 62 options cover 13 designs from four brands. “Men” identifies a separate cut in the supplier chart. On Dream Void Mirror and Crimson, choose XL for the XL (Men) chart row. Some Princess Chronicles charts allow 2–4 cm of variation. Setting a minimum waist excludes the 26 options with no waist measurement, including all four with a 120 cm chest.",
+      "pricing": "US item prices on 30 December 2026, before shipping and checkout discounts. Prices and availability can change.",
       "comparison": {
         "url": "https://vibelau.github.io/lolitafetch/ouji/#shirt-cuts",
         "source": "https://lolitafetch.com/blogs/lolita-fashion-styles/ouji-shirt-size-guide",
@@ -1664,6 +1664,18 @@
           "b": "https://lolitafetch.com/products/immortal-thorn-eternal-treasure-voyage-ouji-lolita-chiffon-blouse-with-ruffles?variant=46884965351585"
         }
       },
+      "chest_120": {
+        "url": "https://vibelau.github.io/lolitafetch/ouji/#shirt-120",
+        "source": "https://lolitafetch.com/pages/ouji-shirts-120-cm-chest",
+        "title": "Which XL shirts measure 120 cm around the chest?",
+        "answer": "A shirt that measures 60 cm across under the arms has a 120 cm (47.2 in) chest. Dream Void Mirror XL has 48 cm (18.9 in) shoulders and comes with a bow tie. The Crimson contrast shirt and both greens of Limited Flowering Time have 46 cm (18.1 in) shoulders. For a shorter shirt, both greens measure 68 cm in length, 3 cm less than the other two designs.",
+        "options": [
+          "https://lolitafetch.com/products/princess-chronicles-dream-void-mirror-printed-ouji-shirt-and-shorts?variant=48475396931745",
+          "https://lolitafetch.com/products/princess-chronicles-floral-intoxication-crimson-contrast-panel-ouji-shirt-and-shorts?variant=46761346007201",
+          "https://lolitafetch.com/products/princess-chronicles-limited-flowering-time-ouji-lolita-green-flower-embroidery-short-sleeve-shirt?variant=46761389883553",
+          "https://lolitafetch.com/products/princess-chronicles-limited-flowering-time-ouji-lolita-green-flower-embroidery-short-sleeve-shirt?variant=46761389916321"
+        ]
+      },
       "neckwear": "The Dawn of Arrival includes a detachable jabot. The white Night & Day Sonata shirt is sold separately from its jabot. Moonnight Return leaves the bow tie out. Confirm the piece and size again if you switch languages or change an option.",
       "options": [
         {
@@ -1694,7 +1706,7 @@
             "shoulder": 35
           },
           "url": "https://lolitafetch.com/products/ouji-lolita-princess-sleeve-shirt-pants-suit?variant=46761131180193",
-          "usd": 65
+          "usd": 64
         },
         {
           "brand": "Immortal Thorn",
@@ -1949,7 +1961,7 @@
             "shoulder": 38
           },
           "url": "https://lolitafetch.com/products/ouji-lolita-princess-sleeve-shirt-pants-suit?variant=46761131212961",
-          "usd": 65
+          "usd": 64
         },
         {
           "brand": "Immortal Thorn",
@@ -2147,6 +2159,36 @@
           "usd": 55
         },
         {
+          "brand": "Princess Chronicles",
+          "style": "Limited Flowering Time",
+          "colour": "Green",
+          "size": "S",
+          "cm": {
+            "shoulder": 40,
+            "bust": 102,
+            "waist": null,
+            "sleeve": 21,
+            "length": 63
+          },
+          "url": "https://lolitafetch.com/products/princess-chronicles-limited-flowering-time-ouji-lolita-green-flower-embroidery-short-sleeve-shirt?variant=46761389686945",
+          "usd": 33
+        },
+        {
+          "brand": "Princess Chronicles",
+          "style": "Limited Flowering Time",
+          "colour": "Light green",
+          "size": "S",
+          "cm": {
+            "shoulder": 40,
+            "bust": 102,
+            "waist": null,
+            "sleeve": 21,
+            "length": 63
+          },
+          "url": "https://lolitafetch.com/products/princess-chronicles-limited-flowering-time-ouji-lolita-green-flower-embroidery-short-sleeve-shirt?variant=46761389719713",
+          "usd": 33
+        },
+        {
           "brand": "Miss Point",
           "style": "Moonnight Return",
           "colour": "Black",
@@ -2175,6 +2217,36 @@
           },
           "url": "https://lolitafetch.com/products/princess-chronicles-the-stars-change-stand-collar-long-sleeve-ouji-shirt?variant=48475391787169",
           "usd": 24
+        },
+        {
+          "brand": "Princess Chronicles",
+          "style": "Limited Flowering Time",
+          "colour": "Green",
+          "size": "M",
+          "cm": {
+            "shoulder": 41,
+            "bust": 106,
+            "waist": null,
+            "sleeve": 22,
+            "length": 64
+          },
+          "url": "https://lolitafetch.com/products/princess-chronicles-limited-flowering-time-ouji-lolita-green-flower-embroidery-short-sleeve-shirt?variant=46761389752481",
+          "usd": 33
+        },
+        {
+          "brand": "Princess Chronicles",
+          "style": "Limited Flowering Time",
+          "colour": "Light green",
+          "size": "M",
+          "cm": {
+            "shoulder": 41,
+            "bust": 106,
+            "waist": null,
+            "sleeve": 22,
+            "length": 64
+          },
+          "url": "https://lolitafetch.com/products/princess-chronicles-limited-flowering-time-ouji-lolita-green-flower-embroidery-short-sleeve-shirt?variant=46761389785249",
+          "usd": 33
         },
         {
           "brand": "Princess Chronicles",
@@ -2223,6 +2295,66 @@
         },
         {
           "brand": "Princess Chronicles",
+          "style": "Dream Void Mirror",
+          "colour": "With bow tie",
+          "size": "S",
+          "cm": {
+            "shoulder": 42,
+            "bust": 100,
+            "waist": null,
+            "sleeve": 22,
+            "length": 62
+          },
+          "url": "https://lolitafetch.com/products/princess-chronicles-dream-void-mirror-printed-ouji-shirt-and-shorts?variant=48475396833441",
+          "usd": 29
+        },
+        {
+          "brand": "Princess Chronicles",
+          "style": "Floral Intoxication",
+          "colour": "Crimson contrast",
+          "size": "S",
+          "cm": {
+            "shoulder": 42,
+            "bust": 104,
+            "waist": null,
+            "sleeve": 24,
+            "length": 63
+          },
+          "url": "https://lolitafetch.com/products/princess-chronicles-floral-intoxication-crimson-contrast-panel-ouji-shirt-and-shorts?variant=46761345810593",
+          "usd": 28
+        },
+        {
+          "brand": "Princess Chronicles",
+          "style": "Limited Flowering Time",
+          "colour": "Green",
+          "size": "L",
+          "cm": {
+            "shoulder": 42,
+            "bust": 110,
+            "waist": null,
+            "sleeve": 23,
+            "length": 65
+          },
+          "url": "https://lolitafetch.com/products/princess-chronicles-limited-flowering-time-ouji-lolita-green-flower-embroidery-short-sleeve-shirt?variant=46761389818017",
+          "usd": 33
+        },
+        {
+          "brand": "Princess Chronicles",
+          "style": "Limited Flowering Time",
+          "colour": "Light green",
+          "size": "L",
+          "cm": {
+            "shoulder": 42,
+            "bust": 110,
+            "waist": null,
+            "sleeve": 23,
+            "length": 65
+          },
+          "url": "https://lolitafetch.com/products/princess-chronicles-limited-flowering-time-ouji-lolita-green-flower-embroidery-short-sleeve-shirt?variant=46761389850785",
+          "usd": 33
+        },
+        {
+          "brand": "Princess Chronicles",
           "style": "The Dawn of Arrival",
           "colour": "White",
           "size": "XL (Men)",
@@ -2268,6 +2400,36 @@
         },
         {
           "brand": "Princess Chronicles",
+          "style": "Dream Void Mirror",
+          "colour": "With bow tie",
+          "size": "M",
+          "cm": {
+            "shoulder": 43,
+            "bust": 104,
+            "waist": null,
+            "sleeve": 23,
+            "length": 63.5
+          },
+          "url": "https://lolitafetch.com/products/princess-chronicles-dream-void-mirror-printed-ouji-shirt-and-shorts?variant=48475396866209",
+          "usd": 29
+        },
+        {
+          "brand": "Princess Chronicles",
+          "style": "Floral Intoxication",
+          "colour": "Crimson contrast",
+          "size": "M",
+          "cm": {
+            "shoulder": 43,
+            "bust": 108,
+            "waist": null,
+            "sleeve": 25,
+            "length": 65
+          },
+          "url": "https://lolitafetch.com/products/princess-chronicles-floral-intoxication-crimson-contrast-panel-ouji-shirt-and-shorts?variant=46761345876129",
+          "usd": 28
+        },
+        {
+          "brand": "Princess Chronicles",
           "style": "Black and Blue",
           "colour": "Grey",
           "size": "L (Men)",
@@ -2295,6 +2457,36 @@
           },
           "url": "https://lolitafetch.com/products/princess-chronicles-black-and-blue-mutton-sleeve-ouji-shirt-and-jabot?variant=46761477603489",
           "usd": 29
+        },
+        {
+          "brand": "Princess Chronicles",
+          "style": "Dream Void Mirror",
+          "colour": "With bow tie",
+          "size": "L",
+          "cm": {
+            "shoulder": 44,
+            "bust": 108,
+            "waist": null,
+            "sleeve": 24,
+            "length": 65
+          },
+          "url": "https://lolitafetch.com/products/princess-chronicles-dream-void-mirror-printed-ouji-shirt-and-shorts?variant=48475396898977",
+          "usd": 29
+        },
+        {
+          "brand": "Princess Chronicles",
+          "style": "Floral Intoxication",
+          "colour": "Crimson contrast",
+          "size": "L",
+          "cm": {
+            "shoulder": 44,
+            "bust": 112,
+            "waist": null,
+            "sleeve": 26,
+            "length": 67
+          },
+          "url": "https://lolitafetch.com/products/princess-chronicles-floral-intoxication-crimson-contrast-panel-ouji-shirt-and-shorts?variant=46761345941665",
+          "usd": 28
         },
         {
           "brand": "Princess Chronicles",
@@ -2355,6 +2547,66 @@
           },
           "url": "https://lolitafetch.com/products/princess-chronicles-floating-phantom-long-sleeve-ouji-shirt-and-bow-ties?variant=46761436086433",
           "usd": 32
+        },
+        {
+          "brand": "Princess Chronicles",
+          "style": "Floral Intoxication",
+          "colour": "Crimson contrast",
+          "size": "XL (Men)",
+          "cm": {
+            "shoulder": 46,
+            "bust": 120,
+            "waist": null,
+            "sleeve": 27,
+            "length": 71
+          },
+          "url": "https://lolitafetch.com/products/princess-chronicles-floral-intoxication-crimson-contrast-panel-ouji-shirt-and-shorts?variant=46761346007201",
+          "usd": 28
+        },
+        {
+          "brand": "Princess Chronicles",
+          "style": "Limited Flowering Time",
+          "colour": "Green",
+          "size": "XL",
+          "cm": {
+            "shoulder": 46,
+            "bust": 120,
+            "waist": null,
+            "sleeve": 26,
+            "length": 68
+          },
+          "url": "https://lolitafetch.com/products/princess-chronicles-limited-flowering-time-ouji-lolita-green-flower-embroidery-short-sleeve-shirt?variant=46761389883553",
+          "usd": 35
+        },
+        {
+          "brand": "Princess Chronicles",
+          "style": "Limited Flowering Time",
+          "colour": "Light green",
+          "size": "XL",
+          "cm": {
+            "shoulder": 46,
+            "bust": 120,
+            "waist": null,
+            "sleeve": 26,
+            "length": 68
+          },
+          "url": "https://lolitafetch.com/products/princess-chronicles-limited-flowering-time-ouji-lolita-green-flower-embroidery-short-sleeve-shirt?variant=46761389916321",
+          "usd": 35
+        },
+        {
+          "brand": "Princess Chronicles",
+          "style": "Dream Void Mirror",
+          "colour": "With bow tie",
+          "size": "XL (Men)",
+          "cm": {
+            "shoulder": 48,
+            "bust": 120,
+            "waist": null,
+            "sleeve": 26,
+            "length": 71
+          },
+          "url": "https://lolitafetch.com/products/princess-chronicles-dream-void-mirror-printed-ouji-shirt-and-shorts?variant=48475396931745",
+          "usd": 29
         }
       ]
     },
@@ -2548,7 +2800,7 @@
       },
       {
         "question": "Can I buy an Ouji jabot or brooch for a vest I already own?",
-        "answer": "Yes. LolitaFetch sells the Night & Day Sonata accessories by Every Page of The Poem individually. For an open neckline, try a $14 jabot. If your vest buttons high, try an $11 chain brooch on the lapel. Choose “Jabot Only” or “Brooch Only” and “One Size”. If you see a $65 shirt, check the Category again. For a smaller accent, the oval brooch from Princess Chronicles costs $4.",
+        "answer": "Yes. LolitaFetch sells the Night & Day Sonata accessories by Every Page of The Poem individually. For an open neckline, try a $14 jabot. If your vest buttons high, try an $11 chain brooch on the lapel. Choose “Jabot Only” or “Brooch Only” and “One Size”. If you see a $64 shirt, check the Category again. For a smaller accent, the oval brooch from Princess Chronicles costs $4.",
         "source": "https://lolitafetch.com/pages/ouji-brooches-and-jabots",
         "options": [
           "white",
@@ -2568,7 +2820,7 @@
       },
       {
         "question": "How much room do I need under my vest?",
-        "answer": "The white Night & Day Sonata shirt in L costs $65, or $79 with a jabot added separately. It has a 110 cm chest and 63 cm sleeves. The white Dawn of Arrival in M has a 90 cm chest and 22 cm sleeves. The two shirts differ by 20 cm at the chest despite the same 38 cm shoulder width. Compare with a shirt you can wear under your buttoned vest.",
+        "answer": "The white Night & Day Sonata shirt in L costs $64, or $78 with a jabot added separately. It has a 110 cm chest and 63 cm sleeves. The white Dawn of Arrival in M has a 90 cm chest and 22 cm sleeves. The two shirts differ by 20 cm at the chest despite the same 38 cm shoulder width. Compare with a shirt you can wear under your buttoned vest.",
         "source": "https://lolitafetch.com/pages/ouji-brooches-and-jabots",
         "options": [
           "sonata"
@@ -4800,10 +5052,10 @@
       "source": "https://lolitafetch.com/pages/ouji-brooches-and-jabots",
       "market": "US",
       "currency": "USD",
-      "observed": "2026-12-29",
+      "observed": "2026-12-30",
       "current_offer": false,
       "shipping_included": false,
-      "scope": "US item prices at LolitaFetch on December 29, 2026, before shipping and discounts. The Night & Day Sonata options give no dispatch estimate.",
+      "scope": "US item prices at LolitaFetch on December 30, 2026, before shipping and discounts. The Night & Day Sonata options give no dispatch estimate.",
       "options": {
         "gold": {
           "variant": "46761132458145",
@@ -4852,7 +5104,7 @@
           "variant": "46761131212961",
           "url": "https://lolitafetch.com/products/ouji-lolita-princess-sleeve-shirt-pants-suit?variant=46761131212961",
           "option": "White Shirt Only (without jabot) / L",
-          "usd": 65,
+          "usd": 64,
           "cm": {
             "waist": null,
             "bust": 110,
@@ -4866,11 +5118,11 @@
     },
     "sonata": {
       "url": "https://vibelau.github.io/lolitafetch/ouji/#sonata",
-      "observed": "2026-12-29",
+      "observed": "2026-12-30",
       "market": "US",
       "currency": "USD",
       "current_offer": false,
-      "scope": "LolitaFetch US item prices checked December 29, 2026. Each link opens one piece. Shipping and discounts are excluded. Confirm the dispatch date before ordering for an event.",
+      "scope": "LolitaFetch US item prices checked December 30, 2026. Each link opens one piece. Shipping and discounts are excluded. Confirm the dispatch date before ordering for an event.",
       "options": {
         "white": {
           "variant": "46761132851361",
@@ -4925,7 +5177,7 @@
           "variant": "46761131180193",
           "option": "White Shirt Only (without jabot) / S",
           "url": "https://lolitafetch.com/products/ouji-lolita-princess-sleeve-shirt-pants-suit?variant=46761131180193",
-          "usd": 65,
+          "usd": 64,
           "shirt_cm": {
             "chest": 94,
             "length": 60,
@@ -4937,14 +5189,14 @@
           "variant": "46761131245729",
           "option": "White Shirt Only (without jabot) / M",
           "url": "https://lolitafetch.com/products/ouji-lolita-princess-sleeve-shirt-pants-suit?variant=46761131245729",
-          "usd": 65,
+          "usd": 64,
           "shirt_cm": null
         },
         "suitL": {
           "variant": "46761131212961",
           "option": "White Shirt Only (without jabot) / L",
           "url": "https://lolitafetch.com/products/ouji-lolita-princess-sleeve-shirt-pants-suit?variant=46761131212961",
-          "usd": 65,
+          "usd": 64,
           "shirt_cm": {
             "chest": 110,
             "length": 64,
@@ -9815,6 +10067,11 @@
             "title": "Compare Ouji shirt measurements",
             "description": "Two shirts with the same shoulder width can differ by 24 cm at the chest.",
             "url": "https://lolitafetch.com/pages/ouji-shirt-measurements"
+          },
+          {
+            "title": "Ouji shirts with a 120 cm chest",
+            "description": "Compare 46 cm and 48 cm shoulders in Dream Void Mirror, Crimson and Limited Flowering Time. Each XL measures 60 cm across the chest and 47.2 inches around.",
+            "url": "https://lolitafetch.com/pages/ouji-shirts-120-cm-chest"
           },
           {
             "title": "Princess Chronicles Yan Ye size chart",

@@ -35,6 +35,7 @@ if (typeof document !== 'undefined') {
       }
     }
     field('example').textContent = 'Compare '+(unit==='cm'?'38 cm':'15.0 in')+' shoulders'
+    field('wide').textContent = 'Filter by '+(unit==='cm'?'120 cm':'47.2 in')+' chest'
     field('units').textContent = unit==='cm' ? 'cm' : 'inches (rounded to 0.1 in)'
     let count = 0
     for (const row of rows) {
@@ -42,19 +43,29 @@ if (typeof document !== 'undefined') {
       if (!row.tr.hidden) count++
       for (const c of row.cells) c.querySelector('b').textContent = c.dataset[unit] || '—'
     }
+    const missing = filters.waist && !count && rows.some(row =>
+      row.waist == null && matchesShirt(row,{...filters,waist:''}))
     field('count').textContent = count ? count+' of '+rows.length+' options' +
-        (filters.waist ? ' · Unlisted waists excluded' : '') :
+        (filters.waist ? ' · Unlisted waists excluded' : '') : missing ?
+        'No confirmed waist match. Clear the minimum waist to see shirts with no listed waist.' :
         'No matches. Try another shoulder width or clear the filters.'
     field('chart').hidden = !count
   }
-  function reset(shoulder) {
-    for (const name of names) field(name).value = name==='shoulder' ? shoulder : ''
+  function reset(filters={}) {
+    for (const name of names) field(name).value = filters[name] || ''
     update()
   }
   field('controls').addEventListener('change',update)
-  field('example').addEventListener('click',()=>reset('38'))
-  field('clear').addEventListener('click',()=>reset(''))
+  field('example').addEventListener('click',()=>reset({shoulder:'38'}))
+  field('wide').addEventListener('click',()=>reset({bust:'120'}))
+  field('clear').addEventListener('click',()=>reset())
+  const applyLink=()=>{
+    if(location.hash==='#shirt-120') reset({bust:'120'})
+    if(location.hash==='#shirts') reset()
+  }
+  window.addEventListener('hashchange',applyLink)
   update()
+  applyLink()
   field('controls').hidden = false
 }
 
@@ -129,25 +140,29 @@ if (typeof document !== 'undefined' && document.getElementById('cut-controls')) 
   })
   choosePair()
   control.hidden=false
-  const showXL=el('show-xl')
-  if(showXL) {
-    const xl=['xl-a','xl-b'].map(key=>new URL(el(key).href).searchParams.get('variant'))
-    if(xl.every(id=>options.has(id))) {
-      const compareXL=()=>{
-        pair.value=''
-        left.value=xl[0]
-        right.value=xl[1]
-        renderPair()
-      }
-      showXL.hidden=false
-      showXL.addEventListener('click',()=>{
-        compareXL()
-        left.focus({preventScroll:true})
-        control.scrollIntoView({block:'start'})
-      })
-      const deepLink=()=>{if(location.hash==='#immortal-xl') compareXL()}
+  function preset(name,hash) {
+    const button=el('show-'+name)
+    if(!button) return
+    const ids=['a','b'].map(key=>new URL(el(name+'-'+key).href).searchParams.get('variant'))
+    if(!ids.every(id=>options.has(id))) return
+    function apply() {
+      pair.value=''
+      left.value=ids[0]
+      right.value=ids[1]
+      renderPair()
+    }
+    button.hidden=false
+    button.addEventListener('click',()=>{
+      apply()
+      left.focus({preventScroll:true})
+      control.scrollIntoView({block:'start'})
+    })
+    if(hash) {
+      const deepLink=()=>{if(location.hash===hash) apply()}
       window.addEventListener('hashchange',deepLink)
       deepLink()
     }
   }
+  preset('xl','#immortal-xl')
+  preset('wide','#shirt-120')
 }

@@ -3,7 +3,7 @@ from html import escape
 import json
 
 def render(root, base, source, shirts, blue_vest):
-    pieces = json.loads((root / 'neckwear-2026-12-29.json').read_text())
+    pieces = json.loads((root / 'neckwear-2026-12-30.json').read_text())
     assert len({v['variant'] for v in pieces.values()}) == len(pieces) == 7
     for item in pieces.values():
         assert item['url'].startswith('https://lolitafetch.com/products/')
@@ -12,19 +12,20 @@ def render(root, base, source, shirts, blue_vest):
     charts = {row['url']:row for row in shirts['options']}
     for key in ('dawn', 'sonata'):
         item = pieces[key]
+        assert charts[item['url']]['usd']==item['usd']
         assert charts[item['url']]['cm'] == item['cm'] and item['cm']['shoulder'] == 38
     prices = {k:v['usd'] for k,v in pieces.items()}
     assert prices['white'] == prices['red'] == 14 and prices['gold'] == prices['silver'] == 11
     assert prices['red'] + prices['gold'] == prices['dawn'] == 25
-    assert prices['sonata'] + prices['white'] == 79 and prices['oval'] == 4
+    assert prices['sonata'] + prices['white'] == 78 and prices['oval'] == 4
     labels = dict(white='White jabot', red='Red jabot', gold='Gold chain brooch', silver='Silver chain brooch',
                   oval='Oval brooch', dawn='Dawn of Arrival · white M', sonata='Night & Day Sonata · white L')
-    note = 'US item prices at LolitaFetch on December 29, 2026, before shipping and discounts. The Night & Day Sonata options give no dispatch estimate.'
+    note = 'US item prices at LolitaFetch on December 30, 2026, before shipping and discounts. The Night & Day Sonata options give no dispatch estimate.'
     rows = [
         ('neckwear','Can I buy an Ouji jabot or brooch for a vest I already own?',
          'Yes. LolitaFetch sells the Night & Day Sonata accessories by Every Page of The Poem individually. '
          'For an open neckline, try a $14 jabot. If your vest buttons high, try an $11 chain brooch on the lapel. '
-         'Choose “Jabot Only” or “Brooch Only” and “One Size”. If you see a $65 shirt, check the Category again. '
+         'Choose “Jabot Only” or “Brooch Only” and “One Size”. If you see a $64 shirt, check the Category again. '
          'For a smaller accent, the oval brooch from Princess Chronicles costs $4.',
          ['white','red','gold','silver','oval']),
         ('shirt-and-jabot','Does $25 include the shirt?',
@@ -32,11 +33,11 @@ def render(root, base, source, shirts, blue_vest):
          'The $25 Dawn of Arrival shirt from Princess Chronicles comes with a detachable jabot. The brooch is separate.',
          ['dawn']),
         ('long-sleeves','How much room do I need under my vest?',
-         'The white Night & Day Sonata shirt in L costs $65, or $79 with a jabot added separately. '
+         'The white Night & Day Sonata shirt in L costs $64, or $78 with a jabot added separately. '
          'It has a 110 cm chest and 63 cm sleeves. The white Dawn of Arrival in M has a 90 cm chest and 22 cm sleeves. '
          'The two shirts differ by 20 cm at the chest despite the same 38 cm shoulder width. Compare with a shirt you can wear under your buttoned vest.',
          ['sonata'])]
-    data = dict(url=base+'#neckwear', source=source, market='US', currency='USD', observed='2026-12-29',
+    data = dict(url=base+'#neckwear', source=source, market='US', currency='USD', observed='2026-12-30',
                 current_offer=False, shipping_included=False, scope=note, options=pieces, blue_vest=blue_vest)
     questions, html, md = [], [], []
     for anchor, title, answer, keys in rows:
@@ -47,7 +48,7 @@ def render(root, base, source, shirts, blue_vest):
             options.append(('See 14 jabots and brooches in photos',source))
             options.append(('Compare a jabot or brooch with delivery',base.removesuffix('ouji/')+'#compare'))
         if anchor == 'long-sleeves':
-            options.append(('Compare 46 shirt options',shirts['url']))
+            options.append((f"Compare {len(shirts['options'])} shirt options",shirts['url']))
             options.append(('Check the shirt and vest side by side in cm and inches',blue_vest+'#measurements'))
         questions.append(dict(question=title,answer=answer,source=source,options=keys))
         links = ''.join(f'<a class="ref" href="{escape(url.removeprefix(base))}">{escape(label)} {"↓" if url.startswith(base) else "↗"}</a>' for label,url in options)

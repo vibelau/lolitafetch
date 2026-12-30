@@ -4,7 +4,7 @@ import json
 
 
 def render(root, base, neckwear):
-    pieces = json.loads((root / 'sonata-2026-12-29.json').read_text())
+    pieces = json.loads((root / 'sonata-2026-12-30.json').read_text())
     for key in ('white','red','gold','silver'):
         for field in ('url','usd','variant'):
             assert pieces[key][field] == neckwear['options'][key][field]
@@ -17,13 +17,13 @@ def render(root, base, neckwear):
             assert p['option'].lower()==colours[key].lower()+' only (one size) / one size'
         else:
             assert p['option']=='White Shirt Only (without jabot) / '+key[-1]
-            assert p['usd']==(63 if key.startswith('set')else 65)
+            assert p['usd']==(63 if key.startswith('set')else 64)
         assert bool(p['shirt_cm'])==(key in ('suitS','suitL'))
     title='Which Night & Day Sonata pieces do I need?'
     intro=('Already have a shirt and vest? A single jabot costs $14, a brooch costs $11 and the two together cost $25. '
-           'Every Page of The Poem lists the clothing on two pages. Only the page with the $65 white shirt also offers all four accessories. '
+           'Every Page of The Poem lists the clothing on two pages. Only the page with the $64 white shirt also offers all four accessories. '
            'The white shirts on both pages come without a jabot.')
-    foot=('LolitaFetch US item prices checked December 29, 2026. Each link opens one piece. '
+    foot=('LolitaFetch US item prices checked December 30, 2026. Each link opens one piece. '
           'Shipping and discounts are excluded. Confirm the dispatch date before ordering for an event.')
     groups=[
         ('Jabot','No jabot',['white','red']),
@@ -43,7 +43,7 @@ def render(root, base, neckwear):
     lines=[
         ('One Size','Choose the accessory by colour. Check that the size still reads One Size after switching colours.',list(colours)),
         ('White shirt · $63','The clothing page has no shirt measurement table. Check the shoulder and chest with the shop before ordering.',['setS','setM','setL']),
-        ('White shirt · $65','The shirt table on the page with accessories gives shoulder width and chest circumference for S (35 and 94 cm) and L (38 and 110 cm). M is selectable but has no row. The next table gives trouser measurements.',['suitS','suitM','suitL'])]
+        ('White shirt · $64','The shirt table on the page with accessories gives shoulder width and chest circumference for S (35 and 94 cm) and L (38 and 110 cm). M is selectable but has no row. The next table gives trouser measurements.',['suitS','suitM','suitL'])]
     url=base+'#sonata'
     md=[f'## [{title}]({url})',intro]
     rows=[]
@@ -62,5 +62,5 @@ def render(root, base, neckwear):
 <div id="sonata-result" role="status" aria-atomic="true"></div></div><p class="note">{foot}</p>
 <a class="ref" href="{neckwear['source']}">Compare the accessories in photos ↗</a></div>
 <div class="sonata-lines">{''.join(rows)}<p class="note">{caution}</p></div></section>"""
-    return dict(url=url,observed='2026-12-29',market='US',currency='USD',current_offer=False,
+    return dict(url=url,observed='2026-12-30',market='US',currency='USD',current_offer=False,
                 scope=foot,options=pieces,notes=[info for _,info,_ in lines]+[caution]),html,'\n\n'.join(md)

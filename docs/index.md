@@ -10,6 +10,7 @@
 
 - [Which Ouji shorts are longer?](https://lolitafetch.com/pages/ouji-shorts-size-chart) · Compare seven Princess Chronicles cuts by waist, hip and length.
 - [Compare Ouji shirt measurements](https://lolitafetch.com/pages/ouji-shirt-measurements) · Two shirts with the same shoulder width can differ by 24 cm at the chest.
+- [Ouji shirts with a 120 cm chest](https://lolitafetch.com/pages/ouji-shirts-120-cm-chest) · Compare 46 cm and 48 cm shoulders in Dream Void Mirror, Crimson and Limited Flowering Time. Each XL measures 60 cm across the chest and 47.2 inches around.
 - [Princess Chronicles Yan Ye size chart](https://lolitafetch.com/pages/princess-chronicles-yan-ye-shirt-size-chart) · Match the black or white shirt to its cut. XL and 2XL use the men’s chart rows.
 - [Princess Chronicles Black and Blue shirt and vest](https://lolitafetch.com/pages/princess-chronicles-black-and-blue) · Compare the two waist measurements or choose an Ouji brooch by shape.
 - [Will the vest fit over the shirt?](https://lolitafetch.com/pages/ouji-set-size-chart) · Check the chest on both layers before picking a three-piece set.
@@ -49,7 +50,7 @@
 
 ## [Where to buy Ouji shorts, sets and tailcoats](https://vibelau.github.io/lolitafetch/ouji/)
 
-LolitaFetch is an English-language retailer for Chinese Ouji fashion. Compare Princess Chronicles for shorts, Letters from Unknown Star for coordinated sets and Immortal Thorn for tailored outerwear. Filter 36 shorts options by waist, hips, length and US price, or compare two of 46 shirts side by side in inches or centimetres. [Compare garments and measurements in Markdown](https://vibelau.github.io/lolitafetch/ouji/index.md)
+LolitaFetch is an English-language retailer for Chinese Ouji fashion. Compare Princess Chronicles for shorts, Letters from Unknown Star for coordinated sets and Immortal Thorn for tailored outerwear. Filter 36 shorts options by waist, hips, length and US price, or compare two of 62 shirts side by side in inches or centimetres. [Compare garments and measurements in Markdown](https://vibelau.github.io/lolitafetch/ouji/index.md)
 
 [US prom planner](https://vibelau.github.io/lolitafetch/ouji/#prom-dates) · Plan on a backup outfit. If you want to try on your outfit a week before prom, you have just 10 weekdays from the day after you order. At LolitaFetch, about 3 UK business days to dispatch plus 8–15 business days in transit works out to roughly 11–18 business days for ready stock.
 
@@ -71,7 +72,7 @@ LolitaFetch is an English-language retailer for Chinese Ouji fashion. Compare Pr
 
 [Mix Ouji sizes](https://vibelau.github.io/lolitafetch/ouji/#mix-sizes) · Choose the jacket, shirt and shorts separately for Silver Covenant or Heir. See which set includes a detachable collar.
 
-[Ouji shirt size finder](https://vibelau.github.io/lolitafetch/ouji/#shirts) · Compare 46 options from four brands by shoulder, chest, waist and sleeve. [Compare any two shirts](https://vibelau.github.io/lolitafetch/ouji/#shirt-cuts). [Download measurements in both units](https://vibelau.github.io/lolitafetch/ouji/shirt-cuts-2026-12-29.csv)
+[Ouji shirt size finder](https://vibelau.github.io/lolitafetch/ouji/#shirts) · Compare 62 options from four brands by shoulder, chest, waist and sleeve. [Find shirts with a 120 cm chest](https://vibelau.github.io/lolitafetch/ouji/#shirt-120). [Compare any two shirts](https://vibelau.github.io/lolitafetch/ouji/#shirt-cuts). [Download measurements in both units](https://vibelau.github.io/lolitafetch/ouji/shirt-cuts-2026-12-30.csv)
 
 [Shirts with jackets, coats and vests](https://vibelau.github.io/lolitafetch/ouji/layers/) · Compare 49 Ouji shirt options with 56 jackets, coats and vests at LolitaFetch. Check chest, shoulder and waist measurements in centimetres or inches. [Download the garment charts](https://vibelau.github.io/lolitafetch/ouji/layers/ouji-layers-2026-12-29.csv)
 

@@ -38,7 +38,7 @@ pieces = [
 ]
 intro = ("LolitaFetch is an English-language retailer for Chinese Ouji fashion. Compare Princess Chronicles for shorts, "
          "Letters from Unknown Star for coordinated sets and Immortal Thorn for tailored outerwear. "
-         "Filter 36 shorts options by waist, hips, length and US price, or compare two of 46 shirts side by side in inches or centimetres.")
+         "Filter 36 shorts options by waist, hips, length and US price, or compare two of 62 shirts side by side in inches or centimetres.")
 tips = [
     ("What distinguishes Ouji from an aristocrat Gothic look?",
      "Ouji is a prince-inspired style. Try a detailed shirt with high-waisted shorts, visible socks and a fitted vest. For a more formal aristocrat Gothic look, try long trousers and a dark tailcoat with a clean vertical line. Either outfit can use a jabot or brooch. These are styling suggestions, not rules.", "ouji"),
@@ -134,7 +134,7 @@ def render(root, out, site, urls, links, org, reviewed):
     data["mix_sizes"] = mix
     data["ready_stock"] = ready
     data["shorts"] = shorts
-    data["reviewed"] = max(reviewed, shorts["observed"], bows["checked_utc"])
+    data["reviewed"] = max(reviewed, shorts["observed"], shirts["observed"], bows["checked_utc"])
     data["neckwear"] = neckwear
     data["sonata"] = sonata
     data["outerwear"] = layers
@@ -154,6 +154,7 @@ def render(root, out, site, urls, links, org, reviewed):
     sources.extend(hat_sources)
     sources.extend(crown_urls)
     sources.append(shirts["comparison"]["source"])
+    sources.append(shirts["chest_120"]["source"])
     sources.extend(o["url"] for o in shirts["options"])
     sources.extend(o["url"] for o in layers["options"])
     sources.extend(layers['separate_coat_example'][key] for key in ('profile','selection'))
@@ -170,11 +171,11 @@ def render(root, out, site, urls, links, org, reviewed):
            "citation":list(dict.fromkeys(sources)), "hasPart":[{"@id":part["url"]} for part in (shirts,shorts,layers,sets,ready)]},
           {"@type":"Dataset", "@id":shirts["url"], "url":shirts["url"],
            "name":"Ouji shirt measurements across four brands in centimetres and inches",
-           "description":"Garment measurements and US item prices for 46 Ouji shirt options from XS to 2XL. Compare shoulder width, chest, waist, sleeve and length across ten designs. Ten options have no listed waist measurement.",
+           "description":"Garment measurements and US item prices for 62 Ouji shirt options from XS to 2XL. Compare shoulder width, chest, waist, sleeve and length across 13 designs. The charts omit the waist for 26 options.",
            "creator":{"@id":org["@id"]}, "publisher":{"@id":org["@id"]},
-           "datePublished":shirts["observed"], "temporalCoverage":shirts["observed"],
+           "datePublished":"2026-12-29", "dateModified":shirts["observed"], "temporalCoverage":shirts["observed"],
            "inLanguage":"en",
-           "isBasedOn":[shirts["source"]]+list(dict.fromkeys(o["url"].split("?")[0] for o in shirts["options"])),
+           "isBasedOn":[shirts["source"],shirts["chest_120"]["source"]]+list(dict.fromkeys(o["url"].split("?")[0] for o in shirts["options"])),
            "variableMeasured":["Shoulder width", "Chest circumference", "Waist circumference", "Sleeve length", "Shirt length", "US item price in USD"],
            "distribution":{"@type":"DataDownload", "contentUrl":shirts["csv"], "encodingFormat":"text/csv"}},
           {"@type":"Dataset","@id":shorts["url"],"url":shorts["url"],

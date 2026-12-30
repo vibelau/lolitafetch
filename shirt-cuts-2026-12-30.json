@@ -1,0 +1,294 @@
+{
+  "checked": "2026-12-30",
+  "market": "US",
+  "existing_usd": {
+    "46761082486945": 45,
+    "46761082519713": 45,
+    "46761082552481": 45,
+    "46761082585249": 45,
+    "46761082618017": 45,
+    "46761082650785": 45,
+    "46761131180193": 64,
+    "46761131212961": 64,
+    "46885019091105": 55,
+    "46885019123873": 55,
+    "46885019156641": 55,
+    "46885019189409": 55,
+    "46885019222177": 55,
+    "46884965253281": 56,
+    "46884965286049": 56,
+    "46884965318817": 56,
+    "46884965351585": 56,
+    "46761077932193": 25,
+    "46761077964961": 25,
+    "46761077997729": 25,
+    "46761078030497": 25,
+    "46761078063265": 25,
+    "46761387688097": 28,
+    "46761387720865": 28,
+    "46761387819169": 28,
+    "46761445654689": 25,
+    "46761445720225": 25,
+    "46761445163169": 25,
+    "46761445359777": 25,
+    "46761477636257": 29,
+    "46761477767329": 29,
+    "46761477898401": 29,
+    "46761477800097": 29,
+    "46761477931169": 29,
+    "46761477505185": 29,
+    "46761477570721": 29,
+    "46761477537953": 29,
+    "46761477603489": 29,
+    "46761435758753": 30,
+    "46761436053665": 30,
+    "46761435791521": 32,
+    "46761436086433": 32,
+    "48475391754401": 24,
+    "48475391787169": 24,
+    "48475391819937": 24,
+    "48475391852705": 24
+  },
+  "extra": [
+    {
+      "brand": "Princess Chronicles",
+      "style": "Dream Void Mirror",
+      "colour": "With bow tie",
+      "size": "S",
+      "cm": {
+        "shoulder": 42,
+        "bust": 100,
+        "waist": null,
+        "sleeve": 22,
+        "length": 62
+      },
+      "url": "https://lolitafetch.com/products/princess-chronicles-dream-void-mirror-printed-ouji-shirt-and-shorts?variant=48475396833441",
+      "usd": 29
+    },
+    {
+      "brand": "Princess Chronicles",
+      "style": "Dream Void Mirror",
+      "colour": "With bow tie",
+      "size": "M",
+      "cm": {
+        "shoulder": 43,
+        "bust": 104,
+        "waist": null,
+        "sleeve": 23,
+        "length": 63.5
+      },
+      "url": "https://lolitafetch.com/products/princess-chronicles-dream-void-mirror-printed-ouji-shirt-and-shorts?variant=48475396866209",
+      "usd": 29
+    },
+    {
+      "brand": "Princess Chronicles",
+      "style": "Dream Void Mirror",
+      "colour": "With bow tie",
+      "size": "L",
+      "cm": {
+        "shoulder": 44,
+        "bust": 108,
+        "waist": null,
+        "sleeve": 24,
+        "length": 65
+      },
+      "url": "https://lolitafetch.com/products/princess-chronicles-dream-void-mirror-printed-ouji-shirt-and-shorts?variant=48475396898977",
+      "usd": 29
+    },
+    {
+      "brand": "Princess Chronicles",
+      "style": "Dream Void Mirror",
+      "colour": "With bow tie",
+      "size": "XL (Men)",
+      "cm": {
+        "shoulder": 48,
+        "bust": 120,
+        "waist": null,
+        "sleeve": 26,
+        "length": 71
+      },
+      "url": "https://lolitafetch.com/products/princess-chronicles-dream-void-mirror-printed-ouji-shirt-and-shorts?variant=48475396931745",
+      "usd": 29
+    },
+    {
+      "brand": "Princess Chronicles",
+      "style": "Floral Intoxication",
+      "colour": "Crimson contrast",
+      "size": "S",
+      "cm": {
+        "shoulder": 42,
+        "bust": 104,
+        "waist": null,
+        "sleeve": 24,
+        "length": 63
+      },
+      "url": "https://lolitafetch.com/products/princess-chronicles-floral-intoxication-crimson-contrast-panel-ouji-shirt-and-shorts?variant=46761345810593",
+      "usd": 28
+    },
+    {
+      "brand": "Princess Chronicles",
+      "style": "Floral Intoxication",
+      "colour": "Crimson contrast",
+      "size": "M",
+      "cm": {
+        "shoulder": 43,
+        "bust": 108,
+        "waist": null,
+        "sleeve": 25,
+        "length": 65
+      },
+      "url": "https://lolitafetch.com/products/princess-chronicles-floral-intoxication-crimson-contrast-panel-ouji-shirt-and-shorts?variant=46761345876129",
+      "usd": 28
+    },
+    {
+      "brand": "Princess Chronicles",
+      "style": "Floral Intoxication",
+      "colour": "Crimson contrast",
+      "size": "L",
+      "cm": {
+        "shoulder": 44,
+        "bust": 112,
+        "waist": null,
+        "sleeve": 26,
+        "length": 67
+      },
+      "url": "https://lolitafetch.com/products/princess-chronicles-floral-intoxication-crimson-contrast-panel-ouji-shirt-and-shorts?variant=46761345941665",
+      "usd": 28
+    },
+    {
+      "brand": "Princess Chronicles",
+      "style": "Floral Intoxication",
+      "colour": "Crimson contrast",
+      "size": "XL (Men)",
+      "cm": {
+        "shoulder": 46,
+        "bust": 120,
+        "waist": null,
+        "sleeve": 27,
+        "length": 71
+      },
+      "url": "https://lolitafetch.com/products/princess-chronicles-floral-intoxication-crimson-contrast-panel-ouji-shirt-and-shorts?variant=46761346007201",
+      "usd": 28
+    },
+    {
+      "brand": "Princess Chronicles",
+      "style": "Limited Flowering Time",
+      "colour": "Green",
+      "size": "S",
+      "cm": {
+        "shoulder": 40,
+        "bust": 102,
+        "waist": null,
+        "sleeve": 21,
+        "length": 63
+      },
+      "url": "https://lolitafetch.com/products/princess-chronicles-limited-flowering-time-ouji-lolita-green-flower-embroidery-short-sleeve-shirt?variant=46761389686945",
+      "usd": 33
+    },
+    {
+      "brand": "Princess Chronicles",
+      "style": "Limited Flowering Time",
+      "colour": "Light green",
+      "size": "S",
+      "cm": {
+        "shoulder": 40,
+        "bust": 102,
+        "waist": null,
+        "sleeve": 21,
+        "length": 63
+      },
+      "url": "https://lolitafetch.com/products/princess-chronicles-limited-flowering-time-ouji-lolita-green-flower-embroidery-short-sleeve-shirt?variant=46761389719713",
+      "usd": 33
+    },
+    {
+      "brand": "Princess Chronicles",
+      "style": "Limited Flowering Time",
+      "colour": "Green",
+      "size": "M",
+      "cm": {
+        "shoulder": 41,
+        "bust": 106,
+        "waist": null,
+        "sleeve": 22,
+        "length": 64
+      },
+      "url": "https://lolitafetch.com/products/princess-chronicles-limited-flowering-time-ouji-lolita-green-flower-embroidery-short-sleeve-shirt?variant=46761389752481",
+      "usd": 33
+    },
+    {
+      "brand": "Princess Chronicles",
+      "style": "Limited Flowering Time",
+      "colour": "Light green",
+      "size": "M",
+      "cm": {
+        "shoulder": 41,
+        "bust": 106,
+        "waist": null,
+        "sleeve": 22,
+        "length": 64
+      },
+      "url": "https://lolitafetch.com/products/princess-chronicles-limited-flowering-time-ouji-lolita-green-flower-embroidery-short-sleeve-shirt?variant=46761389785249",
+      "usd": 33
+    },
+    {
+      "brand": "Princess Chronicles",
+      "style": "Limited Flowering Time",
+      "colour": "Green",
+      "size": "L",
+      "cm": {
+        "shoulder": 42,
+        "bust": 110,
+        "waist": null,
+        "sleeve": 23,
+        "length": 65
+      },
+      "url": "https://lolitafetch.com/products/princess-chronicles-limited-flowering-time-ouji-lolita-green-flower-embroidery-short-sleeve-shirt?variant=46761389818017",
+      "usd": 33
+    },
+    {
+      "brand": "Princess Chronicles",
+      "style": "Limited Flowering Time",
+      "colour": "Light green",
+      "size": "L",
+      "cm": {
+        "shoulder": 42,
+        "bust": 110,
+        "waist": null,
+        "sleeve": 23,
+        "length": 65
+      },
+      "url": "https://lolitafetch.com/products/princess-chronicles-limited-flowering-time-ouji-lolita-green-flower-embroidery-short-sleeve-shirt?variant=46761389850785",
+      "usd": 33
+    },
+    {
+      "brand": "Princess Chronicles",
+      "style": "Limited Flowering Time",
+      "colour": "Green",
+      "size": "XL",
+      "cm": {
+        "shoulder": 46,
+        "bust": 120,
+        "waist": null,
+        "sleeve": 26,
+        "length": 68
+      },
+      "url": "https://lolitafetch.com/products/princess-chronicles-limited-flowering-time-ouji-lolita-green-flower-embroidery-short-sleeve-shirt?variant=46761389883553",
+      "usd": 35
+    },
+    {
+      "brand": "Princess Chronicles",
+      "style": "Limited Flowering Time",
+      "colour": "Light green",
+      "size": "XL",
+      "cm": {
+        "shoulder": 46,
+        "bust": 120,
+        "waist": null,
+        "sleeve": 26,
+        "length": 68
+      },
+      "url": "https://lolitafetch.com/products/princess-chronicles-limited-flowering-time-ouji-lolita-green-flower-embroidery-short-sleeve-shirt?variant=46761389916321",
+      "usd": 35
+    }
+  ]
+}

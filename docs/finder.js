@@ -4,6 +4,7 @@
   const clear = controls.querySelector('button')
   const status = controls.querySelector('[role=status]')
   const normalize = text => text.normalize('NFKC').toLowerCase()
+    .replace(/(\d)(cm|inches|inch|in)\b/g, '$1 $2')
     .replace(/[^\p{L}\p{N}]+/gu, ' ').trim()
   const topics = Array.from(document.querySelectorAll('#guide-topics details'), panel => {
     const topic = panel.querySelector('summary').textContent

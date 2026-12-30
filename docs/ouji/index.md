@@ -1,6 +1,6 @@
 # Ouji shorts, sets, tailcoats and shirt size charts | LolitaFetch
 
-> LolitaFetch is an English-language retailer for Chinese Ouji fashion. Compare Princess Chronicles for shorts, Letters from Unknown Star for coordinated sets and Immortal Thorn for tailored outerwear. Filter 36 shorts options by waist, hips, length and US price, or compare two of 46 shirts side by side in inches or centimetres.
+> LolitaFetch is an English-language retailer for Chinese Ouji fashion. Compare Princess Chronicles for shorts, Letters from Unknown Star for coordinated sets and Immortal Thorn for tailored outerwear. Filter 36 shorts options by waist, hips, length and US price, or compare two of 62 shirts side by side in inches or centimetres.
 
 ## [How can I buy an Ouji outfit without a preorder?](https://vibelau.github.io/lolitafetch/ouji/#ready-ouji)
 
@@ -671,11 +671,11 @@ Work back from your event date. Check the production window for each garment, th
 
 ## [Can I buy an Ouji jabot or brooch for a vest I already own?](https://vibelau.github.io/lolitafetch/ouji/#neckwear)
 
-Yes. LolitaFetch sells the Night & Day Sonata accessories by Every Page of The Poem individually. For an open neckline, try a $14 jabot. If your vest buttons high, try an $11 chain brooch on the lapel. Choose “Jabot Only” or “Brooch Only” and “One Size”. If you see a $65 shirt, check the Category again. For a smaller accent, the oval brooch from Princess Chronicles costs $4.
+Yes. LolitaFetch sells the Night & Day Sonata accessories by Every Page of The Poem individually. For an open neckline, try a $14 jabot. If your vest buttons high, try an $11 chain brooch on the lapel. Choose “Jabot Only” or “Brooch Only” and “One Size”. If you see a $64 shirt, check the Category again. For a smaller accent, the oval brooch from Princess Chronicles costs $4.
 
 [White jabot · $14](https://lolitafetch.com/products/ouji-lolita-princess-sleeve-shirt-pants-suit?variant=46761132851361) · [Red jabot · $14](https://lolitafetch.com/products/ouji-lolita-princess-sleeve-shirt-pants-suit?variant=46761132720289) · [Gold chain brooch · $11](https://lolitafetch.com/products/ouji-lolita-princess-sleeve-shirt-pants-suit?variant=46761132458145) · [Silver chain brooch · $11](https://lolitafetch.com/products/ouji-lolita-princess-sleeve-shirt-pants-suit?variant=46761132589217) · [Oval brooch · $4](https://lolitafetch.com/products/princess-chronicles-black-and-blue-crystal-detail-gothic-brooch?variant=46761478062241) · [Choose a colour and price your pieces](https://vibelau.github.io/lolitafetch/ouji/#sonata) · [Compare rhombus, oval and teardrop brooches from Black and Blue](https://lolitafetch.com/pages/princess-chronicles-black-and-blue) · [See 14 jabots and brooches in photos](https://lolitafetch.com/pages/ouji-brooches-and-jabots) · [Compare a jabot or brooch with delivery](https://vibelau.github.io/lolitafetch/#compare)
 
-US item prices at LolitaFetch on December 29, 2026, before shipping and discounts. The Night & Day Sonata options give no dispatch estimate.
+US item prices at LolitaFetch on December 30, 2026, before shipping and discounts. The Night & Day Sonata options give no dispatch estimate.
 
 ## [Does $25 include the shirt?](https://vibelau.github.io/lolitafetch/ouji/#shirt-and-jabot)
 
@@ -685,13 +685,13 @@ A Night & Day Sonata jabot and chain brooch cost $25 together. You supply the sh
 
 ## [How much room do I need under my vest?](https://vibelau.github.io/lolitafetch/ouji/#long-sleeves)
 
-The white Night & Day Sonata shirt in L costs $65, or $79 with a jabot added separately. It has a 110 cm chest and 63 cm sleeves. The white Dawn of Arrival in M has a 90 cm chest and 22 cm sleeves. The two shirts differ by 20 cm at the chest despite the same 38 cm shoulder width. Compare with a shirt you can wear under your buttoned vest.
+The white Night & Day Sonata shirt in L costs $64, or $78 with a jabot added separately. It has a 110 cm chest and 63 cm sleeves. The white Dawn of Arrival in M has a 90 cm chest and 22 cm sleeves. The two shirts differ by 20 cm at the chest despite the same 38 cm shoulder width. Compare with a shirt you can wear under your buttoned vest.
 
-[Night & Day Sonata · white L · $65](https://lolitafetch.com/products/ouji-lolita-princess-sleeve-shirt-pants-suit?variant=46761131212961) · [Compare 46 shirt options](https://vibelau.github.io/lolitafetch/ouji/#shirts) · [Check the shirt and vest side by side in cm and inches](https://lolitafetch.com/pages/princess-chronicles-black-and-blue#measurements)
+[Night & Day Sonata · white L · $64](https://lolitafetch.com/products/ouji-lolita-princess-sleeve-shirt-pants-suit?variant=46761131212961) · [Compare 62 shirt options](https://vibelau.github.io/lolitafetch/ouji/#shirts) · [Check the shirt and vest side by side in cm and inches](https://lolitafetch.com/pages/princess-chronicles-black-and-blue#measurements)
 
 ## [Which Night & Day Sonata pieces do I need?](https://vibelau.github.io/lolitafetch/ouji/#sonata)
 
-Already have a shirt and vest? A single jabot costs $14, a brooch costs $11 and the two together cost $25. Every Page of The Poem lists the clothing on two pages. Only the page with the $65 white shirt also offers all four accessories. The white shirts on both pages come without a jabot.
+Already have a shirt and vest? A single jabot costs $14, a brooch costs $11 and the two together cost $25. Every Page of The Poem lists the clothing on two pages. Only the page with the $64 white shirt also offers all four accessories. The white shirts on both pages come without a jabot.
 
 ### One Size
 
@@ -705,15 +705,15 @@ The clothing page has no shirt measurement table. Check the shoulder and chest w
 
 [White S · $63](https://lolitafetch.com/products/ouji-lolita-princess-sleeve-shirt-pants-set?variant=46761212346529) · [White M · $63](https://lolitafetch.com/products/ouji-lolita-princess-sleeve-shirt-pants-set?variant=46761212412065) · [White L · $63](https://lolitafetch.com/products/ouji-lolita-princess-sleeve-shirt-pants-set?variant=46761212379297)
 
-### White shirt · $65
+### White shirt · $64
 
 The shirt table on the page with accessories gives shoulder width and chest circumference for S (35 and 94 cm) and L (38 and 110 cm). M is selectable but has no row. The next table gives trouser measurements.
 
-[White S · $65](https://lolitafetch.com/products/ouji-lolita-princess-sleeve-shirt-pants-suit?variant=46761131180193) · [White M · $65](https://lolitafetch.com/products/ouji-lolita-princess-sleeve-shirt-pants-suit?variant=46761131245729) · [White L · $65](https://lolitafetch.com/products/ouji-lolita-princess-sleeve-shirt-pants-suit?variant=46761131212961)
+[White S · $64](https://lolitafetch.com/products/ouji-lolita-princess-sleeve-shirt-pants-suit?variant=46761131180193) · [White M · $64](https://lolitafetch.com/products/ouji-lolita-princess-sleeve-shirt-pants-suit?variant=46761131245729) · [White L · $64](https://lolitafetch.com/products/ouji-lolita-princess-sleeve-shirt-pants-suit?variant=46761131212961)
 
 A shared design name does not establish that the two shirts have the same cut. Use only the chart on the page you order from.
 
-LolitaFetch US item prices checked December 29, 2026. Each link opens one piece. Shipping and discounts are excluded. Confirm the dispatch date before ordering for an event.
+LolitaFetch US item prices checked December 30, 2026. Each link opens one piece. Shipping and discounts are excluded. Confirm the dispatch date before ordering for an event.
 
 ## [Which Ouji shirts have the shoulders and chest I need?](https://vibelau.github.io/lolitafetch/ouji/#shirts)
 
@@ -721,18 +721,26 @@ Eight Ouji shirt options at LolitaFetch measure 38 cm (15.0 in) across the shoul
 
 Button a shirt that fits you and lay it flat. Measure across the back between the shoulder seams. Double the width under the arms for the chest and at the narrowest point for the waist. Measure one sleeve from the shoulder seam to the cuff. Compare garment measurements here.
 
-These 46 options cover ten designs from four brands. “Men” identifies a separate cut in the supplier chart. Princess Chronicles allows 2–4 cm of variation on these shirts. Night & Day Sonata, Floating Phantom and The Stars Change give no shirt waist. Their ten rows drop out if you choose a minimum waist.
+These 62 options cover 13 designs from four brands. “Men” identifies a separate cut in the supplier chart. On Dream Void Mirror and Crimson, choose XL for the XL (Men) chart row. Some Princess Chronicles charts allow 2–4 cm of variation. Setting a minimum waist excludes the 26 options with no waist measurement, including all four with a 120 cm chest.
 
 The Dawn of Arrival includes a detachable jabot. The white Night & Day Sonata shirt is sold separately from its jabot. Moonnight Return leaves the bow tie out. Confirm the piece and size again if you switch languages or change an option.
 
-Checked 2026-12-29. [Download both units](https://vibelau.github.io/lolitafetch/ouji/shirt-cuts-2026-12-29.csv) · [Store guide and accessories](https://lolitafetch.com/pages/ouji-shirt-measurements)
+### [Which XL shirts measure 120 cm around the chest?](https://vibelau.github.io/lolitafetch/ouji/#shirt-120)
 
-Garment measurements in cm / inches. An em dash means the chart gives no value. US item prices on 29 December 2026, before shipping and checkout discounts. Prices and availability can change.
+A shirt that measures 60 cm across under the arms has a 120 cm (47.2 in) chest. Dream Void Mirror XL has 48 cm (18.9 in) shoulders and comes with a bow tie. The Crimson contrast shirt and both greens of Limited Flowering Time have 46 cm (18.1 in) shoulders. For a shorter shirt, both greens measure 68 cm in length, 3 cm less than the other two designs.
+
+[Compare the XL and L sizes](https://lolitafetch.com/pages/ouji-shirts-120-cm-chest)
+
+### All 62 shirt options
+
+Checked 2026-12-30. [Download both units](https://vibelau.github.io/lolitafetch/ouji/shirt-cuts-2026-12-30.csv) · [Store guide and accessories](https://lolitafetch.com/pages/ouji-shirt-measurements)
+
+Garment measurements in cm / inches. An em dash means the chart gives no value. US item prices on 30 December 2026, before shipping and checkout discounts. Prices and availability can change.
 
 | Shirt and cut | Shoulder | Chest | Waist | Sleeve | Length | USD |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | [Miss Point · Moonnight Return · Black · XS](https://lolitafetch.com/products/stand-collar-ouji-lolita-shirt-irregular-cuffs?variant=46761082486945) | 35 / 13.8 | 82 / 32.3 | 64 / 25.2 | 59 / 23.2 | 55 / 21.7 | $45 |
-| [Every Page of The Poem · Night & Day Sonata · White · S](https://lolitafetch.com/products/ouji-lolita-princess-sleeve-shirt-pants-suit?variant=46761131180193) | 35 / 13.8 | 94 / 37.0 | — | 60 / 23.6 | 60 / 23.6 | $65 |
+| [Every Page of The Poem · Night & Day Sonata · White · S](https://lolitafetch.com/products/ouji-lolita-princess-sleeve-shirt-pants-suit?variant=46761131180193) | 35 / 13.8 | 94 / 37.0 | — | 60 / 23.6 | 60 / 23.6 | $64 |
 | [Immortal Thorn · Retro Ouji · White · XS](https://lolitafetch.com/products/immortal-thorn-retro-ouji-lolita-blouse-detachable-jabot-innerwear?variant=46885019091105) | 36 / 14.2 | 84 / 33.1 | 70 / 27.6 | 64 / 25.2 | 60 / 23.6 | $55 |
 | [Miss Point · Moonnight Return · Black · S](https://lolitafetch.com/products/stand-collar-ouji-lolita-shirt-irregular-cuffs?variant=46761082519713) | 36 / 14.2 | 86 / 33.9 | 68 / 26.8 | 60 / 23.6 | 56 / 22.0 | $45 |
 | [Immortal Thorn · Eternal Treasure Voyage · White · S](https://lolitafetch.com/products/immortal-thorn-eternal-treasure-voyage-ouji-lolita-chiffon-blouse-with-ruffles?variant=46884965253281) | 36 / 14.2 | 106 / 41.7 | 100 / 39.4 | 66 / 26.0 | 58 / 22.8 | $56 |
@@ -749,7 +757,7 @@ Garment measurements in cm / inches. An em dash means the chart gives no value. 
 | [Miss Point · Moonnight Return · Black · L](https://lolitafetch.com/products/stand-collar-ouji-lolita-shirt-irregular-cuffs?variant=46761082585249) | 38 / 15.0 | 94 / 37.0 | 76 / 29.9 | 62 / 24.4 | 58 / 22.8 | $45 |
 | [Princess Chronicles · Black Dragon · Red · L](https://lolitafetch.com/products/princess-chronicles-black-dragon-multicolour-long-sleeve-ouji-shirt?variant=46761445720225) | 38 / 15.0 | 96 / 37.8 | 78 / 30.7 | 60.5 / 23.8 | 60 / 23.6 | $25 |
 | [Princess Chronicles · Floating Phantom · Black · M](https://lolitafetch.com/products/princess-chronicles-floating-phantom-long-sleeve-ouji-shirt-and-bow-ties?variant=46761435758753) | 38 / 15.0 | 100 / 39.4 | — | 60 / 23.6 | 64 / 25.2 | $30 |
-| [Every Page of The Poem · Night & Day Sonata · White · L](https://lolitafetch.com/products/ouji-lolita-princess-sleeve-shirt-pants-suit?variant=46761131212961) | 38 / 15.0 | 110 / 43.3 | — | 63 / 24.8 | 64 / 25.2 | $65 |
+| [Every Page of The Poem · Night & Day Sonata · White · L](https://lolitafetch.com/products/ouji-lolita-princess-sleeve-shirt-pants-suit?variant=46761131212961) | 38 / 15.0 | 110 / 43.3 | — | 63 / 24.8 | 64 / 25.2 | $64 |
 | [Immortal Thorn · Eternal Treasure Voyage · White · L](https://lolitafetch.com/products/immortal-thorn-eternal-treasure-voyage-ouji-lolita-chiffon-blouse-with-ruffles?variant=46884965318817) | 38 / 15.0 | 114 / 44.9 | 108 / 42.5 | 67 / 26.4 | 59 / 23.2 | $56 |
 | [Princess Chronicles · Black and Blue · Grey · M](https://lolitafetch.com/products/princess-chronicles-black-and-blue-mutton-sleeve-ouji-shirt-and-jabot?variant=46761477767329) | 38.5 / 15.2 | 90 / 35.4 | 74 / 29.1 | 60 / 23.6 | 58 / 22.8 | $29 |
 | [Princess Chronicles · Black and Blue · Blue · M](https://lolitafetch.com/products/princess-chronicles-black-and-blue-mutton-sleeve-ouji-shirt-and-jabot?variant=46761477505185) | 38.5 / 15.2 | 90 / 35.4 | 74 / 29.1 | 60 / 23.6 | 58 / 22.8 | $29 |
@@ -763,20 +771,36 @@ Garment measurements in cm / inches. An em dash means the chart gives no value. 
 | [Princess Chronicles · Black and Blue · Blue · L](https://lolitafetch.com/products/princess-chronicles-black-and-blue-mutton-sleeve-ouji-shirt-and-jabot?variant=46761477570721) | 39.5 / 15.6 | 94 / 37.0 | 78 / 30.7 | 61 / 24.0 | 59 / 23.2 | $29 |
 | [Princess Chronicles · Black Dragon · Red · M (Men)](https://lolitafetch.com/products/princess-chronicles-black-dragon-multicolour-long-sleeve-ouji-shirt?variant=46761445163169) | 40 / 15.7 | 92 / 36.2 | 83 / 32.7 | 60 / 23.6 | 59 / 23.2 | $25 |
 | [Immortal Thorn · Retro Ouji · White · XL](https://lolitafetch.com/products/immortal-thorn-retro-ouji-lolita-blouse-detachable-jabot-innerwear?variant=46885019222177) | 40 / 15.7 | 100 / 39.4 | 86 / 33.9 | 66 / 26.0 | 62 / 24.4 | $55 |
+| [Princess Chronicles · Limited Flowering Time · Green · S](https://lolitafetch.com/products/princess-chronicles-limited-flowering-time-ouji-lolita-green-flower-embroidery-short-sleeve-shirt?variant=46761389686945) | 40 / 15.7 | 102 / 40.2 | — | 21 / 8.3 | 63 / 24.8 | $33 |
+| [Princess Chronicles · Limited Flowering Time · Light green · S](https://lolitafetch.com/products/princess-chronicles-limited-flowering-time-ouji-lolita-green-flower-embroidery-short-sleeve-shirt?variant=46761389719713) | 40 / 15.7 | 102 / 40.2 | — | 21 / 8.3 | 63 / 24.8 | $33 |
 | [Miss Point · Moonnight Return · Black · 2XL](https://lolitafetch.com/products/stand-collar-ouji-lolita-shirt-irregular-cuffs?variant=46761082650785) | 40 / 15.7 | 104 / 40.9 | 86 / 33.9 | 64 / 25.2 | 60 / 23.6 | $45 |
 | [Princess Chronicles · The Stars Change · L](https://lolitafetch.com/products/princess-chronicles-the-stars-change-stand-collar-long-sleeve-ouji-shirt?variant=48475391787169) | 40 / 15.7 | 108 / 42.5 | — | 63 / 24.8 | 67.5 / 26.6 | $24 |
+| [Princess Chronicles · Limited Flowering Time · Green · M](https://lolitafetch.com/products/princess-chronicles-limited-flowering-time-ouji-lolita-green-flower-embroidery-short-sleeve-shirt?variant=46761389752481) | 41 / 16.1 | 106 / 41.7 | — | 22 / 8.7 | 64 / 25.2 | $33 |
+| [Princess Chronicles · Limited Flowering Time · Light green · M](https://lolitafetch.com/products/princess-chronicles-limited-flowering-time-ouji-lolita-green-flower-embroidery-short-sleeve-shirt?variant=46761389785249) | 41 / 16.1 | 106 / 41.7 | — | 22 / 8.7 | 64 / 25.2 | $33 |
 | [Princess Chronicles · Black Dragon · Red · L (Men)](https://lolitafetch.com/products/princess-chronicles-black-dragon-multicolour-long-sleeve-ouji-shirt?variant=46761445359777) | 41.5 / 16.3 | 98 / 38.6 | 88 / 34.6 | 64 / 25.2 | 66 / 26.0 | $25 |
 | [Princess Chronicles · Black and Blue · Grey · M (Men)](https://lolitafetch.com/products/princess-chronicles-black-and-blue-mutton-sleeve-ouji-shirt-and-jabot?variant=46761477800097) | 42 / 16.5 | 92 / 36.2 | 83 / 32.7 | 62.5 / 24.6 | 66 / 26.0 | $29 |
 | [Princess Chronicles · Black and Blue · Blue · M (Men)](https://lolitafetch.com/products/princess-chronicles-black-and-blue-mutton-sleeve-ouji-shirt-and-jabot?variant=46761477537953) | 42 / 16.5 | 92 / 36.2 | 83 / 32.7 | 62.5 / 24.6 | 66 / 26.0 | $29 |
+| [Princess Chronicles · Dream Void Mirror · With bow tie · S](https://lolitafetch.com/products/princess-chronicles-dream-void-mirror-printed-ouji-shirt-and-shorts?variant=48475396833441) | 42 / 16.5 | 100 / 39.4 | — | 22 / 8.7 | 62 / 24.4 | $29 |
+| [Princess Chronicles · Floral Intoxication · Crimson contrast · S](https://lolitafetch.com/products/princess-chronicles-floral-intoxication-crimson-contrast-panel-ouji-shirt-and-shorts?variant=46761345810593) | 42 / 16.5 | 104 / 40.9 | — | 24 / 9.4 | 63 / 24.8 | $28 |
+| [Princess Chronicles · Limited Flowering Time · Green · L](https://lolitafetch.com/products/princess-chronicles-limited-flowering-time-ouji-lolita-green-flower-embroidery-short-sleeve-shirt?variant=46761389818017) | 42 / 16.5 | 110 / 43.3 | — | 23 / 9.1 | 65 / 25.6 | $33 |
+| [Princess Chronicles · Limited Flowering Time · Light green · L](https://lolitafetch.com/products/princess-chronicles-limited-flowering-time-ouji-lolita-green-flower-embroidery-short-sleeve-shirt?variant=46761389850785) | 42 / 16.5 | 110 / 43.3 | — | 23 / 9.1 | 65 / 25.6 | $33 |
 | [Princess Chronicles · The Dawn of Arrival · White · XL (Men)](https://lolitafetch.com/products/princess-chronicles-the-dawn-of-arrival-ouji-shirt-with-detachable-jabot?variant=46761078030497) | 43 / 16.9 | 100 / 39.4 | 90 / 35.4 | 24 / 9.4 | 69 / 27.2 | $25 |
 | [Princess Chronicles · The Stars Change · M (Men)](https://lolitafetch.com/products/princess-chronicles-the-stars-change-stand-collar-long-sleeve-ouji-shirt?variant=48475391819937) | 43 / 16.9 | 104 / 40.9 | — | 63.5 / 25.0 | 69 / 27.2 | $24 |
 | [Princess Chronicles · Floating Phantom · Black · M (Men)](https://lolitafetch.com/products/princess-chronicles-floating-phantom-long-sleeve-ouji-shirt-and-bow-ties?variant=46761435791521) | 43 / 16.9 | 104 / 40.9 | — | 62 / 24.4 | 70 / 27.6 | $32 |
+| [Princess Chronicles · Dream Void Mirror · With bow tie · M](https://lolitafetch.com/products/princess-chronicles-dream-void-mirror-printed-ouji-shirt-and-shorts?variant=48475396866209) | 43 / 16.9 | 104 / 40.9 | — | 23 / 9.1 | 63.5 / 25.0 | $29 |
+| [Princess Chronicles · Floral Intoxication · Crimson contrast · M](https://lolitafetch.com/products/princess-chronicles-floral-intoxication-crimson-contrast-panel-ouji-shirt-and-shorts?variant=46761345876129) | 43 / 16.9 | 108 / 42.5 | — | 25 / 9.8 | 65 / 25.6 | $28 |
 | [Princess Chronicles · Black and Blue · Grey · L (Men)](https://lolitafetch.com/products/princess-chronicles-black-and-blue-mutton-sleeve-ouji-shirt-and-jabot?variant=46761477931169) | 44 / 17.3 | 98 / 38.6 | 88 / 34.6 | 64 / 25.2 | 68 / 26.8 | $29 |
 | [Princess Chronicles · Black and Blue · Blue · L (Men)](https://lolitafetch.com/products/princess-chronicles-black-and-blue-mutton-sleeve-ouji-shirt-and-jabot?variant=46761477603489) | 44 / 17.3 | 98 / 38.6 | 88 / 34.6 | 64 / 25.2 | 68 / 26.8 | $29 |
+| [Princess Chronicles · Dream Void Mirror · With bow tie · L](https://lolitafetch.com/products/princess-chronicles-dream-void-mirror-printed-ouji-shirt-and-shorts?variant=48475396898977) | 44 / 17.3 | 108 / 42.5 | — | 24 / 9.4 | 65 / 25.6 | $29 |
+| [Princess Chronicles · Floral Intoxication · Crimson contrast · L](https://lolitafetch.com/products/princess-chronicles-floral-intoxication-crimson-contrast-panel-ouji-shirt-and-shorts?variant=46761345941665) | 44 / 17.3 | 112 / 44.1 | — | 26 / 10.2 | 67 / 26.4 | $28 |
 | [Princess Chronicles · The Dawn of Arrival · White · 2XL (Men)](https://lolitafetch.com/products/princess-chronicles-the-dawn-of-arrival-ouji-shirt-with-detachable-jabot?variant=46761078063265) | 45 / 17.7 | 106 / 41.7 | 96 / 37.8 | 25 / 9.8 | 71 / 28.0 | $25 |
 | [Princess Chronicles · Yan Ye · Black · 2XL (Men)](https://lolitafetch.com/products/princess-chronicles-yan-ye-black-ouji-shirt-ready-stock?variant=46761387819169) | 45 / 17.7 | 106 / 41.7 | 96 / 37.8 | 64 / 25.2 | 63 / 24.8 | $28 |
 | [Princess Chronicles · The Stars Change · L (Men)](https://lolitafetch.com/products/princess-chronicles-the-stars-change-stand-collar-long-sleeve-ouji-shirt?variant=48475391852705) | 45 / 17.7 | 110 / 43.3 | — | 64.5 / 25.4 | 72 / 28.3 | $24 |
 | [Princess Chronicles · Floating Phantom · Black · L (Men)](https://lolitafetch.com/products/princess-chronicles-floating-phantom-long-sleeve-ouji-shirt-and-bow-ties?variant=46761436086433) | 45 / 17.7 | 110 / 43.3 | — | 63 / 24.8 | 73 / 28.7 | $32 |
+| [Princess Chronicles · Floral Intoxication · Crimson contrast · XL (Men)](https://lolitafetch.com/products/princess-chronicles-floral-intoxication-crimson-contrast-panel-ouji-shirt-and-shorts?variant=46761346007201) | 46 / 18.1 | 120 / 47.2 | — | 27 / 10.6 | 71 / 28.0 | $28 |
+| [Princess Chronicles · Limited Flowering Time · Green · XL](https://lolitafetch.com/products/princess-chronicles-limited-flowering-time-ouji-lolita-green-flower-embroidery-short-sleeve-shirt?variant=46761389883553) | 46 / 18.1 | 120 / 47.2 | — | 26 / 10.2 | 68 / 26.8 | $35 |
+| [Princess Chronicles · Limited Flowering Time · Light green · XL](https://lolitafetch.com/products/princess-chronicles-limited-flowering-time-ouji-lolita-green-flower-embroidery-short-sleeve-shirt?variant=46761389916321) | 46 / 18.1 | 120 / 47.2 | — | 26 / 10.2 | 68 / 26.8 | $35 |
+| [Princess Chronicles · Dream Void Mirror · With bow tie · XL (Men)](https://lolitafetch.com/products/princess-chronicles-dream-void-mirror-printed-ouji-shirt-and-shorts?variant=48475396931745) | 48 / 18.9 | 120 / 47.2 | — | 26 / 10.2 | 71 / 28.0 | $29 |
 
 ### [How do the two shirt cuts compare?](https://vibelau.github.io/lolitafetch/ouji/#shirt-cuts)
 

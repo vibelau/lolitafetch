@@ -1,0 +1,58 @@
+{
+  "gold": {
+    "variant": "46761132458145",
+    "url": "https://lolitafetch.com/products/ouji-lolita-princess-sleeve-shirt-pants-suit?variant=46761132458145",
+    "option": "Gold Brooch Only (one size) / One Size",
+    "usd": 11
+  },
+  "silver": {
+    "variant": "46761132589217",
+    "url": "https://lolitafetch.com/products/ouji-lolita-princess-sleeve-shirt-pants-suit?variant=46761132589217",
+    "option": "Silver Brooch Only (one size) / One Size",
+    "usd": 11
+  },
+  "red": {
+    "variant": "46761132720289",
+    "url": "https://lolitafetch.com/products/ouji-lolita-princess-sleeve-shirt-pants-suit?variant=46761132720289",
+    "option": "Red Jabot Only (one size) / One Size",
+    "usd": 14
+  },
+  "white": {
+    "variant": "46761132851361",
+    "url": "https://lolitafetch.com/products/ouji-lolita-princess-sleeve-shirt-pants-suit?variant=46761132851361",
+    "option": "White Jabot Only (one size) / One Size",
+    "usd": 14
+  },
+  "oval": {
+    "variant": "46761478062241",
+    "url": "https://lolitafetch.com/products/princess-chronicles-black-and-blue-crystal-detail-gothic-brooch?variant=46761478062241",
+    "option": "Oval Brooch - Ready Stock",
+    "usd": 4
+  },
+  "dawn": {
+    "variant": "46761077964961",
+    "url": "https://lolitafetch.com/products/princess-chronicles-the-dawn-of-arrival-ouji-shirt-with-detachable-jabot?variant=46761077964961",
+    "option": "White Shirt - Ready Stock / M",
+    "usd": 25,
+    "cm": {
+      "waist": 75,
+      "shoulder": 38,
+      "bust": 90,
+      "length": 58,
+      "sleeve": 22
+    }
+  },
+  "sonata": {
+    "variant": "46761131212961",
+    "url": "https://lolitafetch.com/products/ouji-lolita-princess-sleeve-shirt-pants-suit?variant=46761131212961",
+    "option": "White Shirt Only (without jabot) / L",
+    "usd": 64,
+    "cm": {
+      "waist": null,
+      "bust": 110,
+      "length": 64,
+      "sleeve": 63,
+      "shoulder": 38
+    }
+  }
+}

@@ -9,6 +9,8 @@
     <p>$how</p>
     <p>$notes</p>
   </details>
+  <h3 id="shirt-120">$wide_title</h3>
+  <p>$wide_note <a class="ref" href="$wide_source">See the change from L to XL ↗</a></p>
   <div id="shirt-controls" hidden>
     <div class="shirt-filters" role="group" aria-label="Filter garment measurements">
       <label>Units<select id="shirt-unit"><option value="cm">Centimetres</option><option value="in">Inches</option></select></label>
@@ -20,6 +22,7 @@
     </div>
     <div class="shirt-actions">
       <button type="button" id="shirt-example">Compare 38 cm shoulders</button>
+      <button type="button" id="shirt-wide" aria-controls="shirt-chart">Filter by 120 cm chest</button>
       <button type="button" id="shirt-clear">Clear filters</button>
       <span id="shirt-count" role="status" aria-live="polite" aria-atomic="true"></span>
     </div>
@@ -27,14 +30,14 @@
   <p class="shirt-tip">Each link opens the selected shirt. The example above the size selector can show a different size. Open Size and fit and read your row. A dash marks a missing measurement.</p>
   <p class="shirt-tip">$prices</p>
   <table id="shirt-chart">
-    <caption>Ouji shirt measurements in <span id="shirt-units">cm</span> · 29 December 2026</caption>
+    <caption>Ouji shirt measurements in <span id="shirt-units">cm</span> · 30 December 2026</caption>
     <thead><tr><th scope="col">Brand, shirt and size</th>$headings</tr></thead>
     <tbody>$body</tbody>
   </table>
   <div class="shirt-actions"><a href="#shirts" class="ref">Back to shirt sizes ↑</a>
-    <a class="ref" href="$file" download>Download all 46 options with prices, cm and inches (CSV)</a></div>
+    <a class="ref" href="$file" download>Download all $count options with prices, cm and inches (CSV)</a></div>
   <p>$neck <a class="ref" href="$guide">Compare shirts and separate neckwear ↗</a></p>
-  <p>In Bunny Ear Meteorite M, the 108 cm shirt goes under a 96 cm vest. <a class="ref" href="https://lolitafetch.com/pages/ouji-set-size-chart">Check the vest chest and shorts waist by size ↗</a></p>
+  <p>In Bunny Ear Meteorite M, the shirt measures 108 cm around the chest and the vest measures 96 cm. <a class="ref" href="https://lolitafetch.com/pages/ouji-set-size-chart">Check the vest and shorts by size&nbsp;↗</a></p>
   <div class="shirt-actions"><a class="ref" href="#neckwear">Check which price includes a jabot ↑</a></div>
 </section>
 <section id="shirt-cuts" class="wrap reference" aria-labelledby="cut-heading">
@@ -68,7 +71,14 @@
     </div>
   </div>
   <p class="shirt-tip">Compare with a buttoned shirt laid flat. Double the flat chest and waist widths. Keep the shoulder width as measured. Princess Chronicles allows 2–4 cm of variation. A dash means the chart omits a value. $prices</p>
-  <div class="shirt-actions"><a class="ref" href="#shirts">All 46 options ↑</a><a class="ref" href="$pair_source">Read the size M guide ↗</a></div>
+  <div class="shirt-actions"><a class="ref" href="#shirts">All $count options ↑</a><a class="ref" href="$pair_source">Read the size M guide ↗</a></div>
+  <h3>Same chest, different shoulders</h3>
+  <p>Both XL shirts measure 71 cm long. Dream Void Mirror is 2 cm wider across the shoulders and 1 cm shorter in the sleeve. Neither chart gives a waist measurement.</p>
+  <div class="shirt-actions">
+    <button type="button" id="cut-show-wide" aria-controls="cut-controls cut-table" hidden>Compare the two cuts</button>
+    <a class="ref" id="cut-wide-a" href="$wide_a">Crimson contrast XL ↗</a>
+    <a class="ref" id="cut-wide-b" href="$wide_b">Dream Void Mirror XL ↗</a>
+  </div>
   <h3 id="immortal-xl">$xl_title</h3>
   <p>$xl_note</p>
   <div class="shirt-actions">
