@@ -1,0 +1,92 @@
+{
+  "brand": "Hello Princess Lolita",
+  "checked": "2026-12-30",
+  "source": "https://lolitafetch.com/collections/hello-princess-lolita",
+  "measurement_basis": "garment circumferences",
+  "options": [
+    {
+      "dress": "Tajiya",
+      "colour": "pink",
+      "size": "3XL",
+      "bust_cm": [
+        115,
+        125
+      ],
+      "waist_cm": [
+        100,
+        118
+      ],
+      "url": "https://lolitafetch.com/products/hello-princess-lolita-tajiya-sweet-lolita-strappy-dress-with-layered-lace-details?variant=46933394718881"
+    },
+    {
+      "dress": "Tajiya",
+      "colour": "pink",
+      "size": "4XL",
+      "bust_cm": [
+        125,
+        135
+      ],
+      "waist_cm": [
+        118,
+        126
+      ],
+      "url": "https://lolitafetch.com/products/hello-princess-lolita-tajiya-sweet-lolita-strappy-dress-with-layered-lace-details?variant=46933394751649"
+    },
+    {
+      "dress": "Tajiya",
+      "colour": "blue",
+      "size": "3XL",
+      "bust_cm": [
+        115,
+        125
+      ],
+      "waist_cm": [
+        100,
+        118
+      ],
+      "url": "https://lolitafetch.com/products/hello-princess-lolita-tajiya-sweet-lolita-strappy-dress-with-layered-lace-details?variant=46933394849953"
+    },
+    {
+      "dress": "Tajiya",
+      "colour": "blue",
+      "size": "4XL",
+      "bust_cm": [
+        125,
+        135
+      ],
+      "waist_cm": [
+        118,
+        126
+      ],
+      "url": "https://lolitafetch.com/products/hello-princess-lolita-tajiya-sweet-lolita-strappy-dress-with-layered-lace-details?variant=46933394882721"
+    },
+    {
+      "dress": "Shaoyun Weiwei",
+      "colour": "mint green",
+      "size": "3XL",
+      "bust_cm": [
+        115,
+        125
+      ],
+      "waist_cm": [
+        100,
+        118
+      ],
+      "url": "https://lolitafetch.com/products/hello-princess-lolita-shaoyun-weiwei-plus-size-bridal-style-lolita-dress-with-layered-lace-skirt?variant=46933396619425"
+    },
+    {
+      "dress": "Shaoyun Weiwei",
+      "colour": "mint green",
+      "size": "4XL",
+      "bust_cm": [
+        125,
+        135
+      ],
+      "waist_cm": [
+        118,
+        126
+      ],
+      "url": "https://lolitafetch.com/products/hello-princess-lolita-shaoyun-weiwei-plus-size-bridal-style-lolita-dress-with-layered-lace-skirt?variant=46933396652193"
+    }
+  ]
+}

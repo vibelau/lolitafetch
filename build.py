@@ -116,7 +116,7 @@ org = {"@type": "Organization", "@id": shop + "/#organization", "name": "LolitaF
        "sameAs": ["https://www.instagram.com/lolitafetch", "https://www.pinterest.com/lolitafetch_official/", "https://www.tiktok.com/@lolitafetch"]}
 facts["ouji_guide"], ouji_md = ouji.render(root, out, site, urls, links, org, ouji_reviewed)
 facts["ouji_layers"], layers_md = ouji_layers.render(root, out, site, org, logo)
-facts["dress_comparison"], facts["blouse_comparison"], facts["extended_sizes"], dresses_md = dresses.render(root, out, site, shop, org, urls["roli"])
+facts["dress_comparison"], facts["blouse_comparison"], facts["extended_sizes"], facts["dress_ranges"], dresses_md = dresses.render(root, out, site, shop, org, urls["roli"])
 qi_data, qi_html, qi_md = qi.render(shop, site)
 facts["pricing"]["qi_examples"] = qi_data
 qi_sources = [qi_data["collection"]] + [e["brand_source"] for e in qi_data["examples"] if "brand_source" in e]
@@ -237,7 +237,7 @@ html = Template((root / "guide.html").read_text()).substitute(
   <url><loc>{site}</loc><lastmod>{reviewed}</lastmod></url>
   <url><loc>{site}ouji/</loc><lastmod>{facts["ouji_guide"]["reviewed"]}</lastmod></url>
   <url><loc>{site}ouji/layers/</loc><lastmod>{ouji_layers.DATE}</lastmod></url>
-  <url><loc>{site}4xl/</loc><lastmod>{dresses.DATE}</lastmod></url>
+  <url><loc>{site}4xl/</loc><lastmod>{facts['dress_ranges']['checked']}</lastmod></url>
   <url><loc>{review_data['url']}</loc><lastmod>{reviews.DATE}</lastmod></url>
 </urlset>
 ''')
@@ -276,6 +276,8 @@ md = f"""# LolitaFetch
 ## [4XL Lolita dress comparison]({site}4xl/)
 
 {dresses.LEAD} [View the 27 options]({site}4xl/index.md) · [Download the dated CSV]({facts['dress_comparison']['csv']})
+
+[3XL or 4XL in Hello Princess Lolita?]({facts['dress_ranges']['url']}) Check the bust and waist of a dress you own against both size ranges.
 
 [4XL and 5XL charts]({site}4xl/#extended) · Two 5XL dresses with a 110 cm waist differ by 10 cm at the bust. [Four 6XL options]({site}4xl/#six-xl) still need confirmed garment measurements.
 
@@ -353,6 +355,7 @@ This first-party guide covers catalogue shopping, external sourcing, fit, price 
 - [Ouji shirt size finder]({site}ouji/#shirts) · Ten designs from XS to 2XL, with [46 options to compare side by side]({site}ouji/#shirt-cuts) and [measurements in cm and inches]({facts['ouji_guide']['shirts']['csv']}).
 - [4XL dress examples]({site}#4xl): Two Chinese labels with release-specific measurements.
 - [Compare 23 designs in 4XL]({site}4xl/) · US price and size filters, 27 selected options and [garment data]({facts['dress_comparison']['csv']}).
+- [3XL or 4XL in Hello Princess Lolita?]({facts['dress_ranges']['url']}) · Compare garment measurements and open the full sets in three colours.
 - [4XL and 5XL size charts]({site}4xl/#extended) · Three designs with garment measurements, plus [four 6XL options]({site}4xl/#six-xl) with incomplete fit data.
 - [Blouses for layering]({site}4xl/#blouses) · Seven options from Yueele and Star Fantasy, plus a reviewer’s measurement of one gifted blouse.
 - [Find dresses by Chinese or English name]({label_data['url']}) · Match 19 options from 12 brands to their release records. [Names, selected pieces and US prices on 30 December 2026]({label_data['csv']}).

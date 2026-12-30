@@ -68,6 +68,34 @@ Midsummer Star uses body measurements. Both navy 4XL cuts with silver foil list 
 
 [Midsummer Star OP · 4XL](https://lolitafetch.com/products/strawberry-witch-midsummer-star-silver-foil-lolita-op-dress?variant=46885304303777) · [Midsummer Star JSK · 4XL](https://lolitafetch.com/products/strawberry-witch-midsummer-star-silver-foil-lolita-jsk-dress?variant=46885235327137) · [Strawberry Witch · 草莓巫女](https://lolitafetch.com/pages/chinese-lolita-brands/cao-mei-wu-nu-yang-zhuang-yuan-chuang-she-ji)
 
+## [3XL or 4XL when the bust measurements overlap?](https://vibelau.github.io/lolitafetch/4xl/#between-sizes)
+
+Hello Princess Lolita gives the same dress measurements for Tajiya and Shaoyun Weiwei. A dress with a 125 cm bust and a 118 cm waist falls on the edge of both sizes. At 125 cm and 122 cm, only the 4XL chart covers both measurements.
+
+Fasten a dress that fits over your usual layers. Lay it flat without stretching it and double the widths at the bust and waist. Use the measurements of that dress here.
+
+### 3XL full sets
+
+Garment bust 115–125 cm · waist 100–118 cm
+
+- [Tajiya · pink · 3XL](https://lolitafetch.com/products/hello-princess-lolita-tajiya-sweet-lolita-strappy-dress-with-layered-lace-details?variant=46933394718881)
+- [Tajiya · blue · 3XL](https://lolitafetch.com/products/hello-princess-lolita-tajiya-sweet-lolita-strappy-dress-with-layered-lace-details?variant=46933394849953)
+- [Shaoyun Weiwei · mint green · 3XL](https://lolitafetch.com/products/hello-princess-lolita-shaoyun-weiwei-plus-size-bridal-style-lolita-dress-with-layered-lace-skirt?variant=46933396619425)
+
+### 4XL full sets
+
+Garment bust 125–135 cm · waist 118–126 cm
+
+- [Tajiya · pink · 4XL](https://lolitafetch.com/products/hello-princess-lolita-tajiya-sweet-lolita-strappy-dress-with-layered-lace-details?variant=46933394751649)
+- [Tajiya · blue · 4XL](https://lolitafetch.com/products/hello-princess-lolita-tajiya-sweet-lolita-strappy-dress-with-layered-lace-details?variant=46933394882721)
+- [Shaoyun Weiwei · mint green · 4XL](https://lolitafetch.com/products/hello-princess-lolita-shaoyun-weiwei-plus-size-bridal-style-lolita-dress-with-layered-lace-skirt?variant=46933396652193)
+
+The charts give ranges without saying how much tension it takes to reach the upper end. If you are near an edge, ask for the relaxed measurements. Check the selected size in the full chart, as the product summary may show XL.
+
+Checked 30 December 2026. These sets are separate from the 27 prices in the CSV.
+
+[Hello Princess Lolita size chart and white blouse measurements](https://lolitafetch.com/collections/hello-princess-lolita)
+
 ## [What changes from 4XL to 5XL?](https://vibelau.github.io/lolitafetch/4xl/#extended)
 
 In 5XL, Strawberry Chantilly and Gothic Maid Wardrobe both measure 110 cm at the waist. Strawberry Chantilly has a 130 cm bust. Gothic Maid Wardrobe has a 120 cm bust in both lengths.

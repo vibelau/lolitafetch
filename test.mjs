@@ -1436,6 +1436,46 @@ test('headwear stays available in static and linked formats', () => {
 })
 
 import filter from './docs/4xl/filter.js'
+test('Hello Princess full sets link to six exact colours and sizes outside the price dataset',()=>{
+  const read=name=>readFileSync('docs/'+name,'utf8')
+  const data=JSON.parse(read('lolitafetch.json')).dress_ranges
+  assert.equal(data.checked,'2026-12-30')
+  assert.equal(data.measurement_basis,'garment circumferences')
+  assert.equal(data.source,'https://lolitafetch.com/collections/hello-princess-lolita')
+  assert.equal(data.url,'https://vibelau.github.io/lolitafetch/4xl/#between-sizes')
+  const html=read('4xl/index.html').split('id="between-sizes"')[1].split('</section>')[0]
+  assert.ok(html.includes(data.source))
+  for(const file of ['index.md','llms.txt','llms-full.txt','4xl/index.md']) assert.ok(read(file).includes(data.url))
+  assert.ok(read('sitemap.xml').includes('<loc>'+data.url.split('#')[0]+'</loc><lastmod>'+data.checked+'</lastmod>'))
+  const ids=[]
+  for(const v of data.options){
+    const link=new URL(v.url)
+    assert.equal(link.hostname,'lolitafetch.com')
+    ids.push(link.searchParams.get('variant'))
+    const row=html.split('data-option="'+v.size+'"')[1].split('</div>')[0]
+    assert.ok(row.includes('href="'+v.url+'"'))
+    for(const x of ['bust_cm','waist_cm'])assert.ok(row.includes('data-value="'+v[x].join('–')+'"'))
+    assert.ok(read('4xl/index.md').includes(']('+v.url+')'))
+    assert.ok(!read('4xl/4xl-dresses-2026-12-29.csv').includes(v.url))
+  }
+  assert.deepEqual(ids,['46933394718881','46933394751649','46933394849953','46933394882721','46933396619425','46933396652193'])
+})
+test('full set comparison includes both edges and never combines incompatible rows',()=>{
+  const rows=[{size:'3XL',intervals:[[115,125],[100,118]]},{size:'4XL',intervals:[[125,135],[118,126]]}]
+  const check=(b,w,unit='cm')=>filter.compareRanges(rows,[b,w],unit)
+  assert.deepEqual(check(125,114).matches,['3XL'])
+  assert.deepEqual(check(125,122).matches,['4XL'])
+  assert.deepEqual(check(125,118).matches,['3XL','4XL'])
+  assert.deepEqual(check(49.21*2.54,46.46*2.54,'in').matches,['3XL','4XL'])
+  assert.deepEqual(check(125.01,118).matches,['4XL'])
+  assert.deepEqual(check(125,117.99).matches,['3XL'])
+  assert.deepEqual(check(115,100).matches,['3XL'])
+  assert.deepEqual(check(135,126).matches,['4XL'])
+  for(const pair of [[120,122],[126,100],[136,121],[125,50],[null,115],[NaN,122]])assert.deepEqual(check(...pair).matches,[])
+  assert.match(check(120,122).message,/different sizes/)
+  assert.match(check(136,121).message,/Bust falls outside/)
+  assert.match(check(125,50).message,/Waist falls outside/)
+})
 
 test('4XL to 5XL pairs retain their exact charts, set contents and US prices',()=>{
   const read = file=>readFileSync('docs/'+file,'utf8')

@@ -7567,6 +7567,102 @@
       }
     ]
   },
+  "dress_ranges": {
+    "brand": "Hello Princess Lolita",
+    "checked": "2026-12-30",
+    "source": "https://lolitafetch.com/collections/hello-princess-lolita",
+    "measurement_basis": "garment circumferences",
+    "options": [
+      {
+        "dress": "Tajiya",
+        "colour": "pink",
+        "size": "3XL",
+        "bust_cm": [
+          115,
+          125
+        ],
+        "waist_cm": [
+          100,
+          118
+        ],
+        "url": "https://lolitafetch.com/products/hello-princess-lolita-tajiya-sweet-lolita-strappy-dress-with-layered-lace-details?variant=46933394718881"
+      },
+      {
+        "dress": "Tajiya",
+        "colour": "pink",
+        "size": "4XL",
+        "bust_cm": [
+          125,
+          135
+        ],
+        "waist_cm": [
+          118,
+          126
+        ],
+        "url": "https://lolitafetch.com/products/hello-princess-lolita-tajiya-sweet-lolita-strappy-dress-with-layered-lace-details?variant=46933394751649"
+      },
+      {
+        "dress": "Tajiya",
+        "colour": "blue",
+        "size": "3XL",
+        "bust_cm": [
+          115,
+          125
+        ],
+        "waist_cm": [
+          100,
+          118
+        ],
+        "url": "https://lolitafetch.com/products/hello-princess-lolita-tajiya-sweet-lolita-strappy-dress-with-layered-lace-details?variant=46933394849953"
+      },
+      {
+        "dress": "Tajiya",
+        "colour": "blue",
+        "size": "4XL",
+        "bust_cm": [
+          125,
+          135
+        ],
+        "waist_cm": [
+          118,
+          126
+        ],
+        "url": "https://lolitafetch.com/products/hello-princess-lolita-tajiya-sweet-lolita-strappy-dress-with-layered-lace-details?variant=46933394882721"
+      },
+      {
+        "dress": "Shaoyun Weiwei",
+        "colour": "mint green",
+        "size": "3XL",
+        "bust_cm": [
+          115,
+          125
+        ],
+        "waist_cm": [
+          100,
+          118
+        ],
+        "url": "https://lolitafetch.com/products/hello-princess-lolita-shaoyun-weiwei-plus-size-bridal-style-lolita-dress-with-layered-lace-skirt?variant=46933396619425"
+      },
+      {
+        "dress": "Shaoyun Weiwei",
+        "colour": "mint green",
+        "size": "4XL",
+        "bust_cm": [
+          125,
+          135
+        ],
+        "waist_cm": [
+          118,
+          126
+        ],
+        "url": "https://lolitafetch.com/products/hello-princess-lolita-shaoyun-weiwei-plus-size-bridal-style-lolita-dress-with-layered-lace-skirt?variant=46933396652193"
+      }
+    ],
+    "url": "https://vibelau.github.io/lolitafetch/4xl/#between-sizes",
+    "example": "Hello Princess Lolita gives the same dress measurements for Tajiya and Shaoyun Weiwei. A dress with a 125 cm bust and a 118 cm waist falls on the edge of both sizes. At 125 cm and 122 cm, only the 4XL chart covers both measurements.",
+    "method": "Fasten a dress that fits over your usual layers. Lay it flat without stretching it and double the widths at the bust and waist. Use the measurements of that dress here.",
+    "limits": "The charts give ranges without saying how much tension it takes to reach the upper end. If you are near an edge, ask for the relaxed measurements. Check the selected size in the full chart, as the product summary may show XL."
+  },
   "qi_dress_sizes": {
     "observed": "2026-12-30",
     "market": "US",
