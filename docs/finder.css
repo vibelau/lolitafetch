@@ -1,0 +1,18 @@
+#shopping-guides{border-bottom:1px solid var(--line)}
+#shopping-guides>*{min-width:0}
+#guide-topics ul{list-style:none;margin:0;padding:0}
+#guide-topics a{display:block;padding:12px 14px;border-radius:6px}
+#guide-topics a:hover,#guide-topics a:focus-visible{background:var(--soft)}
+#guide-topics a span{color:var(--rose);text-decoration:underline;text-underline-offset:4px;font-weight:500}
+#guide-topics small{display:block;color:var(--muted);margin-top:4px;font-size:16px}
+#guide-topics details[open] summary{padding-bottom:8px}
+#guide-search{max-width:26rem;margin-top:24px}
+#guide-search label{font-weight:500}
+.finder-search{display:flex;gap:8px;margin-top:6px}
+.finder-search input,.finder-search button{font:inherit;border-radius:6px;min-height:46px;padding:8px 12px}
+.finder-search input{background:white;color:var(--ink);border:1px solid var(--muted);flex:1;min-width:0}
+.finder-search input::-webkit-search-cancel-button{display:none}
+.finder-search button{cursor:pointer;background:var(--ink);color:white;border:0}
+.finder-search button:hover{background:var(--rose)}
+#guide-search [role=status]{margin:8px 0 0;color:var(--muted);min-height:1.6em}
+@media(max-width:575px){#guide-topics a{padding-inline:4px}}

@@ -3,6 +3,26 @@ import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import { createHash } from 'node:crypto'
 
+test('shopping guides link to the same store pages with and without JavaScript in every guide format', () => {
+  const read = name => readFileSync('docs/' + name, 'utf8')
+  const directory = JSON.parse(read('lolitafetch.json')).shopping_guides
+  const rows = directory.topics.flatMap(topic => topic.links)
+  const html = read('index.html')
+  const section = html.split('id="shopping-guides"')[1].split('</section>')[0]
+  const refs = JSON.parse(html.split('<script type="application/ld+json">')[1].split('</script>')[0])['@graph'][1].citation
+  assert.ok(section.includes('id="guide-search" hidden'))
+  assert.equal(section.split('<summary>').length - 1, directory.topics.length)
+  assert.equal(new Set(rows.map(r => r.url)).size, rows.length)
+  assert.ok(rows.length >= 24)
+  assert.deepEqual([...section.matchAll(/<a href="([^"]+)"/g)].map(m => m[1]), rows.map(r => r.url))
+  const texts = ['index.md', 'llms.txt', 'llms-full.txt'].map(read)
+  for (const {url, title, description} of rows) {
+    assert.match(url, /^https:\/\/lolitafetch\.com\/(pages|collections|blogs\/lolita-fashion-styles)\/[a-z0-9-]+$/)
+    assert.ok(refs.includes(url))
+    for (const text of texts) assert.ok(text.includes('[' + title + '](' + url + ') · ' + description))
+  }
+})
+
 test('Qi chart links to dresses with verified sizes and preserves distinct length definitions', () => {
   const read = name => readFileSync('docs/' + name, 'utf8')
   const guide = JSON.parse(read('lolitafetch.json')).qi_dress_sizes

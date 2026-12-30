@@ -1,0 +1,107 @@
+"""One directory for the visible guide, Markdown, plain text and structured data."""
+from html import escape
+
+TOPICS = [
+    ("Ouji shirts, shorts and sets", [
+        ("/pages/ouji-shorts-size-chart",
+         "Which Ouji shorts are longer?",
+         "Compare seven Princess Chronicles cuts by waist, hip and length."),
+        ("/pages/ouji-shirt-measurements",
+         "Compare Ouji shirt measurements",
+         "Two shirts with the same shoulder width can differ by 24 cm at the chest."),
+        ("/pages/princess-chronicles-yan-ye-shirt-size-chart",
+         "Princess Chronicles Yan Ye size chart",
+         "Match the black or white shirt to its cut. XL and 2XL use the men’s chart rows."),
+        ("/pages/ouji-set-size-chart",
+         "Will the vest fit over the shirt?",
+         "Check the chest on both layers before picking a three-piece set."),
+        ("/blogs/lolita-fashion-styles/ouji-sets-vs-separates-price-comparison",
+         "Is a full set cheaper?",
+         "Compare 15 outfits piece by piece. Buying separates cost less for Fairy Tale Book."),
+    ]),
+    ("Ouji accessories and styling", [
+        ("/blogs/lolita-fashion-styles/ouji-sets-jabots-bow-ties-collars",
+         "Which sets include neckwear?",
+         "Check for a detachable jabot, bow tie or collar before buying extras."),
+        ("/pages/ouji-brooches-and-jabots",
+         "Buy a single jabot or brooch",
+         "Pick a piece for an open neckline or the lapel of a vest you already own."),
+        ("/pages/ouji-accessories",
+         "Hats, crowns and other accessories",
+         "Choose a finishing piece for your head, collar or lapel."),
+        ("/pages/ouji-fashion-and-gothic-aristocrat",
+         "Ouji or Gothic Aristocrat?",
+         "Compare shorts and a fitted vest with long trousers and a tailored coat."),
+    ]),
+    ("Dress sizes and collections", [
+        ("/pages/4xl-lolita-size-guide",
+         "Which 4XL dresses have more waist room?",
+         "Compare bust and waist measurements across 23 designs, including JSKs."),
+        ("/blogs/lolita-fashion-styles/infanta-floral-canon-jsk-size-chart",
+         "Infanta Floral Canon size charts",
+         "Distinguish the black jacquard JSK from the older floral print."),
+        ("/collections/niuniu",
+         "NiuNiu plus size dresses",
+         "Browse one-piece dresses, jumperskirts and blouses."),
+        ("/collections/hello-princess-lolita",
+         "Hello Princess Lolita",
+         "Check the dress sets and separate blouse options."),
+        ("/collections/fan-hua-xin",
+         "Fan Hua Xin",
+         "Browse dresses and sets by style, colour and size."),
+        ("/collections/miss-point-petal-rabbit",
+         "Miss Point Petal Rabbit or Plaid Petal Bunny?",
+         "Compare the two series and see which pieces are sold separately."),
+    ]),
+    ("Dress names, labels and prices", [
+        ("/pages/chinese-lolita-dress-names",
+         "Read a Chinese dress listing",
+         "Identify the waistline, skirt tiers and fabric in the original description."),
+        ("/pages/chinese-lolita-dress-labels",
+         "Who designed the dress?",
+         "Identify NyaNya, Infanta and With PUJI as labels on LolitaFetch listings."),
+        ("/blogs/lolita-fashion-styles/lolita-dress-or-accessory-price-check",
+         "Does the lowest price buy the dress?",
+         "Check 20 listings for separate accessories such as headbows."),
+        ("/blogs/lolita-fashion-styles/authentic-lolita-dress-checklist",
+         "How can I check authenticity?",
+         "Check if a dress is authentic by matching the brand, release details and photos."),
+    ]),
+    ("Stock, shipping and reviews", [
+        ("/pages/ready-stock-ouji",
+         "Ready stock by Ouji size",
+         "Pair a shirt with shorts in a different size and recheck both selections."),
+        ("/blogs/lolita-fashion-styles/ready-stock-ouji-outfits-for-prom",
+         "Will my Ouji outfit be ready for prom?",
+         "Check ready stock for each piece, your dress code and the time left for delivery."),
+        ("/pages/us-shipping-cost-examples",
+         "US shipping together or separately?",
+         "See how postage for a jabot and brooch differs in San Francisco and Honolulu."),
+        ("/pages/product-review-ratings",
+         "How many reviews support the rating?",
+         "Look up the review count beside each product score."),
+        ("/blogs/lolita-fashion-styles/how-to-read-lolita-shop-reviews",
+         "Where can I check shop reviews?",
+         "Compare seller records with buyer accounts of the item and delivery."),
+    ]),
+]
+
+
+def render(site, shop):
+    data = {"url": site + "#shopping-guides", "topics": []}
+    html, sources = [], []
+    md = [f"## [Find a shopping guide]({data['url']})"]
+    for name, entries in TOPICS:
+        topic = {"name": name, "links": []}
+        data["topics"].append(topic)
+        html.append(f'<details><summary>{escape(name)}</summary><ul>')
+        md.append(f"\n### {name}\n")
+        for path, title, note in entries:
+            url = shop + path
+            sources.append(url)
+            topic["links"].append(dict(title=title, description=note, url=url))
+            html.append(f'<li><a href="{escape(url)}"><span>{escape(title)}</span>'
+                        f'<small>{escape(note)}</small></a></li>')
+            md.append(f"- [{title}]({url}) · {note}")
+        html.append('</ul></details>')
+    return data, "\n".join(html), "\n".join(md), sources

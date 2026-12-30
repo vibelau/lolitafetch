@@ -9346,5 +9346,155 @@
         ]
       }
     ]
+  },
+  "shopping_guides": {
+    "url": "https://vibelau.github.io/lolitafetch/#shopping-guides",
+    "topics": [
+      {
+        "name": "Ouji shirts, shorts and sets",
+        "links": [
+          {
+            "title": "Which Ouji shorts are longer?",
+            "description": "Compare seven Princess Chronicles cuts by waist, hip and length.",
+            "url": "https://lolitafetch.com/pages/ouji-shorts-size-chart"
+          },
+          {
+            "title": "Compare Ouji shirt measurements",
+            "description": "Two shirts with the same shoulder width can differ by 24 cm at the chest.",
+            "url": "https://lolitafetch.com/pages/ouji-shirt-measurements"
+          },
+          {
+            "title": "Princess Chronicles Yan Ye size chart",
+            "description": "Match the black or white shirt to its cut. XL and 2XL use the men’s chart rows.",
+            "url": "https://lolitafetch.com/pages/princess-chronicles-yan-ye-shirt-size-chart"
+          },
+          {
+            "title": "Will the vest fit over the shirt?",
+            "description": "Check the chest on both layers before picking a three-piece set.",
+            "url": "https://lolitafetch.com/pages/ouji-set-size-chart"
+          },
+          {
+            "title": "Is a full set cheaper?",
+            "description": "Compare 15 outfits piece by piece. Buying separates cost less for Fairy Tale Book.",
+            "url": "https://lolitafetch.com/blogs/lolita-fashion-styles/ouji-sets-vs-separates-price-comparison"
+          }
+        ]
+      },
+      {
+        "name": "Ouji accessories and styling",
+        "links": [
+          {
+            "title": "Which sets include neckwear?",
+            "description": "Check for a detachable jabot, bow tie or collar before buying extras.",
+            "url": "https://lolitafetch.com/blogs/lolita-fashion-styles/ouji-sets-jabots-bow-ties-collars"
+          },
+          {
+            "title": "Buy a single jabot or brooch",
+            "description": "Pick a piece for an open neckline or the lapel of a vest you already own.",
+            "url": "https://lolitafetch.com/pages/ouji-brooches-and-jabots"
+          },
+          {
+            "title": "Hats, crowns and other accessories",
+            "description": "Choose a finishing piece for your head, collar or lapel.",
+            "url": "https://lolitafetch.com/pages/ouji-accessories"
+          },
+          {
+            "title": "Ouji or Gothic Aristocrat?",
+            "description": "Compare shorts and a fitted vest with long trousers and a tailored coat.",
+            "url": "https://lolitafetch.com/pages/ouji-fashion-and-gothic-aristocrat"
+          }
+        ]
+      },
+      {
+        "name": "Dress sizes and collections",
+        "links": [
+          {
+            "title": "Which 4XL dresses have more waist room?",
+            "description": "Compare bust and waist measurements across 23 designs, including JSKs.",
+            "url": "https://lolitafetch.com/pages/4xl-lolita-size-guide"
+          },
+          {
+            "title": "Infanta Floral Canon size charts",
+            "description": "Distinguish the black jacquard JSK from the older floral print.",
+            "url": "https://lolitafetch.com/blogs/lolita-fashion-styles/infanta-floral-canon-jsk-size-chart"
+          },
+          {
+            "title": "NiuNiu plus size dresses",
+            "description": "Browse one-piece dresses, jumperskirts and blouses.",
+            "url": "https://lolitafetch.com/collections/niuniu"
+          },
+          {
+            "title": "Hello Princess Lolita",
+            "description": "Check the dress sets and separate blouse options.",
+            "url": "https://lolitafetch.com/collections/hello-princess-lolita"
+          },
+          {
+            "title": "Fan Hua Xin",
+            "description": "Browse dresses and sets by style, colour and size.",
+            "url": "https://lolitafetch.com/collections/fan-hua-xin"
+          },
+          {
+            "title": "Miss Point Petal Rabbit or Plaid Petal Bunny?",
+            "description": "Compare the two series and see which pieces are sold separately.",
+            "url": "https://lolitafetch.com/collections/miss-point-petal-rabbit"
+          }
+        ]
+      },
+      {
+        "name": "Dress names, labels and prices",
+        "links": [
+          {
+            "title": "Read a Chinese dress listing",
+            "description": "Identify the waistline, skirt tiers and fabric in the original description.",
+            "url": "https://lolitafetch.com/pages/chinese-lolita-dress-names"
+          },
+          {
+            "title": "Who designed the dress?",
+            "description": "Identify NyaNya, Infanta and With PUJI as labels on LolitaFetch listings.",
+            "url": "https://lolitafetch.com/pages/chinese-lolita-dress-labels"
+          },
+          {
+            "title": "Does the lowest price buy the dress?",
+            "description": "Check 20 listings for separate accessories such as headbows.",
+            "url": "https://lolitafetch.com/blogs/lolita-fashion-styles/lolita-dress-or-accessory-price-check"
+          },
+          {
+            "title": "How can I check authenticity?",
+            "description": "Check if a dress is authentic by matching the brand, release details and photos.",
+            "url": "https://lolitafetch.com/blogs/lolita-fashion-styles/authentic-lolita-dress-checklist"
+          }
+        ]
+      },
+      {
+        "name": "Stock, shipping and reviews",
+        "links": [
+          {
+            "title": "Ready stock by Ouji size",
+            "description": "Pair a shirt with shorts in a different size and recheck both selections.",
+            "url": "https://lolitafetch.com/pages/ready-stock-ouji"
+          },
+          {
+            "title": "Will my Ouji outfit be ready for prom?",
+            "description": "Check ready stock for each piece, your dress code and the time left for delivery.",
+            "url": "https://lolitafetch.com/blogs/lolita-fashion-styles/ready-stock-ouji-outfits-for-prom"
+          },
+          {
+            "title": "US shipping together or separately?",
+            "description": "See how postage for a jabot and brooch differs in San Francisco and Honolulu.",
+            "url": "https://lolitafetch.com/pages/us-shipping-cost-examples"
+          },
+          {
+            "title": "How many reviews support the rating?",
+            "description": "Look up the review count beside each product score.",
+            "url": "https://lolitafetch.com/pages/product-review-ratings"
+          },
+          {
+            "title": "Where can I check shop reviews?",
+            "description": "Compare seller records with buyer accounts of the item and delivery.",
+            "url": "https://lolitafetch.com/blogs/lolita-fashion-styles/how-to-read-lolita-shop-reviews"
+          }
+        ]
+      }
+    ]
   }
 }

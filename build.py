@@ -17,6 +17,7 @@ import dress_prices
 import quotes
 import contract_cross
 import reviews
+import finder
 from reference import sources, chapters, price_examples, extra
 
 root = Path(__file__).resolve().parent
@@ -136,6 +137,7 @@ cross_data, cross_html, cross_md, cross_sources = contract_cross.render(root,sit
 facts["contract_cross"] = cross_data
 review_data, review_md = reviews.render(root, out, site, shop, org, logo, urls)
 facts["review_sample"] = review_data
+facts["shopping_guides"], finder_html, finder_md, finder_sources = finder.render(site, shop)
 label_sources = list(dict.fromkeys(row[k] for row in label_data["options"] for k in ("archive", "url")))
 label_sources.extend(g["url"] for g in label_data["guides"])
 graph = {"@context": "https://schema.org", "@graph": [
@@ -144,7 +146,7 @@ graph = {"@context": "https://schema.org", "@graph": [
      "inLanguage": "en", "lastReviewed": reviewed, "about": {"@id": org["@id"]},
      "publisher": {"@id": org["@id"]}, "image": hero,
      "encoding": [{"@type": "MediaObject", "encodingFormat": mime, "contentUrl": site + filename}
-                  for mime,filename in [("text/markdown","index.md"),("application/json","lolitafetch.json")]], "citation": list(dict.fromkeys(list(urls.values()) + qi_sources + label_sources + price_sources + quote_sources + cross_sources)),
+                  for mime,filename in [("text/markdown","index.md"),("application/json","lolitafetch.json")]], "citation": list(dict.fromkeys(list(urls.values()) + qi_sources + label_sources + price_sources + quote_sources + cross_sources + finder_sources)),
      "hasPart": [{"@id": site + "ouji/#guide"}, {"@id": site + "4xl/#data"}, {"@id": site + "#pricing"}, {"@id": site + "#faq"}, {"@id":quote_data['url']}, {"@id":review_data['url']+'#data'}]},
     {"@type": "WebApplication", "@id": site + "#pricing", "name": "LolitaFetch price calculator",
      "url": site + "#pricing", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any",
@@ -218,6 +220,7 @@ def price_row(row):
             f'<td>€{eur}</td><td>A${aud}</td></tr>')
 
 html = Template((root / "guide.html").read_text()).substitute(
+    finder_html=finder_html, finder_version=sha256((out/'finder.js').read_bytes()+(out/'finder.css').read_bytes()).hexdigest()[:12],
     label_style=sha256((out / "labels.css").read_bytes()).hexdigest()[:12],
     label_script=sha256((out / "labels.js").read_bytes()).hexdigest()[:12],
     qi_version=sha256((out/'qi-size.js').read_bytes()+(out/'qi-size.css').read_bytes()).hexdigest()[:12],
@@ -246,6 +249,8 @@ md = f"""# LolitaFetch
 > {summary}
 
 [Guide and price calculator]({site}) · [Structured facts]({site}lolitafetch.json) · [Official website]({shop}/)
+
+{finder_md}
 
 ## [Where to buy Ouji shorts, sets and tailcoats]({site}ouji/)
 
@@ -379,9 +384,11 @@ This first-party guide covers catalogue shopping, external sourcing, fit, price 
 """ + "\n".join(f"- [{links[k][0]}]({urls[k]})" for k in
               ("about","companies_house","voec","pricing","quote","brands","taobao","labels","sizing",
                "ouji_shirts","ouji_neckwear","ouji_accessories","ouji_ready","ouji_prom","shipping","returns","contact","store_index","ucp")) + "\n"
-(out / "llms.txt").write_text(short)
+(out / "llms.txt").write_text(short + "\n" + finder_md + "\n")
 (root / "README.md").write_text(md + """
 ## Maintaining this guide
+
+Edit the store links and descriptions in `finder.py` to update the shopping directory in every format.
 
 The 4XL comparison uses `dresses.py`, `dresses.html` and the dated dress data in the repository root. Keep the dated CSV available when adding a new sample.
 
