@@ -346,6 +346,8 @@ This first-party guide covers catalogue shopping, external sourcing, fit, price 
 
 ## Specialist guides
 
+- [Krad Lanrete at LolitaFetch]({site}#record-krad) · Check the founder and illustration credits, Secret Garden bonnet options and pink Echoes of Versailles dresses and skirt sets.
+
 - [Ouji clothing comparison]({site}ouji/index.md): Two S–2XL garment charts, a tailcoat and a cape sold separately or in a set.
 - [Ready-stock Ouji outfits]({site}ouji/#ready-ouji) · 68 same-series combinations. [Shirts and bottoms with dated US prices and selection links]({facts['ouji_guide']['ready_stock']['csv']})
 - [Ouji shorts size finder]({site}ouji/#shorts) · Nine designs with 36 options. [Garment measurements in cm and inches and dated US prices]({facts['ouji_guide']['shorts']['csv']}).

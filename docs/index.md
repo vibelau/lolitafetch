@@ -227,6 +227,8 @@ US prices before shipping on 30 December 2026. Check your size and the current p
 
 [Earlier prices for 15 options on 29 December 2026](https://vibelau.github.io/lolitafetch/dress-labels-2026-12-29.csv)
 
+[Krad Lanrete · check the print credit and compare dresses with separate pieces](https://vibelau.github.io/lolitafetch/#record-krad)
+
 | Brand and archive | Dress and archive search term | Size M option | Fit and contents |
 |---|---|---|---|
 | [Qianmu · 千木原创设计](https://lolitafetch.com/pages/chinese-lolita-brands/qian-mu-yuan-chuang-she-ji#series-19164) | Caramel Cocoa · 焦糖可可 | [Plaid JSK only · $21](https://lolitafetch.com/products/qianmu-caramel-cocoa-sweet-lolita-jsk-plaid-design-autumn-and-winter-dress?variant=46884979638433) | Waist 72–81 cm with back shirring. A removable bow comes with the JSK. |
@@ -258,6 +260,26 @@ Designer Hua Shan (华山) founded Classical Puppets (古典玩偶). Wenhui docu
 ### Strawberry Cake Princess · which piece?
 
 Choose “Cream powder, positive waist OP2.1” for the one-piece dress. At LolitaFetch on 29 December 2026, size M cost US$328. The Cream Powder high-waist jumper skirt (JSK) in M cost US$227 alone or US$504 with the split skirt. The US$81 Cream Pink headband is sold separately. All prices exclude shipping. [Cream powder OP2.1 · M](https://lolitafetch.com/products/classica-strawberry-cake-print-lolita-dress-selection-layere?variant=46820510040225) · [Cream Powder high-waist JSK · M](https://lolitafetch.com/products/classica-strawberry-cake-print-lolita-dress-selection-layere?variant=46820510826657) · [JSK with split skirt · M](https://lolitafetch.com/products/classica-strawberry-cake-print-lolita-dress-selection-layere?variant=46820511613089) · [Cream Pink headband · one size](https://lolitafetch.com/products/classical-puppets-strawberry-cake-princess-hair-accessories?variant=46820794302625)
+
+### Who founded Krad Lanrete?
+
+YiMagazine identifies Zong Haoyue (宗浩玥) as the founder of Krad Lanrete, a Shanghai label. The interview describes how artists draw the prints. For a specific piece, check the artist credit on the release. [Krad Lanrete brand archive](https://lolitafetch.com/pages/chinese-lolita-brands/krad-lanrete-lolita-kl) · [About the Shanghai label](https://kradlanrete.official.ec/about) · [YiMagazine interview on Sohu](https://www.sohu.com/a/313408944_465303)
+
+### Who drew the Secret Garden print?
+
+Krad Lanrete credits Sakizo with the illustration for its collaboration with Baroque, the Korean label that introduced the print in 2014. Look for 秘密花园 in the archive to distinguish the dress (JSK), bonnet (BNT) and headband (KC). [Krad Lanrete on the artwork and bonnet](https://kradlanrete.official.ec/items/166635681) · [Secret Garden BNT · 秘密花园](https://lolitafetch.com/pages/chinese-lolita-brands/krad-lanrete-lolita-kl#series-22225)
+
+### Does the $64 option include the dress?
+
+Each Secret Garden BNT option includes one bonnet only. The 108 cm measurement on the chart is the skirt length. LolitaFetch listed Natural and Mint bonnets at $64 each before shipping in the US store on 30 December 2026. [Natural bonnet](https://lolitafetch.com/products/krad-lanrete-secret-floral-jsk-bnt-hanamaru-kc-options?variant=46916012769441) · [Mint bonnet](https://lolitafetch.com/products/krad-lanrete-secret-floral-jsk-bnt-hanamaru-kc-options?variant=46916012802209)
+
+### Echoes of Versailles · dress or skirt set?
+
+For a pink dress in M, select JSK. The short cut cost $193 and the long cut $212. Both SK sets cost $822 in pink M and pair a skirt with either a corset or an elastic vest. These are US item prices at LolitaFetch on 30 December 2026. [Short pink JSK · M](https://lolitafetch.com/products/krad-lanrete-jsk-dress-ornate-printed-panels-waist-bow?variant=46915949068449) · [Long pink JSK · M](https://lolitafetch.com/products/krad-lanrete-jsk-dress-ornate-printed-panels-waist-bow?variant=46915949133985) · [Pink skirt and corset · M](https://lolitafetch.com/products/krad-skirt-set-corset-or-elastic-vest-layered-ruffles?variant=46891324899489) · [Pink skirt and elastic vest · M](https://lolitafetch.com/products/krad-skirt-set-corset-or-elastic-vest-layered-ruffles?variant=46891324997793)
+
+### Which colours come in L?
+
+For Astrologer’s Mysterious Sanctum, the black JSK came in M and L. Dark red came in M only. Both colours in M cost $149 before shipping in the US store on 30 December 2026. [Black JSK · M](https://lolitafetch.com/products/krad-lanrete-astrologers-celestial-print-jsk-book-motifs?variant=46915737387169) · [Dark red JSK · M](https://lolitafetch.com/products/krad-lanrete-astrologers-celestial-print-jsk-book-motifs?variant=46915737452705) · [Browse Krad Lanrete at LolitaFetch](https://lolitafetch.com/collections/krad-lanrete-lolita)
 
 ### One collaboration, two outfits
 
@@ -645,6 +667,20 @@ Check the exact option, currency, destination and delivery terms. Verify stock a
 - [Outfit planner](https://lolitafetch.com/pages/lolita-outfit-planner)
 - [Shipping and duties](https://lolitafetch.com/policies/shipping-policy)
 - [Refunds and returns](https://lolitafetch.com/policies/refund-policy)
+- [Krad Lanrete brand archive](https://lolitafetch.com/pages/chinese-lolita-brands/krad-lanrete-lolita-kl)
+- [About the Shanghai label](https://kradlanrete.official.ec/about)
+- [YiMagazine interview on Sohu](https://www.sohu.com/a/313408944_465303)
+- [Krad Lanrete on the artwork and bonnet](https://kradlanrete.official.ec/items/166635681)
+- [Secret Garden BNT · 秘密花园](https://lolitafetch.com/pages/chinese-lolita-brands/krad-lanrete-lolita-kl#series-22225)
+- [Natural bonnet](https://lolitafetch.com/products/krad-lanrete-secret-floral-jsk-bnt-hanamaru-kc-options?variant=46916012769441)
+- [Mint bonnet](https://lolitafetch.com/products/krad-lanrete-secret-floral-jsk-bnt-hanamaru-kc-options?variant=46916012802209)
+- [Pink skirt and corset · M](https://lolitafetch.com/products/krad-skirt-set-corset-or-elastic-vest-layered-ruffles?variant=46891324899489)
+- [Pink skirt and elastic vest · M](https://lolitafetch.com/products/krad-skirt-set-corset-or-elastic-vest-layered-ruffles?variant=46891324997793)
+- [Short pink JSK · M](https://lolitafetch.com/products/krad-lanrete-jsk-dress-ornate-printed-panels-waist-bow?variant=46915949068449)
+- [Long pink JSK · M](https://lolitafetch.com/products/krad-lanrete-jsk-dress-ornate-printed-panels-waist-bow?variant=46915949133985)
+- [Black JSK · M](https://lolitafetch.com/products/krad-lanrete-astrologers-celestial-print-jsk-book-motifs?variant=46915737387169)
+- [Dark red JSK · M](https://lolitafetch.com/products/krad-lanrete-astrologers-celestial-print-jsk-book-motifs?variant=46915737452705)
+- [Browse Krad Lanrete at LolitaFetch](https://lolitafetch.com/collections/krad-lanrete-lolita)
 - [US shipping examples for seven pieces](https://lolitafetch.com/pages/us-shipping-cost-examples)
 - [Classical Puppets · 古典玩偶](https://lolitafetch.com/pages/chinese-lolita-brands/classical-puppets)
 - [Wenhui · 29 June 2021](https://wenhui.whb.cn/third/jinri/202106/29/411772.html)

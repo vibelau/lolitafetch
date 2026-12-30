@@ -44,6 +44,7 @@ def render(root, out, site):
     md = [f"## [{TITLE}]({data['url']})", SUMMARY, f"**{QUESTION}** {PETAL}", *[f"[{t}]({u})" for t,u in HELP],
           HOW, SCOPE, f"[Check NyaNya and Infanta against published records]({site}#attribution)", f"[Meet the founder of Classical Puppets and compare dress options]({site}#record-classical)", f"[Download all {count} selections]({data['csv']})",
           f"[Earlier prices for 15 options on 29 December 2026]({data['previous_csv']})",
+          f"[Krad Lanrete · check the print credit and compare dresses with separate pieces]({site}#record-krad)",
           "| Brand and archive | Dress and archive search term | Size M option | Fit and contents |\n|---|---|---|---|"]
     cards = []
     with (out / filename).open('w', encoding='utf-8-sig', newline='') as stream:
@@ -68,6 +69,7 @@ def render(root, out, site):
   <p class="kicker">Dress finder</p>
   <h2 id="labels-title">{TITLE}</h2>
   <p>{SUMMARY}</p>
+  <p><a class="ref" href="#record-krad">Krad Lanrete · check the print credit and compare dresses with separate pieces</a></p>
   <details id="label-petal"><summary>{QUESTION}</summary>
     <p>{PETAL}</p>
     <div class="price-links">{''.join(f'<a class="ref" href="{u}">{t}</a>' for t,u in HELP)}</div>

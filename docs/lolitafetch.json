@@ -697,6 +697,50 @@
           ]
         },
         {
+          "topic": "Who founded Krad Lanrete?",
+          "text": "YiMagazine identifies Zong Haoyue (宗浩玥) as the founder of Krad Lanrete, a Shanghai label. The interview describes how artists draw the prints. For a specific piece, check the artist credit on the release.",
+          "source": "https://lolitafetch.com/pages/chinese-lolita-brands/krad-lanrete-lolita-kl",
+          "additional_sources": [
+            "https://kradlanrete.official.ec/about",
+            "https://www.sohu.com/a/313408944_465303"
+          ]
+        },
+        {
+          "topic": "Who drew the Secret Garden print?",
+          "text": "Krad Lanrete credits Sakizo with the illustration for its collaboration with Baroque, the Korean label that introduced the print in 2014. Look for 秘密花园 in the archive to distinguish the dress (JSK), bonnet (BNT) and headband (KC).",
+          "source": "https://kradlanrete.official.ec/items/166635681",
+          "additional_sources": [
+            "https://lolitafetch.com/pages/chinese-lolita-brands/krad-lanrete-lolita-kl#series-22225"
+          ]
+        },
+        {
+          "topic": "Does the $64 option include the dress?",
+          "text": "Each Secret Garden BNT option includes one bonnet only. The 108 cm measurement on the chart is the skirt length. LolitaFetch listed Natural and Mint bonnets at $64 each before shipping in the US store on 30 December 2026.",
+          "source": "https://lolitafetch.com/products/krad-lanrete-secret-floral-jsk-bnt-hanamaru-kc-options?variant=46916012769441",
+          "additional_sources": [
+            "https://lolitafetch.com/products/krad-lanrete-secret-floral-jsk-bnt-hanamaru-kc-options?variant=46916012802209"
+          ]
+        },
+        {
+          "topic": "Echoes of Versailles · dress or skirt set?",
+          "text": "For a pink dress in M, select JSK. The short cut cost $193 and the long cut $212. Both SK sets cost $822 in pink M and pair a skirt with either a corset or an elastic vest. These are US item prices at LolitaFetch on 30 December 2026.",
+          "source": "https://lolitafetch.com/products/krad-lanrete-jsk-dress-ornate-printed-panels-waist-bow?variant=46915949068449",
+          "additional_sources": [
+            "https://lolitafetch.com/products/krad-lanrete-jsk-dress-ornate-printed-panels-waist-bow?variant=46915949133985",
+            "https://lolitafetch.com/products/krad-skirt-set-corset-or-elastic-vest-layered-ruffles?variant=46891324899489",
+            "https://lolitafetch.com/products/krad-skirt-set-corset-or-elastic-vest-layered-ruffles?variant=46891324997793"
+          ]
+        },
+        {
+          "topic": "Which colours come in L?",
+          "text": "For Astrologer’s Mysterious Sanctum, the black JSK came in M and L. Dark red came in M only. Both colours in M cost $149 before shipping in the US store on 30 December 2026.",
+          "source": "https://lolitafetch.com/products/krad-lanrete-astrologers-celestial-print-jsk-book-motifs?variant=46915737387169",
+          "additional_sources": [
+            "https://lolitafetch.com/products/krad-lanrete-astrologers-celestial-print-jsk-book-motifs?variant=46915737452705",
+            "https://lolitafetch.com/collections/krad-lanrete-lolita"
+          ]
+        },
+        {
           "topic": "One collaboration, two outfits",
           "text": "LolitaFetch lists NyaNya as the label for both sets. NyaNya’s announcement names two designs, Madoka Kaname (鹿目圆) and Homura Akemi (晓美焰). Only Madoka includes a one-piece dress. Select Homura for the blouse, jacket and skirt. The recommended body bust for M is up to 87 cm for Madoka and 86 cm for Homura.",
           "source": "https://www.sina.cn/news/detail/5031806754098358.html",
@@ -1130,6 +1174,20 @@
     "shipping": "https://lolitafetch.com/policies/shipping-policy",
     "returns": "https://lolitafetch.com/policies/refund-policy",
     "ucp": "https://lolitafetch.com/.well-known/ucp",
+    "krad": "https://lolitafetch.com/pages/chinese-lolita-brands/krad-lanrete-lolita-kl",
+    "kl_origin": "https://kradlanrete.official.ec/about",
+    "kl_founder": "https://www.sohu.com/a/313408944_465303",
+    "kl_drawing": "https://kradlanrete.official.ec/items/166635681",
+    "kl_record": "https://lolitafetch.com/pages/chinese-lolita-brands/krad-lanrete-lolita-kl#series-22225",
+    "kl_natural": "https://lolitafetch.com/products/krad-lanrete-secret-floral-jsk-bnt-hanamaru-kc-options?variant=46916012769441",
+    "kl_mint": "https://lolitafetch.com/products/krad-lanrete-secret-floral-jsk-bnt-hanamaru-kc-options?variant=46916012802209",
+    "kl_sk_c": "https://lolitafetch.com/products/krad-skirt-set-corset-or-elastic-vest-layered-ruffles?variant=46891324899489",
+    "kl_sk_v": "https://lolitafetch.com/products/krad-skirt-set-corset-or-elastic-vest-layered-ruffles?variant=46891324997793",
+    "kl_short": "https://lolitafetch.com/products/krad-lanrete-jsk-dress-ornate-printed-panels-waist-bow?variant=46915949068449",
+    "kl_long": "https://lolitafetch.com/products/krad-lanrete-jsk-dress-ornate-printed-panels-waist-bow?variant=46915949133985",
+    "kl_black": "https://lolitafetch.com/products/krad-lanrete-astrologers-celestial-print-jsk-book-motifs?variant=46915737387169",
+    "kl_red": "https://lolitafetch.com/products/krad-lanrete-astrologers-celestial-print-jsk-book-motifs?variant=46915737452705",
+    "kl_shop": "https://lolitafetch.com/collections/krad-lanrete-lolita",
     "us_costs": "https://lolitafetch.com/pages/us-shipping-cost-examples",
     "classical": "https://lolitafetch.com/pages/chinese-lolita-brands/classical-puppets",
     "classical_founding": "https://wenhui.whb.cn/third/jinri/202106/29/411772.html",

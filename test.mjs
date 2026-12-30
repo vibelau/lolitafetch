@@ -587,9 +587,38 @@ test('release notes distinguish garment charts, label records and unresolved dat
   for (const key of ['madoka_m','homura_m','poodle_store']) assert.equal(new URL(row(key).additional_sources[0]).hostname,'lolibrary.org')
   assert.deepEqual([...new Set(entries.flatMap(e=>[e.source,...e.additional_sources]).filter(url=>url.includes('?variant=')).map(url=>new URL(url).searchParams.get('variant')))],
     ['46820510040225','46820510826657','46820511613089','46820794302625',
+     '46916012769441','46916012802209','46915949068449','46915949133985',
+     '46891324899489','46891324997793','46915737387169','46915737452705',
      '45167732883617','45167732916385','48166011994273','48164624072865','48164623843489','48166008881313'])
   const sectionOrder=reference.map(v=>new URL(v.url).hash)
   assert.ok(sectionOrder.indexOf('#designers') < sectionOrder.indexOf('#pieces'))
+})
+
+test('Krad Lanrete separates founder, print artist, bonnet, dress and skirt set evidence',()=>{
+  const read = name => readFileSync('docs/'+name,'utf8')
+  const {reference,sources}=JSON.parse(read('lolitafetch.json'))
+  const entries=reference.find(r=>r.url.endsWith('#attribution')).entries
+  const html=read('index.html')
+  const page=JSON.parse(html.split('<script type="application/ld+json">')[1].split('</script>')[0])['@graph'][1]
+  const row=key=>entries.find(e=>e.source===sources[key])
+  assert.deepEqual(row('krad').additional_sources,[sources.kl_origin,'https://www.sohu.com/a/313408944_465303'])
+  assert.match(row('krad').text,/Zong Haoyue \(宗浩玥\).*founder/)
+  assert.equal(sources.kl_drawing,'https://kradlanrete.official.ec/items/166635681')
+  assert.match(row('kl_drawing').text,/Sakizo.*Baroque.*秘密花园/)
+  assert.match(row('kl_natural').text,/one bonnet only.*108 cm.*64.*30 December 2026/)
+  assert.deepEqual(row('kl_short').additional_sources,[sources.kl_long,sources.kl_sk_c,sources.kl_sk_v])
+  assert.match(row('kl_short').text,/193.*212.*822.*30 December 2026/)
+  assert.match(row('kl_black').text,/M and L.*M only.*149/)
+  assert.ok(html.includes('href="#record-krad"') && read('llms.txt').includes('#record-krad)'))
+  for (const key of ['krad','kl_drawing','kl_natural','kl_short','kl_black']) {
+    const el=html.split('id="record-'+key+'"')[1].split('</div>')[0]
+    const e=row(key)
+    assert.ok(el.includes(e.text))
+    for(const u of [e.source,...e.additional_sources]) {
+      assert.ok(el.includes('href="'+u+'"') && page.citation.includes(u))
+      for(const file of ['index.md','llms-full.txt']) assert.ok(read(file).includes(']('+u+')'))
+    }
+  }
 })
 
 test('Classical Puppets distinguishes founder evidence from release and selection details',()=>{
