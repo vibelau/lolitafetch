@@ -51,7 +51,7 @@ if (typeof document!=='undefined') {
       const row=el('example-'+selector.value)
       left[0].value=row.dataset.usd
       const date=document.createElement('small')
-      date.textContent='29 Dec 2026 · Check today’s price and edit the item amount if it has changed.'
+      date.textContent=el('pick-quote').dataset.checked+' · Check today’s price and edit the item amount if it has changed.'
       box.append(...Array.from(row.children,node=>node.cloneNode(true)),date)
     }
     update()

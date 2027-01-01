@@ -1,6 +1,7 @@
 """Use the same dated USD sample in the comparison, plain text and offline reference."""
 from html import escape
 import json
+from us_prices import refresh
 
 TITLE = 'Which shop costs less after delivery?'
 METHOD = ('Compare the same design, colour, size and pieces for the same US destination. '
@@ -8,15 +9,20 @@ METHOD = ('Compare the same design, colour, size and pieces for the same US dest
           'Count each charge once. Check dispatch dates separately, especially for pre-orders.')
 POLICY = ('For a price match, LolitaFetch reviews the item and option in the same currency, allowing for included taxes. '
           'Keep both product links or a screenshot of the other offer. A lower delivered total alone does not confirm a refund.')
-SCOPE = 'LolitaFetch US item prices checked on 29 December 2026 at 22:34 UTC, before delivery. Check the selected option for today’s price.'
+SCOPE = 'LolitaFetch US prices checked on 1 January 2027 at 20:23 UTC, before delivery.'
+CHECK = ('If a search result shows a different price, open the listing and select the same piece, colour and size. '
+         'Check that the store is set to the United States and copy the USD price into the comparison.')
 
 def render(root, site, policy):
     rows = json.loads((root / 'quote-options-2026-12-29-2234.json').read_text())
+    first, last = refresh(root, rows)
+    stamp = last.strftime('%Y-%m-%dT%H:%MZ')
+    assert first.strftime('%Y-%m-%dT%H:%MZ') == stamp == '2027-01-01T20:23Z'
     assert len(rows) == len({r['url'] for r in rows}) == len({r['key'] for r in rows}) == 7
     data = dict(url=site+'#compare', name=TITLE, method=METHOD, policy=POLICY, policy_source=policy,
-                market='US', currency='USD', observed='2026-12-29', observed_utc='2026-12-29T22:34Z',
+                market='US', currency='USD', observed=stamp[:10], observed_utc=stamp, check_price=CHECK,
                 current_offer=False, scope=SCOPE, examples=rows)
-    md = [f"## [{TITLE}]({data['url']})", METHOD, SCOPE]
+    md = [f"## [{TITLE}]({data['url']})", METHOD, CHECK, SCOPE]
     examples, choices = [], []
     for row in rows:
         short = f"{row['piece']} · {row['size']}"
@@ -39,7 +45,8 @@ def render(root, site, policy):
     <p class="kicker">Compare two offers · USD</p>
     <h2 id="quote-title">{TITLE}</h2>
     <p>{METHOD}</p>
-    <div id="pick-quote" hidden>
+    <p class="note">{CHECK}</p>
+    <div id="pick-quote" hidden data-checked="{last.strftime('%d %b %Y')}">
       <label for="quote-example">Start with a LolitaFetch option</label>
       <select id="quote-example"><option value="">Enter my own prices</option>{''.join(choices)}</select>
       <small>Changing the option clears both quotes.</small>

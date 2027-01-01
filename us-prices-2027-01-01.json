@@ -1,0 +1,413 @@
+{
+  "market": "US",
+  "currency": "USD",
+  "date": "2027-01-01",
+  "options": {
+    "46885118017697": {
+      "url": "https://lolitafetch.com/products/ocelot-contract-cross-gothic-sweet-lolita-short-dress?variant=46885118017697",
+      "option": "S / black dress",
+      "usd": 76,
+      "checked_utc": "2027-01-01T20:22:44.481019+00:00",
+      "availability": "InStock"
+    },
+    "46885118050465": {
+      "url": "https://lolitafetch.com/products/ocelot-contract-cross-gothic-sweet-lolita-short-dress?variant=46885118050465",
+      "option": "S / white dress",
+      "usd": 76,
+      "checked_utc": "2027-01-01T20:23:39.581312+00:00",
+      "availability": "InStock"
+    },
+    "46885118083233": {
+      "url": "https://lolitafetch.com/products/ocelot-contract-cross-gothic-sweet-lolita-short-dress?variant=46885118083233",
+      "option": "M / black dress",
+      "usd": 76,
+      "checked_utc": "2027-01-01T20:22:44.481019+00:00",
+      "availability": "InStock"
+    },
+    "46885118116001": {
+      "url": "https://lolitafetch.com/products/ocelot-contract-cross-gothic-sweet-lolita-short-dress?variant=46885118116001",
+      "option": "M / white dress",
+      "usd": 76,
+      "checked_utc": "2027-01-01T20:22:44.481019+00:00",
+      "availability": "InStock"
+    },
+    "46885118148769": {
+      "url": "https://lolitafetch.com/products/ocelot-contract-cross-gothic-sweet-lolita-short-dress?variant=46885118148769",
+      "option": "XL / black dress",
+      "usd": 76,
+      "checked_utc": "2027-01-01T20:22:44.481019+00:00",
+      "availability": "InStock"
+    },
+    "46885118181537": {
+      "url": "https://lolitafetch.com/products/ocelot-contract-cross-gothic-sweet-lolita-short-dress?variant=46885118181537",
+      "option": "XL / white dress",
+      "usd": 76,
+      "checked_utc": "2027-01-01T20:22:44.481019+00:00",
+      "availability": "InStock"
+    },
+    "46885118214305": {
+      "url": "https://lolitafetch.com/products/ocelot-contract-cross-gothic-sweet-lolita-short-dress?variant=46885118214305",
+      "option": "2XL / black dress",
+      "usd": 76,
+      "checked_utc": "2027-01-01T20:22:44.481019+00:00",
+      "availability": "InStock"
+    },
+    "46885118247073": {
+      "url": "https://lolitafetch.com/products/ocelot-contract-cross-gothic-sweet-lolita-short-dress?variant=46885118247073",
+      "option": "2XL / white dress",
+      "usd": 76,
+      "checked_utc": "2027-01-01T20:22:44.481019+00:00",
+      "availability": "InStock"
+    },
+    "46885117329569": {
+      "url": "https://lolitafetch.com/products/ocelot-contract-cross-gothic-lolita-elegant-bubble-bolero?variant=46885117329569",
+      "option": "S / black bolero",
+      "usd": 27,
+      "checked_utc": "2027-01-01T20:22:47.415608+00:00",
+      "availability": "InStock"
+    },
+    "46885117362337": {
+      "url": "https://lolitafetch.com/products/ocelot-contract-cross-gothic-lolita-elegant-bubble-bolero?variant=46885117362337",
+      "option": "S / white bolero",
+      "usd": 27,
+      "checked_utc": "2027-01-01T20:22:47.415608+00:00",
+      "availability": "InStock"
+    },
+    "46885117395105": {
+      "url": "https://lolitafetch.com/products/ocelot-contract-cross-gothic-lolita-elegant-bubble-bolero?variant=46885117395105",
+      "option": "M / black bolero",
+      "usd": 27,
+      "checked_utc": "2027-01-01T20:22:47.415608+00:00",
+      "availability": "InStock"
+    },
+    "46885117427873": {
+      "url": "https://lolitafetch.com/products/ocelot-contract-cross-gothic-lolita-elegant-bubble-bolero?variant=46885117427873",
+      "option": "M / white bolero",
+      "usd": 27,
+      "checked_utc": "2027-01-01T20:22:47.415608+00:00",
+      "availability": "InStock"
+    },
+    "46885117460641": {
+      "url": "https://lolitafetch.com/products/ocelot-contract-cross-gothic-lolita-elegant-bubble-bolero?variant=46885117460641",
+      "option": "XL / black bolero",
+      "usd": 27,
+      "checked_utc": "2027-01-01T20:22:47.415608+00:00",
+      "availability": "InStock"
+    },
+    "46885117493409": {
+      "url": "https://lolitafetch.com/products/ocelot-contract-cross-gothic-lolita-elegant-bubble-bolero?variant=46885117493409",
+      "option": "XL / white bolero",
+      "usd": 27,
+      "checked_utc": "2027-01-01T20:22:47.415608+00:00",
+      "availability": "InStock"
+    },
+    "46885117526177": {
+      "url": "https://lolitafetch.com/products/ocelot-contract-cross-gothic-lolita-elegant-bubble-bolero?variant=46885117526177",
+      "option": "2XL / black bolero",
+      "usd": 27,
+      "checked_utc": "2027-01-01T20:22:47.415608+00:00",
+      "availability": "InStock"
+    },
+    "46885117558945": {
+      "url": "https://lolitafetch.com/products/ocelot-contract-cross-gothic-lolita-elegant-bubble-bolero?variant=46885117558945",
+      "option": "2XL / white bolero",
+      "usd": 27,
+      "checked_utc": "2027-01-01T20:22:47.415608+00:00",
+      "availability": "InStock"
+    },
+    "46885157666977": {
+      "url": "https://lolitafetch.com/products/ocelot-contract-cross-gothic-and-elegant-lolita-jsk?variant=46885157666977",
+      "option": "M / red (JSK only)",
+      "usd": 61,
+      "checked_utc": "2027-01-01T20:22:50.361376+00:00",
+      "availability": "InStock"
+    },
+    "46885157699745": {
+      "url": "https://lolitafetch.com/products/ocelot-contract-cross-gothic-and-elegant-lolita-jsk?variant=46885157699745",
+      "option": "M / blue (JSK only)",
+      "usd": 61,
+      "checked_utc": "2027-01-01T20:22:50.361376+00:00",
+      "availability": "InStock"
+    },
+    "46885157732513": {
+      "url": "https://lolitafetch.com/products/ocelot-contract-cross-gothic-and-elegant-lolita-jsk?variant=46885157732513",
+      "option": "M / purple (JSK only)",
+      "usd": 61,
+      "checked_utc": "2027-01-01T20:22:50.361376+00:00",
+      "availability": "InStock"
+    },
+    "46885157765281": {
+      "url": "https://lolitafetch.com/products/ocelot-contract-cross-gothic-and-elegant-lolita-jsk?variant=46885157765281",
+      "option": "M / pink (JSK only)",
+      "usd": 61,
+      "checked_utc": "2027-01-01T20:22:50.361376+00:00",
+      "availability": "InStock"
+    },
+    "46885157798049": {
+      "url": "https://lolitafetch.com/products/ocelot-contract-cross-gothic-and-elegant-lolita-jsk?variant=46885157798049",
+      "option": "M / black (JSK only)",
+      "usd": 61,
+      "checked_utc": "2027-01-01T20:22:50.361376+00:00",
+      "availability": "InStock"
+    },
+    "46885157830817": {
+      "url": "https://lolitafetch.com/products/ocelot-contract-cross-gothic-and-elegant-lolita-jsk?variant=46885157830817",
+      "option": "M / white (JSK only)",
+      "usd": 61,
+      "checked_utc": "2027-01-01T20:22:50.361376+00:00",
+      "availability": "InStock"
+    },
+    "46885157994657": {
+      "url": "https://lolitafetch.com/products/ocelot-contract-cross-gothic-and-elegant-lolita-jsk?variant=46885157994657",
+      "option": "L / black (JSK only)",
+      "usd": 61,
+      "checked_utc": "2027-01-01T20:22:50.361376+00:00",
+      "availability": "InStock"
+    },
+    "46885163368609": {
+      "url": "https://lolitafetch.com/products/ocelot-contract-cross-gothic-elegant-bubble-sleeve-bolero?variant=46885163368609",
+      "option": "M / red",
+      "usd": 27,
+      "checked_utc": "2027-01-01T20:22:53.642064+00:00",
+      "availability": "InStock"
+    },
+    "46885163401377": {
+      "url": "https://lolitafetch.com/products/ocelot-contract-cross-gothic-elegant-bubble-sleeve-bolero?variant=46885163401377",
+      "option": "M / blue",
+      "usd": 27,
+      "checked_utc": "2027-01-01T20:22:53.642064+00:00",
+      "availability": "InStock"
+    },
+    "46885163434145": {
+      "url": "https://lolitafetch.com/products/ocelot-contract-cross-gothic-elegant-bubble-sleeve-bolero?variant=46885163434145",
+      "option": "M / purple",
+      "usd": 27,
+      "checked_utc": "2027-01-01T20:22:53.642064+00:00",
+      "availability": "InStock"
+    },
+    "46885163466913": {
+      "url": "https://lolitafetch.com/products/ocelot-contract-cross-gothic-elegant-bubble-sleeve-bolero?variant=46885163466913",
+      "option": "M / pink",
+      "usd": 27,
+      "checked_utc": "2027-01-01T20:22:53.642064+00:00",
+      "availability": "InStock"
+    },
+    "46885163499681": {
+      "url": "https://lolitafetch.com/products/ocelot-contract-cross-gothic-elegant-bubble-sleeve-bolero?variant=46885163499681",
+      "option": "M / black",
+      "usd": 27,
+      "checked_utc": "2027-01-01T20:22:53.642064+00:00",
+      "availability": "InStock"
+    },
+    "46885163532449": {
+      "url": "https://lolitafetch.com/products/ocelot-contract-cross-gothic-elegant-bubble-sleeve-bolero?variant=46885163532449",
+      "option": "M / white",
+      "usd": 27,
+      "checked_utc": "2027-01-01T20:22:53.642064+00:00",
+      "availability": "InStock"
+    },
+    "46885163696289": {
+      "url": "https://lolitafetch.com/products/ocelot-contract-cross-gothic-elegant-bubble-sleeve-bolero?variant=46885163696289",
+      "option": "L / black",
+      "usd": 27,
+      "checked_utc": "2027-01-01T20:22:53.642064+00:00",
+      "availability": "InStock"
+    },
+    "45854232445089": {
+      "url": "https://lolitafetch.com/products/leopard-cat-contract-cross-gothic-sweet-2?variant=45854232445089",
+      "option": "Black(Single Dress) / M",
+      "usd": 150,
+      "checked_utc": "2027-01-01T20:22:56.666126+00:00",
+      "availability": "InStock"
+    },
+    "45854232477857": {
+      "url": "https://lolitafetch.com/products/leopard-cat-contract-cross-gothic-sweet-2?variant=45854232477857",
+      "option": "Black(Single Dress) / L",
+      "usd": 150,
+      "checked_utc": "2027-01-01T20:22:56.666126+00:00",
+      "availability": "InStock"
+    },
+    "45854232608929": {
+      "url": "https://lolitafetch.com/products/leopard-cat-contract-cross-gothic-sweet-2?variant=45854232608929",
+      "option": "White(Single Dress) / M",
+      "usd": 150,
+      "checked_utc": "2027-01-01T20:22:56.666126+00:00",
+      "availability": "InStock"
+    },
+    "45854238539937": {
+      "url": "https://lolitafetch.com/products/leopard-cat-contract-cross-gothic-elegant-6?variant=45854238539937",
+      "option": "Black(Only / M",
+      "usd": 150,
+      "checked_utc": "2027-01-01T20:22:59.590095+00:00",
+      "availability": "InStock"
+    },
+    "45854238572705": {
+      "url": "https://lolitafetch.com/products/leopard-cat-contract-cross-gothic-elegant-6?variant=45854238572705",
+      "option": "Black(Only / L",
+      "usd": 150,
+      "checked_utc": "2027-01-01T20:22:59.590095+00:00",
+      "availability": "InStock"
+    },
+    "45854238703777": {
+      "url": "https://lolitafetch.com/products/leopard-cat-contract-cross-gothic-elegant-6?variant=45854238703777",
+      "option": "White(Only / M",
+      "usd": 150,
+      "checked_utc": "2027-01-01T20:22:59.590095+00:00",
+      "availability": "InStock"
+    },
+    "46761395290273": {
+      "url": "https://lolitafetch.com/products/princess-chronicles-rabbit-theater-chessboard-lolita-prince-set?variant=46761395290273",
+      "option": "S / Shirt - in stock",
+      "usd": 33,
+      "checked_utc": "2027-01-01T20:23:02.733441+00:00",
+      "availability": "InStock"
+    },
+    "46761395257505": {
+      "url": "https://lolitafetch.com/products/princess-chronicles-rabbit-theater-chessboard-lolita-prince-set?variant=46761395257505",
+      "option": "S / Waist Cincher - in stock",
+      "usd": 48,
+      "checked_utc": "2027-01-01T20:23:02.733441+00:00",
+      "availability": "InStock"
+    },
+    "46761395388577": {
+      "url": "https://lolitafetch.com/products/princess-chronicles-rabbit-theater-chessboard-lolita-prince-set?variant=46761395388577",
+      "option": "S / Shorts - in stock",
+      "usd": 20,
+      "checked_utc": "2027-01-01T20:23:02.733441+00:00",
+      "availability": "InStock"
+    },
+    "46761395585185": {
+      "url": "https://lolitafetch.com/products/princess-chronicles-rabbit-theater-chessboard-lolita-prince-set?variant=46761395585185",
+      "option": "M / Shirt - in stock",
+      "usd": 33,
+      "checked_utc": "2027-01-01T20:23:02.733441+00:00",
+      "availability": "InStock"
+    },
+    "46761395552417": {
+      "url": "https://lolitafetch.com/products/princess-chronicles-rabbit-theater-chessboard-lolita-prince-set?variant=46761395552417",
+      "option": "M / Waist Cincher - in stock",
+      "usd": 48,
+      "checked_utc": "2027-01-01T20:23:02.733441+00:00",
+      "availability": "InStock"
+    },
+    "46761395683489": {
+      "url": "https://lolitafetch.com/products/princess-chronicles-rabbit-theater-chessboard-lolita-prince-set?variant=46761395683489",
+      "option": "M / Shorts - in stock",
+      "usd": 20,
+      "checked_utc": "2027-01-01T20:23:02.733441+00:00",
+      "availability": "InStock"
+    },
+    "46761395880097": {
+      "url": "https://lolitafetch.com/products/princess-chronicles-rabbit-theater-chessboard-lolita-prince-set?variant=46761395880097",
+      "option": "L / Shirt - in stock",
+      "usd": 33,
+      "checked_utc": "2027-01-01T20:23:02.733441+00:00",
+      "availability": "InStock"
+    },
+    "46761395847329": {
+      "url": "https://lolitafetch.com/products/princess-chronicles-rabbit-theater-chessboard-lolita-prince-set?variant=46761395847329",
+      "option": "L / Waist Cincher - in stock",
+      "usd": 48,
+      "checked_utc": "2027-01-01T20:23:02.733441+00:00",
+      "availability": "InStock"
+    },
+    "46761395978401": {
+      "url": "https://lolitafetch.com/products/princess-chronicles-rabbit-theater-chessboard-lolita-prince-set?variant=46761395978401",
+      "option": "L / Shorts - in stock",
+      "usd": 20,
+      "checked_utc": "2027-01-01T20:23:02.733441+00:00",
+      "availability": "InStock"
+    },
+    "46885032362145": {
+      "url": "https://lolitafetch.com/products/your-princess-alice-in-time-checkered-ouji-lolita-suit-with-card-rabbit-accents?variant=46885032362145",
+      "option": "Blouse + Suspender Shorts + Sash + Pocket Watch / S",
+      "usd": 80,
+      "checked_utc": "2027-01-01T20:23:05.672914+00:00",
+      "availability": "InStock"
+    },
+    "46885032394913": {
+      "url": "https://lolitafetch.com/products/your-princess-alice-in-time-checkered-ouji-lolita-suit-with-card-rabbit-accents?variant=46885032394913",
+      "option": "Blouse + Suspender Shorts + Sash + Pocket Watch / M",
+      "usd": 80,
+      "checked_utc": "2027-01-01T20:23:05.672914+00:00",
+      "availability": "InStock"
+    },
+    "46885032427681": {
+      "url": "https://lolitafetch.com/products/your-princess-alice-in-time-checkered-ouji-lolita-suit-with-card-rabbit-accents?variant=46885032427681",
+      "option": "Blouse + Suspender Shorts + Sash + Pocket Watch / L",
+      "usd": 80,
+      "checked_utc": "2027-01-01T20:23:05.672914+00:00",
+      "availability": "InStock"
+    },
+    "46884989599905": {
+      "url": "https://lolitafetch.com/products/your-princess-knights-code-jacquard-ouji-fashion-vest-set-detachable-jabot?variant=46884989599905",
+      "option": "Shirt(with detachable jabot) + Vest + Shorts / S",
+      "usd": 93,
+      "checked_utc": "2027-01-01T20:23:08.661277+00:00",
+      "availability": "InStock"
+    },
+    "46884989632673": {
+      "url": "https://lolitafetch.com/products/your-princess-knights-code-jacquard-ouji-fashion-vest-set-detachable-jabot?variant=46884989632673",
+      "option": "Shirt(with detachable jabot) + Vest + Shorts / M",
+      "usd": 93,
+      "checked_utc": "2027-01-01T20:23:08.661277+00:00",
+      "availability": "InStock"
+    },
+    "46884989665441": {
+      "url": "https://lolitafetch.com/products/your-princess-knights-code-jacquard-ouji-fashion-vest-set-detachable-jabot?variant=46884989665441",
+      "option": "Shirt(with detachable jabot) + Vest + Shorts / L",
+      "usd": 93,
+      "checked_utc": "2027-01-01T20:23:08.661277+00:00",
+      "availability": "InStock"
+    },
+    "46884989698209": {
+      "url": "https://lolitafetch.com/products/your-princess-knights-code-jacquard-ouji-fashion-vest-set-detachable-jabot?variant=46884989698209",
+      "option": "Shirt(with detachable jabot) + Vest + Shorts / XL",
+      "usd": 93,
+      "checked_utc": "2027-01-01T20:23:08.661277+00:00",
+      "availability": "InStock"
+    },
+    "46761132851361": {
+      "url": "https://lolitafetch.com/products/ouji-lolita-princess-sleeve-shirt-pants-suit?variant=46761132851361",
+      "option": "White Jabot Only (one size) / One Size",
+      "usd": 14,
+      "checked_utc": "2027-01-01T20:23:36.905049+00:00",
+      "availability": "InStock"
+    },
+    "46761132589217": {
+      "url": "https://lolitafetch.com/products/ouji-lolita-princess-sleeve-shirt-pants-suit?variant=46761132589217",
+      "option": "Silver Brooch Only (one size) / One Size",
+      "usd": 11,
+      "checked_utc": "2027-01-01T20:23:36.905049+00:00",
+      "availability": "InStock"
+    },
+    "46761387688097": {
+      "url": "https://lolitafetch.com/products/princess-chronicles-yan-ye-black-ouji-shirt-ready-stock?variant=46761387688097",
+      "option": "S / Black Shirt - Ready Stock",
+      "usd": 28,
+      "checked_utc": "2027-01-01T20:23:42.389255+00:00",
+      "availability": "InStock"
+    },
+    "47233083801761": {
+      "url": "https://lolitafetch.com/products/yueele-crimson-nocturne-plus-size-gothic-lolita-op-dress-8725307097249?variant=47233083801761",
+      "option": "Black / 4XL",
+      "usd": 39,
+      "checked_utc": "2027-01-01T20:23:45.175269+00:00",
+      "availability": "InStock"
+    },
+    "46761125806241": {
+      "url": "https://lolitafetch.com/products/princess-chronicles-secret-morning-news-bow-detail-lolita-beret?variant=46761125806241",
+      "option": "Black - Ready Stock",
+      "usd": 13,
+      "checked_utc": "2027-01-01T20:23:48.124745+00:00",
+      "availability": "InStock"
+    },
+    "46761270116513": {
+      "url": "https://lolitafetch.com/products/princess-chronicles-hare-hunter-vintage-red-velvet-and-alloy-ouji-crown?variant=46761270116513",
+      "option": "M / Vintage Red - Pre-Order",
+      "usd": 15,
+      "checked_utc": "2027-01-01T20:23:51.078243+00:00",
+      "availability": "PreOrder"
+    }
+  }
+}

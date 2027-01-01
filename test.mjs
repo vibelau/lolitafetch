@@ -683,10 +683,12 @@ test('delivery calculator keeps each garment and accessory tied to a dated exact
   assert.ok(graph[1].hasPart.some(x=>x['@id']===facts.url))
   assert.equal(graph.find(x=>x['@id']===facts.url).description,facts.method)
   assert.equal(facts.current_offer,false)
-  assert.equal(facts.observed,'2026-12-29')
+  assert.equal(facts.observed,'2027-01-01')
   assert.equal(facts.currency,'USD')
-  assert.equal(facts.observed_utc,'2026-12-29T22:34Z')
-  assert.deepEqual(facts.examples.map(r=>r.usd),[14,11,77,28,39,13,15])
+  assert.equal(facts.observed_utc,'2027-01-01T20:23Z')
+  assert.ok(html.includes('data-checked="01 Jan 2027"'))
+  assert.ok(html.includes(facts.check_price) && read('index.md').includes(facts.check_price))
+  assert.deepEqual(facts.examples.map(r=>r.usd),[14,11,76,28,39,13,15])
   const items=JSON.parse(read('lolitafetch.json')).ouji_guide.crown_choices.groups.flatMap(g=>g.items)
   const overlapping=facts.examples.filter(x=>items.some(v=>v.url===x.url))
   assert.equal(overlapping.length,2)
@@ -728,17 +730,18 @@ test('a Rabbit Theater waist cincher cannot stand in for an outfit',()=>{
     const row=s.options.filter(x=>x.size===size)
     const pick=part=>row.find(r=>r.part===part)
     const shirt=pick('Shirt'),shorts=pick('Shorts'),cincher=pick('Waist Cincher')
-    assert.equal(shirt.usd+shorts.usd,55)
-    assert.equal(shirt.usd+shorts.usd+cincher.usd,103)
+    assert.equal(shirt.usd+shorts.usd,53)
+    assert.equal(shirt.usd+shorts.usd+cincher.usd,101)
+    assert.ok(section.includes('$53 together') && section.includes('total to $101'))
     const linked=g.examples.find(x=>x.id==='rabbit').sizes.find(x=>x.size===size)
     assert.deepEqual(linked.options.map(o=>o.url),[shorts.url,cincher.url])
     const alice=row.find(x=>x.kind==='alice')
-    assert.equal(alice.usd,81)
+    assert.equal(alice.usd,80)
     assert.equal(alice.part,'Blouse + Suspender Shorts + Sash + Pocket Watch')
   }
   const knight=s.options.filter(x=>x.kind==='knight')
   assert.equal(knight.length,4)
-  assert.ok(knight.every(x=>x.usd===94&&x.cm.TOP.BUST-x.cm.VEST.BUST===2))
+  assert.ok(knight.every(x=>x.usd===93&&x.cm.TOP.BUST-x.cm.VEST.BUST===2))
   assert.equal(s.options.find(x=>x.kind==='jabot').url,g.neckwear.options.white.url)
 })
 
@@ -1864,7 +1867,9 @@ test('Ocelot shoppers can distinguish the JSKs, boleros and label records withou
   const cross = JSON.parse(read('lolitafetch.json')).contract_cross
   const citations = JSON.parse(read('index.html').split('<script type="application/ld+json">')[1].split('</script>')[0])['@graph'][1].citation
   assert.equal(cross.current_offer,false)
-  assert.match(cross.scope,/29 December 2026.*17:23–17:26 UTC/)
+  assert.match(cross.scope,/1 January 2027 UTC/)
+  assert.ok(cross.chart_check_start.startsWith('2026-12-29') && cross.observed_end.startsWith('2027-01-01'))
+  assert.ok(section.includes('pair to $103') && section.includes('$88 with the collared bolero'))
   assert.equal(cross.options.length,36)
   assert.equal(new Set(cross.options.map(x=>x.url)).size,36)
   assert.equal((section.match(/<img /g) || []).length,4)
@@ -1874,7 +1879,7 @@ test('Ocelot shoppers can distinguish the JSKs, boleros and label records withou
     assert.equal(section.split('href="'+x.url+'"').length,2)
     assert.ok(citations.includes(x.url) && md.includes(']('+x.url+')'))
   }
-  const amounts={'short':77,'bubble':27,'colour':61,'sleeve':27,'prior-colour':151,'prior-short':151}
+  const amounts={'short':76,'bubble':27,'colour':61,'sleeve':27,'prior-colour':150,'prior-short':150}
   const lengths={S:76,M:78,XL:81,'2XL':82}
   for (const x of cross.options) {
     const url=new URL(x.url)
@@ -1892,6 +1897,30 @@ test('Ocelot shoppers can distinguish the JSKs, boleros and label records withou
   assert.deepEqual(cross.options.filter(x=>x.group==='short' && x.size==='M').map(x=>x.cm.waist),['72-82','72-82'])
   assert.match(section,/豹了个猫.*契约十字2022.*Leopard Cat.*OCELOT/)
   assert.match(section,/Neither gave a dress length for L/)
+})
+test('all three shopping tools use the same dated USD checks on identical options',()=>{
+  const read=f=>JSON.parse(readFileSync(f,'utf8'))
+  const sample=read('us-prices-2027-01-01.json')
+  const data=read('docs/lolitafetch.json')
+  const groups=[data.contract_cross.options,data.ouji_guide.outfit_choices.options,data.pricing.comparison.examples]
+  const old=[read('contract-cross-2026-12-29.json').options,read('outfits-2026-12-29.json').options,read('quote-options-2026-12-29-2234.json')]
+  const changed=new Set(), ids=new Set()
+  groups.forEach((rows,i)=>{
+    assert.deepEqual(rows.map(v=>v.url),old[i].map(v=>v.url))
+    rows.forEach((row,j)=>{
+      const id=new URL(row.url).searchParams.get('variant'), check=sample.options[id]
+      ids.add(id)
+      assert.equal(row.url,check.url)
+      assert.equal(row.usd,check.usd)
+      assert.equal(row.price_checked_utc,check.checked_utc)
+      assert.equal(row.price_checked_utc.slice(0,10),'2027-01-01')
+      assert.equal(check.availability,row.key==='crown'?'PreOrder':'InStock')
+      if(row.usd!==old[i][j].usd)changed.add(id)
+    })
+  })
+  assert.equal(ids.size,58)
+  assert.equal(changed.size,27)
+  assert.equal(ids.size,Object.keys(sample.options).length)
 })
 test('Gothic release records are separate from the selected garments and Shop feedback', () => {
   const read = name => readFileSync('docs/' + name, 'utf8')

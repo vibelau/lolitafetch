@@ -2,16 +2,18 @@
 from html import escape as e
 from urllib.parse import urlsplit
 import json
+from us_prices import refresh
 
 TITLE='Which Ocelot Contract Cross listing is the dress?'
-LEAD=('At LolitaFetch, the $27 Contract Cross options were boleros sold separately. The black or white short jumper skirt (JSK) '
-      'was $77 and the six-colour JSK was $61. Each dress and bolero has its own size selector.')
-SCOPE=('US prices before shipping, checked 29 December 2026, 17:23–17:26 UTC. '
+LEAD=('The Ocelot Contract Cross short jumper skirt (JSK) was $76 in black or white at LolitaFetch. '
+      'The rounded bolero cost $27 separately, bringing the pair to $103. '
+      'The six-colour JSK was $61, or $88 with the collared bolero.')
+SCOPE=('US prices checked on 1 January 2027 UTC, before shipping. '
        'Photos show styling ideas. Each link selects one garment. Check the price and stock for your size before ordering.')
 SHORT='The short JSK includes a chest pad, removable chain and bow. The dress and the rounded bolero skip L. Choose a colour for each piece.'
 COLOUR=('The six-colour JSK has a detachable chest bow. The bolero has a pointed collar and removable butterfly cuff accents. '
         'Ask for both size charts before selecting a pair.')
-LARGE=('The short JSK page links to a different listing for black L. It showed $151 for the dress alone. '
+LARGE=('The short JSK page links to a different listing for black L. It showed $150 for the dress alone. '
        'The six-colour listing also had a black L at $61. Neither gave a dress length for L. We could not confirm the cuts were identical. '
        'Ask for the length, relaxed bust and stretched bust of the exact option. The short JSK chart applies only to the first table.')
 BRAND=('Our label directory pairs Ocelot with 豹了个猫 and records 契约十字2022 as a JSK. '
@@ -32,10 +34,13 @@ def render(root,site):
     data=json.loads((root/'contract-cross-2026-12-29.json').read_text())
     assert data['observed_start'].startswith('2026-12-29T17:23') and data['observed_end'].startswith('2026-12-29T17:26')
     options=data['options']
+    first, last = refresh(root, options)
+    data.update(chart_check_start=data['observed_start'], chart_check_end=data['observed_end'],
+                observed_start=first.isoformat(), observed_end=last.isoformat())
     by_key={(x['group'],x['colour'],x['size']):x for x in options}
     assert len(by_key)==len(options)==len({x['url'] for x in options})==36
     prices={k:{x['usd'] for x in options if x['group']==k} for k in NAMES}
-    assert [prices[k] for k in NAMES]==[{77},{27},{61},{27},{151},{151}]
+    assert [prices[k] for k in NAMES]==[{76},{27},{61},{27},{150},{150}]
     assert all(urlsplit(x['url']).hostname=='lolitafetch.com' and urlsplit(x['url']).query.startswith('variant=') for x in options)
     data.update(title=TITLE,url=site+'#contract-cross',market='US',currency='USD',current_offer=False,
                 summary=LEAD,scope=SCOPE,guide=[SHORT,COLOUR,LARGE,BRAND],garments=NAMES,
@@ -69,7 +74,7 @@ def render(root,site):
         chart.append([txt(sz)]+[txt(m[k].replace('-','–')) for k in ('bust','waist','length','hem')])
         short.append([txt(sz),bw('short',sz),bw('bubble',sz)])
     chart_html=table('Short JSK in centimetres',['Size','Bust','Waist','Length','Hem'],chart)
-    short_html=table('Short dress and rounded bolero sold separately',['Size','JSK · $77','Bolero · $27'],short)
+    short_html=table('Short dress and rounded bolero sold separately',['Size','JSK · $76','Bolero · $27'],short)
     md.extend(['### Six-colour dress and collared bolero',COLOUR])
     colors=[[txt(c.title()+' · '+sz),buy('colour',c,sz,'JSK · $61'),buy('sleeve',c,sz,'Bolero · $27')]
             for c,sz in [(c,'M') for c in ('black','white','red','blue','purple','pink')]+[('black','L')]]
@@ -80,11 +85,11 @@ def render(root,site):
         cells=[buy(k,c,sz,c.title()+' '+sz) for c,sz in [('black','M'),('white','M'),('black','L')]]
         cell='<span class="cc-links">'+''.join(a for a,b in cells)+'</span>',' / '.join(b for a,b in cells)
         other.append((NAMES[k],cell))
-        md.append(f'{NAMES[k]} · $151 · {cell[1]}')
+        md.append(f'{NAMES[k]} · $150 · {cell[1]}')
     assert used==set(by_key)
     md.extend(['### How to look up the label',BRAND,' · '.join(f'[{a}]({b})' for a,b in SOURCES)])
     refs=''.join(f'<a class="ref" href="{u}">{e(t)} ↗</a>' for t,u in SOURCES)
-    compare=''.join(f'<div><strong>{e(name)} · $151</strong>{links[0]}</div>' for name,links in other)
+    compare=''.join(f'<div><strong>{e(name)} · $150</strong>{links[0]}</div>' for name,links in other)
     html=f"""<section class="wrap reference" id="contract-cross" aria-labelledby="cross-heading">
 <p class="kicker">Gothic Lolita · Ocelot</p><h2 id="cross-heading">{TITLE}</h2>
 <p>{LEAD}</p><p class="cc-note">{SCOPE}</p>

@@ -749,10 +749,11 @@
       "policy_source": "https://lolitafetch.com/pages/pricing-guide",
       "market": "US",
       "currency": "USD",
-      "observed": "2026-12-29",
-      "observed_utc": "2026-12-29T22:34Z",
+      "observed": "2027-01-01",
+      "observed_utc": "2027-01-01T20:23Z",
+      "check_price": "If a search result shows a different price, open the listing and select the same piece, colour and size. Check that the store is set to the United States and copy the USD price into the comparison.",
       "current_offer": false,
-      "scope": "LolitaFetch US item prices checked on 29 December 2026 at 22:34 UTC, before delivery. Check the selected option for today’s price.",
+      "scope": "LolitaFetch US prices checked on 1 January 2027 at 20:23 UTC, before delivery.",
       "examples": [
         {
           "key": "jabot",
@@ -763,7 +764,8 @@
           "option": "White Jabot Only (one size) / One Size",
           "usd": 14,
           "url": "https://lolitafetch.com/products/ouji-lolita-princess-sleeve-shirt-pants-suit?variant=46761132851361",
-          "note": "One jabot. The shirt and chain brooch are separate. Confirm the dispatch date before ordering."
+          "note": "One jabot. The shirt and chain brooch are separate. Confirm the dispatch date before ordering.",
+          "price_checked_utc": "2027-01-01T20:23:36.905049+00:00"
         },
         {
           "key": "brooch",
@@ -774,7 +776,8 @@
           "option": "Silver Brooch Only (one size) / One Size",
           "usd": 11,
           "url": "https://lolitafetch.com/products/ouji-lolita-princess-sleeve-shirt-pants-suit?variant=46761132589217",
-          "note": "One chain brooch. The jabot and cape are separate. Confirm the dispatch date before ordering."
+          "note": "One chain brooch. The jabot and cape are separate. Confirm the dispatch date before ordering.",
+          "price_checked_utc": "2027-01-01T20:23:36.905049+00:00"
         },
         {
           "key": "cross",
@@ -783,9 +786,10 @@
           "piece": "White JSK",
           "size": "S",
           "option": "S / white dress",
-          "usd": 77,
+          "usd": 76,
           "url": "https://lolitafetch.com/products/ocelot-contract-cross-gothic-sweet-lolita-short-dress?variant=46885118050465",
-          "note": "This short jumper skirt includes a removable chain and bow. The bolero costs extra."
+          "note": "This short jumper skirt includes a removable chain and bow. The bolero costs extra.",
+          "price_checked_utc": "2027-01-01T20:23:39.581312+00:00"
         },
         {
           "key": "shirt",
@@ -796,7 +800,8 @@
           "option": "S / Black Shirt - Ready Stock",
           "usd": 28,
           "url": "https://lolitafetch.com/products/princess-chronicles-yan-ye-black-ouji-shirt-ready-stock?variant=46761387688097",
-          "note": "The S shirt measures 37 cm across the shoulders and 90 cm around the chest. This option is marked ready stock."
+          "note": "The S shirt measures 37 cm across the shoulders and 90 cm around the chest. This option is marked ready stock.",
+          "price_checked_utc": "2027-01-01T20:23:42.389255+00:00"
         },
         {
           "key": "sleeves",
@@ -807,7 +812,8 @@
           "option": "Black / 4XL",
           "usd": 39,
           "url": "https://lolitafetch.com/products/yueele-crimson-nocturne-plus-size-gothic-lolita-op-dress-8725307097249?variant=47233083801761",
-          "note": "The 4XL one-piece dress measures 124 cm at the bust and 112 cm at the waist, with 62 cm sleeves."
+          "note": "The 4XL one-piece dress measures 124 cm at the bust and 112 cm at the waist, with 62 cm sleeves.",
+          "price_checked_utc": "2027-01-01T20:23:45.175269+00:00"
         },
         {
           "key": "beret",
@@ -818,7 +824,8 @@
           "option": "Black - Ready Stock",
           "usd": 13,
           "url": "https://lolitafetch.com/products/princess-chronicles-secret-morning-news-bow-detail-lolita-beret?variant=46761125806241",
-          "note": "Check the head measurement with your wig on if you plan to wear one. The listed range is 56–58 cm."
+          "note": "Check the head measurement with your wig on if you plan to wear one. The listed range is 56–58 cm.",
+          "price_checked_utc": "2027-01-01T20:23:48.124745+00:00"
         },
         {
           "key": "crown",
@@ -829,7 +836,8 @@
           "option": "M / Vintage Red - Pre-Order",
           "usd": 15,
           "url": "https://lolitafetch.com/products/princess-chronicles-hare-hunter-vintage-red-velvet-and-alloy-ouji-crown?variant=46761270116513",
-          "note": "This pre-order crown attaches with clips. M is the option label. The maker gives no fixed head circumference."
+          "note": "This pre-order crown attaches with clips. M is the option label. The maker gives no fixed head circumference.",
+          "price_checked_utc": "2027-01-01T20:23:51.078243+00:00"
         }
       ]
     }
@@ -6528,21 +6536,22 @@
     "outfit_choices": {
       "market": "US",
       "currency": "USD",
-      "date": "2026-12-29",
+      "date": "2027-01-01",
       "options": [
         {
           "kind": "separates",
           "part": "Shirt",
           "size": "S",
           "brand": "Princess Chronicles",
-          "usd": 34,
+          "usd": 33,
           "url": "https://lolitafetch.com/products/princess-chronicles-rabbit-theater-chessboard-lolita-prince-set?variant=46761395290273",
           "cm": {
             "BLOUSE": {
               "SHOULDER WIDTH": "39",
               "BUST": "95"
             }
-          }
+          },
+          "price_checked_utc": "2027-01-01T20:23:02.733441+00:00"
         },
         {
           "kind": "separates",
@@ -6555,35 +6564,38 @@
             "WAIST CINCHER": {
               "WAIST": "62-76"
             }
-          }
+          },
+          "price_checked_utc": "2027-01-01T20:23:02.733441+00:00"
         },
         {
           "kind": "separates",
           "part": "Shorts",
           "size": "S",
           "brand": "Princess Chronicles",
-          "usd": 21,
+          "usd": 20,
           "url": "https://lolitafetch.com/products/princess-chronicles-rabbit-theater-chessboard-lolita-prince-set?variant=46761395388577",
           "cm": {
             "SHORTS": {
               "WAIST": "62-70",
               "HIPS": "88"
             }
-          }
+          },
+          "price_checked_utc": "2027-01-01T20:23:02.733441+00:00"
         },
         {
           "kind": "separates",
           "part": "Shirt",
           "size": "M",
           "brand": "Princess Chronicles",
-          "usd": 34,
+          "usd": 33,
           "url": "https://lolitafetch.com/products/princess-chronicles-rabbit-theater-chessboard-lolita-prince-set?variant=46761395585185",
           "cm": {
             "BLOUSE": {
               "SHOULDER WIDTH": "40",
               "BUST": "99"
             }
-          }
+          },
+          "price_checked_utc": "2027-01-01T20:23:02.733441+00:00"
         },
         {
           "kind": "separates",
@@ -6596,35 +6608,38 @@
             "WAIST CINCHER": {
               "WAIST": "66-80"
             }
-          }
+          },
+          "price_checked_utc": "2027-01-01T20:23:02.733441+00:00"
         },
         {
           "kind": "separates",
           "part": "Shorts",
           "size": "M",
           "brand": "Princess Chronicles",
-          "usd": 21,
+          "usd": 20,
           "url": "https://lolitafetch.com/products/princess-chronicles-rabbit-theater-chessboard-lolita-prince-set?variant=46761395683489",
           "cm": {
             "SHORTS": {
               "WAIST": "66-74",
               "HIPS": "92"
             }
-          }
+          },
+          "price_checked_utc": "2027-01-01T20:23:02.733441+00:00"
         },
         {
           "kind": "separates",
           "part": "Shirt",
           "size": "L",
           "brand": "Princess Chronicles",
-          "usd": 34,
+          "usd": 33,
           "url": "https://lolitafetch.com/products/princess-chronicles-rabbit-theater-chessboard-lolita-prince-set?variant=46761395880097",
           "cm": {
             "BLOUSE": {
               "SHOULDER WIDTH": "41",
               "BUST": "103"
             }
-          }
+          },
+          "price_checked_utc": "2027-01-01T20:23:02.733441+00:00"
         },
         {
           "kind": "separates",
@@ -6637,55 +6652,60 @@
             "WAIST CINCHER": {
               "WAIST": "70-84"
             }
-          }
+          },
+          "price_checked_utc": "2027-01-01T20:23:02.733441+00:00"
         },
         {
           "kind": "separates",
           "part": "Shorts",
           "size": "L",
           "brand": "Princess Chronicles",
-          "usd": 21,
+          "usd": 20,
           "url": "https://lolitafetch.com/products/princess-chronicles-rabbit-theater-chessboard-lolita-prince-set?variant=46761395978401",
           "cm": {
             "SHORTS": {
               "WAIST": "70-78",
               "HIPS": "96"
             }
-          }
+          },
+          "price_checked_utc": "2027-01-01T20:23:02.733441+00:00"
         },
         {
           "kind": "alice",
           "part": "Blouse + Suspender Shorts + Sash + Pocket Watch",
           "size": "S",
           "brand": "Your Princess",
-          "usd": 81,
+          "usd": 80,
           "url": "https://lolitafetch.com/products/your-princess-alice-in-time-checkered-ouji-lolita-suit-with-card-rabbit-accents?variant=46885032362145",
-          "cm": {}
+          "cm": {},
+          "price_checked_utc": "2027-01-01T20:23:05.672914+00:00"
         },
         {
           "kind": "alice",
           "part": "Blouse + Suspender Shorts + Sash + Pocket Watch",
           "size": "M",
           "brand": "Your Princess",
-          "usd": 81,
+          "usd": 80,
           "url": "https://lolitafetch.com/products/your-princess-alice-in-time-checkered-ouji-lolita-suit-with-card-rabbit-accents?variant=46885032394913",
-          "cm": {}
+          "cm": {},
+          "price_checked_utc": "2027-01-01T20:23:05.672914+00:00"
         },
         {
           "kind": "alice",
           "part": "Blouse + Suspender Shorts + Sash + Pocket Watch",
           "size": "L",
           "brand": "Your Princess",
-          "usd": 81,
+          "usd": 80,
           "url": "https://lolitafetch.com/products/your-princess-alice-in-time-checkered-ouji-lolita-suit-with-card-rabbit-accents?variant=46885032427681",
-          "cm": {}
+          "cm": {},
+          "price_checked_utc": "2027-01-01T20:23:05.672914+00:00"
         },
         {
           "kind": "knight",
           "part": "Shirt(with detachable jabot) + Vest + Shorts",
           "size": "S",
           "brand": "Your Princess",
-          "usd": 94,
+          "usd": 93,
           "url": "https://lolitafetch.com/products/your-princess-knights-code-jacquard-ouji-fashion-vest-set-detachable-jabot?variant=46884989599905",
           "cm": {
             "TOP": {
@@ -6698,14 +6718,15 @@
               "WAIST": "64-74",
               "HIPS": "92"
             }
-          }
+          },
+          "price_checked_utc": "2027-01-01T20:23:08.661277+00:00"
         },
         {
           "kind": "knight",
           "part": "Shirt(with detachable jabot) + Vest + Shorts",
           "size": "M",
           "brand": "Your Princess",
-          "usd": 94,
+          "usd": 93,
           "url": "https://lolitafetch.com/products/your-princess-knights-code-jacquard-ouji-fashion-vest-set-detachable-jabot?variant=46884989632673",
           "cm": {
             "TOP": {
@@ -6718,14 +6739,15 @@
               "WAIST": "68-78",
               "HIPS": "96"
             }
-          }
+          },
+          "price_checked_utc": "2027-01-01T20:23:08.661277+00:00"
         },
         {
           "kind": "knight",
           "part": "Shirt(with detachable jabot) + Vest + Shorts",
           "size": "L",
           "brand": "Your Princess",
-          "usd": 94,
+          "usd": 93,
           "url": "https://lolitafetch.com/products/your-princess-knights-code-jacquard-ouji-fashion-vest-set-detachable-jabot?variant=46884989665441",
           "cm": {
             "TOP": {
@@ -6738,14 +6760,15 @@
               "WAIST": "72-82",
               "HIPS": "100"
             }
-          }
+          },
+          "price_checked_utc": "2027-01-01T20:23:08.661277+00:00"
         },
         {
           "kind": "knight",
           "part": "Shirt(with detachable jabot) + Vest + Shorts",
           "size": "XL",
           "brand": "Your Princess",
-          "usd": 94,
+          "usd": 93,
           "url": "https://lolitafetch.com/products/your-princess-knights-code-jacquard-ouji-fashion-vest-set-detachable-jabot?variant=46884989698209",
           "cm": {
             "TOP": {
@@ -6758,7 +6781,8 @@
               "WAIST": "76-86",
               "HIPS": "104"
             }
-          }
+          },
+          "price_checked_utc": "2027-01-01T20:23:08.661277+00:00"
         },
         {
           "kind": "jabot",
@@ -6767,12 +6791,16 @@
           "brand": "Every Page of The Poem",
           "usd": 14,
           "url": "https://lolitafetch.com/products/ouji-lolita-princess-sleeve-shirt-pants-suit?variant=46761132851361",
-          "cm": {}
+          "cm": {},
+          "price_checked_utc": "2027-01-01T20:23:36.905049+00:00"
         }
       ],
+      "chart_date": "2026-12-29",
+      "price_check_start": "2027-01-01T20:23:02.733441+00:00",
+      "price_check_end": "2027-01-01T20:23:36.905049+00:00",
       "url": "https://vibelau.github.io/lolitafetch/ouji/#whole-outfit",
-      "summary": "On December 29 at LolitaFetch, $48 bought the Rabbit Theater waist cincher alone. The Princess Chronicles shirt ($34) and shorts ($21) cost $55 together that day. Add the cincher for a three-piece total of $103. You can choose each size separately.",
-      "scope": "US item prices for the sizes shown on December 29, 2026, before shipping and discounts. All measurements below are for the garments, in centimetres.",
+      "summary": "At LolitaFetch, $48 bought the Princess Chronicles Rabbit Theater waist cincher alone. The shirt ($33) and shorts ($20) cost $53 together. Adding the cincher brought the total to $101. You can choose each size separately.",
+      "scope": "US prices checked on 1 January 2027 UTC, before shipping and discounts. All measurements below are for the garments, in centimetres.",
       "current_offer": false
     }
   },
@@ -13981,8 +14009,8 @@
     ]
   },
   "contract_cross": {
-    "observed_start": "2026-12-29T17:23:54.514590+00:00",
-    "observed_end": "2026-12-29T17:26:08.801452+00:00",
+    "observed_start": "2027-01-01T20:22:44.481019+00:00",
+    "observed_end": "2027-01-01T20:23:39.581312+00:00",
     "images": {
       "short": "https://cdn.shopify.com/s/files/1/0669/4725/2385/files/O1CN01APLC2H26RsFs2yhzQ__1673487659.jpg?v=1786738945&width=240",
       "bubble": "https://cdn.shopify.com/s/files/1/0669/4725/2385/files/b14300434fa4eb4b52b0c8e4b76c8843.png?v=1786738938&width=240",
@@ -14002,7 +14030,8 @@
           "length": "76",
           "hem": "306"
         },
-        "usd": 77
+        "usd": 76,
+        "price_checked_utc": "2027-01-01T20:22:44.481019+00:00"
       },
       {
         "group": "short",
@@ -14016,7 +14045,8 @@
           "length": "76",
           "hem": "306"
         },
-        "usd": 77
+        "usd": 76,
+        "price_checked_utc": "2027-01-01T20:23:39.581312+00:00"
       },
       {
         "group": "short",
@@ -14030,7 +14060,8 @@
           "length": "78",
           "hem": "306"
         },
-        "usd": 77
+        "usd": 76,
+        "price_checked_utc": "2027-01-01T20:22:44.481019+00:00"
       },
       {
         "group": "short",
@@ -14044,7 +14075,8 @@
           "length": "78",
           "hem": "306"
         },
-        "usd": 77
+        "usd": 76,
+        "price_checked_utc": "2027-01-01T20:22:44.481019+00:00"
       },
       {
         "group": "short",
@@ -14058,7 +14090,8 @@
           "length": "81",
           "hem": "306"
         },
-        "usd": 77
+        "usd": 76,
+        "price_checked_utc": "2027-01-01T20:22:44.481019+00:00"
       },
       {
         "group": "short",
@@ -14072,7 +14105,8 @@
           "length": "81",
           "hem": "306"
         },
-        "usd": 77
+        "usd": 76,
+        "price_checked_utc": "2027-01-01T20:22:44.481019+00:00"
       },
       {
         "group": "short",
@@ -14086,7 +14120,8 @@
           "length": "82",
           "hem": "306"
         },
-        "usd": 77
+        "usd": 76,
+        "price_checked_utc": "2027-01-01T20:22:44.481019+00:00"
       },
       {
         "group": "short",
@@ -14100,7 +14135,8 @@
           "length": "82",
           "hem": "306"
         },
-        "usd": 77
+        "usd": 76,
+        "price_checked_utc": "2027-01-01T20:22:44.481019+00:00"
       },
       {
         "group": "bubble",
@@ -14108,7 +14144,8 @@
         "colour": "black",
         "option": "S / black bolero",
         "url": "https://lolitafetch.com/products/ocelot-contract-cross-gothic-lolita-elegant-bubble-bolero?variant=46885117329569",
-        "usd": 27
+        "usd": 27,
+        "price_checked_utc": "2027-01-01T20:22:47.415608+00:00"
       },
       {
         "group": "bubble",
@@ -14116,7 +14153,8 @@
         "colour": "white",
         "option": "S / white bolero",
         "url": "https://lolitafetch.com/products/ocelot-contract-cross-gothic-lolita-elegant-bubble-bolero?variant=46885117362337",
-        "usd": 27
+        "usd": 27,
+        "price_checked_utc": "2027-01-01T20:22:47.415608+00:00"
       },
       {
         "group": "bubble",
@@ -14124,7 +14162,8 @@
         "colour": "black",
         "option": "M / black bolero",
         "url": "https://lolitafetch.com/products/ocelot-contract-cross-gothic-lolita-elegant-bubble-bolero?variant=46885117395105",
-        "usd": 27
+        "usd": 27,
+        "price_checked_utc": "2027-01-01T20:22:47.415608+00:00"
       },
       {
         "group": "bubble",
@@ -14132,7 +14171,8 @@
         "colour": "white",
         "option": "M / white bolero",
         "url": "https://lolitafetch.com/products/ocelot-contract-cross-gothic-lolita-elegant-bubble-bolero?variant=46885117427873",
-        "usd": 27
+        "usd": 27,
+        "price_checked_utc": "2027-01-01T20:22:47.415608+00:00"
       },
       {
         "group": "bubble",
@@ -14140,7 +14180,8 @@
         "colour": "black",
         "option": "XL / black bolero",
         "url": "https://lolitafetch.com/products/ocelot-contract-cross-gothic-lolita-elegant-bubble-bolero?variant=46885117460641",
-        "usd": 27
+        "usd": 27,
+        "price_checked_utc": "2027-01-01T20:22:47.415608+00:00"
       },
       {
         "group": "bubble",
@@ -14148,7 +14189,8 @@
         "colour": "white",
         "option": "XL / white bolero",
         "url": "https://lolitafetch.com/products/ocelot-contract-cross-gothic-lolita-elegant-bubble-bolero?variant=46885117493409",
-        "usd": 27
+        "usd": 27,
+        "price_checked_utc": "2027-01-01T20:22:47.415608+00:00"
       },
       {
         "group": "bubble",
@@ -14156,7 +14198,8 @@
         "colour": "black",
         "option": "2XL / black bolero",
         "url": "https://lolitafetch.com/products/ocelot-contract-cross-gothic-lolita-elegant-bubble-bolero?variant=46885117526177",
-        "usd": 27
+        "usd": 27,
+        "price_checked_utc": "2027-01-01T20:22:47.415608+00:00"
       },
       {
         "group": "bubble",
@@ -14164,7 +14207,8 @@
         "colour": "white",
         "option": "2XL / white bolero",
         "url": "https://lolitafetch.com/products/ocelot-contract-cross-gothic-lolita-elegant-bubble-bolero?variant=46885117558945",
-        "usd": 27
+        "usd": 27,
+        "price_checked_utc": "2027-01-01T20:22:47.415608+00:00"
       },
       {
         "group": "colour",
@@ -14172,7 +14216,8 @@
         "colour": "red",
         "option": "M / red (JSK only)",
         "url": "https://lolitafetch.com/products/ocelot-contract-cross-gothic-and-elegant-lolita-jsk?variant=46885157666977",
-        "usd": 61
+        "usd": 61,
+        "price_checked_utc": "2027-01-01T20:22:50.361376+00:00"
       },
       {
         "group": "colour",
@@ -14180,7 +14225,8 @@
         "colour": "blue",
         "option": "M / blue (JSK only)",
         "url": "https://lolitafetch.com/products/ocelot-contract-cross-gothic-and-elegant-lolita-jsk?variant=46885157699745",
-        "usd": 61
+        "usd": 61,
+        "price_checked_utc": "2027-01-01T20:22:50.361376+00:00"
       },
       {
         "group": "colour",
@@ -14188,7 +14234,8 @@
         "colour": "purple",
         "option": "M / purple (JSK only)",
         "url": "https://lolitafetch.com/products/ocelot-contract-cross-gothic-and-elegant-lolita-jsk?variant=46885157732513",
-        "usd": 61
+        "usd": 61,
+        "price_checked_utc": "2027-01-01T20:22:50.361376+00:00"
       },
       {
         "group": "colour",
@@ -14196,7 +14243,8 @@
         "colour": "pink",
         "option": "M / pink (JSK only)",
         "url": "https://lolitafetch.com/products/ocelot-contract-cross-gothic-and-elegant-lolita-jsk?variant=46885157765281",
-        "usd": 61
+        "usd": 61,
+        "price_checked_utc": "2027-01-01T20:22:50.361376+00:00"
       },
       {
         "group": "colour",
@@ -14204,7 +14252,8 @@
         "colour": "black",
         "option": "M / black (JSK only)",
         "url": "https://lolitafetch.com/products/ocelot-contract-cross-gothic-and-elegant-lolita-jsk?variant=46885157798049",
-        "usd": 61
+        "usd": 61,
+        "price_checked_utc": "2027-01-01T20:22:50.361376+00:00"
       },
       {
         "group": "colour",
@@ -14212,7 +14261,8 @@
         "colour": "white",
         "option": "M / white (JSK only)",
         "url": "https://lolitafetch.com/products/ocelot-contract-cross-gothic-and-elegant-lolita-jsk?variant=46885157830817",
-        "usd": 61
+        "usd": 61,
+        "price_checked_utc": "2027-01-01T20:22:50.361376+00:00"
       },
       {
         "group": "colour",
@@ -14220,7 +14270,8 @@
         "colour": "black",
         "option": "L / black (JSK only)",
         "url": "https://lolitafetch.com/products/ocelot-contract-cross-gothic-and-elegant-lolita-jsk?variant=46885157994657",
-        "usd": 61
+        "usd": 61,
+        "price_checked_utc": "2027-01-01T20:22:50.361376+00:00"
       },
       {
         "group": "sleeve",
@@ -14228,7 +14279,8 @@
         "colour": "red",
         "option": "M / red",
         "url": "https://lolitafetch.com/products/ocelot-contract-cross-gothic-elegant-bubble-sleeve-bolero?variant=46885163368609",
-        "usd": 27
+        "usd": 27,
+        "price_checked_utc": "2027-01-01T20:22:53.642064+00:00"
       },
       {
         "group": "sleeve",
@@ -14236,7 +14288,8 @@
         "colour": "blue",
         "option": "M / blue",
         "url": "https://lolitafetch.com/products/ocelot-contract-cross-gothic-elegant-bubble-sleeve-bolero?variant=46885163401377",
-        "usd": 27
+        "usd": 27,
+        "price_checked_utc": "2027-01-01T20:22:53.642064+00:00"
       },
       {
         "group": "sleeve",
@@ -14244,7 +14297,8 @@
         "colour": "purple",
         "option": "M / purple",
         "url": "https://lolitafetch.com/products/ocelot-contract-cross-gothic-elegant-bubble-sleeve-bolero?variant=46885163434145",
-        "usd": 27
+        "usd": 27,
+        "price_checked_utc": "2027-01-01T20:22:53.642064+00:00"
       },
       {
         "group": "sleeve",
@@ -14252,7 +14306,8 @@
         "colour": "pink",
         "option": "M / pink",
         "url": "https://lolitafetch.com/products/ocelot-contract-cross-gothic-elegant-bubble-sleeve-bolero?variant=46885163466913",
-        "usd": 27
+        "usd": 27,
+        "price_checked_utc": "2027-01-01T20:22:53.642064+00:00"
       },
       {
         "group": "sleeve",
@@ -14260,7 +14315,8 @@
         "colour": "black",
         "option": "M / black",
         "url": "https://lolitafetch.com/products/ocelot-contract-cross-gothic-elegant-bubble-sleeve-bolero?variant=46885163499681",
-        "usd": 27
+        "usd": 27,
+        "price_checked_utc": "2027-01-01T20:22:53.642064+00:00"
       },
       {
         "group": "sleeve",
@@ -14268,7 +14324,8 @@
         "colour": "white",
         "option": "M / white",
         "url": "https://lolitafetch.com/products/ocelot-contract-cross-gothic-elegant-bubble-sleeve-bolero?variant=46885163532449",
-        "usd": 27
+        "usd": 27,
+        "price_checked_utc": "2027-01-01T20:22:53.642064+00:00"
       },
       {
         "group": "sleeve",
@@ -14276,7 +14333,8 @@
         "colour": "black",
         "option": "L / black",
         "url": "https://lolitafetch.com/products/ocelot-contract-cross-gothic-elegant-bubble-sleeve-bolero?variant=46885163696289",
-        "usd": 27
+        "usd": 27,
+        "price_checked_utc": "2027-01-01T20:22:53.642064+00:00"
       },
       {
         "group": "prior-short",
@@ -14284,7 +14342,8 @@
         "colour": "black",
         "option": "Black(Single Dress) / M",
         "url": "https://lolitafetch.com/products/leopard-cat-contract-cross-gothic-sweet-2?variant=45854232445089",
-        "usd": 151
+        "usd": 150,
+        "price_checked_utc": "2027-01-01T20:22:56.666126+00:00"
       },
       {
         "group": "prior-short",
@@ -14292,7 +14351,8 @@
         "colour": "black",
         "option": "Black(Single Dress) / L",
         "url": "https://lolitafetch.com/products/leopard-cat-contract-cross-gothic-sweet-2?variant=45854232477857",
-        "usd": 151
+        "usd": 150,
+        "price_checked_utc": "2027-01-01T20:22:56.666126+00:00"
       },
       {
         "group": "prior-short",
@@ -14300,7 +14360,8 @@
         "colour": "white",
         "option": "White(Single Dress) / M",
         "url": "https://lolitafetch.com/products/leopard-cat-contract-cross-gothic-sweet-2?variant=45854232608929",
-        "usd": 151
+        "usd": 150,
+        "price_checked_utc": "2027-01-01T20:22:56.666126+00:00"
       },
       {
         "group": "prior-colour",
@@ -14308,7 +14369,8 @@
         "colour": "black",
         "option": "Black(Only / M",
         "url": "https://lolitafetch.com/products/leopard-cat-contract-cross-gothic-elegant-6?variant=45854238539937",
-        "usd": 151
+        "usd": 150,
+        "price_checked_utc": "2027-01-01T20:22:59.590095+00:00"
       },
       {
         "group": "prior-colour",
@@ -14316,7 +14378,8 @@
         "colour": "black",
         "option": "Black(Only / L",
         "url": "https://lolitafetch.com/products/leopard-cat-contract-cross-gothic-elegant-6?variant=45854238572705",
-        "usd": 151
+        "usd": 150,
+        "price_checked_utc": "2027-01-01T20:22:59.590095+00:00"
       },
       {
         "group": "prior-colour",
@@ -14324,20 +14387,23 @@
         "colour": "white",
         "option": "White(Only / M",
         "url": "https://lolitafetch.com/products/leopard-cat-contract-cross-gothic-elegant-6?variant=45854238703777",
-        "usd": 151
+        "usd": 150,
+        "price_checked_utc": "2027-01-01T20:22:59.590095+00:00"
       }
     ],
+    "chart_check_start": "2026-12-29T17:23:54.514590+00:00",
+    "chart_check_end": "2026-12-29T17:26:08.801452+00:00",
     "title": "Which Ocelot Contract Cross listing is the dress?",
     "url": "https://vibelau.github.io/lolitafetch/#contract-cross",
     "market": "US",
     "currency": "USD",
     "current_offer": false,
-    "summary": "At LolitaFetch, the $27 Contract Cross options were boleros sold separately. The black or white short jumper skirt (JSK) was $77 and the six-colour JSK was $61. Each dress and bolero has its own size selector.",
-    "scope": "US prices before shipping, checked 29 December 2026, 17:23–17:26 UTC. Photos show styling ideas. Each link selects one garment. Check the price and stock for your size before ordering.",
+    "summary": "The Ocelot Contract Cross short jumper skirt (JSK) was $76 in black or white at LolitaFetch. The rounded bolero cost $27 separately, bringing the pair to $103. The six-colour JSK was $61, or $88 with the collared bolero.",
+    "scope": "US prices checked on 1 January 2027 UTC, before shipping. Photos show styling ideas. Each link selects one garment. Check the price and stock for your size before ordering.",
     "guide": [
       "The short JSK includes a chest pad, removable chain and bow. The dress and the rounded bolero skip L. Choose a colour for each piece.",
       "The six-colour JSK has a detachable chest bow. The bolero has a pointed collar and removable butterfly cuff accents. Ask for both size charts before selecting a pair.",
-      "The short JSK page links to a different listing for black L. It showed $151 for the dress alone. The six-colour listing also had a black L at $61. Neither gave a dress length for L. We could not confirm the cuts were identical. Ask for the length, relaxed bust and stretched bust of the exact option. The short JSK chart applies only to the first table.",
+      "The short JSK page links to a different listing for black L. It showed $150 for the dress alone. The six-colour listing also had a black L at $61. Neither gave a dress length for L. We could not confirm the cuts were identical. Ask for the length, relaxed bust and stretched bust of the exact option. The short JSK chart applies only to the first table.",
       "Our label directory pairs Ocelot with 豹了个猫 and records 契约十字2022 as a JSK. The community archive Lolibrary uses Leopard Cat for a bolero and OCELOT for a vest. Those measurements describe tops. To check a particular dress, ask the seller for the release year and photos of its sewn-in label and trim."
     ],
     "garments": {

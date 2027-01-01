@@ -128,13 +128,15 @@ For a CNY 100 item, the regular price is CNY 140, or CNY 126 if a 10% store disc
 
 Compare the same design, colour, size and pieces for the same US destination. Start with each discounted item price in USD. Add delivery and any taxes, duties or fees still due. Count each charge once. Check dispatch dates separately, especially for pre-orders.
 
-LolitaFetch US item prices checked on 29 December 2026 at 22:34 UTC, before delivery. Check the selected option for today’s price.
+If a search result shows a different price, open the listing and select the same piece, colour and size. Check that the store is set to the United States and copy the USD price into the comparison.
+
+LolitaFetch US prices checked on 1 January 2027 at 20:23 UTC, before delivery.
 
 - [Every Page of The Poem · Night & Day Sonata · White jabot · One size · $14](https://lolitafetch.com/products/ouji-lolita-princess-sleeve-shirt-pants-suit?variant=46761132851361) — One jabot. The shirt and chain brooch are separate. Confirm the dispatch date before ordering.
 
 - [Every Page of The Poem · Night & Day Sonata · Silver brooch · One size · $11](https://lolitafetch.com/products/ouji-lolita-princess-sleeve-shirt-pants-suit?variant=46761132589217) — One chain brooch. The jabot and cape are separate. Confirm the dispatch date before ordering.
 
-- [Ocelot · Contract Cross · White JSK · S · $77](https://lolitafetch.com/products/ocelot-contract-cross-gothic-sweet-lolita-short-dress?variant=46885118050465) — This short jumper skirt includes a removable chain and bow. The bolero costs extra.
+- [Ocelot · Contract Cross · White JSK · S · $76](https://lolitafetch.com/products/ocelot-contract-cross-gothic-sweet-lolita-short-dress?variant=46885118050465) — This short jumper skirt includes a removable chain and bow. The bolero costs extra.
 
 - [Princess Chronicles · Yan Ye · Black shirt · S · $28](https://lolitafetch.com/products/princess-chronicles-yan-ye-black-ouji-shirt-ready-stock?variant=46761387688097) — The S shirt measures 37 cm across the shoulders and 90 cm around the chest. This option is marked ready stock.
 
@@ -569,9 +571,9 @@ LolitaFetch lists shoes by style and maker. Measure both feet standing up, from 
 
 ## [Which Ocelot Contract Cross listing is the dress?](https://vibelau.github.io/lolitafetch/#contract-cross)
 
-At LolitaFetch, the $27 Contract Cross options were boleros sold separately. The black or white short jumper skirt (JSK) was $77 and the six-colour JSK was $61. Each dress and bolero has its own size selector.
+The Ocelot Contract Cross short jumper skirt (JSK) was $76 in black or white at LolitaFetch. The rounded bolero cost $27 separately, bringing the pair to $103. The six-colour JSK was $61, or $88 with the collared bolero.
 
-US prices before shipping, checked 29 December 2026, 17:23–17:26 UTC. Photos show styling ideas. Each link selects one garment. Check the price and stock for your size before ordering.
+US prices checked on 1 January 2027 UTC, before shipping. Photos show styling ideas. Each link selects one garment. Check the price and stock for your size before ordering.
 
 ### Short JSK size chart (cm)
 
@@ -584,7 +586,7 @@ The short JSK includes a chest pad, removable chain and bow. The dress and the r
 | XL | 94–104 | 80–90 | 81 | 306 |
 | 2XL | 98–108 | 84–94 | 82 | 306 |
 
-| Size | JSK · $77 | Bolero · $27 |
+| Size | JSK · $76 | Bolero · $27 |
 |---|---|---|
 | S | [Black](https://lolitafetch.com/products/ocelot-contract-cross-gothic-sweet-lolita-short-dress?variant=46885118017697) / [White](https://lolitafetch.com/products/ocelot-contract-cross-gothic-sweet-lolita-short-dress?variant=46885118050465) | [Black](https://lolitafetch.com/products/ocelot-contract-cross-gothic-lolita-elegant-bubble-bolero?variant=46885117329569) / [White](https://lolitafetch.com/products/ocelot-contract-cross-gothic-lolita-elegant-bubble-bolero?variant=46885117362337) |
 | M | [Black](https://lolitafetch.com/products/ocelot-contract-cross-gothic-sweet-lolita-short-dress?variant=46885118083233) / [White](https://lolitafetch.com/products/ocelot-contract-cross-gothic-sweet-lolita-short-dress?variant=46885118116001) | [Black](https://lolitafetch.com/products/ocelot-contract-cross-gothic-lolita-elegant-bubble-bolero?variant=46885117395105) / [White](https://lolitafetch.com/products/ocelot-contract-cross-gothic-lolita-elegant-bubble-bolero?variant=46885117427873) |
@@ -607,11 +609,11 @@ The six-colour JSK has a detachable chest bow. The bolero has a pointed collar a
 
 ### What if I need a black L?
 
-The short JSK page links to a different listing for black L. It showed $151 for the dress alone. The six-colour listing also had a black L at $61. Neither gave a dress length for L. We could not confirm the cuts were identical. Ask for the length, relaxed bust and stretched bust of the exact option. The short JSK chart applies only to the first table.
+The short JSK page links to a different listing for black L. It showed $150 for the dress alone. The six-colour listing also had a black L at $61. Neither gave a dress length for L. We could not confirm the cuts were identical. Ask for the length, relaxed bust and stretched bust of the exact option. The short JSK chart applies only to the first table.
 
-Black or white JSK · $151 · [Black M](https://lolitafetch.com/products/leopard-cat-contract-cross-gothic-sweet-2?variant=45854232445089) / [White M](https://lolitafetch.com/products/leopard-cat-contract-cross-gothic-sweet-2?variant=45854232608929) / [Black L](https://lolitafetch.com/products/leopard-cat-contract-cross-gothic-sweet-2?variant=45854232477857)
+Black or white JSK · $150 · [Black M](https://lolitafetch.com/products/leopard-cat-contract-cross-gothic-sweet-2?variant=45854232445089) / [White M](https://lolitafetch.com/products/leopard-cat-contract-cross-gothic-sweet-2?variant=45854232608929) / [Black L](https://lolitafetch.com/products/leopard-cat-contract-cross-gothic-sweet-2?variant=45854232477857)
 
-Tiered JSK · $151 · [Black M](https://lolitafetch.com/products/leopard-cat-contract-cross-gothic-elegant-6?variant=45854238539937) / [White M](https://lolitafetch.com/products/leopard-cat-contract-cross-gothic-elegant-6?variant=45854238703777) / [Black L](https://lolitafetch.com/products/leopard-cat-contract-cross-gothic-elegant-6?variant=45854238572705)
+Tiered JSK · $150 · [Black M](https://lolitafetch.com/products/leopard-cat-contract-cross-gothic-elegant-6?variant=45854238539937) / [White M](https://lolitafetch.com/products/leopard-cat-contract-cross-gothic-elegant-6?variant=45854238703777) / [Black L](https://lolitafetch.com/products/leopard-cat-contract-cross-gothic-elegant-6?variant=45854238572705)
 
 ### How to look up the label
 

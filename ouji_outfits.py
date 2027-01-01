@@ -1,22 +1,26 @@
 """Build a no-script comparison with a direct selection for every listed size."""
 import json
+from us_prices import refresh
 from html import escape
 
 def render(root, base, prom):
     data=json.loads((root/'outfits-2026-12-29.json').read_text())
     options=data['options']
+    first, last = refresh(root, options)
+    data.update(chart_date=data['date'], date=last.date().isoformat(),
+                price_check_start=first.isoformat(), price_check_end=last.isoformat())
     assert len({x['url'] for x in options})==len(options)==17
     groups=[
-        ('Shirt','Rabbit Theater shirt','Shoulders / chest','S M L',34),
-        ('Shorts','Rabbit Theater shorts','Waist / hips','S M L',21),
+        ('Shirt','Rabbit Theater shirt','Shoulders / chest','S M L',33),
+        ('Shorts','Rabbit Theater shorts','Waist / hips','S M L',20),
         ('Waist Cincher','Rabbit Theater waist cincher','Waist','S M L',48),
-        ('alice','Alice in Time','One size choice for both garments','S M L',81),
-        ('knight','Knight’s Code','Vest chest / shorts waist','S M L XL',94),
+        ('alice','Alice in Time','One size choice for both garments','S M L',80),
+        ('knight','Knight’s Code','Vest chest / shorts waist','S M L XL',93),
         ('jabot','White jabot','Night & Day Sonata','One Size',14)]
-    summary=('On December 29 at LolitaFetch, $48 bought the Rabbit Theater waist cincher alone. '
-             'The Princess Chronicles shirt ($34) and shorts ($21) cost $55 together that day. '
-             'Add the cincher for a three-piece total of $103. You can choose each size separately.')
-    scope=('US item prices for the sizes shown on December 29, 2026, before shipping and discounts. '
+    summary=('At LolitaFetch, $48 bought the Princess Chronicles Rabbit Theater waist cincher alone. '
+             'The shirt ($33) and shorts ($20) cost $53 together. '
+             'Adding the cincher brought the total to $101. You can choose each size separately.')
+    scope=('US prices checked on 1 January 2027 UTC, before shipping and discounts. '
            'All measurements below are for the garments, in centimetres.')
     title='What does the $48 Rabbit Theater option include?'
     data.update(url=base+'#whole-outfit',summary=summary,scope=scope,current_offer=False)
@@ -57,7 +61,7 @@ def render(root, base, prom):
     md.extend([tip,event+f' [Plan around your event date]({prom})'])
     html=f"""<section class="wrap" id="whole-outfit" aria-labelledby="whole-title">
 <p class="kicker">Ouji sets and separates</p><h2 id="whole-title">{title}</h2>
-<p>{summary}</p><p class="note">{scope} On December 30 the <a href="#shorts">shorts in S, M and L</a> were $20 each.</p>
+<p>{summary}</p><p class="note">{scope} <a href="#shorts">Compare the shorts with eight other designs →</a></p>
 <div class="routes"><div><h3>Pick each piece</h3>{first}<p>{tip}</p></div>
 <div><h3>Choose a set or just the jabot</h3>{second}</div></div>
 <p>{event} <a class="ref" href="{escape(prom)}">Plan around your event date ↗</a></p></section>"""
