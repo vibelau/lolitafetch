@@ -664,6 +664,49 @@ test('shorts data and size-specific links agree across the static table, CSV, JS
   }
 })
 
+test('four jabots and four brooches map to eight US options and seven photos',()=>{
+  const read=name=>readFileSync('docs/'+name,'utf8')
+  const g=JSON.parse(read('lolitafetch.json')).ouji_guide
+  const s=g.separates
+  assert.deepEqual([s.observed,s.currency,s.market,s.current_offer,s.shipping_included],['2027-01-01','USD','US',false,false])
+  const ids={white:'46761132851361',red:'46761132720289',black:'46761163522209',brown:'46761163554977',
+             gold:'46761132458145',silver:'46761132589217',bow:'46761163587745',stripe:'46761163620513'}
+  const html=read('ouji/index.html')
+  const section=html.split('id="jabot-photos"')[1].split('</section>')[0]
+  const md=read('ouji/index.md').split('## [Which jabot or brooch')[1].split('\n## [')[0]
+  const article=JSON.parse(html.split('<script type="application/ld+json">')[1].split('</script>')[0])['@graph'][1]
+  assert.equal(article.dateModified,g.reviewed)
+  assert.equal((section.match(/<img /g)||[]).length,7)
+  assert.equal((section.match(/href="https:/g)||[]).length,8)
+  assert.equal(s.options.bow.photo,s.options.stripe.photo)
+  assert.equal(new Set(Object.values(s.options).map(v=>v.photo)).size,7)
+  assert.equal(s.url,g.url+'#jabot-photos')
+  for(const file of ['llms.txt','index.md','llms-full.txt','ouji/index.md'])assert.ok(read(file).includes(s.url),file)
+  assert.ok(read('index.html').includes('href="ouji/#jabot-photos"'))
+  for(const text of [s.selection,s.scope,s.answer]) assert.ok(section.includes(text)&&md.includes(text))
+  for(const [key,id] of Object.entries(ids)){
+    const v=s.options[key]
+    assert.equal(v.variant,id)
+    assert.equal(new URL(v.url).search,'?variant='+id)
+    assert.ok(article.citation.includes(v.url))
+    assert.ok(section.includes('href="'+v.url+'"')&&md.includes(']('+v.url+')'))
+    assert.ok(section.includes(v.photo.replaceAll('&','&amp;')))
+    assert.ok(v.observed.startsWith(s.observed))
+    assert.ok(section.includes(v.option)&&md.includes(v.option))
+    assert.ok(section.includes(v.label+' <span class="piece-price">$'+v.usd+' ↗</span>')&&md.includes(v.label+' · $'+v.usd))
+    if (g.sonata.options[key]){
+      assert.equal(v.url,g.sonata.options[key].url)
+      assert.ok(v.option.endsWith('/ One Size'))
+    }else{
+      assert.equal(v.brand,'Miss Point')
+      assert.equal(v.usd,16)
+      assert.equal(v.option,{black:'Jabot - Black Bow',brown:'Jabot - Brown Bow',
+        bow:'Brooch - Black Bow',stripe:'Brooch - Black Gray Striped Bow'}[key])
+    }
+  }
+  assert.ok(section.includes('Top · Black bow brooch')&&section.includes('Bottom · Striped bow brooch'))
+})
+
 test('two-pair comparison keeps every selector tied to its individual USD offer and chart',()=>{
   const read = name=>readFileSync('docs/'+name,'utf8')
   const guide = JSON.parse(read('lolitafetch.json')).ouji_guide
@@ -676,7 +719,8 @@ test('two-pair comparison keeps every selector tied to its individual USD offer 
   assert.equal(pair.url,guide.url+'#compare-shorts')
   assert.ok(example.includes(pair.example) && read('ouji/index.md').includes(pair.example))
   assert.ok(read('llms.txt').includes(pair.url) && read('index.html').includes('ouji/#compare-shorts'))
-  assert.ok(read('sitemap.xml').includes('<loc>'+guide.url+'</loc><lastmod>'+shorts.observed+'</lastmod>'))
+  assert.equal(guide.reviewed,[shorts.observed,guide.shirts.observed,guide.separates.observed,guide.bow_berets.checked_utc].sort().at(-1))
+  assert.ok(read('sitemap.xml').includes('<loc>'+guide.url+'</loc><lastmod>'+guide.reviewed+'</lastmod>'))
   for (const suffix of ['','#more-room','#hip-96'])assert.ok(example.includes('href="'+pair.chart+suffix+'"'))
   const picks = pair.picks.map(url=>rows.find(r=>r.url===url))
   assert.ok(picks.every(r=>example.includes('href="'+r.url+'"')))

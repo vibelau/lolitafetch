@@ -61,6 +61,7 @@ def render(root, base, neckwear):
 <div class="sonata-quote"><div id="sonata-picker" hidden>
 <h3>Choose your pieces</h3>{''.join(fields)}
 <div id="sonata-result" role="status" aria-atomic="true"></div></div><p class="note">{foot}</p>
+<a class="ref" href="#jabot-photos">Compare Sonata with Miss Point ↑</a><br>
 <a class="ref" href="{neckwear['source']}">Compare the accessories in photos ↗</a></div>
 <div class="sonata-lines">{''.join(rows)}<p class="note">{caution}</p></div></section>"""
     return dict(url=url,observed='2026-12-30',market='US',currency='USD',current_offer=False,

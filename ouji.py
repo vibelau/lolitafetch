@@ -13,6 +13,7 @@ import ouji_ready
 import ouji_shorts
 import ouji_neckwear
 import ouji_sonata
+import ouji_separates
 import ouji_outerwear
 import ouji_outfits
 
@@ -112,7 +113,8 @@ def render(root, out, site, urls, links, org, reviewed):
     notes += neck_html
     markdown.extend(neck_md)
     sonata, sonata_html, sonata_md = ouji_sonata.render(root, base, neckwear)
-    markdown.append(sonata_md)
+    separates, separates_html, separates_md = ouji_separates.render(root, base, sonata)
+    markdown.extend([separates_md, sonata_md])
     sets, set_html, set_md = ouji_sets.render(root, folder, base)
     mix, mix_html, mix_md = ouji_mix.render(root, base)
     shorts, short_html, short_md = ouji_shorts.render(root, folder, base)
@@ -134,7 +136,8 @@ def render(root, out, site, urls, links, org, reviewed):
     data["mix_sizes"] = mix
     data["ready_stock"] = ready
     data["shorts"] = shorts
-    data["reviewed"] = max(reviewed, shorts["observed"], shirts["observed"], bows["checked_utc"])
+    data["reviewed"] = max(reviewed, shorts["observed"], shirts["observed"], bows["checked_utc"], separates["observed"])
+    data["separates"] = separates
     data["neckwear"] = neckwear
     data["sonata"] = sonata
     data["outerwear"] = layers
@@ -164,6 +167,7 @@ def render(root, out, site, urls, links, org, reviewed):
     sources.extend(o["url"] for o in neckwear["options"].values())
     sources.extend(p["url"] for p in neckwear["vest_pins"]["products"])
     sources.append(neckwear["blue_vest"])
+    sources.extend(o["url"] for o in separates["options"].values())
     sources.extend(o["url"] for o in sonata["options"].values())
     sources.extend(q["source"] for q in data["questions"])
     ld = {"@context":"https://schema.org","@graph":[org,
@@ -223,9 +227,9 @@ def render(root, out, site, urls, links, org, reviewed):
         collection=urls["ouji_store"], reviewed=reviewed, headwear=headwear, shirts=shirt_html, sets=set_html, shorts=short_html,
         ready=ready_html, ready_version=sha256((folder/"ready.js").read_bytes()+(folder/"ready.css").read_bytes()).hexdigest()[:12],
         mix=mix_html, mix_version=sha256((folder/"mix.js").read_bytes()+(folder/"mix.css").read_bytes()).hexdigest()[:12],
-        sonata=sonata_html, sonata_version=sha256((folder/"sonata.js").read_bytes()+(folder/"sonata.css").read_bytes()).hexdigest()[:12],
+        separates=separates_html, sonata=sonata_html, sonata_version=sha256((folder/"sonata.js").read_bytes()+(folder/"sonata.css").read_bytes()).hexdigest()[:12],
         outerwear=layer_html, outfits=outfit_html)
     (folder/"index.html").write_text(page)
-    md = f"# {title}\n\n> {intro}\n\n" + "\n\n".join(markdown) + f"\n\nListings checked {reviewed}. Shorts rechecked {shorts['observed']}. [Ouji collection]({urls['ouji_store']}) · [LolitaFetch guide]({site})\n"
+    md = f"# {title}\n\n> {intro}\n\n" + "\n\n".join(markdown) + f"\n\nOutfit listings checked {reviewed}. Shorts rechecked {shorts['observed']}. Four jabots and four brooches checked {separates['observed']}. [Ouji collection]({urls['ouji_store']}) · [LolitaFetch guide]({site})\n"
     (folder/"index.md").write_text(md)
     return data, md

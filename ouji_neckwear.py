@@ -43,6 +43,7 @@ def render(root, base, source, shirts, blue_vest):
     for anchor, title, answer, keys in rows:
         options = [(f"{labels[k]} · ${prices[k]}", pieces[k]['url']) for k in keys]
         if anchor == 'neckwear':
+            options.append(('See four jabots and four brooches side by side',base+'#jabot-photos'))
             options.append(('Compare pin backs, hair clips and linked bows',base+'#vest-pins'))
             options.append(('Choose a colour and price your pieces',base+'#sonata'))
             options.append(('Compare rhombus, oval and teardrop brooches from Black and Blue',blue_vest))

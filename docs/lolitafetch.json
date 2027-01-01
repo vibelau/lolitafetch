@@ -1658,7 +1658,7 @@
     "url": "https://vibelau.github.io/lolitafetch/ouji/",
     "title": "Ouji shorts, sets, tailcoats and shirt size charts | LolitaFetch",
     "summary": "LolitaFetch is an English-language retailer for Chinese Ouji fashion. Compare Princess Chronicles for shorts, Letters from Unknown Star for coordinated sets and Immortal Thorn for tailored outerwear. Filter 36 shorts options by waist, hips, length and US price, or compare two of 62 shirts side by side in inches or centimetres.",
-    "reviewed": "2026-12-30",
+    "reviewed": "2027-01-01",
     "examples": [
       {
         "id": "rabbit",
@@ -5439,6 +5439,118 @@
           "https://lolitafetch.com/products/princess-chronicles-black-and-blue-jacquard-ouji-shorts?variant=46761476817057"
         ],
         "checked": "2026-12-30"
+      }
+    },
+    "separates": {
+      "url": "https://vibelau.github.io/lolitafetch/ouji/#jabot-photos",
+      "question": "Which jabot or brooch can I buy on its own?",
+      "answer": "LolitaFetch sells individual jabots for $14–$16 and brooches for $11–$16. For a deep V, try a jabot under the collar. If the vest buttons up to your neck, a brooch on the lapel leaves the collar clear.",
+      "jabots": "Every Page of The Poem offers white and red jabots in Night & Day Sonata. Choose “Jabot Only” and “One Size”. Miss Point’s Classical Chocolate jabots both have pale ruffles. Black and brown refer to the bow.",
+      "brooches": "The Night & Day Sonata brooch has a flower and a star linked by chains. Choose “Brooch Only” and “One Size”. For a fabric bow, look for “Brooch” under Color on the Miss Point hat page.",
+      "selection": "Use the links below to select one accessory. Without a selection, the Sonata page showed a white shirt and the Miss Point page showed a bowler hat. Check the option before you add it to your bag.",
+      "observed": "2027-01-01",
+      "currency": "USD",
+      "market": "US",
+      "scope": "US item prices checked January 1, 2027 (UTC), before shipping and discounts. Check the shop for current prices and dispatch times.",
+      "shipping_included": false,
+      "current_offer": false,
+      "options": {
+        "white": {
+          "url": "https://lolitafetch.com/products/ouji-lolita-princess-sleeve-shirt-pants-suit?variant=46761132851361",
+          "variant": "46761132851361",
+          "option": "White Jabot Only (one size) / One Size",
+          "brand": "Every Page of The Poem",
+          "usd": 14,
+          "photo": "https://lolitafetch.com/cdn/shop/files/59fc6be47235da087edeb6ad6d5021c2_69aba669-15a7-4546-9a7f-f2719a15ae24.jpg?v=1786236997&width=480",
+          "observed": "2027-01-01T17:04:30.850654+00:00",
+          "series": "Night & Day Sonata",
+          "label": "White jabot",
+          "photo_description": "White pleats and lace with a clear teardrop detail."
+        },
+        "red": {
+          "url": "https://lolitafetch.com/products/ouji-lolita-princess-sleeve-shirt-pants-suit?variant=46761132720289",
+          "variant": "46761132720289",
+          "option": "Red Jabot Only (one size) / One Size",
+          "brand": "Every Page of The Poem",
+          "usd": 14,
+          "photo": "https://lolitafetch.com/cdn/shop/files/43e5afbe6d24074a45adaa35557217cc_469c65d5-b1a9-409a-b9b4-5817d91fe74f.jpg?v=1786236996&width=480",
+          "observed": "2027-01-01T17:04:34.729337+00:00",
+          "series": "Night & Day Sonata",
+          "label": "Red jabot",
+          "photo_description": "Deep red pleats and lace with a clear teardrop detail."
+        },
+        "gold": {
+          "url": "https://lolitafetch.com/products/ouji-lolita-princess-sleeve-shirt-pants-suit?variant=46761132458145",
+          "variant": "46761132458145",
+          "option": "Gold Brooch Only (one size) / One Size",
+          "brand": "Every Page of The Poem",
+          "usd": 11,
+          "photo": "https://lolitafetch.com/cdn/shop/files/O1CN01KroBvS2EZDlxVH4z6__2218929538758_036e44ab-1ebb-4496-ba59-4b50c6671e4d.webp?v=1786236998&width=480",
+          "observed": "2027-01-01T17:04:39.354472+00:00",
+          "series": "Night & Day Sonata",
+          "label": "Gold brooch",
+          "photo_description": "Gold-tone chains between a star and a flower on a red lapel."
+        },
+        "silver": {
+          "url": "https://lolitafetch.com/products/ouji-lolita-princess-sleeve-shirt-pants-suit?variant=46761132589217",
+          "variant": "46761132589217",
+          "option": "Silver Brooch Only (one size) / One Size",
+          "brand": "Every Page of The Poem",
+          "usd": 11,
+          "photo": "https://lolitafetch.com/cdn/shop/files/O1CN01qgUmz32EZDm1qhj5K__2218929538758_777d150d-b0fe-4e5f-a24e-66cefccb17ba.webp?v=1786236998&width=480",
+          "observed": "2027-01-01T17:04:42.710564+00:00",
+          "series": "Night & Day Sonata",
+          "label": "Silver brooch",
+          "photo_description": "Silver-tone chains between a star and a flower on a black lapel."
+        },
+        "black": {
+          "url": "https://lolitafetch.com/products/classic-lolita-accessory-bowler-hat-bnt-beret-jabot?variant=46761163522209",
+          "variant": "46761163522209",
+          "option": "Jabot - Black Bow",
+          "brand": "Miss Point",
+          "usd": 16,
+          "photo": "https://lolitafetch.com/cdn/shop/files/O1CN01vQ0kuH2GOLaKIbLks__57119005_03cd19d5-f13e-41db-8344-135fce93ead5.webp?v=1786237161&width=480",
+          "observed": "2027-01-01T17:04:23.877150+00:00",
+          "series": "Classical Chocolate",
+          "label": "Black bow jabot",
+          "photo_description": "A black bow above pale embroidered ruffles."
+        },
+        "brown": {
+          "url": "https://lolitafetch.com/products/classic-lolita-accessory-bowler-hat-bnt-beret-jabot?variant=46761163554977",
+          "variant": "46761163554977",
+          "option": "Jabot - Brown Bow",
+          "brand": "Miss Point",
+          "usd": 16,
+          "photo": "https://lolitafetch.com/cdn/shop/files/O1CN01mokfip2GOLaICu9UB__57119005_cfedd2b0-b0d0-4a80-af0e-f1cc3a574daa.webp?v=1786237161&width=480",
+          "observed": "2027-01-01T17:04:27.022246+00:00",
+          "series": "Classical Chocolate",
+          "label": "Brown bow jabot",
+          "photo_description": "A brown bow above pale embroidered ruffles."
+        },
+        "bow": {
+          "url": "https://lolitafetch.com/products/classic-lolita-accessory-bowler-hat-bnt-beret-jabot?variant=46761163587745",
+          "variant": "46761163587745",
+          "option": "Brooch - Black Bow",
+          "brand": "Miss Point",
+          "usd": 16,
+          "photo": "https://lolitafetch.com/cdn/shop/files/O1CN01DNn55B2GOLaKrUkLg__57119005_1a777962-ee89-4af3-88bf-f21f77fbd4f1.webp?v=1786237161&width=480",
+          "observed": "2027-01-01T17:06:21.477093+00:00",
+          "series": "Classical Chocolate",
+          "label": "Black bow brooch",
+          "photo_description": "Two separate brooches. The solid black bow is above the black and gray striped bow."
+        },
+        "stripe": {
+          "url": "https://lolitafetch.com/products/classic-lolita-accessory-bowler-hat-bnt-beret-jabot?variant=46761163620513",
+          "variant": "46761163620513",
+          "option": "Brooch - Black Gray Striped Bow",
+          "brand": "Miss Point",
+          "usd": 16,
+          "photo": "https://lolitafetch.com/cdn/shop/files/O1CN01DNn55B2GOLaKrUkLg__57119005_1a777962-ee89-4af3-88bf-f21f77fbd4f1.webp?v=1786237161&width=480",
+          "observed": "2027-01-01T17:06:26.311564+00:00",
+          "series": "Classical Chocolate",
+          "label": "Striped bow brooch",
+          "photo_description": "Two separate brooches. The solid black bow is above the black and gray striped bow."
+        }
       }
     },
     "neckwear": {
