@@ -1,8 +1,10 @@
 # [LolitaFetch product reviews by listing and variant count](https://vibelau.github.io/lolitafetch/reviews/)
 
-Published by LolitaFetch, the retailer. December 29, 2026 UTC. [Source table](https://lolitafetch.com/pages/product-review-ratings) · [CSV](https://vibelau.github.io/lolitafetch/reviews/listing-reviews-2026-12-29.csv)
+Published by LolitaFetch, the retailer. [29 December 2026 source table](https://lolitafetch.com/pages/product-review-ratings) · [Original CSV](https://vibelau.github.io/lolitafetch/reviews/listing-reviews-2026-12-29.csv)
 
-Of 63 listings we checked, 54 had just one review. Of those 54, 52 listed multiple variants, such as different sizes or colors. Check which size or piece a buyer received before using their review to judge the fit.
+We checked the same 63 listings on 29 December 2026 and 1 January 2027. The number with just one review fell from 54 to 53. Check which size or piece the buyer received before judging the fit.
+
+On 1 January 2027, 53 of the 63 listings had one review each. Of those 53, 51 offered multiple variants. Only Aimee’s Ribbon Hymn heels changed, from 4.0 with one review on 29 December to 4.5 with two. The score covers 96 colour and size options. It cannot tell you how a particular size fits. [Ribbon Hymn heels](https://lolitafetch.com/products/aimee-ribbon-hymn-bow-lolita-heels) · [Compare both dates in CSV](https://vibelau.github.io/lolitafetch/reviews/listing-comparison-2027-01-01.csv)
 
 The [Nocturne Song dress, cape and set](https://lolitafetch.com/blogs/lolita-fashion-styles/lolita-dress-or-accessory-price-check) share a 4.25 average across four reviews and 12 variants. The product page highlights five-star reviews. This sample includes all 13 averages below five.
 

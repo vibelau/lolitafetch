@@ -1,0 +1,320 @@
+{
+  "timestamp": "2027-01-01T13:04:36Z",
+  "listings": {
+    "8306122424481": {
+      "score": 5.0,
+      "count": 4,
+      "variants": 10
+    },
+    "8317300670625": {
+      "score": 5.0,
+      "count": 1,
+      "variants": 4
+    },
+    "8317303455905": {
+      "score": 5.0,
+      "count": 1,
+      "variants": 5
+    },
+    "8317305454753": {
+      "score": 5.0,
+      "count": 1,
+      "variants": 2
+    },
+    "8317305946273": {
+      "score": 5.0,
+      "count": 1,
+      "variants": 4
+    },
+    "8354443624609": {
+      "score": 5.0,
+      "count": 1,
+      "variants": 4
+    },
+    "8464010215585": {
+      "score": 5.0,
+      "count": 1,
+      "variants": 12
+    },
+    "8464011329697": {
+      "score": 5.0,
+      "count": 1,
+      "variants": 36
+    },
+    "8464012574881": {
+      "score": 5.0,
+      "count": 2,
+      "variants": 24
+    },
+    "8507984445601": {
+      "score": 5.0,
+      "count": 2,
+      "variants": 30
+    },
+    "8507991752865": {
+      "score": 3.0,
+      "count": 1,
+      "variants": 30
+    },
+    "8507992932513": {
+      "score": 5.0,
+      "count": 1,
+      "variants": 56
+    },
+    "8624589635745": {
+      "score": 5.0,
+      "count": 1,
+      "variants": 56
+    },
+    "8624595108001": {
+      "score": 4.5,
+      "count": 2,
+      "variants": 10
+    },
+    "8624595206305": {
+      "score": 5.0,
+      "count": 1,
+      "variants": 42
+    },
+    "8624599040161": {
+      "score": 5.0,
+      "count": 1,
+      "variants": 15
+    },
+    "8624605724833": {
+      "score": 5.0,
+      "count": 1,
+      "variants": 13
+    },
+    "8624608510113": {
+      "score": 5.0,
+      "count": 1,
+      "variants": 2
+    },
+    "8624611557537": {
+      "score": 5.0,
+      "count": 1,
+      "variants": 10
+    },
+    "8649472966817": {
+      "score": 5.0,
+      "count": 1,
+      "variants": 3
+    },
+    "8650558963873": {
+      "score": 5.0,
+      "count": 1,
+      "variants": 8
+    },
+    "8651266457761": {
+      "score": 5.0,
+      "count": 1,
+      "variants": 4
+    },
+    "8651390255265": {
+      "score": 5.0,
+      "count": 1,
+      "variants": 3
+    },
+    "8686589968545": {
+      "score": 5.0,
+      "count": 1,
+      "variants": 3
+    },
+    "8686592819361": {
+      "score": 4.33,
+      "count": 3,
+      "variants": 11
+    },
+    "8686595276961": {
+      "score": 5.0,
+      "count": 1,
+      "variants": 3
+    },
+    "8686611234977": {
+      "score": 5.0,
+      "count": 1,
+      "variants": 2
+    },
+    "8686615888033": {
+      "score": 5.0,
+      "count": 1,
+      "variants": 5
+    },
+    "8688505258145": {
+      "score": 5.0,
+      "count": 1,
+      "variants": 20
+    },
+    "8688785293473": {
+      "score": 5.0,
+      "count": 1,
+      "variants": 2
+    },
+    "8688810950817": {
+      "score": 4.0,
+      "count": 1,
+      "variants": 1
+    },
+    "8688811573409": {
+      "score": 5.0,
+      "count": 1,
+      "variants": 4
+    },
+    "8689054318753": {
+      "score": 5.0,
+      "count": 1,
+      "variants": 6
+    },
+    "8696121852065": {
+      "score": 5.0,
+      "count": 1,
+      "variants": 4
+    },
+    "8696144527521": {
+      "score": 5.0,
+      "count": 2,
+      "variants": 13
+    },
+    "8696385765537": {
+      "score": 5.0,
+      "count": 1,
+      "variants": 36
+    },
+    "8697665093793": {
+      "score": 3.0,
+      "count": 1,
+      "variants": 4
+    },
+    "8697674956961": {
+      "score": 4.0,
+      "count": 1,
+      "variants": 7
+    },
+    "8697677054113": {
+      "score": 5.0,
+      "count": 1,
+      "variants": 15
+    },
+    "8697677775009": {
+      "score": 5.0,
+      "count": 2,
+      "variants": 36
+    },
+    "8697687244961": {
+      "score": 5.0,
+      "count": 1,
+      "variants": 17
+    },
+    "8697703694497": {
+      "score": 5.0,
+      "count": 1,
+      "variants": 5
+    },
+    "8705631748257": {
+      "score": 5.0,
+      "count": 1,
+      "variants": 30
+    },
+    "8712529739937": {
+      "score": 5.0,
+      "count": 1,
+      "variants": 18
+    },
+    "8712583577761": {
+      "score": 5.0,
+      "count": 1,
+      "variants": 20
+    },
+    "8712593146017": {
+      "score": 4.0,
+      "count": 1,
+      "variants": 1
+    },
+    "8712599863457": {
+      "score": 3.0,
+      "count": 1,
+      "variants": 4
+    },
+    "8725301100705": {
+      "score": 5.0,
+      "count": 1,
+      "variants": 6
+    },
+    "8725302804641": {
+      "score": 5.0,
+      "count": 1,
+      "variants": 10
+    },
+    "8725303034017": {
+      "score": 4.0,
+      "count": 1,
+      "variants": 10
+    },
+    "8755070435489": {
+      "score": 5.0,
+      "count": 2,
+      "variants": 16
+    },
+    "8755072336033": {
+      "score": 5.0,
+      "count": 1,
+      "variants": 64
+    },
+    "8755197771937": {
+      "score": 4.0,
+      "count": 1,
+      "variants": 80
+    },
+    "8755217891489": {
+      "score": 4.5,
+      "count": 2,
+      "variants": 96
+    },
+    "8755244564641": {
+      "score": 5.0,
+      "count": 1,
+      "variants": 7
+    },
+    "8756448329889": {
+      "score": 5.0,
+      "count": 1,
+      "variants": 2
+    },
+    "8756883292321": {
+      "score": 5.0,
+      "count": 1,
+      "variants": 3
+    },
+    "8777360670881": {
+      "score": 4.0,
+      "count": 1,
+      "variants": 4
+    },
+    "8787289211041": {
+      "score": 4.25,
+      "count": 4,
+      "variants": 12
+    },
+    "8819457425569": {
+      "score": 5.0,
+      "count": 1,
+      "variants": 7
+    },
+    "8822399598753": {
+      "score": 5.0,
+      "count": 1,
+      "variants": 24
+    },
+    "8846936309921": {
+      "score": 5.0,
+      "count": 1,
+      "variants": 5
+    },
+    "8907209179297": {
+      "score": 5.0,
+      "count": 1,
+      "variants": 19
+    }
+  }
+}

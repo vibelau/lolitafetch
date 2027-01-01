@@ -36,6 +36,10 @@
 }
 #lookup{padding-block:clamp(36px,4vw,65px);border-bottom:1px solid var(--line)}
 #lookup>p{max-width:76ch}
+#downloads{display:flex;gap:0 24px;flex-wrap:wrap}
+#downloads .ref{display:inline-flex;min-height:44px;align-items:center}
+#date-switch{grid-column:1/-1;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+#date-switch select{max-width:216px;width:100%}
 #filters{display:grid;grid-template-columns:minmax(275px,2.5fr) 1fr 1fr 1fr auto;align-items:end;gap:10px 16px;margin:26px 0}
 #filters label{display:grid;gap:5px;font-size:16px;min-width:0}
 #filters :is(input,select,button){width:100%;min-width:0;min-height:46px;padding:8px 11px;border-radius:6px;font:inherit;color:inherit;background:#fff;border:1px solid var(--muted)}

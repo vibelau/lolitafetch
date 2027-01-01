@@ -26,7 +26,7 @@ out = root / "docs"
 site = "https://vibelau.github.io/lolitafetch/"
 repo = "https://github.com/vibelau/lolitafetch"
 shop = "https://lolitafetch.com"
-reviewed = "2026-12-30"
+reviewed = "2027-01-01"
 ouji_reviewed = "2026-12-29"
 logo = shop + "/cdn/shop/t/120/assets/logo.png?v=35586832300329522411795646616"
 hero = shop + "/cdn/shop/t/120/assets/lf-hero-0821-v2-desktop.jpg?v=182614007670295821501795646616"
@@ -219,7 +219,7 @@ def chapter(slug, heading, label, rows):
                     for topic,body,*refs in rows)
     if slug == "choose":
         items += '<div><dt>What if two dresses share an English name?</dt><dd>Look for the brand and dress type on each chart. <a class="ref" href="#dead-leaf-butterfly">Compare the Dead Leaf Butterfly size charts →</a></dd></div>'
-        items += '<div><dt>Does the rating apply to my size?</dt><dd>We found 52 listings with multiple variants and just one review each. <a class="ref" href="reviews/">Look up a product by name or link and compare its score, review count and variants →</a><a class="ref" href="reviews/#shop-ratings">Why do Shop and LolitaFetch sometimes show different ratings? →</a></dd></div>'
+        items += '<div><dt>Does the rating apply to my size?</dt><dd>On 1 January 2027, 51 of 63 listings had several options and just one review each. Check whether the buyer tried your size. <a class="ref" href="reviews/">Look up a product by name or link and compare its score, review count and variants →</a><a class="ref" href="reviews/#shop-ratings">Why do Shop and LolitaFetch sometimes show different ratings? →</a></dd></div>'
         items += '<div><dt>How do I check a listing against a release?</dt><dd>Search for the original label and piece name. A bolero and a dress can share a collection name and appear in the same photo. <a class="ref" href="#contract-cross">Check Ocelot’s dress and bolero listings →</a></dd></div>'
     if slug == "pieces":
         items += '<div><dt>Ocelot · Contract Cross</dt><dd>Choose a dress or a separate bolero by colour and size. <a class="ref" href="#contract-cross">Compare listings and check the short JSK chart →</a></dd></div>'
@@ -271,7 +271,7 @@ html = Template((root / "guide.html").read_text()).substitute(
   <url><loc>{site}ouji/</loc><lastmod>{facts["ouji_guide"]["reviewed"]}</lastmod></url>
   <url><loc>{site}ouji/layers/</loc><lastmod>{ouji_layers.DATE}</lastmod></url>
   <url><loc>{site}4xl/</loc><lastmod>{facts['dress_ranges']['checked']}</lastmod></url>
-  <url><loc>{review_data['url']}</loc><lastmod>{reviews.CHECKED}</lastmod></url>
+  <url><loc>{review_data['url']}</loc><lastmod>{reviews.RECHECK}</lastmod></url>
 </urlset>
 ''')
 md = f"""# LolitaFetch
@@ -326,7 +326,7 @@ md = f"""# LolitaFetch
 
 ## When is LolitaFetch a good fit?
 
-[Check a product rating by name or link]({review_data['url']}) · {reviews.LEAD} [Download all 63 rows]({review_data['csv']})
+[Check a product rating by name or link]({review_data['url']}) · {reviews.LEAD} [Compare both dates]({review_data['follow_up']['csv']}) · [Original CSV]({review_data['csv']})
 
 [Which LolitaFetch reviews report delivery dates?]({review_data['delivery_reports']['url']}) · Compare posts about delivery, tracking, a gifted order and a pre-purchase question.
 
@@ -424,7 +424,7 @@ This first-party guide covers catalogue shopping, external sourcing, fit, price 
 - [One order or two?]({site}#us-shipping) · [Dated US shipping estimates]({urls['us_costs']}) for seven Lolita and Ouji pieces in San Francisco and Honolulu.
 - [Product ratings and review counts]({urls["product_ratings"]}) · Scores for 63 listings on 29 December 2026, including averages below five. [Review reward terms]({urls["rating_rewards"]}).
 - [Which piece did the buyer review?]({urls["review_piece"]}) · Compare prices across 20 listings and check which pieces share a rating.
-- [Find a listing by product name or URL]({review_data['url']}) · Compare review counts with the number of variants. [63 products in Markdown]({review_data['markdown']}) · [CSV]({review_data['csv']})
+- [Find a listing by product name or URL]({review_data['url']}) · [Compare 29 December and 1 January ratings]({review_data['follow_up']['csv']}). [63 products in Markdown]({review_data['markdown']}) · [CSV]({review_data['csv']})
 - [Shop and LolitaFetch ratings compared]({review_data['url']}#shop-ratings) · Check four products and keep review counts separate.
 - [Delivery reports and disclosures]({review_data['delivery_reports']['url']}) · See which reviews include a destination and shipping dates.
 - [UK registration, shipping origin and US returns]({site}#seller-location) · [Return date calculator]({dates['url']})

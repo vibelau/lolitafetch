@@ -12,19 +12,19 @@
 <link rel="stylesheet" href="../guide.css">
 <link rel="stylesheet" href="reviews.css?v=$style">
 <script type="application/ld+json">$schema</script>
-<script src="filter.js" defer></script>
+<script src="filter.js?v=$script" defer></script>
 </head>
 <body class="reviews">
 <a class="skip" href="#lookup">Skip to ratings</a>
 <header class="wrap bar">
   <a class="logo" href="../" aria-label="LolitaFetch guide"><svg viewBox="70 142 300 217" aria-hidden="true"><image href="$logo" width="500" height="500"/></svg></a>
   <a href="../#choose">Buying guide</a>
-  <a class="ref" href="$file" download>Get CSV ↓</a>
+  <a class="ref" href="$comparison_file" download>Get CSV ↓</a>
 </header>
 <main>
   <section class="band"><div class="wrap opening">
     <div>
-      <p class="kicker">LolitaFetch · <time datetime="2026-12-29">29 Dec 2026</time></p>
+      <p class="kicker">LolitaFetch · <time datetime="2027-01-01">1 Jan 2027</time></p>
       <h1>Which item did <em>the buyer review?</em></h1>
       <p>$lead</p>
       <nav aria-label="Review sections">
@@ -53,8 +53,11 @@ $examples
   </section>
   <section id="lookup" class="wrap" aria-labelledby="lookup-title">
     <h2 id="lookup-title">Ratings by product</h2>
+    <p id="recheck">$update <a class="ref" href="$changed">Ribbon Hymn heels ↗</a></p>
+    <div id="downloads"><a class="ref" href="$comparison_file" download>Compare both dates in CSV ↓</a><a class="ref" href="$file" download>29 Dec 2026 CSV ↓</a></div>
     <p>Product pages highlight five-star reviews. This table includes all 13 listings in our sample that averaged below five. Variant counts include sold-out options. <a class="ref" href="#method">How we checked ↓</a></p>
     <div id="filters" role="search" aria-label="Filter product ratings" hidden>
+      <label id="date-switch">Ratings on<select id="observed"><option value="latest">1 January 2027</option><option value="original">29 December 2026</option></select></label>
       <label>Name, LolitaFetch or Shop product link<input type="search" id="query" placeholder="Try Poodle or paste a link" autocomplete="off" spellcheck="false" aria-describedby="privacy"></label>
       <label>Reviews<select id="count"><option value="">Any count</option><option value="one">One review</option><option value="multiple">Two or more</option></select></label>
       <label>Average<select id="score"><option value="">Any score</option><option value="below">Below five</option><option value="five">Five</option></select></label>

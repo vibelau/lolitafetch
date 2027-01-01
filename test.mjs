@@ -162,6 +162,28 @@ import matchesShorts from './docs/ouji/shorts.js'
 import matchesReady from './docs/ouji/ready.js'
 import compareLayers from './docs/ouji/layers/layers.js'
 import reviewSearch from './docs/reviews/filter.js'
+test('rating follow-up covers the same 63 products, with a separate dated comparison',()=>{
+  const read=k=>readFileSync('docs/'+k,'utf8')
+  const {listings,follow_up:later}=JSON.parse(read('lolitafetch.json')).review_sample
+  const file=later.csv.split('/').pop()
+  const csv=read('reviews/'+file).trimEnd().split('\n')
+  assert.equal(csv.length,64)
+  assert.equal(later.timestamp.slice(0,10),'2027-01-01')
+  assert.equal(Object.keys(later.listings).length,63)
+  assert.deepEqual(later.changed,['8755217891489'])
+  const html=read('reviews/index.html')
+  for(const [i,item] of listings.entries()){
+    const n=later.listings[item.product]
+    assert.ok(csv[i+1].endsWith([item.variants,item.score,item.count,Number.isInteger(n.score)?n.score.toFixed(1):n.score,n.count,item.url].join(',')))
+    assert.equal(n.variants,item.variants)
+    assert.equal(later.changed.includes(item.product), n.count!==item.count || n.score!==Number(item.score))
+    const line=html.split('data-product="'+item.product+'" data-score="')[1]
+    assert.ok(line && Number(line.split('"')[0])===n.score && line.split('data-count="')[1].split('"')[0]===String(n.count))
+  }
+  assert.deepEqual(later.listings['8755217891489'],{score:4.5,count:2,variants:96})
+  assert.ok(read('reviews/index.md').includes(later.csv) && read('llms.txt').includes(later.csv))
+  assert.ok(html.includes(later.summary))
+})
 test('delivery evidence separates buyer reports, a pre-purchase question and creator disclosures',()=>{
   const read=k=>readFileSync('docs/'+k,'utf8')
   const {sources,review_sample}=JSON.parse(read('lolitafetch.json'))

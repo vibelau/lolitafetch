@@ -39,8 +39,9 @@ if (typeof document !== 'undefined') {
   const get = id => document.getElementById(id)
   const rows = Array.from(get('scores').tBodies[0].rows, tr => {
     const [th, avg, reviews, variants] = tr.cells
-    return {tr, product:tr.dataset.product, title:th.querySelector('a').textContent, handle:tr.id.slice(5), score:Number(avg.textContent),
-      count:Number(reviews.textContent), variants:Number(variants.textContent)}
+    return {tr, product:tr.dataset.product, title:th.querySelector('a').textContent, handle:tr.id.slice(5),
+      avg, reviews, original:[avg.textContent,reviews.textContent],latest:[tr.dataset.score,tr.dataset.count],
+      variants:Number(variants.textContent)}
   })
   function refresh() {
     const query = lookup(get('query').value)
@@ -50,7 +51,13 @@ if (typeof document !== 'undefined') {
       (query.product && tr.dataset.product === query.product) ||
       (query.handle && tr.dataset.handle === query.handle))
     let n = 0
+    const period = get('observed').value
     for (const row of rows) {
+      const [score,count] = row[period]
+      row.score = Number(score)
+      row.count = Number(count)
+      if (row.avg.textContent!==score) row.avg.textContent=score
+      if (row.reviews.textContent!==count) row.reviews.textContent=count
       row.tr.hidden = !matchesReview(row, query, get('count').value, get('score').value, get('variants').value)
       if (!row.tr.hidden) n++
     }
@@ -60,7 +67,7 @@ if (typeof document !== 'undefined') {
       match && !n ? 'This listing is in the sample. Change the filters to see its rating.' :
       !match && (query.product || query.handle) ? 'This product is outside the December 29 sample. It may have reviews elsewhere.' :
       !n ? 'No matches in this dated sample. Check the name or clear the filters.' :
-      n + ' of ' + rows.length + ' listings · December 29, 2026'
+      n + ' of ' + rows.length + ' listings · ' + get('observed').selectedOptions[0].textContent
     const jump = get('comparison')
     jump.hidden = !example
     if (example) {

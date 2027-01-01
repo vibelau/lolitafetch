@@ -7,6 +7,10 @@ import csv, json, re
 
 DATE = '2026-12-29'  # public report date and UTC date of the follow-up check
 CHECKED = '2026-12-30'
+RECHECK = '2027-01-01'
+UPDATE = ('On 1 January 2027, 53 of the 63 listings had one review each. Of those 53, 51 offered multiple variants. '
+          'Only Aimee’s Ribbon Hymn heels changed, from 4.0 with one review on 29 December to 4.5 with two. '
+          'The score covers 96 colour and size options. It cannot tell you how a particular size fits.')
 EXPLANATION = ('For Nocturne Song, our 4.25 rounds to the 4.3 shown on Shop. Both list four ratings. '
                'For the Chocolate Treats ring, we counted two ratings and Shop showed five. '
                'Shop can include reviews from partner apps, so adding the counts could count the same review twice.')
@@ -20,9 +24,8 @@ DISPLAY = ('On December 30 we checked all 63 English product pages again. All 50
 TITLE = 'LolitaFetch product reviews by listing and variant count'
 SUMMARY = ('Compare ratings and variant counts for 63 LolitaFetch products. '
            'Read what buyers reported about delivery, tracking and the items they received.')
-LEAD = ('Of 63 listings we checked, 54 had just one review. '
-        'Of those 54, 52 listed multiple variants, such as different sizes or colors. '
-        'Check which size or piece a buyer received before using their review to judge the fit.')
+LEAD = ('We checked the same 63 listings on 29 December 2026 and 1 January 2027. '
+        'The number with just one review fell from 54 to 53. Check which size or piece the buyer received before judging the fit.')
 METHOD = ('We matched the 63 links in our December 29, 2026 ratings table to the same products in Shopify. '
           'We checked each average and review count, then counted the variants configured for that listing, '
           'including sold-out options. These figures describe this sample on that date. '
@@ -84,6 +87,9 @@ def render(root, out, site, shop, org, logo, urls):
     target.mkdir(exist_ok=True)
     url = site + 'reviews/'
     reports,reports_html,reports_md=delivery_reports(url,urls)
+    follow=json.loads((root/f'review-check-{RECHECK}.json').read_text())
+    latest=follow['listings']
+    assert follow['timestamp'].startswith(RECHECK) and len(latest)==63
     file = f'listing-reviews-{DATE}.csv'
     assert len(set(r['url'] for r in rows)) == len(rows) == 63
     assert sum(r['count'] == 1 for r in rows) == 54
@@ -99,15 +105,32 @@ def render(root, out, site, shop, org, logo, urls):
             title, link, score, n, variants = (r[k] for k in ('title','url','score','count','variants'))
             handle = urlsplit(link).path.split('/')[-1]
             r['product'] = ids[handle]
+            now=latest[r['product']]
+            assert now['variants']==variants and 1<=now['score']<=5 and now['count']>=1
             assert re.fullmatch('[a-z0-9-]+', handle) and link == shop + '/products/' + handle
             assert 1 <= float(score) <= 5 and n >= 1 and variants >= 1 and r['dimensions']
             dims = ' · '.join(r['dimensions'])
             assert all(s and s.lstrip()[0] not in '=+-@' for s in (title, dims))
             writer.writerow([DATE,title,score,n,variants,dims,link])
-            html.append(f'<tr id="item-{handle}" data-product="{r["product"]}"><th scope="row"><a href="{link}" class="ref">{escape(title)}</a>'
+            html.append(f'<tr id="item-{handle}" data-product="{r["product"]}" data-score="{now["score"]}" data-count="{now["count"]}"><th scope="row"><a href="{link}" class="ref">{escape(title)}</a>'
                         f'<small>{escape(dims)}</small></th><td>{score}</td><td>{n}</td><td>{variants}</td></tr>')
             md.append(f'| [{title}]({link}) | {score} | {n} | {variants} | {dims} |')
     by_id = {r['product']:r for r in rows}
+    assert set(latest)==set(by_id)
+    changes=[k for k,v in latest.items() if (v['score'],v['count'])!=(float(by_id[k]['score']),by_id[k]['count'])]
+    assert changes==['8755217891489'] and latest[changes[0]]==dict(score=4.5,count=2,variants=96)
+    changed=by_id[changes[0]]
+    assert (changed['score'],changed['count'])==('4.0',1)
+    assert sum(v['count']==1 for v in latest.values())==53
+    assert sum(v['count']==1 and v['variants']>1 for v in latest.values())==51
+    comparison_file=f'listing-comparison-{RECHECK}.csv'
+    with (target/comparison_file).open('w',encoding='utf-8',newline='') as stream:
+        writer=csv.writer(stream,lineterminator='\n')
+        writer.writerow(['listing','variants',DATE+' average',DATE+' reviews',RECHECK+' average',RECHECK+' reviews','url'])
+        for row in rows:
+            new=latest[row['product']]
+            writer.writerow([row['title'],row['variants'],row['score'],row['count'],new['score'],new['count'],row['url']])
+    follow.update(summary=UPDATE,csv=url+comparison_file,changed=changes)
     shop_html, shop_md = [], []
     for example in links['comparison']:
         ident, name, listing, source = (example[k] for k in ('product','name','listing','shop'))
@@ -131,7 +154,7 @@ def render(root, out, site, shop, org, logo, urls):
         shop_md.append(f'| [{name}]({listing}) | {store_label} | [{shop_label}]({source}) |')
     compare = dict(checked=CHECKED, scope=READING, explanation=EXPLANATION, display=DISPLAY, examples=links['comparison'])
     data = dict(url=url, date_utc=DATE, publisher='LolitaFetch', description=LEAD, method=METHOD, shop_comparison=compare,
-                csv=url+file, markdown=url+'index.md', sources=refs, listings=rows, delivery_reports=reports)
+                csv=url+file, markdown=url+'index.md', sources=refs, listings=rows, delivery_reports=reports,follow_up=follow)
     schema = {'@context':'https://schema.org','@type':'Dataset','@id':url+'#data','url':url,
               'name':TITLE,'description':LEAD+' '+METHOD,'inLanguage':'en','creator':org,
               'dateModified':DATE,'temporalCoverage':DATE,'isPartOf':{'@id':site+'#page'},
@@ -140,9 +163,11 @@ def render(root, out, site, shop, org, logo, urls):
               'distribution':{'@type':'DataDownload','encodingFormat':'text/csv','contentUrl':url+file}}
     txt = f"""# [{TITLE}]({url})
 
-Published by LolitaFetch, the retailer. December 29, 2026 UTC. [Source table]({refs['product_ratings']}) · [CSV]({url+file})
+Published by LolitaFetch, the retailer. [29 December 2026 source table]({refs['product_ratings']}) · [Original CSV]({url+file})
 
 {LEAD}
+
+{UPDATE} [Ribbon Hymn heels]({changed['url']}) · [Compare both dates in CSV]({url+comparison_file})
 
 The [Nocturne Song dress, cape and set]({refs['review_piece']}) share a 4.25 average across four reviews and 12 variants. The product page highlights five-star reviews. This sample includes all 13 averages below five.
 
@@ -175,7 +200,8 @@ Checked December 30, 2026. {EXPLANATION}
     markup = Template((root/'reviews.html').read_text()).substitute(
         title=TITLE, summary=SUMMARY, lead=LEAD, method=METHOD, url=url, logo=escape(logo), file=file,
         rows='\n'.join(html), examples='\n'.join(shop_html), explanation=EXPLANATION, reading=READING,
-        reports=reports_html, style=sha256((target/'reviews.css').read_bytes()).hexdigest()[:12],
+        reports=reports_html, comparison_file=comparison_file,update=UPDATE,changed=changed['url'],
+        script=sha256((target/'filter.js').read_bytes()).hexdigest()[:12],style=sha256((target/'reviews.css').read_bytes()).hexdigest()[:12],
         display_note=DISPLAY, schema=json.dumps(schema,ensure_ascii=False), **refs)
     (target / 'index.html').write_text(markup)
     return data,txt
