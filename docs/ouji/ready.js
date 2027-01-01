@@ -43,7 +43,7 @@ if (typeof document !== 'undefined') {
 }
 
 // UTC midnight represents a calendar day. The shopper's time zone only sets today's default.
-function planProm(order, event, margin, stock) {
+function planProm(order, event, margin, stock, calendar = null) {
   const day = 86400000
   function stamp(iso) {
     if (!/^20\d\d-\d\d-\d\d$/.test(iso)) return NaN
@@ -58,20 +58,33 @@ function planProm(order, event, margin, stock) {
   if (fit <= start) return {state:'fitting'}
   if (stock !== 'ready') return {state:stock === 'mixed' ? 'mixed' : 'unknown'}
   const weekday = t => ![0,6].includes(new Date(t).getUTCDay())
-  function add(t,n) {
+  const excluded = new Set(calendar ? calendar[2].map(stamp) : [])
+  const processing = t => weekday(t) && !excluded.has(t)
+  function shift(t, n, working, direction = 1) {
     while (n > 0) {
-      t += day
-      if (weekday(t)) n--
+      t += direction * day
+      if (working(t)) n--
     }
     return t
   }
-  const dispatch = add(start,3)
-  const first = add(dispatch,8), last = add(dispatch,15)
+  const dispatch = shift(start,3,processing)
+  const first = shift(dispatch,8,weekday), last = shift(dispatch,15,weekday)
+  // Work backwards from the last possible weekday for the fitting. Allow all 15
+  // weekdays of transit, then find a dispatch day and three days to process.
+  const latestArrival = shift(fit+day,1,weekday,-1)
+  const cutoff = shift(latestArrival,15,weekday,-1)
+  const dispatchBy = shift(cutoff+day,1,processing,-1)
+  const target = shift(dispatchBy,3,processing,-1)
+  if (calendar && (Math.min(start,target)<stamp(calendar[0]) ||
+      Math.max(dispatch,cutoff)>stamp(calendar[1]))) return {state:'calendar'}
+  const skipped = [...excluded].filter(t=>weekday(t) && t>start && t<=dispatch)
+  const targetSkipped = [...excluded].filter(t=>weekday(t) && t>target && t<=cutoff)
   const weeks = Math.floor((fit-start)/(7*day))
   let available = weeks * 5
   for (let t = start + (weeks*7+1)*day; t <= fit; t += day) if (weekday(t)) available++
-  const state = fit < first ? 'short' : fit < last ? 'tight' : available === 18 ? 'edge' : 'room'
-  return {state,fit,dispatch,first,last,available}
+  const spare = available - (18+skipped.length)
+  const state = fit < first ? 'short' : fit < last ? 'tight' : spare === 0 ? 'edge' : 'room'
+  return {state,fit,dispatch,first,last,available,target,skipped,targetSkipped,spare}
 }
 if (typeof module !== 'undefined') module.exports.planProm = planProm
 if (typeof document !== 'undefined') {
@@ -79,10 +92,11 @@ if (typeof document !== 'undefined') {
   const dateFormat = new Intl.DateTimeFormat('en-US',{timeZone:'UTC',month:'short',day:'numeric',year:'numeric'})
   const date = value => dateFormat.format(value)
   const advice = {
-    dates:['When is prom?', 'Enter both dates, then check the labels on each item.'],
-    order:['Check the order date', 'Choose an order date before prom.'],
+    dates:['When is your event?', 'Enter both dates, then check the labels on each item.'],
+    order:['Check the order date', 'Choose an order date before the event.'],
     margin:['Check the fitting time', 'Enter a whole number from 0 to 365 days.'],
     fitting:['Your fitting is too early', 'Your first fitting falls on or before the order date. Try an earlier order date.'],
+    calendar:['Check the holiday calendar', 'The processing dates extend beyond 2026–2029. Turn off the holiday option for a weekday estimate.'],
     mixed:['Check the preorder first', 'Ask when the last piece can ship and whether a separate parcel is possible.'],
     unknown:['Check every piece', 'Confirm the exact sizes are available and marked Ready Stock before estimating arrival.'],
     short:['Too little time for a fitting', 'Consider a local option or pieces you own.'],
@@ -91,19 +105,33 @@ if (typeof document !== 'undefined') {
     room:['The estimate fits your schedule', 'Check both pieces with the shop. Delays can still affect your fitting.']
   }
   function renderProm() {
-    const r = planProm(...['order','event','margin','stock'].map(key => get(key).value))
+    const calendar = get('bank').checked ? JSON.parse(get('bank').dataset.calendar) : null
+    const r = planProm(...['order','event','margin','stock'].map(key => get(key).value),calendar)
     const [title,tip] = advice[r.state]
     const estimated = r.available !== undefined
     const days = n => n + (n === 1 ? ' weekday' : ' weekdays')
     let count = estimated ? days(r.available) + ' until your fitting. ' : ''
-    if (r.state === 'short') count += 'Even the earliest estimate misses it by ' + days(11-r.available) + '. '
-    if (r.state === 'room') count += 'That leaves ' + days(r.available-18) + ' beyond the later estimate. '
+    if (r.state === 'short') count += 'Even the earliest estimate misses it by ' + days(-r.spare-7) + '. '
+    if (r.state === 'room') count += 'That leaves ' + days(r.spare) + ' beyond the later estimate. '
     get('verdict').textContent = title
     get('tip').textContent = count + tip
     get('dates-list').hidden = !estimated
     get('fitting').textContent = estimated ? date(r.fit) : ''
+    get('target').textContent = estimated ? date(r.target) : ''
     get('dispatch').textContent = estimated ? date(r.dispatch) : ''
     get('window').textContent = estimated ? date(r.first) + ' – ' + date(r.last) : ''
+    get('context').hidden = !estimated
+    get('context').textContent = estimated ? 'The order target allows 15 weekdays in transit. Order earlier for a buffer. Dispatch and arrival use your entered order date.' : ''
+    const notes=[]
+    if (estimated && calendar) {
+      if (r.skipped.length) notes.push('Processing skips '+r.skipped.map(date).join(' and ')+'.')
+      if (r.targetSkipped.length && r.targetSkipped.join() !== r.skipped.join()) {
+        notes.push('Order target accounts for '+r.targetSkipped.map(date).join(' and ')+'.')
+      }
+      if (!notes.length) notes.push('No UK bank holidays affect either processing window.')
+    }
+    get('skip').hidden = !notes.length
+    get('skip').textContent = notes.join(' ')
   }
   const now = new Date()
   const two = n => String(n).padStart(2,'0')

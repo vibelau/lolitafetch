@@ -120,6 +120,7 @@
         "https://lolitafetch.com/blogs/lolita-fashion-styles/ready-stock-ouji-outfits-for-prom",
         "https://lolitafetch.com/pages/contact",
         "https://lolitafetch.com/collections/ready-stock-ouji-separates",
+        "https://www.gov.uk/bank-holidays",
         "https://lolitafetch.com/products/princess-chronicles-black-cat-embroidered-long-sleeve-ouji-shirt?variant=46761284010145",
         "https://lolitafetch.com/products/princess-chronicles-black-cat-embroidered-long-sleeve-ouji-shirt?variant=46761284042913",
         "https://lolitafetch.com/products/princess-chronicles-black-cat-embroidered-long-sleeve-ouji-shirt?variant=46761284075681",
@@ -677,8 +678,8 @@
 <script defer src="mix.js?v=e1be02f4d64c"></script>
 <script defer src="outerwear.js"></script>
 <script defer src="sonata.js?v=456cea06e817"></script>
-<link rel="stylesheet" href="ready.css?v=70e6add5a4f4">
-<script defer src="ready.js?v=70e6add5a4f4"></script>
+<link rel="stylesheet" href="ready.css?v=bf7a96a01839">
+<script defer src="ready.js?v=bf7a96a01839"></script>
 </head>
 <body class="ouji">
 <a class="skip" href="#main">Skip to comparison</a>
@@ -721,24 +722,36 @@
 <div id="prom-tool" hidden>
 <div class="prom-inputs">
 <label>Order date<input type="date" id="prom-order" min="2000-01-01" max="2099-12-31" required></label>
-<label>Prom date<input type="date" id="prom-event" min="2000-01-01" max="2099-12-31" required></label>
+<label>Prom or event date<input type="date" id="prom-event" min="2000-01-01" max="2099-12-31" required></label>
 <label>Days for alterations<input type="number" id="prom-margin" value="7" min="0" max="365" step="1" required aria-describedby="prom-help"></label>
 <label>Stock labels<select id="prom-stock">
 <option value="unknown">I need to check</option><option value="ready">All Ready Stock</option><option value="mixed">Includes a preorder</option>
 </select></label>
-<p id="prom-help">Set the number of calendar days between your first fitting and prom. Dates stay on this device.</p>
+<p id="prom-help">Allow time between your first fitting and the event. Use calendar days. Your dates stay on this device.</p>
+<label class="prom-bank"><input id="prom-bank" type="checkbox" data-calendar="[&quot;2026-01-01&quot;,&quot;2029-12-31&quot;,[&quot;2026-01-01&quot;,&quot;2026-01-02&quot;,&quot;2026-03-17&quot;,&quot;2026-04-03&quot;,&quot;2026-04-06&quot;,&quot;2026-05-04&quot;,&quot;2026-05-25&quot;,&quot;2026-06-15&quot;,&quot;2026-07-13&quot;,&quot;2026-08-03&quot;,&quot;2026-08-31&quot;,&quot;2026-11-30&quot;,&quot;2026-12-25&quot;,&quot;2026-12-28&quot;,&quot;2027-01-01&quot;,&quot;2027-01-04&quot;,&quot;2027-03-17&quot;,&quot;2027-03-26&quot;,&quot;2027-03-29&quot;,&quot;2027-05-03&quot;,&quot;2027-05-31&quot;,&quot;2027-07-12&quot;,&quot;2027-08-02&quot;,&quot;2027-08-30&quot;,&quot;2027-11-30&quot;,&quot;2027-12-27&quot;,&quot;2027-12-28&quot;,&quot;2028-01-03&quot;,&quot;2028-01-04&quot;,&quot;2028-03-17&quot;,&quot;2028-04-14&quot;,&quot;2028-04-17&quot;,&quot;2028-05-01&quot;,&quot;2028-05-29&quot;,&quot;2028-07-12&quot;,&quot;2028-08-07&quot;,&quot;2028-08-28&quot;,&quot;2028-11-30&quot;,&quot;2028-12-25&quot;,&quot;2028-12-26&quot;,&quot;2029-01-01&quot;,&quot;2029-01-02&quot;,&quot;2029-03-19&quot;,&quot;2029-03-30&quot;,&quot;2029-04-02&quot;,&quot;2029-05-07&quot;,&quot;2029-05-28&quot;,&quot;2029-07-12&quot;,&quot;2029-08-06&quot;,&quot;2029-08-27&quot;,&quot;2029-11-30&quot;,&quot;2029-12-25&quot;,&quot;2029-12-26&quot;]]" aria-describedby="prom-bank-help"><span>Allow for UK bank holidays before dispatch</span></label>
+<p id="prom-bank-help">Optional for 2026–2029. Skips dates listed in any UK region during processing only.</p>
 </div>
 <div id="prom-output" role="status" aria-atomic="true">
 <strong id="prom-verdict"></strong>
 <p id="prom-tip"></p>
 <dl id="prom-dates-list" hidden>
 <div><dt>First fitting</dt><dd id="prom-fitting"></dd></div>
+<div><dt>Aim to order by</dt><dd id="prom-target"></dd></div>
 <div><dt>Est. dispatch</dt><dd id="prom-dispatch"></dd></div>
 <div><dt>Est. arrival</dt><dd id="prom-window"></dd></div>
 </dl>
+<p class="note" id="prom-context" hidden></p>
+<p class="note" id="prom-skip" hidden></p>
 </div>
 </div>
 <p class="note">Count Monday to Friday starting the day after ordering. The estimate assumes standard tracked international shipping. Holidays, changes in supplier stock, customs and carrier delays can push arrival later. Confirm the service at checkout.</p>
+<details id="prom-example">
+<summary>When should I order for an April 19 fitting?</summary>
+<p>For a first fitting on April 19, 2027, aim to order by March 24 or earlier. That allows 3 weekdays to dispatch and 15 weekdays in transit, with no spare time. If processing pauses on March 26 and 29, aim for March 22 instead.</p>
+<p>An order on March 24 would then ship around March 31, with estimated arrival April 12–21. Have a backup for the April 19 fitting.</p>
+<p>The optional holiday estimate skips any bank holiday listed for England and Wales, Scotland or Northern Ireland during processing. This allows for possible closures. Confirm actual dispatch days with the shop. Transit still counts weekdays, so allow extra time for carrier holidays and customs.</p>
+<p class="note"><a href="https://www.gov.uk/bank-holidays">UK bank holidays, 2026–2029 ↗</a> · <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Contains public sector information licensed under the Open Government Licence v3.0.</a></p>
+</details>
 <p>Check each size. On December 30, 2026, Shadow Story shorts listed both “Shorts - Ready Stock” and “black shorts (pre order)”. A mixed order normally ships together when everything is ready. Ask about separate shipping before or promptly after ordering. Extra charges may apply.</p>
 <p>Need long pants for prom? Night Instructions trousers in L measure 92 cm long. The embroidered shorts in L measure 52 cm. Choose your shirt separately and check the stock label on both pieces.</p>
 <div class="rs-links"><a href="https://lolitafetch.com/collections/ready-stock-ouji-separates">Shop Ouji shirts, trousers and shorts for prom ↗</a><a href="https://lolitafetch.com/products/princess-chronicles-shadow-story-irregular-hem-black-ouji-shorts?variant=46761388900513">Shadow Story shorts in M ↗</a><a href="https://lolitafetch.com/pages/contact">Ask about dispatch ↗</a><a href="https://lolitafetch.com/policies/shipping-policy">Shipping policy ↗</a><a href="https://lolitafetch.com/pages/faq">Delivery FAQ ↗</a></div>

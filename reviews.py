@@ -56,6 +56,7 @@ def delivery_reports(url,urls):
     tip=('For a US event, send the shop your product link, size, colour and try-on date. Ask which items are ready to leave, '
          'when the last item can ship and how long the chosen service usually takes to your destination.')
     links={'Ask about a specific order':urls['contact'],'Check the shipping policy':urls['shipping'],
+           'Work back from your US event date for ready stock':url.removesuffix('reviews/')+'ouji/#prom-dates',
            'What a USPS scan means':urls['usps_guide'],
            'Which number to use for YunExpress':url.removesuffix('reviews/')+'#yunexpress'}
     base=url+'#buyer-reports'

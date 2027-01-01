@@ -32,7 +32,7 @@ None of the three Trustpilot posts we found on 30 December 2026 gives both dispa
 
 For a US event, send the shop your product link, size, colour and try-on date. Ask which items are ready to leave, when the last item can ship and how long the chosen service usually takes to your destination.
 
-[Ask about a specific order](https://lolitafetch.com/pages/contact) · [Check the shipping policy](https://lolitafetch.com/policies/shipping-policy) · [What a USPS scan means](https://lolitafetch.com/pages/usps-awaiting-item) · [Which number to use for YunExpress](https://vibelau.github.io/lolitafetch/#yunexpress)
+[Ask about a specific order](https://lolitafetch.com/pages/contact) · [Check the shipping policy](https://lolitafetch.com/policies/shipping-policy) · [Work back from your US event date for ready stock](https://vibelau.github.io/lolitafetch/ouji/#prom-dates) · [What a USPS scan means](https://lolitafetch.com/pages/usps-awaiting-item) · [Which number to use for YunExpress](https://vibelau.github.io/lolitafetch/#yunexpress)
 
 ## [Which dress does the rating cover?](https://vibelau.github.io/lolitafetch/reviews/#dress-sizes)
 

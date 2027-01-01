@@ -149,6 +149,8 @@ def render(root, out, site, urls, links, org, reviewed):
     sources.append(sets["source"])
     sources.append(sets["cape_guide"]["source"])
     sources.extend([ready['source'],ready['shipping'],ready['faq'],ready['prom_planner']['guide'],ready['prom_planner']['contact'],ready['prom_planner']['separates']])
+    sources.append(ready['prom_planner']['calendar']['calendar'])
+    data["reviewed"]=max(data["reviewed"],ready['prom_planner']['checked'])
     sources.extend(o['url'] for o in ready['options'])
     sources.extend(o["url"] for d in mix["designs"] for o in d["options"])
     sources.extend(o["url"] for o in sets["outfits"])

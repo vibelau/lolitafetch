@@ -13,24 +13,36 @@
 <div id="prom-tool" hidden>
 <div class="prom-inputs">
 <label>Order date<input type="date" id="prom-order" min="2000-01-01" max="2099-12-31" required></label>
-<label>Prom date<input type="date" id="prom-event" min="2000-01-01" max="2099-12-31" required></label>
+<label>Prom or event date<input type="date" id="prom-event" min="2000-01-01" max="2099-12-31" required></label>
 <label>Days for alterations<input type="number" id="prom-margin" value="7" min="0" max="365" step="1" required aria-describedby="prom-help"></label>
 <label>Stock labels<select id="prom-stock">
 <option value="unknown">I need to check</option><option value="ready">All Ready Stock</option><option value="mixed">Includes a preorder</option>
 </select></label>
-<p id="prom-help">Set the number of calendar days between your first fitting and prom. Dates stay on this device.</p>
+<p id="prom-help">Allow time between your first fitting and the event. Use calendar days. Your dates stay on this device.</p>
+<label class="prom-bank"><input id="prom-bank" type="checkbox" data-calendar="$calendar" aria-describedby="prom-bank-help"><span>Allow for UK bank holidays before dispatch</span></label>
+<p id="prom-bank-help">Optional for 2026–2029. Skips dates listed in any UK region during processing only.</p>
 </div>
 <div id="prom-output" role="status" aria-atomic="true">
 <strong id="prom-verdict"></strong>
 <p id="prom-tip"></p>
 <dl id="prom-dates-list" hidden>
 <div><dt>First fitting</dt><dd id="prom-fitting"></dd></div>
+<div><dt>Aim to order by</dt><dd id="prom-target"></dd></div>
 <div><dt>Est. dispatch</dt><dd id="prom-dispatch"></dd></div>
 <div><dt>Est. arrival</dt><dd id="prom-window"></dd></div>
 </dl>
+<p class="note" id="prom-context" hidden></p>
+<p class="note" id="prom-skip" hidden></p>
 </div>
 </div>
 <p class="note">$method</p>
+<details id="prom-example">
+<summary>When should I order for an April 19 fitting?</summary>
+<p>$target</p>
+<p>$holiday_example</p>
+<p>$holiday_method</p>
+<p class="note"><a href="$uk_calendar">UK bank holidays, 2026–2029 ↗</a> · <a href="$license">$attribution</a></p>
+</details>
 <p>$mixed</p>
 <p>$dress_code</p>
 <div class="rs-links"><a href="$separates">Shop Ouji shirts, trousers and shorts for prom ↗</a><a href="$shadow">Shadow Story shorts in M ↗</a><a href="$contact">Ask about dispatch ↗</a><a href="$shipping">Shipping policy ↗</a><a href="$faq">Delivery FAQ ↗</a></div>

@@ -36,7 +36,15 @@
 .prom-inputs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 16px;align-content:start}
 .prom-inputs label{font-size:16px;font-weight:500;min-width:0}
 .prom-inputs :is(input,select){display:block;min-width:0;width:100%;min-height:46px;font:400 16px Jost,Arial,sans-serif;color:inherit;background:white;border:1px solid var(--muted);border-radius:5px;padding:6px;margin-top:4px}
-#prom-help{font-size:15px;grid-column:1/-1;margin:0;color:var(--muted)}
+#prom-help,#prom-bank-help{font-size:15px;grid-column:1/-1;margin:0;color:var(--muted)}
+#prom-bank-help{margin-top:-8px}
+.prom-inputs .prom-bank{display:flex;align-items:center;gap:10px;grid-column:1/-1;min-height:44px;cursor:pointer}
+.prom-inputs #prom-bank{width:20px;min-height:20px;height:20px;margin:0;flex-shrink:0;accent-color:var(--rose)}
+#prom-example{padding-block:14px;margin:18px 0;border-block:1px solid var(--line);max-width:82ch}
+#prom-example summary{font-size:18px;font-weight:500;cursor:pointer;color:var(--rose)}
+#prom-example p{margin:12px 0 4px}
+#prom-context,#prom-skip{margin:12px 0 0;font-size:15px}
+#prom-target{color:var(--rose)}
 #prom-output{padding:clamp(16px,2vw,26px);background:var(--soft);border-radius:10px}
 #prom-verdict{font:400 clamp(24px,2.3vw,32px)/1.15 Georgia,serif;letter-spacing:-.025em;color:var(--rose)}
 #prom-tip{margin:10px 0 0}

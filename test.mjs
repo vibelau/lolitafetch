@@ -988,7 +988,7 @@ test('two-pair comparison keeps every selector tied to its individual USD offer 
   assert.equal(pair.url,guide.url+'#compare-shorts')
   assert.ok(example.includes(pair.example) && read('ouji/index.md').includes(pair.example))
   assert.ok(read('llms.txt').includes(pair.url) && read('index.html').includes('ouji/#compare-shorts'))
-  assert.equal(guide.reviewed,[shorts.observed,guide.shirts.observed,guide.separates.observed,guide.bow_berets.checked_utc].sort().at(-1))
+  assert.equal(guide.reviewed,[shorts.observed,guide.shirts.observed,guide.separates.observed,guide.bow_berets.checked_utc,guide.ready_stock.prom_planner.checked].sort().at(-1))
   assert.ok(read('sitemap.xml').includes('<loc>'+guide.url+'</loc><lastmod>'+guide.reviewed+'</lastmod>'))
   for (const suffix of ['','#more-room','#hip-96'])assert.ok(example.includes('href="'+pair.chart+suffix+'"'))
   const picks = pair.picks.map(url=>rows.find(r=>r.url===url))
@@ -2814,6 +2814,62 @@ test('the L comparison counts each design once across colours',()=>{
 
 const prom = matchesReady.planProm
 const isoDay = t => new Date(t).toISOString().slice(0,10)
+const ukClosures=JSON.parse(readFileSync('uk-bank-holidays.json','utf8'))
+const ukDates=[...new Set(Object.values(ukClosures.regions).flat())].sort()
+const ukPlan=[ukClosures.from,ukClosures.through,ukDates]
+test('The planner allows three processing days and the full transit window when working backwards',()=>{
+  const result=c=>prom('2027-03-24','2027-04-26','7','ready',c)
+  const plain=result(null), withHolidays=result(ukPlan)
+  const dates=r=>[r.target,r.dispatch,r.first,r.last,r.fit].map(isoDay)
+  assert.deepEqual(dates(plain),['2027-03-24','2027-03-29','2027-04-08','2027-04-19','2027-04-19'])
+  assert.deepEqual(dates(withHolidays),['2027-03-22','2027-03-31','2027-04-12','2027-04-21','2027-04-19'])
+  assert.deepEqual([plain.state,withHolidays.state,plain.spare,withHolidays.spare],['edge','tight',0,-2])
+  assert.deepEqual(withHolidays.skipped.map(isoDay),['2027-03-26','2027-03-29'])
+  const early=prom('2027-03-12','2027-04-02','7','ready',ukPlan)
+  assert.deepEqual(early.skipped.map(isoDay),['2027-03-17'])
+  assert.equal(isoDay(early.first),'2027-03-30')
+  assert.equal(early.spare,-9)
+  const transit=prom('2027-03-18','2027-04-19','0','ready',ukPlan)
+  assert.equal(transit.skipped.length,0)
+  assert.equal(isoDay(transit.first),'2027-04-02')
+  for (const mode of ['mixed','unknown']) assert.deepEqual(prom('2027-03-24','2027-04-26','7',mode,ukPlan),{state:mode})
+})
+test('Only the processing window uses UK holidays, with explicit calendar boundaries',()=>{
+  assert.deepEqual(prom('2026-01-02','2026-01-20','0','ready',ukPlan),{state:'calendar'})
+  assert.deepEqual(prom('2029-12-28','2030-02-01','0','ready',ukPlan),{state:'calendar'})
+  assert.equal(isoDay(prom('2027-12-23','2028-02-01',7,'ready',ukPlan).dispatch),'2027-12-30')
+  assert.equal(isoDay(prom('2026-12-31','2027-02-06',7,'ready',ukPlan).dispatch),'2027-01-07')
+  assert.equal(isoDay(prom('2027-03-24','2027-04-25',0,'ready',ukPlan).target),'2027-03-30')
+})
+test('Every fitting date gives a usable order target, including weekends and regional holidays',()=>{
+  const one=86400000
+  for (const calendar of [null,ukPlan]) {
+    for (let end=Date.parse('2026-02-15'); end<=Date.parse('2029-12-31');end+=one) {
+      const fit=isoDay(end)
+      const r=prom(isoDay(end-35*one),fit,0,'ready',calendar)
+      const fromTarget=prom(isoDay(r.target),fit,0,'ready',calendar)
+      assert.ok(fromTarget.last<=end,fit)
+      if(calendar)assert.ok(!ukDates.includes(isoDay(r.target)))
+      let later=r.target+one
+      while([0,6].includes(new Date(later).getUTCDay()) || (calendar&&ukDates.includes(isoDay(later)))) later+=one
+      assert.ok(prom(isoDay(later),fit,0,'ready',calendar).last>end,fit)
+    }
+  }
+})
+test('The buyer reports link to the same dated calendar and worked example in each format',()=>{
+  const read=file=>readFileSync('docs/'+file,'utf8')
+  const facts=JSON.parse(read('lolitafetch.json'))
+  const plan=facts.ouji_guide.ready_stock.prom_planner
+  assert.equal(ukDates.length,53)
+  assert.deepEqual(plan.calendar.processing_exclusions,ukDates)
+  assert.equal(plan.calendar.source,'https://www.gov.uk/bank-holidays.json')
+  assert.ok(Object.values(facts.review_sample.delivery_reports.links).includes(plan.url))
+  for(const name of ['reviews/index.html','reviews/index.md','llms-full.txt']) assert.ok(read(name).includes(plan.url))
+  for(const name of ['ouji/index.html','ouji/index.md','llms-full.txt']) {
+    for(const t of [plan.order_target,plan.holiday_example,plan.holiday_method,plan.calendar.calendar,plan.calendar.license,plan.calendar.attribution])
+      assert.ok(read(name).includes(t),name+' missing '+t)
+  }
+})
 test('US prom dates skip the order day and weekends, keeping dispatch separate from transit',()=>{
   for (const [order,event,dispatch,first,last,fit,days,state] of [
     ['2027-03-12','2027-04-02','2027-03-17','2027-03-29','2027-04-07','2027-03-26',10,'short'],

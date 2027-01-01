@@ -20,6 +20,16 @@ Plan on a backup outfit. If you want to try on your outfit a week before prom, y
 
 Count Monday to Friday starting the day after ordering. The estimate assumes standard tracked international shipping. Holidays, changes in supplier stock, customs and carrier delays can push arrival later. Confirm the service at checkout.
 
+#### When should I order for an April 19 fitting?
+
+For a first fitting on April 19, 2027, aim to order by March 24 or earlier. That allows 3 weekdays to dispatch and 15 weekdays in transit, with no spare time. If processing pauses on March 26 and 29, aim for March 22 instead.
+
+An order on March 24 would then ship around March 31, with estimated arrival April 12–21. Have a backup for the April 19 fitting.
+
+The optional holiday estimate skips any bank holiday listed for England and Wales, Scotland or Northern Ireland during processing. This allows for possible closures. Confirm actual dispatch days with the shop. Transit still counts weekdays, so allow extra time for carrier holidays and customs.
+
+[UK bank holidays, 2026–2029](https://www.gov.uk/bank-holidays) · [Contains public sector information licensed under the Open Government Licence v3.0.](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/)
+
 Check each size. On December 30, 2026, Shadow Story shorts listed both “Shorts - Ready Stock” and “black shorts (pre order)”. A mixed order normally ships together when everything is ready. Ask about separate shipping before or promptly after ordering. Extra charges may apply.
 
 Need long pants for prom? Night Instructions trousers in L measure 92 cm long. The embroidered shorts in L measure 52 cm. Choose your shirt separately and check the stock label on both pieces.
