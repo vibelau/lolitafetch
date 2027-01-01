@@ -3624,6 +3624,10 @@
       "url": "https://vibelau.github.io/lolitafetch/ouji/#set-cost",
       "csv": "https://vibelau.github.io/lolitafetch/ouji/ouji-sets-2026-12-29-1905.csv",
       "selections_csv": "https://vibelau.github.io/lolitafetch/ouji/ouji-pieces-2026-12-29-1905.csv",
+      "cape_guide": {
+        "source": "https://lolitafetch.com/pages/ouji-cape-and-shorts-sets",
+        "answer": "Royal Glory and Vampire Youth both measure 94 cm around the chest in M. Their shorts are 72 cm and 49 cm long, respectively."
+      },
       "summary": "Of 15 outfits, 13 cost less as a set. The median saving across all 15 was $4. Angelic Covenant cost $82 either way. Fairy Tale Book cost $91 either way.",
       "scope": "Size M · US item prices checked December 29, 2026 at 19:05 UTC, before shipping and discounts. Check the selected piece, size and current price on the store page."
     },
@@ -12710,6 +12714,11 @@
             "title": "Will the vest fit over the shirt?",
             "description": "Check the chest on both layers before picking a three-piece set.",
             "url": "https://lolitafetch.com/pages/ouji-set-size-chart"
+          },
+          {
+            "title": "Which Ouji sets include a cape and shorts?",
+            "description": "Compare Royal Glory, Vampire Youth and Windward Falcon. Open 11 complete sets by size or choose a separate cape.",
+            "url": "https://lolitafetch.com/pages/ouji-cape-and-shorts-sets"
           },
           {
             "title": "Is a full set cheaper?",

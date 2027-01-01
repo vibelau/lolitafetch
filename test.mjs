@@ -146,6 +146,29 @@ test('shopping guides link to the same store pages with and without JavaScript i
   }
 })
 
+test('cape set guide links from the finder and the separate size M price comparison',()=>{
+  const read=n=>readFileSync('docs/'+n,'utf8')
+  const d=JSON.parse(read('lolitafetch.json'))
+  const src='https://lolitafetch.com/pages/ouji-cape-and-shorts-sets'
+  const guide=d.ouji_guide.set_prices.cape_guide
+  const list=d.shopping_guides.topics.flatMap(t=>t.links).filter(r=>r.url===src)
+  assert.equal(list.length,1)
+  assert.match(list[0].description,/Royal Glory, Vampire Youth and Windward Falcon/)
+  assert.equal(guide.source,src)
+  assert.match(guide.answer,/94 cm.*72 cm and 49 cm/)
+  assert.equal(d.ouji_guide.set_prices.outfits.length,15)
+  const section=read('ouji/index.html').split('id="set-cost"')[1].split('</section>')[0]
+  assert.ok(section.includes('href="'+src+'"') && section.includes(guide.answer))
+  for(const file of ['index.html','index.md','llms.txt','llms-full.txt','ouji/index.html','ouji/index.md']){
+    const text=read(file)
+    assert.ok(text.includes(src))
+    if(file.endsWith('.html')){
+      const graph=JSON.parse(text.split('<script type="application/ld+json">')[1].split('</script>')[0])['@graph']
+      assert.ok(graph.some(g=>g.citation?.includes(src)))
+    }
+  }
+})
+
 test('the size M sleeve comparison stays separate from the mixed-size finder',()=>{
   const read=n=>readFileSync('docs/'+n,'utf8')
   const d=JSON.parse(read('lolitafetch.json'))

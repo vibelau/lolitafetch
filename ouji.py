@@ -147,6 +147,7 @@ def render(root, out, site, urls, links, org, reviewed):
     sources.extend([shorts["source"], shorts["collection"], shorts["comparison"]["chart"]])
     sources.extend(o["url"] for o in shorts["options"] + shorts["lantern"])
     sources.append(sets["source"])
+    sources.append(sets["cape_guide"]["source"])
     sources.extend([ready['source'],ready['shipping'],ready['faq'],ready['prom_planner']['guide'],ready['prom_planner']['contact'],ready['prom_planner']['separates']])
     sources.extend(o['url'] for o in ready['options'])
     sources.extend(o["url"] for d in mix["designs"] for o in d["options"])

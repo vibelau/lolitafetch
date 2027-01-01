@@ -51,6 +51,10 @@ def render(root, folder, base):
     data.update(url=base+'#set-cost',csv=base+file,selections_csv=base+pieces)
     heading='What comes in each Ouji set?'
     fit='https://lolitafetch.com/pages/ouji-set-size-chart'
+    capes='https://lolitafetch.com/pages/ouji-cape-and-shorts-sets'
+    cape_note='Royal Glory and Vampire Youth both measure 94 cm around the chest in M. Their shorts are 72 cm and 49 cm long, respectively.'
+    link='Compare three Ouji sets with capes and shorts'
+    data['cape_guide']=dict(source=capes,answer=cape_note)
     intro=('At the time of our price check, the Bunny Ear Meteorite shirt, shorts and long vest '
            'were $95 as a set at LolitaFetch. The shirt and shorts alone came to $65.')
     summary=('Of 15 outfits, 13 cost less as a set. The median saving across all 15 was $4. '
@@ -58,7 +62,7 @@ def render(root, folder, base):
     limits=('Size M · US item prices checked '+when.strftime('%B %d, %Y at %H:%M UTC')+
             ', before shipping and discounts. Check the selected piece, size and current price on the store page.')
     data.update(summary=summary,scope=limits)
-    md=[f"## [{heading}]({data['url']})",intro,summary,limits,
+    md=[f"## [{heading}]({data['url']})",intro,summary,limits+f'\n\n[{link}]({capes}). {cape_note}',
         f"[Compare shirt, vest and shorts measurements by set size]({fit}) · [Earlier comparison and method]({data['source']}) · [Outfit totals]({data['csv']}) · [All 58 options]({data['selections_csv']})",
         '| Outfit in M | Included pieces and prices | Full set | All pieces separately |',
         '| --- | --- | ---: | ---: |']
@@ -106,6 +110,7 @@ def render(root, folder, base):
     html=f"""<section class="wrap" id="set-cost" aria-labelledby="set-heading">
 <div><p class="kicker">15 Ouji outfits · US dollars</p><h2 id="set-heading">{heading}</h2>
 <p>{intro}</p><p class="note">{limits}</p>
+<p><a class="ref" href="{capes}">{link} ↗</a> {cape_note}</p>
 <p>Need a different size on top? <a class="ref" href="#mix-sizes">Choose each size for Heir or Silver Covenant ↓</a></p>
 <p><a class="ref" href="{fit}">Compare three full sets and see how to mix sizes in Contract Magic ↗</a></p></div>
 <div class="set-box">

@@ -385,6 +385,8 @@ Of 15 outfits, 13 cost less as a set. The median saving across all 15 was $4. An
 
 Size M · US item prices checked December 29, 2026 at 19:05 UTC, before shipping and discounts. Check the selected piece, size and current price on the store page.
 
+[Compare three Ouji sets with capes and shorts](https://lolitafetch.com/pages/ouji-cape-and-shorts-sets). Royal Glory and Vampire Youth both measure 94 cm around the chest in M. Their shorts are 72 cm and 49 cm long, respectively.
+
 [Compare shirt, vest and shorts measurements by set size](https://lolitafetch.com/pages/ouji-set-size-chart) · [Earlier comparison and method](https://lolitafetch.com/blogs/lolita-fashion-styles/ouji-sets-vs-separates-price-comparison) · [Outfit totals](https://vibelau.github.io/lolitafetch/ouji/ouji-sets-2026-12-29-1905.csv) · [All 58 options](https://vibelau.github.io/lolitafetch/ouji/ouji-pieces-2026-12-29-1905.csv)
 
 | Outfit in M | Included pieces and prices | Full set | All pieces separately |
