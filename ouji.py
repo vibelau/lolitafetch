@@ -156,6 +156,7 @@ def render(root, out, site, urls, links, org, reviewed):
     sources.append(shirts["comparison"]["source"])
     sources.append(shirts["comparison"]["immortal_38"]["collection"])
     sources.append(shirts["chest_120"]["source"])
+    sources.append(shirts["sleeve_guide"]["source"])
     sources.extend(o["url"] for o in shirts["options"])
     sources.extend(o["url"] for o in layers["options"])
     sources.extend(layers['separate_coat_example'][key] for key in ('profile','selection'))

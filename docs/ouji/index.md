@@ -737,6 +737,8 @@ These 62 options cover 13 designs from four brands. “Men” identifies a separ
 
 The Dawn of Arrival includes a detachable jabot. The white Night & Day Sonata shirt is sold separately from its jabot. Moonnight Return leaves the bow tie out. Confirm the piece and size again if you switch languages or change an option.
 
+Fairy Tale Book and Scarlet Oath in M both measure 38 cm across the shoulders and 94 cm around the chest. The sleeves measure 65 cm on Fairy Tale Book and 80 cm on Scarlet Oath. [Compare eight size M shirts by sleeve length](https://lolitafetch.com/pages/ouji-shirt-sleeve-length)
+
 ### [Which XL shirts measure 120 cm around the chest?](https://vibelau.github.io/lolitafetch/ouji/#shirt-120)
 
 A shirt that measures 60 cm across under the arms has a 120 cm (47.2 in) chest. Dream Void Mirror XL has 48 cm (18.9 in) shoulders and comes with a bow tie. The Crimson contrast shirt and both greens of Limited Flowering Time have 46 cm (18.1 in) shoulders. For a shorter shirt, both greens measure 68 cm in length, 3 cm less than the other two designs.

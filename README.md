@@ -10,6 +10,7 @@
 
 - [Which Ouji shorts are longer?](https://lolitafetch.com/pages/ouji-shorts-size-chart) · Compare seven Princess Chronicles cuts by waist, hip and length.
 - [Compare Ouji shirt measurements](https://lolitafetch.com/pages/ouji-shirt-measurements) · Two shirts with the same shoulder width can differ by 24 cm at the chest.
+- [Compare Ouji shirt sleeve lengths in M](https://lolitafetch.com/pages/ouji-shirt-sleeve-length) · Eight size M shirts have 38 cm shoulders. Fairy Tale Book and Scarlet Oath both measure 94 cm at the chest, but their sleeves differ by 15 cm.
 - [Ouji shirts with a 120 cm chest](https://lolitafetch.com/pages/ouji-shirts-120-cm-chest) · Compare 46 cm and 48 cm shoulders in Dream Void Mirror, Crimson and Limited Flowering Time. Each XL measures 60 cm across the chest and 47.2 inches around.
 - [Princess Chronicles Yan Ye size chart](https://lolitafetch.com/pages/princess-chronicles-yan-ye-shirt-size-chart) · Match the black or white shirt to its cut. XL and 2XL use the men’s chart rows.
 - [Princess Chronicles Black and Blue shirt and vest](https://lolitafetch.com/pages/princess-chronicles-black-and-blue) · Compare the two waist measurements or choose an Ouji brooch by shape.

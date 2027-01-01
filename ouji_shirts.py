@@ -8,6 +8,9 @@ from string import Template
 
 DATE = '2026-12-30'
 WIDE_SOURCE = 'https://lolitafetch.com/pages/ouji-shirts-120-cm-chest'
+SLEEVE_SOURCE = 'https://lolitafetch.com/pages/ouji-shirt-sleeve-length'
+SLEEVE_NOTE = ('Fairy Tale Book and Scarlet Oath in M both measure 38 cm across the shoulders and 94 cm around the chest. '
+               'The sleeves measure 65 cm on Fairy Tale Book and 80 cm on Scarlet Oath.')
 WIDE_TITLE = 'Which XL shirts measure 120 cm around the chest?'
 WIDE_NOTE = ('A shirt that measures 60 cm across under the arms has a 120 cm (47.2 in) chest. '
              'Dream Void Mirror XL has 48 cm (18.9 in) shoulders and comes with a bow tie. '
@@ -101,9 +104,10 @@ def render(root, folder, base, guide):
     pair_data['immortal_38']=shoulder
     data = dict(url=base+'#shirts',observed=DATE,source=guide,csv=base+file,title=TITLE,
                 introduction=INTRO,choosing=HOW,notes=LIMITS,pricing=PRICES,comparison=pair_data,
-                chest_120=group,neckwear=NECK,options=rows)
+                chest_120=group,sleeve_guide=dict(source=SLEEVE_SOURCE,answer=SLEEVE_NOTE),neckwear=NECK,options=rows)
     body = []
     md = [f'## [{TITLE}]({data["url"]})', '', INTRO, '', HOW, '', LIMITS, '', NECK, '',
+          SLEEVE_NOTE+' '+f'[Compare eight size M shirts by sleeve length]({SLEEVE_SOURCE})', '',
           f'### [{WIDE_TITLE}]({group["url"]})','',WIDE_NOTE,'',
           f'[Compare the XL and L sizes]({WIDE_SOURCE})','',
           f"### All {len(rows)} shirt options",'',
@@ -159,6 +163,7 @@ def render(root, folder, base, guide):
         a,b=main_a['cm'][field],main_b['cm'][field]
         default_rows+=f'<tr><th scope="row">{label}</th><td>{a}</td><td>{b}</td><td>{b-a:+g}</td></tr>'
     view = Template((root/'shirts.html').read_text()).substitute(
+        sleeve_source=SLEEVE_SOURCE, sleeve_note=escape(SLEEVE_NOTE),
         wide_title=WIDE_TITLE, wide_note=escape(WIDE_NOTE), wide_source=WIDE_SOURCE,
         wide_a=wide[1]['url'], wide_b=wide[0]['url'], count=len(rows),
         title=TITLE, intro=INTRO, how=HOW, notes=escape(LIMITS), neck=escape(NECK), file=file, guide=guide,

@@ -146,6 +146,30 @@ test('shopping guides link to the same store pages with and without JavaScript i
   }
 })
 
+test('the size M sleeve comparison stays separate from the mixed-size finder',()=>{
+  const read=n=>readFileSync('docs/'+n,'utf8')
+  const d=JSON.parse(read('lolitafetch.json'))
+  const src='https://lolitafetch.com/pages/ouji-shirt-sleeve-length'
+  const links=d.shopping_guides.topics.flatMap(t=>t.links)
+  const q=d.ouji_guide.shirts
+  assert.equal(links.filter(r=>r.url===src).length,1)
+  assert.equal(q.sleeve_guide.source,src)
+  assert.match(q.sleeve_guide.answer,/Fairy Tale Book.*Scarlet Oath.*38 cm.*94 cm.*65 cm.*80 cm/)
+  const options=q.options.filter(r=>r.cm.shoulder===38)
+  assert.equal(options.length,8)
+  assert.deepEqual([...new Set(options.map(r=>r.size))].sort(),['L','M'])
+  assert.deepEqual(options.map(r=>r.cm.bust).sort((a,b)=>a-b),[90,92,94,94,96,100,110,114])
+  for(const file of ['index.html','index.md','llms.txt','llms-full.txt','ouji/index.html','ouji/index.md']){
+    const srcText=read(file)
+    assert.ok(srcText.includes(src),file)
+    if(file.endsWith('.html')){
+      const graph=JSON.parse(srcText.split('<script type="application/ld+json">')[1].split('</script>')[0])['@graph']
+      assert.ok(graph.some(g=>g.citation?.includes(src)))
+      assert.ok(srcText.includes('href="'+src+'"'))
+    }
+  }
+})
+
 test('Qi chart links to dresses with verified sizes and preserves distinct length definitions', () => {
   const read = name => readFileSync('docs/' + name, 'utf8')
   const guide = JSON.parse(read('lolitafetch.json')).qi_dress_sizes

@@ -2052,6 +2052,10 @@
           "https://lolitafetch.com/products/princess-chronicles-limited-flowering-time-ouji-lolita-green-flower-embroidery-short-sleeve-shirt?variant=46761389916321"
         ]
       },
+      "sleeve_guide": {
+        "source": "https://lolitafetch.com/pages/ouji-shirt-sleeve-length",
+        "answer": "Fairy Tale Book and Scarlet Oath in M both measure 38 cm across the shoulders and 94 cm around the chest. The sleeves measure 65 cm on Fairy Tale Book and 80 cm on Scarlet Oath."
+      },
       "neckwear": "The Dawn of Arrival includes a detachable jabot. The white Night & Day Sonata shirt is sold separately from its jabot. Moonnight Return leaves the bow tie out. Confirm the piece and size again if you switch languages or change an option.",
       "options": [
         {
@@ -11585,6 +11589,11 @@
             "title": "Compare Ouji shirt measurements",
             "description": "Two shirts with the same shoulder width can differ by 24 cm at the chest.",
             "url": "https://lolitafetch.com/pages/ouji-shirt-measurements"
+          },
+          {
+            "title": "Compare Ouji shirt sleeve lengths in M",
+            "description": "Eight size M shirts have 38 cm shoulders. Fairy Tale Book and Scarlet Oath both measure 94 cm at the chest, but their sleeves differ by 15 cm.",
+            "url": "https://lolitafetch.com/pages/ouji-shirt-sleeve-length"
           },
           {
             "title": "Ouji shirts with a 120 cm chest",
