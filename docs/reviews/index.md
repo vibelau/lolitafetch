@@ -132,6 +132,87 @@ One rating covers two dresses, separates and accessories. The high-bust chart li
 
 [41 options in CSV](https://vibelau.github.io/lolitafetch/reviews/dress-options-2027-01-01.csv) · Each listing’s rating is repeated for its options. Count each listing only once.
 
+## [What’s behind the average?](https://vibelau.github.io/lolitafetch/reviews/#star-counts)
+
+On 1 January 2027, the 63 listings in our sample had 78 ratings. Only 4 listings had ratings at more than one star level. Product pages highlight five-star reviews. We include all 13 listings that averaged below five.
+
+We used the counts for each star level in the Judge.me data on our product pages. For each listing, we checked the total and weighted average against both Shopify and the product page’s structured data. Variant counts include sold-out options. We excluded Shop totals because reviews can appear on both sites.
+
+Infanta’s Poodle listing has one five-star rating and one four-star rating. That gives 4.5 across ten options, including a headbow. The counts alone cannot tell you which piece either buyer received.
+
+Look up the label and release, then compare a dress you own with the garment chart. Our Poodle directory gives 2010 and Lolibrary lists 2025. Ask which release the shop is selling. For a change of mind, confirm the return address and who pays postage before ordering.
+
+[Poodle size M](https://lolitafetch.com/products/polka-dot-old-school-lolita-dress-poodle-embroidery?variant=48166008881313) · [Compare the release records](https://vibelau.github.io/lolitafetch/#record-poodle_store) · [Return policy](https://lolitafetch.com/policies/refund-policy) · [Check your return dates](https://vibelau.github.io/lolitafetch/#return-dates)
+
+[Download star counts for all 63 listings](https://vibelau.github.io/lolitafetch/reviews/star-counts-2027-01-01.csv)
+
+| Listing | 5 stars | 4 stars | 3 stars | 2 stars | 1 star |
+|---|---:|---:|---:|---:|---:|
+| All sampled ratings | 63 | 11 | 4 | 0 | 0 |
+| [Nocturne Song — Black Dress and Cape Set](https://lolitafetch.com/products/1st-anniversary-nocturne-song-black-dress-cape-set) | 2 | 1 | 1 | 0 | 0 |
+| [NyaNya — Madoka Magica Collaboration — Madoka and Homura Lolita OP Dress](https://lolitafetch.com/products/collaboration-lolita-dress-homura-akemi-madoka-kaname) | 4 | 0 | 0 | 0 | 0 |
+| [Your Princess — Lolita Adjustable Hoop Puffy — Petticoat](https://lolitafetch.com/products/your-princess-lolita-adjustable-hoop-puffy-petticoat-petticoat) | 1 | 2 | 0 | 0 | 0 |
+| [Bear doll — Chocolate Treats — Adjustable Ring with Chocolate Motifs](https://lolitafetch.com/products/bear-doll-chocolate-treats-adjustable-ring-chocolate-motifs) | 2 | 0 | 0 | 0 | 0 |
+| [Galette Bunny — Little Pastry Chef Large Bow JSK](https://lolitafetch.com/products/galette-bunny-little-pastry-chef-jsk-dress-a-large-bow) | 2 | 0 | 0 | 0 | 0 |
+| [Hanguliang — Flower Rain — Chinese Lolita JSK Dress](https://lolitafetch.com/products/lady-han-flower-rain-chinese-jsk-dress) | 2 | 0 | 0 | 0 | 0 |
+| [Infanta — Poodle — Appliqué Puff-Sleeve OP](https://lolitafetch.com/products/polka-dot-old-school-lolita-dress-poodle-embroidery) | 1 | 1 | 0 | 0 | 0 |
+| [Sheep Puff — Layered Chocolate — High-Heel Shoes with Layered Bow Trim](https://lolitafetch.com/products/sheeppuff-layered-chocolate-high-heel-shoes-layered-bow-trim) | 2 | 0 | 0 | 0 | 0 |
+| [Strawberry Chantilly – Plus Size Sweet Lolita OP Dress](https://lolitafetch.com/products/strawberry-chantilly-plus-size-sweet-lolita-op-dress) | 2 | 0 | 0 | 0 | 0 |
+| [Aimee — Ribbon Hymn — Ornate Bow Lolita Heels](https://lolitafetch.com/products/aimee-ribbon-hymn-bow-lolita-heels) | 1 | 1 | 0 | 0 | 0 |
+| [Aurora & Ariel — Daily Volume — 78cm Cotton-Lined Soft Tulle Petticoat](https://lolitafetch.com/products/aa-lolita-soft-tulle-petticoat-78-78cm-329889) | 1 | 0 | 0 | 0 | 0 |
+| [Aurora & Ariel — Short A-Line Petticoat Collection — 13.8 in Lolita Petticoat with five volume levels](https://lolitafetch.com/products/aurora-and-13-8-inch-35-cm-lolita-petticoat-five-puff-levels) | 1 | 0 | 0 | 0 | 0 |
+| [Aurora & Ariel — Short A-Line Petticoat Collection — 35 cm short A-line petticoat with five volume levels and layered](https://lolitafetch.com/products/aurora-35-cm-short-a-line-petticoat-five-volume-levels-layer) | 1 | 0 | 0 | 0 | 0 |
+| [Ballet Bow — JSK Dress with Layered Lace Ruffles and a Train](https://lolitafetch.com/products/doll-balletcore-sweet-lolita-jsk-pastel-corset-style-jsk) | 1 | 0 | 0 | 0 | 0 |
+| [Black and Red Manor — Black Blouse and Red Suspender Skirt Set with Layered Ruffles](https://lolitafetch.com/products/creamy-black-blouse-red-suspender-skirt-set-layered-ruffles) | 0 | 0 | 1 | 0 | 0 |
+| [Bunny Ear Embroidered Ruffle Cotton Slouch Crew Socks — Sweet Lolita Socks](https://lolitafetch.com/products/bunny-ear-embroidered-ruffle-cotton-slouch-crew-socks) | 1 | 0 | 0 | 0 | 0 |
+| [Cat Tart — Pastel Ribbon — Headband with Layered Lace and Ribbon Bows](https://lolitafetch.com/products/cat-tart-pastel-ribbon-headband-layered-lace-ribbon-bows) | 1 | 0 | 0 | 0 | 0 |
+| [Cat Upon Cat — Lantern Sleeve Layer — Long-sleeve Lolita inner top with a lace collar](https://lolitafetch.com/products/cat-upon-cat-long-sleeve-lolita-inner-top-a-lace-collar) | 1 | 0 | 0 | 0 | 0 |
+| [Cat-Ear Cape — Pink Hooded Cape with Cat Ears and White Plush Trim](https://lolitafetch.com/products/creamy-cat-ear-pink-hooded-cape-cat-ears-white-plush-trim) | 1 | 0 | 0 | 0 | 0 |
+| [Choco Mint Froufrou – Plus Size Sweet Lolita JSK Sets](https://lolitafetch.com/products/choco-mint-froufrou-plus-size-sweet-lolita-jsk-sets) | 1 | 0 | 0 | 0 | 0 |
+| [Cream Marshmallow — Cherry Butterfly — Ballet JSK Dress](https://lolitafetch.com/products/cream-marshmallow-cherry-butterfly-ballet-jsk-dress) | 1 | 0 | 0 | 0 | 0 |
+| [DMFS Lolita — Chiffon Off-Shoulder Classic Lolita — Blouse Innerwear](https://lolitafetch.com/products/dmfs-lolita-chiffon-off-shoulder-classic-lolita-blouse-innerwear) | 1 | 0 | 0 | 0 | 0 |
+| [Fantasy Doll — Ribbon Lace-Up — Lace-Trimmed Arm Sleeves with Ribbon Ties](https://lolitafetch.com/products/fantasy-doll-ribbon-lace-trimmed-arm-sleeves-ribbon-ties) | 0 | 1 | 0 | 0 | 0 |
+| [Galette Bunny — Pearl Ribbon Hime Long-Sleeve Lace Blouse](https://lolitafetch.com/products/galette-bunny-pearl-long-sleeve-blouse-lace-ribbon-details) | 1 | 0 | 0 | 0 | 0 |
+| [Handmade — Mini Polka Dot Bow — Clip, Brooch or Craft Accent](https://lolitafetch.com/products/handmade-mini-polka-dot-bow-clip-brooch-or-craft-accent) | 1 | 0 | 0 | 0 | 0 |
+| [Hanguliang — Cross Heart Knot — Sweet Lolita JSK Dress](https://lolitafetch.com/products/lady-han-cross-heart-knot-sweet-jsk-dress) | 1 | 0 | 0 | 0 | 0 |
+| [Hanguliang — Sweet Bunny Bear — Sweet Lolita JSK Dress](https://lolitafetch.com/products/lady-han-sweet-bunny-bear-sweet-cute-jsk-dress) | 1 | 0 | 0 | 0 | 0 |
+| [Independent Brand — Bridal Lace Ruffle — Long-handle parasol with layered ruffle trim](https://lolitafetch.com/products/independent-brand-long-handle-parasol-layered-ruffle-trim) | 1 | 0 | 0 | 0 | 0 |
+| [Independent Brand — Gummy Girl Bow Hair Accessory — Headwear](https://lolitafetch.com/products/gummy-girl-bow-hair-accessory-headwear) | 1 | 0 | 0 | 0 | 0 |
+| [Independent Brand — Lace Bow Maid Headband — Headwear](https://lolitafetch.com/products/lace-bow-maid-headband-headwear) | 1 | 0 | 0 | 0 | 0 |
+| [Independent Brand — Lace Parasol Collection — Ruffled Lace Parasol with Decorative Handle](https://lolitafetch.com/products/independent-brand-ruffled-lace-parasol-decorative-handle) | 1 | 0 | 0 | 0 | 0 |
+| [Independent Brand — Magic Angel — Lace Headband](https://lolitafetch.com/products/doll-magic-angel-lace-headband) | 1 | 0 | 0 | 0 | 0 |
+| [Infanta — Macaron Dolly House — Pastel Puff-Sleeve OP](https://lolitafetch.com/products/sweet-lolita-op-printed-dress-side-zipper) | 1 | 0 | 0 | 0 | 0 |
+| [Jia You Mao Jiang — Ruffled Hem — Blouse with Puff Sleeves](https://lolitafetch.com/products/jia-you-mao-jiang-ruffled-hem-blouse-puff-sleeves) | 1 | 0 | 0 | 0 | 0 |
+| [Kitten Toast — Pink Lace — Cat-Heel Bow Shoes](https://lolitafetch.com/products/kitten-toast-pink-lace-cat-heel-bow-shoes) | 1 | 0 | 0 | 0 | 0 |
+| [Kunkun Fish — Hazelnut Curls — twin-tail full wig](https://lolitafetch.com/products/kunkun-fish-hazelnut-curls-twin-tail-full-wig-292321) | 1 | 0 | 0 | 0 | 0 |
+| [Letters from Unknown Star — Sunflower Diary — Pastoral Lolita OP Dress](https://lolitafetch.com/products/letters-from-unknown-star-sunflower-diary-pastoral-lolita-op-dress) | 1 | 0 | 0 | 0 | 0 |
+| [Manyiluo — Daily Lolita — Fishbone Bustle Petticoat with an adjustable waist](https://lolitafetch.com/products/manyiluo-adjustable-fishbone-bustle-petticoat-a-pleated-skir) | 0 | 1 | 0 | 0 | 0 |
+| [MILK — Chocolate Bunny Series — Bunny Ear Headband with Ribbon Bow Details](https://lolitafetch.com/products/milk-chocolate-bunny-bunny-ear-headband-ribbon-bow-details) | 1 | 0 | 0 | 0 | 0 |
+| [Miss Point — Tulip — Classic Lolita OP Dress Short Sleeve Dress Multicolors](https://lolitafetch.com/products/classic-lolita-op-dress-short-sleeve-dress-multicolors) | 1 | 0 | 0 | 0 | 0 |
+| [MODO — Prayer Poem — Triple-Strap Mary Jane Lolita Shoes](https://lolitafetch.com/products/modo-prayer-poem-triple-strap-mary-jane-lolita-shoes) | 0 | 1 | 0 | 0 | 0 |
+| [Motadalu — Magic Petticoat — Lolita Hoop Petticoat with a three-layer flounce hem](https://lolitafetch.com/products/motadalu-adjustable-lolita-hoop-petticoat-three-layer-flounc) | 0 | 0 | 1 | 0 | 0 |
+| [Ocelot — Dark Bat Motion — Gothic Lolita JSK Black Red Goth Jumper Dress](https://lolitafetch.com/products/ocelot-dark-bat-motion-gothic-lolita-jsk-black-red-goth-jumper-dress) | 1 | 0 | 0 | 0 | 0 |
+| [Princess Chronicles — Fancy Trick — Ouji Lolita Long Sleeve Shirt Vintage Shorts Suit](https://lolitafetch.com/products/ouji-lolita-long-sleeve-shirt-vintage-shorts-suit) | 1 | 0 | 0 | 0 | 0 |
+| [Qianmu — Caramel Cocoa — Sweet Lolita JSK Plaid Design Autumn and Winter Dress](https://lolitafetch.com/products/qianmu-caramel-cocoa-sweet-lolita-jsk-plaid-design-autumn-and-winter-dress) | 1 | 0 | 0 | 0 | 0 |
+| [Qianmu — Paris Souvenir — Classic Lolita Corset JSK Dress with 3D Rose Decor](https://lolitafetch.com/products/qianmu-paris-souvenir-classic-lolita-corset-jsk-dress-with-3d-rose-decor) | 1 | 0 | 0 | 0 | 0 |
+| [RojiRoji — Gentle Bow Lace — Cotton Socks with Lace Trim in Three Lengths](https://lolitafetch.com/products/roji-roji-gentle-bow-cotton-socks-lace-trim-in-three-lengths) | 1 | 0 | 0 | 0 | 0 |
+| [Sheep Puff — Elegant Bow — Mid-Heel Lolita Shoes with a Buckled Mary Jane Strap](https://lolitafetch.com/products/sheeppuff-mid-heel-lolita-shoes-a-buckled-mary-jane-strap) | 0 | 0 | 1 | 0 | 0 |
+| [Sheep Puff — Witch Key — Lolita Heels with Pearl-Trimmed Straps](https://lolitafetch.com/products/sheeppuff-witch-key-lolita-heels-pearl-trimmed-straps) | 1 | 0 | 0 | 0 | 0 |
+| [Sweet Dreams Baa-Baa — Chocolate Cat — Sweet Lolita JSK Dress](https://lolitafetch.com/products/chocolate-cat-sweet-lolita-jsk-original-design-dress) | 1 | 0 | 0 | 0 | 0 |
+| [Vintage Sweet — Blue Tiered Lace Lolita OP Dress with Train](https://lolitafetch.com/products/creamy-vintage-sweet-blue-tiered-lace-one-piece-dress) | 1 | 0 | 0 | 0 | 0 |
+| [WAGUIR — Gothic Cross — Socks & Legwear with Layered Lace Ruffles](https://lolitafetch.com/products/sock-noble-gothic-cross-socks-legwear-layered-lace-ruffles) | 1 | 0 | 0 | 0 | 0 |
+| [WAGUIR — Lace Bow — White or Black Mid-Calf or Long Socks with Lace Bow Trim](https://lolitafetch.com/products/sock-white-or-black-mid-calf-or-long-socks-lace-bow-trim) | 1 | 0 | 0 | 0 | 0 |
+| [WAGUIR — Small Bow — White Lace Sleeve Cuffs with Small Bows](https://lolitafetch.com/products/sock-noble-small-bow-white-lace-sleeve-cuffs-small-bows) | 0 | 1 | 0 | 0 | 0 |
+| [White Lace Hime Sleeve Lolita Blouse](https://lolitafetch.com/products/white-lace-hime-sleeve-lolita-blouse) | 0 | 1 | 0 | 0 | 0 |
+| [Wisteria Bride — Purple High-Low Jumper Skirt Dress with Ribbon Lacing](https://lolitafetch.com/products/creamy-purple-high-low-jumper-skirt-dress-ribbon-lacing) | 1 | 0 | 0 | 0 | 0 |
+| [With PUJI — Snow Night Serenade — Fluffy Plaid Kawaii Lolita JSK, Reversible Cape](https://lolitafetch.com/products/fluffy-plaid-kawaii-lolita-jsk-reversible-cape) | 1 | 0 | 0 | 0 | 0 |
+| [Woodland Fawn Floral Hanfu-Lolita Dress and Separates](https://lolitafetch.com/products/woodland-fawn-floral-hanfu-lolita-dress-and-separates) | 1 | 0 | 0 | 0 | 0 |
+| [Xiaogui — Elegant Lolita Handbag Ivory Tea — Party Lolita Bag](https://lolitafetch.com/products/elegant-lolita-handbag-ivory-tea-party-lolita-bag) | 1 | 0 | 0 | 0 | 0 |
+| [Yidhra — 120D Daily Lolita Velvet Spring — Leggings, Solid Color Socks](https://lolitafetch.com/products/yidhra120d-daily-lolita-solid-color-velvet-spring-leggings) | 1 | 0 | 0 | 0 | 0 |
+| [Yueele — Botanical Tea Garden — Plus-Size Lolita Outfit Set](https://lolitafetch.com/products/yueele-botanical-tea-garden-plus-size-lolita-outfit-set-8725302804641) | 1 | 0 | 0 | 0 | 0 |
+| [Yueele — Navy Rose Winter — Plus-Size Sweet Lolita OP Dress](https://lolitafetch.com/products/yueele-navy-rose-winter-plus-size-sweet-lolita-op-dress-8725303034017) | 0 | 1 | 0 | 0 | 0 |
+| [Yueele — Pink Summer — Plus-Size Lolita Outfit Set](https://lolitafetch.com/products/yueele-pink-summer-plus-size-lolita-outfit-set-8725301100705) | 1 | 0 | 0 | 0 | 0 |
+
 ## Why can Shop show a different rating?
 
 Checked December 30, 2026. For Nocturne Song, our 4.25 rounds to the 4.3 shown on Shop. Both list four ratings. For the Chocolate Treats ring, we counted two ratings and Shop showed five. Shop can include reviews from partner apps, so adding the counts could count the same review twice.

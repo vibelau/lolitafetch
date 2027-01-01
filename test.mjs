@@ -289,6 +289,49 @@ test('a rating URL can point to a specific dress, a headbow or no reliable selec
   for (const s of ['','?variant=0','?variant=-5','?variant=5&variant=6','?variant=bad','?variant=5&variant='])assert.equal(parse(s),undefined)
 })
 
+test('January rating counts reproduce all 63 averages without assigning reviews to sizes',()=>{
+  const read=n=>readFileSync('docs/'+n,'utf8')
+  const {review_sample:sample}=JSON.parse(read('lolitafetch.json'))
+  const {stars_by_product:bins,totals,date_utc,csv,url,links,mixed_listings}=sample.star_counts
+  assert.equal(url,sample.url+'#star-counts')
+  assert.equal(date_utc,'2027-01-01')
+  assert.equal(Object.keys(bins).length,63)
+  assert.deepEqual(totals,{1:0,2:0,3:4,4:11,5:63})
+  assert.equal(mixed_listings,4)
+  const levels=['5','4','3','2','1']
+  const html=read('reviews/index.html')
+  const md=read('reviews/index.md')
+  const rows=read('reviews/'+csv.split('/').pop()).trimEnd().split('\n')
+  assert.equal(rows.length,64)
+  const schema=JSON.parse(html.split('application/ld+json">')[1].split('</script>')[0])
+  assert.equal(schema.hasPart.distribution.contentUrl,csv)
+  assert.equal(schema.hasPart.temporalCoverage,date_utc)
+  assert.equal(schema.hasPart.url,url)
+  assert.ok(html.includes('id="star-counts"') && read('index.html').includes('href="reviews/#star-counts"'))
+  for(const dest of Object.values(links))assert.ok(md.includes(dest)&&html.includes('href="'+dest+'"'))
+  for(const f of ['reviews/index.md','index.md','llms.txt','llms-full.txt'])assert.ok(read(f).includes(url)&&read(f).includes(csv))
+  const filtered=[0,0,0,0,0]
+  for(const [i,r] of sample.listings.entries()) {
+    const current=sample.follow_up.listings[r.product]
+    const values=levels.map(k=>bins[r.product][k])
+    assert.ok(values.every(x=>Number.isInteger(x)&&x>=0))
+    assert.equal(current.count,values.reduce((a,b)=>a+b,0))
+    assert.equal(current.score,Number((values.reduce((a,n,j)=>a+n*(5-j),0)/current.count).toFixed(2)))
+    assert.ok(rows[i+1].endsWith(','+[...values,current.count,current.score.toFixed(2),r.url].join(',')))
+    assert.ok(md.includes(']('+r.url+') | '+values.join(' | ')+' |'))
+    const line=html.split('id="item-'+r.url.split('/').pop()+'"')[1].split('</tr>')[0]
+    const codes=line.match(/data-levels="([1-5]+)"/)[1]
+    assert.equal(codes,levels.filter(k=>bins[r.product][k]>0).join(''))
+    for(const [j,k] of levels.entries()){
+      assert.equal(reviewSearch.matchesReview({...r,levels:codes}, {words:[]},'','','',k),values[j]>0)
+      if(values[j])filtered[j]++
+    }
+  }
+  assert.deepEqual(filtered,[54,10,4,0,0])
+  for(const k of ['0','6','34','*'])assert.equal(reviewSearch.matchesReview({levels:'543'},{words:[]},'','','',k),false)
+  assert.deepEqual(bins['8787289211041'],{'1':0,'2':0,'3':1,'4':1,'5':2})
+})
+
 test('rating follow-up covers the same 63 products, with a separate dated comparison',()=>{
   const read=k=>readFileSync('docs/'+k,'utf8')
   const {listings,follow_up:later}=JSON.parse(read('lolitafetch.json')).review_sample

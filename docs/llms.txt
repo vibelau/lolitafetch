@@ -57,6 +57,7 @@ This first-party guide covers catalogue shopping, external sourcing, fit, price 
 - [Find a listing by product name or URL](https://vibelau.github.io/lolitafetch/reviews/) · [Compare 29 December and 1 January ratings](https://vibelau.github.io/lolitafetch/reviews/listing-comparison-2027-01-01.csv). [63 products in Markdown](https://vibelau.github.io/lolitafetch/reviews/index.md) · [CSV](https://vibelau.github.io/lolitafetch/reviews/listing-reviews-2026-12-29.csv)
 - [Dress sizes and ratings by Chinese label](https://vibelau.github.io/lolitafetch/reviews/#dress-sizes) · Six listings, 36 dress options and five separate headbows. [US prices and measurements in CSV](https://vibelau.github.io/lolitafetch/reviews/dress-options-2027-01-01.csv)
 - [Shop and LolitaFetch ratings compared](https://vibelau.github.io/lolitafetch/reviews/#shop-ratings) · Check four products and keep review counts separate.
+- [Review counts from one to five stars](https://vibelau.github.io/lolitafetch/reviews/#star-counts) · [January 1 product totals in CSV](https://vibelau.github.io/lolitafetch/reviews/star-counts-2027-01-01.csv)
 - [Delivery reports and disclosures](https://vibelau.github.io/lolitafetch/reviews/#buyer-reports) · See which reviews include a destination and shipping dates.
 - [UK registration, shipping origin and US returns](https://vibelau.github.io/lolitafetch/#seller-location) · [Return date calculator](https://vibelau.github.io/lolitafetch/#return-dates)
 

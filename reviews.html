@@ -29,14 +29,14 @@
       <p>$lead</p>
       <nav aria-label="Review sections">
         <a class="ref" href="#dress-sizes">Compare dress sizes and ratings ↓</a>
-        <a class="ref" href="#lookup">Check a listing ↓</a>
+        <a class="ref" href="#star-counts">Check ratings by product ↓</a>
         <a class="ref" href="#buyer-reports">Read delivery reports ↓</a>
       </nav>
     </div>
     <aside aria-labelledby="example">
       <h2 id="example">Nocturne Song</h2>
       <dl><div><dt>Average</dt><dd>4.25<small> / 5</small></dd></div><div><dt>Reviews</dt><dd>4</dd></div><div><dt>Variants</dt><dd>12</dd></div></dl>
-      <p>The dress, cape and set share one score. A comment about the cape’s length tells you little about the dress.</p>
+      <p>The dress, cape and set share four ratings. Two are five stars, one is four stars and one is three stars.</p>
       <a class="ref" href="$review_piece">Compare the pieces ↗</a>
     </aside>
   </div></section>
@@ -56,17 +56,21 @@ $examples
   <section id="lookup" class="wrap" aria-labelledby="lookup-title">
     <h2 id="lookup-title">Ratings by product</h2>
     <p id="recheck">$update <a class="ref" href="$changed">Ribbon Hymn heels ↗</a></p>
-    <div id="downloads"><a class="ref" href="$comparison_file" download>Compare both dates in CSV ↓</a><a class="ref" href="$file" download>29 Dec 2026 CSV ↓</a></div>
-    <p>Product pages highlight five-star reviews. This table includes all 13 listings in our sample that averaged below five. Variant counts include sold-out options. <a class="ref" href="#method">How we checked ↓</a></p>
+    $stars
+    <details class="dress-method"><summary>Download the rating tables (CSV)</summary>
+      <div id="downloads"><a class="ref" href="$stars_csv" download>1 Jan star counts ↓</a><a class="ref" href="$comparison_file" download>Compare both dates ↓</a><a class="ref" href="$file" download>29 Dec 2026 ratings ↓</a></div>
+    </details>
     <div id="filters" role="search" aria-label="Filter product ratings" hidden>
       <label id="date-switch">Ratings on<select id="observed"><option value="latest">1 January 2027</option><option value="original">29 December 2026</option></select></label>
       <label>Name, LolitaFetch or Shop product link<input type="search" id="query" placeholder="Try Poodle, 贵宾犬 or a link" autocomplete="off" spellcheck="false" aria-describedby="privacy"></label>
+      <label id="star-field">Has a rating of<select id="star"><option value="">Any level</option><option value="5">5 stars</option><option value="4">4 stars</option><option value="3">3 stars</option><option value="2">2 stars</option><option value="1">1 star</option></select></label>
       <label>Reviews<select id="count"><option value="">Any count</option><option value="one">One review</option><option value="multiple">Two or more</option></select></label>
       <label>Average<select id="score"><option value="">Any score</option><option value="below">Below five</option><option value="five">Five</option></select></label>
       <label>Variants<select id="variants"><option value="">Any count</option><option value="one">One</option><option value="multiple">Two or more</option></select></label>
       <button id="reset" type="button">Clear</button>
       <small id="privacy">Your search stays in this browser. We match Shop product IDs to the LolitaFetch sample. Scores cover every option on the listing.</small>
     </div>
+    <noscript><p>The average and review columns show 29 December 2026. The star counts beneath each title are from 1 January 2027. See the January CSV above for matching averages.</p></noscript>
     <p id="total" role="status" aria-atomic="true">63 listings · December 29, 2026</p>
     <a id="dress-jump" class="ref" href="#dress-sizes" hidden>Compare this label’s dress sizes ↑</a>
     <a id="comparison" class="ref" hidden></a>

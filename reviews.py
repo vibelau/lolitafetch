@@ -4,7 +4,7 @@ from hashlib import sha256
 from string import Template
 from urllib.parse import urlsplit
 import csv, json, re
-import rated_dresses
+import rated_dresses, star_counts
 
 DATE = '2026-12-29'  # public report date and UTC date of the follow-up check
 CHECKED = '2026-12-30'
@@ -24,7 +24,7 @@ DISPLAY = ('On December 30 we checked all 63 English product pages again. All 50
            'leave out feedback you can read on Shop.')
 TITLE = 'LolitaFetch product reviews by listing and variant count'
 SUMMARY = ('Compare ratings and variant counts for 63 LolitaFetch products. '
-           'Read what buyers reported about delivery, tracking and the items they received.')
+           'See counts from one to five stars and check which buyers reported delivery dates.')
 LEAD = ('We checked the same 63 listings on 29 December 2026 and 1 January 2027. '
         'The number with just one review fell from 54 to 53. Check which size or piece the buyer received before judging the fit.')
 METHOD = ('We matched the 63 links in our December 29, 2026 ratings table to the same products in Shopify. '
@@ -98,6 +98,9 @@ def render(root, out, site, shop, org, logo, urls):
     assert sum(float(r['score']) < 5 for r in rows) == 13
     assert rows[0]['title'].startswith('Nocturne Song') and (rows[0]['score'], rows[0]['count'], rows[0]['variants']) == ('4.25', 4, 12)
     refs = {k:urls[k] for k in ['product_ratings','review_piece','rating_rewards','shop_metrics','store_feedback','shop_reviews']}
+    for row in rows:
+        row['product']=ids[row['url'].split('/')[-1]]
+    stars,stars_html,stars_md=star_counts.build(root,target,site,urls,rows,latest,RECHECK)
     html, md = [], []
     with (target / file).open('w', encoding='utf-8', newline='') as stream:
         writer = csv.writer(stream, lineterminator='\n')
@@ -105,7 +108,7 @@ def render(root, out, site, shop, org, logo, urls):
         for r in rows:
             title, link, score, n, variants = (r[k] for k in ('title','url','score','count','variants'))
             handle = urlsplit(link).path.split('/')[-1]
-            r['product'] = ids[handle]
+            split=star_counts.row_html(stars['stars_by_product'][r['product']])
             now=latest[r['product']]
             assert now['variants']==variants and 1<=now['score']<=5 and now['count']>=1
             assert re.fullmatch('[a-z0-9-]+', handle) and link == shop + '/products/' + handle
@@ -114,7 +117,7 @@ def render(root, out, site, shop, org, logo, urls):
             assert all(s and s.lstrip()[0] not in '=+-@' for s in (title, dims))
             writer.writerow([DATE,title,score,n,variants,dims,link])
             html.append(f'<tr id="item-{handle}" data-product="{r["product"]}" data-score="{now["score"]}" data-count="{now["count"]}"><th scope="row"><a href="{link}" class="ref">{escape(title)}</a>'
-                        f'<small>{escape(dims)}</small></th><td>{score}</td><td>{n}</td><td>{variants}</td></tr>')
+                        f'<small>{escape(dims)}</small>{split}</th><td>{score}</td><td>{n}</td><td>{variants}</td></tr>')
             md.append(f'| [{title}]({link}) | {score} | {n} | {variants} | {dims} |')
     by_id = {r['product']:r for r in rows}
     assert set(latest)==set(by_id)
@@ -158,9 +161,15 @@ def render(root, out, site, shop, org, logo, urls):
                 csv=url+file, markdown=url+'index.md', sources=refs, listings=rows, delivery_reports=reports,follow_up=follow)
     dresses,dress_html,dress_md=rated_dresses.build(root,target,site,by_id,latest)
     data["dress_options"]=dresses
+    data["star_counts"]=stars
     schema = {'@context':'https://schema.org','@type':'Dataset','@id':url+'#data','url':url,
               'name':TITLE,'description':LEAD+' '+METHOD,'inLanguage':'en','creator':org,
-              'dateModified':DATE,'temporalCoverage':DATE,'isPartOf':{'@id':site+'#page'},
+              'dateModified':RECHECK,'temporalCoverage':DATE,
+              'hasPart':{'@type':'Dataset','@id':stars['url'],'url':stars['url'],
+                         'name':'LolitaFetch review counts by star level','creator':org,
+                         'description':stars['answer']+' '+stars['method'],'temporalCoverage':RECHECK,
+                         'variableMeasured':['Count of ratings at each level from one to five stars'],
+                         'distribution':{'@type':'DataDownload','encodingFormat':'text/csv','contentUrl':stars['csv']}},'isPartOf':{'@id':site+'#page'},
               'variableMeasured':['Average rating out of 5','Review count','Listing variant count'],
               'citation':refs['product_ratings'],
               'distribution':{'@type':'DataDownload','encodingFormat':'text/csv','contentUrl':url+file}}
@@ -184,6 +193,8 @@ Any honest Judge.me rating can qualify for the thank-you-card offer after verifi
 
 {dress_md}
 
+{stars_md}
+
 ## Why can Shop show a different rating?
 
 Checked December 30, 2026. {EXPLANATION}
@@ -205,7 +216,7 @@ Checked December 30, 2026. {EXPLANATION}
     markup = Template((root/'reviews.html').read_text()).substitute(
         title=TITLE, summary=SUMMARY, lead=LEAD, method=METHOD, url=url, logo=escape(logo), file=file,
         rows='\n'.join(html), examples='\n'.join(shop_html), explanation=EXPLANATION, reading=READING,
-        reports=reports_html, dresses=dress_html, comparison_file=comparison_file,update=UPDATE,changed=changed['url'],
+        reports=reports_html, dresses=dress_html, stars=stars_html, stars_csv=stars["csv"], comparison_file=comparison_file,update=UPDATE,changed=changed['url'],
         script=sha256((target/'filter.js').read_bytes()).hexdigest()[:12],style=sha256((target/'reviews.css').read_bytes()).hexdigest()[:12],
         display_note=DISPLAY, schema=json.dumps(schema,ensure_ascii=False), **refs)
     (target / 'index.html').write_text(markup)

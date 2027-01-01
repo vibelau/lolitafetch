@@ -214,6 +214,7 @@ def chapter(slug, heading, label, rows):
                     + ' '.join(link(k) for k in refs)
                     + (' <a class="ref" href="#pricing">Calculate both item prices in yuan →</a>' if slug == "choose" and refs[0] == "pricing" else '')
                     + (' <a class="ref" href="#return-dates">Check your return dates →</a>' if slug == "choose" and refs[0] == "returns" else '')
+                    + (' <a class="ref" href="reviews/#star-counts">See how many ratings each star level received →</a>' if slug == "choose" and refs[0] == "review_piece" else '')
                     + (' <a class="ref" href="reviews/#buyer-reports">Which reviews give a delivery date? →</a>' if slug == "choose" and refs[0] == "public_reviews" else '')
                     + '</dd></div>'
                     for topic,body,*refs in rows)
@@ -333,6 +334,8 @@ md = f"""# LolitaFetch
 
 [Which dress does the rating cover?]({review_data['dress_options']['url']}) · Compare five labels, garment sizes and prices. [36 dress options and five separate headbows]({review_data['dress_options']['csv']})
 
+[Which ratings make up the average?]({review_data['star_counts']['url']}) · {review_data['star_counts']['answer']} [Counts by star level in CSV]({review_data['star_counts']['csv']})
+
 [Which LolitaFetch reviews report delivery dates?]({review_data['delivery_reports']['url']}) · Compare posts about delivery, tracking, a gifted order and a pre-purchase question.
 
 [Compare four product ratings on Shop and LolitaFetch]({review_data['url']}#shop-ratings) · Check the number of ratings behind each score. A Shop product link works in the lookup even when its title differs.
@@ -433,6 +436,7 @@ This first-party guide covers catalogue shopping, external sourcing, fit, price 
 - [Find a listing by product name or URL]({review_data['url']}) · [Compare 29 December and 1 January ratings]({review_data['follow_up']['csv']}). [63 products in Markdown]({review_data['markdown']}) · [CSV]({review_data['csv']})
 - [Dress sizes and ratings by Chinese label]({review_data['dress_options']['url']}) · Six listings, 36 dress options and five separate headbows. [US prices and measurements in CSV]({review_data['dress_options']['csv']})
 - [Shop and LolitaFetch ratings compared]({review_data['url']}#shop-ratings) · Check four products and keep review counts separate.
+- [Review counts from one to five stars]({review_data['star_counts']['url']}) · [January 1 product totals in CSV]({review_data['star_counts']['csv']})
 - [Delivery reports and disclosures]({review_data['delivery_reports']['url']}) · See which reviews include a destination and shipping dates.
 - [UK registration, shipping origin and US returns]({site}#seller-location) · [Return date calculator]({dates['url']})
 

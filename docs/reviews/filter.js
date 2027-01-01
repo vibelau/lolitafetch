@@ -26,7 +26,8 @@ function lookup(value) {
 function tokens(text) {
   return text.normalize('NFKD').replace(/\p{M}/gu, '').toLowerCase().match(/[\p{L}\p{N}]+/gu) || []
 }
-function matchesReview(row, query, count, score, variants) {
+function matchesReview(row, query, count, score, variants, level = '') {
+  if (level && (!/^[1-5]$/.test(level) || !row.levels?.includes(level))) return false
   const fits = (n, choice) => !choice || (choice === 'one' ? n === 1 : n > 1)
   if (query.invalid || !fits(row.count, count) || !fits(row.variants, variants)) return false
   if (score && (score === 'five' ? row.score !== 5 : row.score >= 5)) return false
@@ -42,7 +43,8 @@ if (typeof document !== 'undefined') {
   const extraTerms = new Map([...document.querySelectorAll('.dress-group[data-listing]')].map(el => [el.dataset.listing,el.dataset.search]))
   const rows = Array.from(get('scores').tBodies[0].rows, tr => {
     const [th, avg, reviews, variants] = tr.cells
-    return {tr, product:tr.dataset.product, title:th.querySelector('a').textContent+' '+(extraTerms.get(tr.dataset.product)||''), handle:tr.id.slice(5),
+    const split = th.querySelector('.star-split')
+    return {tr, split, levels:split.dataset.levels, product:tr.dataset.product, title:th.querySelector('a').textContent+' '+(extraTerms.get(tr.dataset.product)||''), handle:tr.id.slice(5),
       avg, reviews, original:[avg.textContent,reviews.textContent],latest:[tr.dataset.score,tr.dataset.count],
       variants:Number(variants.textContent)}
   })
@@ -109,13 +111,18 @@ if (typeof document !== 'undefined') {
       (query.handle && tr.dataset.handle === query.handle))
     let n = 0
     const period = get('observed').value
+    const january = period === 'latest'
+    get('star-field').hidden = !january
+    get('star').disabled = !january
+    if (!january) get('star').value = ''
     for (const row of rows) {
       const [score,count] = row[period]
       row.score = Number(score)
       row.count = Number(count)
       if (row.avg.textContent!==score) row.avg.textContent=score
       if (row.reviews.textContent!==count) row.reviews.textContent=count
-      row.tr.hidden = !matchesReview(row, query, get('count').value, get('score').value, get('variants').value)
+      row.split.hidden = !january
+      row.tr.hidden = !matchesReview(row, query, get('count').value, get('score').value, get('variants').value, get('star').value)
       if (!row.tr.hidden) n++
     }
     get('scores').hidden = !n
@@ -123,6 +130,7 @@ if (typeof document !== 'undefined') {
       example && !match ? 'Outside the December 29 sample. You can still check the rating on Shop.' :
       match && !n ? 'This listing is in the sample. Change the filters to see its rating.' :
       !match && (query.product || query.handle) ? 'This product is outside the December 29 sample. It may have reviews elsewhere.' :
+      !n && ['1','2'].includes(get('star').value) ? 'No listings in the January sample received a ' + get('star').value + '-star rating. Choose another level or clear the filters.' :
       !n ? 'No matches in this dated sample. Check the name or clear the filters.' :
       n + ' of ' + rows.length + ' listings · ' + get('observed').selectedOptions[0].textContent
     const shownRows = rows.filter(row => !row.tr.hidden)
@@ -149,7 +157,7 @@ if (typeof document !== 'undefined') {
   get('filters').addEventListener('input', refresh)
   get('filters').addEventListener('change', refresh)
   get('reset').addEventListener('click', () => {
-    for (const id of ['query','count','score','variants']) get(id).value = ''
+    for (const id of ['query','count','score','variants','star']) get(id).value = ''
     refresh()
     get('query').focus()
   })

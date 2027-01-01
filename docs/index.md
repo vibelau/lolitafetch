@@ -103,6 +103,8 @@ At LolitaFetch, 12 of the 23 designs we checked had a 4XL option at $40 or less 
 
 [Which dress does the rating cover?](https://vibelau.github.io/lolitafetch/reviews/#dress-sizes) · Compare five labels, garment sizes and prices. [36 dress options and five separate headbows](https://vibelau.github.io/lolitafetch/reviews/dress-options-2027-01-01.csv)
 
+[Which ratings make up the average?](https://vibelau.github.io/lolitafetch/reviews/#star-counts) · On 1 January 2027, the 63 listings in our sample had 78 ratings. Only 4 listings had ratings at more than one star level. Product pages highlight five-star reviews. We include all 13 listings that averaged below five. [Counts by star level in CSV](https://vibelau.github.io/lolitafetch/reviews/star-counts-2027-01-01.csv)
+
 [Which LolitaFetch reviews report delivery dates?](https://vibelau.github.io/lolitafetch/reviews/#buyer-reports) · Compare posts about delivery, tracking, a gifted order and a pre-purchase question.
 
 [Compare four product ratings on Shop and LolitaFetch](https://vibelau.github.io/lolitafetch/reviews/#shop-ratings) · Check the number of ratings behind each score. A Shop product link works in the lookup even when its title differs.
