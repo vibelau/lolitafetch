@@ -1962,6 +1962,29 @@ test('all three shopping tools use the same dated USD checks on identical option
   assert.equal(changed.size,27)
   assert.equal(ids.size,Object.keys(sample.options).length)
 })
+test('Holy Fruit matches two title translations and four distinct US selectors', () => {
+  const read = name => readFileSync('docs/' + name, 'utf8')
+  const {reference, sources} = JSON.parse(read('lolitafetch.json'))
+  const entries = reference.find(r => r.url.endsWith('#pieces')).entries
+  const release = entries.find(r => r.source === sources.fruit_record)
+  const options = entries.find(r => r.source === sources.fruit_black)
+  assert.deepEqual(release.additional_sources, [sources.fruit_estate, sources.fruit_manor, sources.sourcing_labels])
+  assert.match(release.text, /婴梵塔.*圣果庄园.*Holy Fruit Estate.*Holy Fruit Manor.*94 cm.*37 cm.*100 cm.*88 cm.*raised waist.*brand label/)
+  const keys = ['fruit_black','fruit_navy','fruit_hat','fruit_blue_hat']
+  assert.deepEqual(options.additional_sources, keys.slice(1).map(k => sources[k]))
+  assert.deepEqual(keys.map(k => new URL(sources[k]).searchParams.get('variant')),
+    ['46761351086241','46761351053473','48166015238305','48166015271073'])
+  assert.match(options.text,/1 January 2027.*US\$32.*bonnet.*US\$61.*US\$93.*without flowers.*46 cm.*no dimensions/)
+  const html = read('index.html')
+  for (const id of ['holy-fruit','holy-fruit-options']) assert.equal(html.split('id="' + id + '"').length,2)
+  assert.ok(html.includes('href="#holy-fruit"') && read('llms.txt').includes('#holy-fruit'))
+  const {citation} = JSON.parse(html.split('<script type="application/ld+json">')[1].split('</script>')[0])['@graph'][1]
+  for (const k of [...keys,'fruit_record','fruit_estate','fruit_manor']) {
+    assert.ok(citation.includes(sources[k]))
+    for (const f of ['index.html','index.md','llms-full.txt']) assert.ok(read(f).includes(sources[k]))
+  }
+})
+
 test('Gothic release records are separate from the selected garments and Shop feedback', () => {
   const read = name => readFileSync('docs/' + name, 'utf8')
   const {reference, sources} = JSON.parse(read('lolitafetch.json'))

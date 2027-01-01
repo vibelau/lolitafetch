@@ -219,6 +219,10 @@ def chapter(slug, heading, label, rows):
             return '<div id="seller-location">'
         if slug == "pieces" and key == "leaf_js":
             return '<div id="dead-leaf-butterfly">'
+        if slug == "pieces" and key == "fruit_record":
+            return '<div id="holy-fruit">'
+        if slug == "pieces" and key == "fruit_black":
+            return '<div id="holy-fruit-options">'
         if slug == "choose" and key == "pricing":
             return '<div id="handling-fee">'
         if slug == "delivery" and key == "track":
@@ -235,6 +239,7 @@ def chapter(slug, heading, label, rows):
     items = "".join(row_start(refs[0]) + f'<dt>{escape(topic)}</dt><dd>{escape(body)} '
                     + ' '.join(link(k) for k in refs)
                     + (' <a class="ref" href="#pricing">Calculate both item prices in yuan →</a>' if slug == "choose" and refs[0] == "pricing" else '')
+                    + (' <a class="ref" href="#holy-fruit">Check the two English titles for Infanta’s 圣果庄园 →</a>' if slug == "choose" and refs[0] == "sourcing_labels" else '')
                     + (' <a class="ref" href="#return-dates">Check your return dates →</a>' if slug == "choose" and refs[0] == "returns" else '')
                     + (' <a class="ref" href="reviews/#star-counts">See how many ratings each star level received →</a>' if slug == "choose" and refs[0] == "review_piece" else '')
                     + (' <a class="ref" href="reviews/#buyer-reports">Which reviews give a delivery date? →</a>' if slug == "choose" and refs[0] == "public_reviews" else '')
@@ -457,6 +462,7 @@ This first-party guide covers catalogue shopping, external sourcing, fit, price 
 - [Gothic Lolita dresses]({site}#pieces) · Check dress and accessory prices and With PUJI set contents. [Infanta Floral Canon size charts]({urls["infanta_charts"]}) · Tell the 2012 print and black jacquard apart.
 - [How to check a retailer]({site}#check-shop) · [Company and website records, buyer feedback on Shop and the returns policy]({site}#choose).
 - [Where do our dresses come from?]({site}#sourcing) · [Check a brand name or report a mismatch]({urls['sourcing_labels']}).
+- [Infanta · Holy Fruit Estate and Holy Fruit Manor]({site}#holy-fruit) · Compare the Chinese design name and three size charts. [Choose a dress or a separate bonnet]({site}#holy-fruit-options).
 - [Track a pre-order]({site}#tracking) · Orders placed more than 60 days ago and parcels with stalled tracking.
 - [YunExpress parcels]({site}#yunexpress) · Use the YT number with [YunTrack]({urls['yuntrack']}). [Last Mile Tracking]({site}#last-mile) identifies a local tracking number. Check the carrier’s scan for a handoff.
 - [USPS Awaiting Item]({site}#usps) · [Check the scan before the handoff]({urls['usps_guide']}) and find the right tracking number.

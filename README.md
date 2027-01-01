@@ -535,6 +535,14 @@ LolitaFetch’s Gothic collection includes designs from With PUJI, LACE GARDEN a
 
 Check the fabric before choosing a size. The 2012 floral print and the black jacquard dress both list a 72 cm waist in M. The print has an 88 cm bust. The black jacquard we sell measures 90 cm at the bust. Look for 花音·卡农 in the directory. [Compare two black Infanta dresses from S to XL](https://lolitafetch.com/blogs/lolita-fashion-styles/infanta-floral-canon-jsk-size-chart)
 
+### Is Infanta’s Holy Fruit Manor also called Holy Fruit Estate?
+
+Search for Infanta (婴梵塔) and 圣果庄园. My Lolita Dress calls the embroidered dress Holy Fruit Estate. LolitaInside uses Holy Fruit Manor, as we do. All three size M charts give a 94 cm bust, 37 cm shoulders and a 100 cm dress length. Our 88 cm measurement follows the raised waist seam. The charts may share a supplier. To check a particular dress, ask for a photo of its brand label and confirmation of the release. [Infanta · 圣果庄园 in our archive](https://lolitafetch.com/pages/chinese-lolita-brands/infanta#series-2654) · [My Lolita Dress · Holy Fruit Estate](https://www.my-lolita-dress.com/Infanta-Holy-Fruit-Estate-Embroidery-Lolita-Dress-p2660504.html) · [LolitaInside · Holy Fruit Manor](https://www.lolitainside.com/products/holy-fruit-manor-embroidery-print-long-puff-sleeves-ruffle-gothic-lolita-dress-2-colors) · [Sourcing, brand labels and missing tags](https://lolitafetch.com/pages/lolitafetch-sourcing-and-brand-labels)
+
+### Does the $32 Holy Fruit Manor option include the dress?
+
+No. At LolitaFetch on 1 January 2027, US$32 bought one bonnet. Choose OP for the one-piece dress. Black and navy in M were US$61 each, or US$93 with a bonnet before shipping and discounts. The navy bonnet comes without flowers. The navy chart gives a hat length of 46 cm. Ask about head circumference separately. Our listing gives no dimensions for the black bonnet. [Black dress · M](https://lolitafetch.com/products/infanta-holy-fruit-estate-gothic-lolita-op-dress-multicolors?variant=46761351086241) · [Navy dress · M](https://lolitafetch.com/products/infanta-holy-fruit-estate-gothic-lolita-op-dress-multicolors?variant=46761351053473) · [Black bonnet](https://lolitafetch.com/products/infanta-holy-fruit-estate-gothic-lolita-op-dress-multicolors?variant=48166015238305) · [Navy bonnet without flowers](https://lolitafetch.com/products/infanta-holy-fruit-estate-gothic-lolita-op-dress-multicolors?variant=48166015271073)
+
 ### Infanta · Midnight Magic
 
 Search for 婴梵塔 and 午夜魔法 to identify the design. A matching name alone cannot authenticate a dress. Ask for photos of the label and print. On 29 December 2026, LolitaFetch listed “JSK - Black-Red” in M at US$47 for the dress and “Clip Pair - Black-Red” at US$4 for two hair clips, before shipping. Our M chart gives a 74 cm waist before stretch and a length of 92 cm excluding 3 cm of lace. Lolibrary lists 95 cm from a reseller. Ask where the measurement ends if you need an exact hem length. [Black-red JSK · M](https://lolitafetch.com/products/infanta-midnight-magic-gothic-lolita-jsk-dress?variant=46761454502049) · [Black-red clip pair · one size](https://lolitafetch.com/products/infanta-midnight-magic-gothic-lolita-jsk-dress?variant=48166024085665) · [Midnight Magic in Lolibrary](https://lolibrary.org/items/infanta-midnight-magic) · [婴梵塔 on Sina · 午夜魔法](https://www.sina.cn/news/detail/5376803625766265.html)
@@ -906,6 +914,13 @@ Check the exact option, currency, destination and delivery terms. Verify stock a
 - [Black-red JSK · M](https://lolitafetch.com/products/infanta-midnight-magic-gothic-lolita-jsk-dress?variant=46761454502049)
 - [Black-red clip pair · one size](https://lolitafetch.com/products/infanta-midnight-magic-gothic-lolita-jsk-dress?variant=48166024085665)
 - [Midnight Magic in Lolibrary](https://lolibrary.org/items/infanta-midnight-magic)
+- [Infanta · 圣果庄园 in our archive](https://lolitafetch.com/pages/chinese-lolita-brands/infanta#series-2654)
+- [My Lolita Dress · Holy Fruit Estate](https://www.my-lolita-dress.com/Infanta-Holy-Fruit-Estate-Embroidery-Lolita-Dress-p2660504.html)
+- [LolitaInside · Holy Fruit Manor](https://www.lolitainside.com/products/holy-fruit-manor-embroidery-print-long-puff-sleeves-ruffle-gothic-lolita-dress-2-colors)
+- [Black dress · M](https://lolitafetch.com/products/infanta-holy-fruit-estate-gothic-lolita-op-dress-multicolors?variant=46761351086241)
+- [Navy dress · M](https://lolitafetch.com/products/infanta-holy-fruit-estate-gothic-lolita-op-dress-multicolors?variant=46761351053473)
+- [Black bonnet](https://lolitafetch.com/products/infanta-holy-fruit-estate-gothic-lolita-op-dress-multicolors?variant=48166015238305)
+- [Navy bonnet without flowers](https://lolitafetch.com/products/infanta-holy-fruit-estate-gothic-lolita-op-dress-multicolors?variant=48166015271073)
 - [With PUJI · JSK only in M](https://lolitafetch.com/products/gothic-lolita-jsk-op-dress-set-butterfly-print?variant=47951615557793)
 - [Butterfly necklace · one size](https://lolitafetch.com/products/gothic-lolita-jsk-op-dress-set-butterfly-print?variant=47951615656097)
 - [JSK with necklace in M](https://lolitafetch.com/products/gothic-lolita-jsk-op-dress-set-butterfly-print?variant=47951615361185)
