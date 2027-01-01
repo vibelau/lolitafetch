@@ -4,6 +4,57 @@ import { readFileSync } from 'node:fs'
 import { createHash } from 'node:crypto'
 import returnSchedule from './docs/return-dates.js'
 
+test('dataset links resolve to visible tables and dated CSVs on each canonical guide',()=>{
+  const read=file=>readFileSync('docs/'+file,'utf8')
+  const base=JSON.parse(read('lolitafetch.json')).guide
+  const pages=[...read('sitemap.xml').matchAll(/<loc>([^<]+)<\/loc><lastmod>([^<]+)<\/lastmod>/g)]
+  const files=new Map()
+  const archived=new Set(['dress-labels-2026-12-29.csv','dress-labels-2026-12-30-1313.csv','ouji/shorts-2026-12-29.csv'])
+  const all=new Set()
+  assert.equal(new Set(pages.map(p=>p[1])).size,6)
+  function* datasets(value) {
+    if(!value||typeof value!=='object')return
+    if(value['@type']==='Dataset')yield value
+    for(const child of Object.values(value))yield* datasets(child)
+  }
+  for(const [,page,updated] of pages){
+    assert.ok(page.startsWith(base))
+    const html=read(page.slice(base.length)+'index.html')
+    assert.ok(html.includes('rel="canonical" href="'+page+'"'))
+    const body=html.split('</head>')[1]
+    const links=new Set([...body.matchAll(/<a\b[^>]*?\bhref="([^"]+\.csv)"/g)].map(m=>new URL(m[1],page).href))
+    for(const url of links)all.add(url.slice(base.length))
+    const tree=JSON.parse(html.split('application/ld+json">')[1].split('</script>')[0])
+    for(const data of datasets(tree)){
+      const target=new URL(data.url)
+      assert.equal(target.href.split('#')[0],page)
+      if(target.hash)assert.ok(body.includes('id="'+target.hash.slice(1)+'"'),data.url)
+      assert.ok(data.name && data.description && data.creator)
+      const dates=[data.temporalCoverage].flat()
+      for(const date of dates){
+        assert.match(date,/^\d{4}-\d{2}-\d{2}$/)
+        assert.ok(date<=updated, page+' is older than '+date)
+      }
+      for(const {contentUrl:url,encodingFormat} of [data.distribution].flat()){
+        assert.equal(encodingFormat,'text/csv')
+        assert.ok(url.startsWith(page) && links.has(url),url)
+        const path=url.slice(base.length)
+        assert.ok(!files.has(path),path)
+        files.set(path,dates)
+        const rows=read(path).trim().split('\n')
+        assert.ok(rows.length>1)
+        for(const date of dates)assert.ok(rows.some(line=>line.includes(date)),path)
+      }
+    }
+  }
+  assert.deepEqual(new Set([...all].filter(file=>!files.has(file))),archived)
+  assert.deepEqual(files.get('reviews/listing-comparison-2027-01-01.csv'),['2026-12-29','2027-01-01'])
+  assert.deepEqual(files.get('4xl/bust-122-2027-01-01.csv'),['2027-01-01'])
+  assert.deepEqual(files.get('dress-labels-us.csv'),['2027-01-01'])
+  assert.deepEqual(files.get('dress-prices-2026-12-29.csv'),['2026-12-29'])
+  assert.deepEqual(files.get('reviews/dress-options-2027-01-01.csv'),['2027-01-01'])
+})
+
 test('return dates start with the last delivery and then the actual notice', () => {
   const d = JSON.parse(readFileSync('docs/lolitafetch.json','utf8')).return_dates.example
   assert.deepEqual(returnSchedule(d.last_item), {state:'noNotice',notifyBy:d.notify_by})
@@ -324,9 +375,10 @@ test('January rating counts reproduce all 63 averages without assigning reviews 
   const rows=read('reviews/'+csv.split('/').pop()).trimEnd().split('\n')
   assert.equal(rows.length,64)
   const schema=JSON.parse(html.split('application/ld+json">')[1].split('</script>')[0])
-  assert.equal(schema.hasPart.distribution.contentUrl,csv)
-  assert.equal(schema.hasPart.temporalCoverage,date_utc)
-  assert.equal(schema.hasPart.url,url)
+  const counts=schema.hasPart.find(part=>part.url===url)
+  assert.equal(counts.distribution.contentUrl,csv)
+  assert.equal(counts.temporalCoverage,date_utc)
+  assert.equal(counts['@id'],url)
   assert.ok(html.includes('id="star-counts"') && read('index.html').includes('href="reviews/#star-counts"'))
   for(const dest of Object.values(links))assert.ok(md.includes(dest)&&html.includes('href="'+dest+'"'))
   for(const f of ['reviews/index.md','index.md','llms.txt','llms-full.txt'])assert.ok(read(f).includes(url)&&read(f).includes(csv))
@@ -2428,7 +2480,11 @@ test('Hello Princess full sets link to six exact colours and sizes outside the p
   const html=read('4xl/index.html').split('id="between-sizes"')[1].split('</section>')[0]
   assert.ok(html.includes(data.source))
   for(const file of ['index.md','llms.txt','llms-full.txt','4xl/index.md']) assert.ok(read(file).includes(data.url))
-  assert.ok(read('sitemap.xml').includes('<loc>'+data.url.split('#')[0]+'</loc><lastmod>'+data.checked+'</lastmod>'))
+  const {dress_comparison:comparison}=JSON.parse(read('lolitafetch.json'))
+  const latest=[data,comparison,comparison.blouse_sets,comparison.sleeve_guide,comparison.bust_122]
+    .map(s=>s.checked).sort().pop()
+  assert.equal(latest,'2027-01-01')
+  assert.ok(read('sitemap.xml').includes('<loc>'+data.url.split('#')[0]+'</loc><lastmod>'+latest+'</lastmod>'))
   const ids=[]
   for(const v of data.options){
     const link=new URL(v.url)

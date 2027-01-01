@@ -20,6 +20,7 @@ import quotes
 import contract_cross
 import reviews
 import finder
+from guide_dataset import csv_dataset
 from reference import sources, chapters, price_examples, extra
 
 root = Path(__file__).resolve().parent
@@ -127,6 +128,10 @@ facts["ouji_guide"], ouji_md = ouji.render(root, out, site, urls, links, org, ou
 facts["ouji_layers"], layers_md = ouji_layers.render(root, out, site, org, logo)
 facts["shirt_widths"], widths_md = shirt_widths.render(root, out, site, org, logo)
 facts["dress_comparison"], facts["blouse_comparison"], facts["extended_sizes"], facts["dress_ranges"], dresses_md = dresses.render(root, out, site, shop, org, urls["roli"])
+comparison = facts["dress_comparison"]
+dress_updated = max(section["checked"] for section in (
+    comparison, comparison["blouse_sets"], comparison["sleeve_guide"],
+    facts["dress_ranges"], comparison["bust_122"]))
 qi_data, qi_html, qi_md = qi.render(shop, site)
 facts["pricing"]["qi_examples"] = qi_data
 qi_sources = [qi_data["collection"]] + [e["brand_source"] for e in qi_data["examples"] if "brand_source" in e]
@@ -156,6 +161,15 @@ label_sources = list(dict.fromkeys(row[k] for row in label_data["options"] for k
 label_sources.extend(g["url"] for g in label_data["guides"])
 star = label_data["uncharted"]
 label_sources.extend([star['source'],*(o['url'] for o in star['violet'])])
+label_table = csv_dataset(
+    label_data["url"], label_data["csv"], "Chinese indie Lolita dress names and size M options at LolitaFetch",
+    label_data["summary"] + " " + label_data["scope"], label_data["observed"],
+    ["Brand", "Release name", "Dress cut", "Size M option", "US price (USD)"],
+    [row[k] for row in label_data["options"] for k in ("archive", "url")], org)
+price_table = csv_dataset(
+    price_data["url"], price_data["csv"], "Dress and accessory prices for 13 LolitaFetch listings in size M",
+    price_data["lead"] + " " + price_data["scope"], price_data["observed"],
+    ["Brand", "Design", "Piece", "Selected option", "US price (USD)"], price_sources, org)
 graph = {"@context": "https://schema.org", "@graph": [
     org,
     {"@type": "WebPage", "@id": site + "#page", "url": site, "name": title, "description": summary,
@@ -171,7 +185,9 @@ graph = {"@context": "https://schema.org", "@graph": [
      "mainEntity": [{"@type": "Question", "@id": site + "#" + slug, "url": site + "#" + slug, "name": q, "acceptedAnswer": {"@type": "Answer", "text": a, "citation": urls[k]}} for slug,q,a,k in questions]},
     {"@type":"WebApplication", "@id":quote_data['url'], "url":quote_data['url'], "name":quotes.TITLE,
      "applicationCategory":"UtilitiesApplication", "operatingSystem":"Any", "description":quotes.METHOD},
+    label_table, price_table,
 ]}
+graph["@graph"][1]["hasPart"].extend({"@id": table["@id"]} for table in (label_table, price_table))
 
 def link(k):
     rel = ' rel="sponsored"' if k == 'roli' else ''
@@ -281,7 +297,7 @@ html = Template((root / "guide.html").read_text()).substitute(
   <url><loc>{site}ouji/</loc><lastmod>{facts["ouji_guide"]["reviewed"]}</lastmod></url>
   <url><loc>{site}ouji/shirt-widths/</loc><lastmod>{shirt_widths.DATE}</lastmod></url>
   <url><loc>{site}ouji/layers/</loc><lastmod>{ouji_layers.DATE}</lastmod></url>
-  <url><loc>{site}4xl/</loc><lastmod>{facts['dress_ranges']['checked']}</lastmod></url>
+  <url><loc>{site}4xl/</loc><lastmod>{dress_updated}</lastmod></url>
   <url><loc>{review_data['url']}</loc><lastmod>{reviews.RECHECK}</lastmod></url>
 </urlset>
 ''')

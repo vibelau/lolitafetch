@@ -3,6 +3,7 @@ import csv
 from hashlib import sha256
 import extended
 import dress_waists
+from guide_dataset import csv_dataset
 import princess
 import yueele_sets
 import json
@@ -208,6 +209,12 @@ def render(root,out,site,shop,org,review):
     ranges,range_html,range_md=princess.render(root,url)
     sets,set_html,set_md,chart,versions=yueele_sets.render(root,folder,url,org)
     graph['@graph'].append(chart)
+    graph['@graph'].append(csv_dataset(
+        waists['url'], waists['csv'], 'Waist measurements for four 4XL Lolita dresses with a 122 cm bust',
+        waists['answer'] + ' ' + waists['waist_check'] + ' ' + waists['scope'], waists['checked'],
+        ['Design', 'Option', 'Garment bust (cm)', 'Garment waist (cm)', 'Shoulder width (cm)',
+         'Sleeve length (cm)', 'Skirt length (cm)', 'US price (USD)'],
+        [opt['url'] for design in waists['designs'] for opt in design['options']], org))
     md.extend(set_md)
     md.extend(range_md)
     sizes,extended_html,extended_md=extended.render(root,url,DATE)

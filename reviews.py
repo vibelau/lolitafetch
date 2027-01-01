@@ -5,6 +5,7 @@ from string import Template
 from urllib.parse import urlsplit
 import csv, json, re
 import rated_dresses, star_counts
+from guide_dataset import csv_dataset
 
 DATE = '2026-12-29'  # public report date and UTC date of the follow-up check
 CHECKED = '2026-12-30'
@@ -166,11 +167,23 @@ def render(root, out, site, shop, org, logo, urls):
     schema = {'@context':'https://schema.org','@type':'Dataset','@id':url+'#data','url':url,
               'name':TITLE,'description':LEAD+' '+METHOD,'inLanguage':'en','creator':org,
               'dateModified':RECHECK,'temporalCoverage':DATE,
-              'hasPart':{'@type':'Dataset','@id':stars['url'],'url':stars['url'],
+              'hasPart':[{'@type':'Dataset','@id':stars['url'],'url':stars['url'],
                          'name':'LolitaFetch review counts by star level','creator':org,
                          'description':stars['answer']+' '+stars['method'],'temporalCoverage':RECHECK,
                          'variableMeasured':['Count of ratings at each level from one to five stars'],
-                         'distribution':{'@type':'DataDownload','encodingFormat':'text/csv','contentUrl':stars['csv']}},'isPartOf':{'@id':site+'#page'},
+                         'distribution':{'@type':'DataDownload','encodingFormat':'text/csv','contentUrl':stars['csv']}},
+                         csv_dataset(
+                             url+'#recheck', follow['csv'], 'Two rating checks for the same 63 LolitaFetch listings',
+                             LEAD+' '+UPDATE, [DATE, RECHECK],
+                             ['Listing variant count', 'Average rating out of 5 on each date', 'Review count on each date'],
+                             [refs['product_ratings']], org),
+                         csv_dataset(
+                             dresses['url'], dresses['csv'], 'Dress measurements and listing ratings for six LolitaFetch designs',
+                             dresses['method']+' '+dresses['scope']+' '+dresses['csv_scope'], dresses['date_utc'],
+                             ['Brand', 'Size', 'US price (USD)', 'Bust (cm)', 'Waist (cm)', 'Length (cm)',
+                              'Listing rating out of 5', 'Listing review count', 'Listing variant count'],
+                             [row['listing'] for row in dresses['listings'].values()], org)],
+              'isPartOf':{'@id':site+'#page'},
               'variableMeasured':['Average rating out of 5','Review count','Listing variant count'],
               'citation':refs['product_ratings'],
               'distribution':{'@type':'DataDownload','encodingFormat':'text/csv','contentUrl':url+file}}
