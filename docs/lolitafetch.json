@@ -9132,7 +9132,7 @@
     "limits": "The charts give ranges without saying how much tension it takes to reach the upper end. If you are near an edge, ask for the relaxed measurements. Check the selected size in the full chart, as the product summary may show XL."
   },
   "qi_dress_sizes": {
-    "observed": "2026-12-30",
+    "observed": "2027-01-01",
     "market": "US",
     "currency": "USD",
     "shipping_included": false,
@@ -9146,7 +9146,7 @@
         "release": "Blue Porcelain Ode",
         "option": "Blue JSK / S",
         "size": "S",
-        "usd": 50,
+        "usd": 49,
         "bust": [
           80,
           100
@@ -9161,7 +9161,7 @@
         "release": "Blue Porcelain Ode",
         "option": "Blue JSK / M",
         "size": "M",
-        "usd": 50,
+        "usd": 49,
         "bust": [
           84,
           102
@@ -9176,7 +9176,7 @@
         "release": "Blue Porcelain Ode",
         "option": "Blue JSK / L",
         "size": "L",
-        "usd": 50,
+        "usd": 49,
         "bust": [
           88,
           104
@@ -9191,7 +9191,7 @@
         "release": "Peach Spring",
         "option": "Blue JSK / S",
         "size": "S",
-        "usd": 98,
+        "usd": 97,
         "bust": [
           84,
           94
@@ -9206,7 +9206,7 @@
         "release": "Peach Spring",
         "option": "Blue JSK / M",
         "size": "M",
-        "usd": 98,
+        "usd": 97,
         "bust": [
           86,
           96
@@ -9221,7 +9221,7 @@
         "release": "Peach Spring",
         "option": "Blue JSK / L",
         "size": "L",
-        "usd": 98,
+        "usd": 97,
         "bust": [
           88,
           98
@@ -9236,7 +9236,7 @@
         "release": "Flower Rain",
         "option": "Pink JSK / S",
         "size": "S",
-        "usd": 98,
+        "usd": 97,
         "bust": [
           84,
           94
@@ -9251,7 +9251,7 @@
         "release": "Flower Rain",
         "option": "Pink JSK / M",
         "size": "M",
-        "usd": 98,
+        "usd": 97,
         "bust": [
           86,
           96
@@ -9266,7 +9266,7 @@
         "release": "Flower Rain",
         "option": "Pink JSK / L",
         "size": "L",
-        "usd": 98,
+        "usd": 97,
         "bust": [
           88,
           98
@@ -9463,10 +9463,95 @@
         "url": "https://lolitafetch.com/products/woodland-fawn-floral-hanfu-lolita-dress-and-separates?variant=49106462048417"
       }
     ],
+    "measurements_recorded": "2026-12-30",
+    "checks_by_variant": {
+      "47991581573281": {
+        "usd": 49,
+        "checked_utc": "2027-01-01T16:27:58.052751+00:00"
+      },
+      "47991581606049": {
+        "usd": 49,
+        "checked_utc": "2027-01-01T16:25:25.375811+00:00"
+      },
+      "47991581638817": {
+        "usd": 49,
+        "checked_utc": "2027-01-01T16:25:29.682100+00:00"
+      },
+      "45843552239777": {
+        "usd": 97,
+        "checked_utc": "2027-01-01T16:25:33.337885+00:00"
+      },
+      "45843552272545": {
+        "usd": 97,
+        "checked_utc": "2027-01-01T16:25:38.425178+00:00"
+      },
+      "45843552305313": {
+        "usd": 97,
+        "checked_utc": "2027-01-01T16:25:44.782369+00:00"
+      },
+      "45843553616033": {
+        "usd": 97,
+        "checked_utc": "2027-01-01T16:25:47.992178+00:00"
+      },
+      "45843553648801": {
+        "usd": 97,
+        "checked_utc": "2027-01-01T16:25:51.947336+00:00"
+      },
+      "45843553681569": {
+        "usd": 97,
+        "checked_utc": "2027-01-01T16:25:57.865983+00:00"
+      },
+      "48321873379489": {
+        "usd": 51,
+        "checked_utc": "2027-01-01T16:27:01.263372+00:00"
+      },
+      "48321873412257": {
+        "usd": 51,
+        "checked_utc": "2027-01-01T16:27:05.296713+00:00"
+      },
+      "48321873445025": {
+        "usd": 51,
+        "checked_utc": "2027-01-01T16:27:10.067166+00:00"
+      },
+      "48321871806625": {
+        "usd": 116,
+        "checked_utc": "2027-01-01T16:27:13.729467+00:00"
+      },
+      "48321871839393": {
+        "usd": 116,
+        "checked_utc": "2027-01-01T16:27:17.248556+00:00"
+      },
+      "48321871872161": {
+        "usd": 116,
+        "checked_utc": "2027-01-01T16:27:20.790988+00:00"
+      },
+      "49106461655201": {
+        "usd": 33,
+        "checked_utc": "2027-01-01T16:27:24.821315+00:00"
+      },
+      "49106461687969": {
+        "usd": 33,
+        "checked_utc": "2027-01-01T16:27:28.909366+00:00"
+      },
+      "49106461982881": {
+        "usd": 60,
+        "checked_utc": "2027-01-01T16:27:33.204109+00:00"
+      },
+      "49106462015649": {
+        "usd": 60,
+        "checked_utc": "2027-01-01T16:27:37.040459+00:00"
+      },
+      "49106462048417": {
+        "usd": 60,
+        "checked_utc": "2027-01-01T16:27:40.594768+00:00"
+      }
+    },
+    "budget_question": "Which Qi Lolita dresses cost under $50?",
+    "budget_answer": "Two of the seven styles we checked at LolitaFetch on 1 January 2027 cost less than $50 before shipping. Twelve Flowers’ Woodland Fawn high-bust dress was $33 in S and M. Hanguliang’s Blue Porcelain Ode JSK was $49 in S, M and L.",
     "title": "How do Qi Lolita dress sizes compare?",
     "url": "https://vibelau.github.io/lolitafetch/#qi-size",
     "introduction": "Hanguliang lists two blue jumper skirts (JSKs) in M. Blue Porcelain Ode measures 80 cm long with an 84–102 cm bust. Peach Spring is 12 cm longer, with a narrower bust range of 86–96 cm.",
-    "caption": "Each link selects the dress alone at LolitaFetch. US prices on 30 December 2026 exclude shipping. Compare the chart with a dress you own. A dash means the chart gives no waist measurement.",
+    "caption": "Each price is for the dress alone in the US store on 1 January 2027, before shipping. Compare the chart with a dress you own. A dash means the chart gives no waist measurement.",
     "note": "Twelve Flowers lists an L on the Woodland Fawn high-bust chart. The store offered only S and M for that cut. The tiered dress has its own size chart and measures length down the centre front.",
     "credit": "These are brand credits. The listings do not name an individual designer.",
     "brand_links": {
@@ -9481,99 +9566,100 @@
     "market": "US",
     "currency": "USD",
     "size": "M",
-    "observed": "2026-12-30",
+    "observed": "2027-01-01",
     "current_offer": false,
     "summary": "Compare 13 Chinese indie labels at LolitaFetch. Choose a brand to see the Chinese release record or a dress to open that exact size M option in English.",
     "method": "We matched the label and release on each listing to the Chinese name in our archive. For example, Infanta’s 马卡龙 comes as a one-piece dress (OP) and a jumper skirt (JSK). The yellow OP links to the dress. The archive link opens the OP record. LolitaFetch is the retailer. We have no individual design credits for these dresses. An archive match alone cannot confirm a production run or authenticate a garment.",
-    "scope": "US prices before shipping, checked between 13:05 and 13:14 UTC on 30 December 2026. The budget filter uses the price of the dress or set shown. The CSV gives the time of each check. Open the listing for current prices.",
+    "scope": "US prices before shipping, checked between 16:24 and 16:26 UTC on 1 January 2027. The budget filter uses the price of the dress or set shown. The CSV gives the time of each check. Open the listing for current prices.",
     "csv": "https://vibelau.github.io/lolitafetch/dress-labels-us.csv",
     "checks_by_variant": {
       "46884979638433": {
         "usd": 21,
-        "checked_utc": "2026-12-30T13:13:38.652776+00:00"
+        "checked_utc": "2027-01-01T16:26:02.504657+00:00"
       },
       "48166011994273": {
-        "usd": 54,
-        "checked_utc": "2026-12-30T13:13:43.164295+00:00"
+        "usd": 53,
+        "checked_utc": "2027-01-01T16:24:34.606528+00:00"
       },
       "46761470951585": {
-        "usd": 58,
-        "checked_utc": "2026-12-30T13:13:48.175116+00:00"
+        "usd": 57,
+        "checked_utc": "2027-01-01T16:24:49.121329+00:00"
       },
       "46934871507105": {
         "usd": 60,
-        "checked_utc": "2026-12-30T13:13:52.644608+00:00"
+        "checked_utc": "2027-01-01T16:26:08.538019+00:00"
       },
       "47993606045857": {
         "usd": 60,
-        "checked_utc": "2026-12-30T13:13:56.858521+00:00"
+        "checked_utc": "2027-01-01T16:26:13.756608+00:00"
       },
       "46812410937505": {
-        "usd": 67,
-        "checked_utc": "2026-12-30T13:14:00.577541+00:00"
+        "usd": 66,
+        "checked_utc": "2027-01-01T16:24:56.297847+00:00"
       },
       "46761342173345": {
         "usd": 68,
-        "checked_utc": "2026-12-30T13:14:06.020161+00:00"
+        "checked_utc": "2027-01-01T16:26:17.441724+00:00"
       },
       "46915958243489": {
         "usd": 69,
-        "checked_utc": "2026-12-30T13:14:10.460965+00:00"
+        "checked_utc": "2027-01-01T16:26:20.900179+00:00"
       },
       "46934872588449": {
         "usd": 72,
-        "checked_utc": "2026-12-30T13:14:14.613353+00:00"
-      },
-      "46761170829473": {
-        "usd": 74,
-        "checked_utc": "2026-12-30T13:14:18.846242+00:00"
+        "checked_utc": "2027-01-01T16:26:25.656342+00:00"
       },
       "48029939990689": {
         "usd": 74,
-        "checked_utc": "2026-12-30T13:13:16.288253+00:00"
+        "checked_utc": "2027-01-01T16:26:29.007146+00:00"
       },
       "48166008881313": {
-        "usd": 76,
-        "checked_utc": "2026-12-30T13:14:23.288767+00:00"
-      },
-      "46761171517601": {
-        "usd": 76,
-        "checked_utc": "2026-12-30T13:14:28.495318+00:00"
+        "usd": 75,
+        "checked_utc": "2027-01-01T16:24:59.922812+00:00"
       },
       "46813690069153": {
         "usd": 77,
-        "checked_utc": "2026-12-30T13:14:33.111604+00:00"
-      },
-      "46761172795553": {
-        "usd": 77,
-        "checked_utc": "2026-12-30T13:14:38.411386+00:00"
-      },
-      "46761174565025": {
-        "usd": 78,
-        "checked_utc": "2026-12-30T13:14:42.067550+00:00"
+        "checked_utc": "2027-01-01T16:26:32.989377+00:00"
       },
       "46910269784225": {
         "usd": 81,
-        "checked_utc": "2026-12-30T13:14:46.728240+00:00"
+        "checked_utc": "2027-01-01T16:26:36.598308+00:00"
       },
       "45167732883617": {
-        "usd": 223,
-        "checked_utc": "2026-12-30T13:14:50.575755+00:00"
+        "usd": 222,
+        "checked_utc": "2027-01-01T16:25:05.221917+00:00"
       },
       "45864132542625": {
-        "usd": 340,
-        "checked_utc": "2026-12-30T13:13:21.318503+00:00"
+        "usd": 339,
+        "checked_utc": "2027-01-01T16:25:09.564653+00:00"
+      },
+      "46761170829473": {
+        "usd": 74,
+        "checked_utc": "2027-01-01T16:26:39.935679+00:00"
+      },
+      "46761171517601": {
+        "usd": 76,
+        "checked_utc": "2027-01-01T16:26:43.642900+00:00"
+      },
+      "46761172795553": {
+        "usd": 76,
+        "checked_utc": "2027-01-01T16:25:14.507690+00:00"
+      },
+      "46761174565025": {
+        "usd": 78,
+        "checked_utc": "2027-01-01T16:26:48.513075+00:00"
       },
       "48527357477025": {
         "usd": 82,
-        "checked_utc": "2026-12-30T13:06:09.106261+00:00"
+        "checked_utc": "2027-01-01T16:26:52.854314+00:00"
       },
       "48527606055073": {
         "usd": 117,
-        "checked_utc": "2026-12-30T13:05:51.017380+00:00"
+        "checked_utc": "2027-01-01T16:26:56.330208+00:00"
       }
     },
     "previous_csv": "https://vibelau.github.io/lolitafetch/dress-labels-2026-12-29.csv",
+    "december_check": "https://vibelau.github.io/lolitafetch/dress-labels-2026-12-30-1313.csv",
     "uncharted": {
       "url": "https://vibelau.github.io/lolitafetch/#label-stars",
       "question": "Is Uncharted Stars the same label as Letters from Unknown Star?",
@@ -9673,7 +9759,7 @@
         "archive_search": "马卡龙",
         "cut": "OP",
         "option": "Yellow OP",
-        "usd": 54,
+        "usd": 53,
         "url": "https://lolitafetch.com/products/sweet-lolita-op-printed-dress-side-zipper?variant=48166011994273",
         "note": "Waist 72 cm. Choose Individual Item for the dress alone."
       },
@@ -9685,7 +9771,7 @@
         "archive_search": "森林以南",
         "cut": "JSK",
         "option": "Pale taupe striped JSK",
-        "usd": 58,
+        "usd": 57,
         "url": "https://lolitafetch.com/products/forest-wardrobe-south-of-the-forest-lolita-jsk-blouse?variant=46761470951585",
         "note": "Waist 70–82 cm from relaxed to stretched. The ivory blouse is separate."
       },
@@ -9721,7 +9807,7 @@
         "archive_search": "樱桃小蛋糕",
         "cut": "JSK",
         "option": "Red polka dot JSK",
-        "usd": 67,
+        "usd": 66,
         "url": "https://lolitafetch.com/products/rosedech-red-cherry-themed-jsk-dress-polka-dot-plaid-options?variant=46812410937505",
         "note": "Waist 64–84 cm. Select the dress alone if you already have sleeves."
       },
@@ -9793,7 +9879,7 @@
         "archive_search": "贵宾犬",
         "cut": "OP",
         "option": "Pink OP",
-        "usd": 76,
+        "usd": 75,
         "url": "https://lolitafetch.com/products/polka-dot-old-school-lolita-dress-poodle-embroidery?variant=48166008881313",
         "note": "Waist 70 cm. Look for the six embroidered poodles."
       },
@@ -9810,6 +9896,18 @@
         "note": "89 cm long with a 35 cm bodice and 15 cm sleeves."
       },
       {
+        "brand": "Miss Point",
+        "brand_search": "圆点点小姐洋服社",
+        "archive": "https://lolitafetch.com/pages/chinese-lolita-brands/yuan-dian-dian-xiao-jie-yang-fu-she#series-20856",
+        "release": "Vintage Petal Rabbit",
+        "archive_search": "花瓣兔 JSK",
+        "cut": "JSK",
+        "option": "Red JSK with bow brooch",
+        "usd": 76,
+        "url": "https://lolitafetch.com/products/cotton-old-school-lolita-jsk-dress-with-petal-shaped-hem?variant=46761172795553",
+        "note": "99 cm long with a 39 cm bodice. Includes one fabric bow brooch."
+      },
+      {
         "brand": "Dessert",
         "brand_search": "甜点师",
         "archive": "https://lolitafetch.com/pages/chinese-lolita-brands/dessert#series-31999",
@@ -9820,18 +9918,6 @@
         "usd": 77,
         "url": "https://lolitafetch.com/products/dessert-raspberry-cake-lolita-full-set-complete-coordinated?variant=46813690069153",
         "note": "Waist 68–76 cm. The set includes the choker and waist bow."
-      },
-      {
-        "brand": "Miss Point",
-        "brand_search": "圆点点小姐洋服社",
-        "archive": "https://lolitafetch.com/pages/chinese-lolita-brands/yuan-dian-dian-xiao-jie-yang-fu-she#series-20856",
-        "release": "Vintage Petal Rabbit",
-        "archive_search": "花瓣兔 JSK",
-        "cut": "JSK",
-        "option": "Red JSK with bow brooch",
-        "usd": 77,
-        "url": "https://lolitafetch.com/products/cotton-old-school-lolita-jsk-dress-with-petal-shaped-hem?variant=46761172795553",
-        "note": "99 cm long with a 39 cm bodice. Includes one fabric bow brooch."
       },
       {
         "brand": "Miss Point",
@@ -9889,7 +9975,7 @@
         "archive_search": "鹿目圆",
         "cut": "OP",
         "option": "Madoka Kaname set",
-        "usd": 223,
+        "usd": 222,
         "url": "https://lolitafetch.com/products/collaboration-lolita-dress-homura-akemi-madoka-kaname?variant=45167732883617",
         "note": "The OP measures 74 cm at the waist. The recommended body waist is up to 71 cm."
       },
@@ -9901,7 +9987,7 @@
         "archive_search": "草莓派对",
         "cut": "JSK",
         "option": "“White powder” JSK",
-        "usd": 340,
+        "usd": 339,
         "url": "https://lolitafetch.com/products/spot-hinanaqueena-strawberry-party-gorgeous-flower-wedding?variant=45864132542625",
         "note": "This option buys the JSK alone. Ask for measurements before ordering."
       }

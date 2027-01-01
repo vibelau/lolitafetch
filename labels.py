@@ -3,7 +3,9 @@ import csv
 import json
 from html import escape as esc
 
-DATE = '2026-12-30'
+DATE = '2027-01-01'
+RECORD_DATE = '2026-12-30'
+PREVIOUS_CHECK = 'dress-labels-2026-12-30-1313.csv'
 PRIOR = 'dress-labels-2026-12-29.csv'
 TITLE = 'Which label is on this Lolita dress?'
 SUMMARY = ('Compare 13 Chinese indie labels at LolitaFetch. Choose a brand to see the Chinese release record '
@@ -27,12 +29,12 @@ HOW = ('We matched the label and release on each listing to the Chinese name in 
        'The yellow OP links to the dress. The archive link opens the OP record. '
        'LolitaFetch is the retailer. We have no individual design credits for these dresses. '
        'An archive match alone cannot confirm a production run or authenticate a garment.')
-SCOPE = ('US prices before shipping, checked between {start} and {end} UTC on 30 December 2026. '
+SCOPE = ('US prices before shipping, checked between {start} and {end} UTC on 1 January 2027. '
          'The budget filter uses the price of the dress or set shown. '
          'The CSV gives the time of each check. Open the listing for current prices.')
 
 def uncharted(root,site):
-    star = json.loads((root / f'uncharted-{DATE}.json').read_text())
+    star = json.loads((root / f'uncharted-{RECORD_DATE}.json').read_text())
     all_in, *pieces = star['violet']
     blue, violet = star['dresses']
     assert all_in['url'] == violet['url'] and all_in['usd'] == violet['usd']
@@ -64,7 +66,7 @@ def uncharted(root,site):
     return data,html,md
 
 def render(root, out, site):
-    rows = json.loads((root / f'labels-{DATE}.json').read_text())
+    rows = json.loads((root / f'labels-{RECORD_DATE}.json').read_text())
     star,star_html,star_md = uncharted(root,site)
     prices = json.loads((root / f'label-prices-{DATE}.json').read_text())
     rows += star['dresses']
@@ -84,15 +86,16 @@ def render(root, out, site):
     brands = len({row['brand'] for row in rows})
     assert count == len({row['url'] for row in rows}) == len({row['archive'] for row in rows}) == 21
     assert brands == len({row['archive'].split('#')[0] for row in rows}) == 13
-    assert (out / PRIOR).is_file()
+    assert (out / PRIOR).is_file() and (out / PREVIOUS_CHECK).is_file()
     assert [row['usd'] for row in rows] == sorted(row['usd'] for row in rows)
     filename = 'dress-labels-us.csv'
     data = dict(url=site+'#dress-labels', retailer='LolitaFetch', market='US', currency='USD', size='M',
                 observed=DATE, current_offer=False, summary=SUMMARY, method=HOW, scope=scope, csv=site+filename,
                 checks_by_variant=prices,
-                previous_csv=site+PRIOR, uncharted=star, petal_question=QUESTION, petal_rabbit=PETAL, guides=[dict(title=t,url=u) for t,u in HELP], options=rows)
+                previous_csv=site+PRIOR, december_check=site+PREVIOUS_CHECK, uncharted=star, petal_question=QUESTION, petal_rabbit=PETAL, guides=[dict(title=t,url=u) for t,u in HELP], options=rows)
     md = [f"## [{TITLE}]({data['url']})", SUMMARY, *star_md, f"**{QUESTION}** {PETAL}", *[f"[{t}]({u})" for t,u in HELP],
           HOW, scope, f"[Check NyaNya and Infanta against published records]({site}#attribution)", f"[Meet the founder of Classical Puppets and compare dress options]({site}#record-classical)", f"[Download all {count} selections]({data['csv']})",
+          f"[Prices for these 21 options on 30 December 2026]({data['december_check']})",
           f"[Earlier prices for 15 options on 29 December 2026]({data['previous_csv']})",
           f"[Krad Lanrete · check the print credit and compare dresses with separate pieces]({site}#record-krad)",
           "| Brand and archive | Dress and archive search term | Size M option | Fit and contents |\n|---|---|---|---|"]
@@ -139,7 +142,7 @@ def render(root, out, site):
   <div class="label-head" aria-hidden="true"><span>Brand archive</span><span>Dress &amp; search term</span><span>Size M · USD</span><span>Fit &amp; contents</span></div>
   <ul role="list" id="label-list">{''.join(cards)}</ul>
   <details><summary>How we matched each dress to a label</summary><p>{HOW}</p>
-    <div class="price-links"><a class="ref" href="#attribution">Check NyaNya and Infanta against published records</a><a class="ref" href="#record-classical">Meet the founder of Classical Puppets and compare dress options</a><a class="ref" href="{PRIOR}" download>Earlier prices for 15 options on 29 December 2026 (CSV)</a></div>
+    <div class="price-links"><a class="ref" href="#attribution">Check NyaNya and Infanta against published records</a><a class="ref" href="#record-classical">Meet the founder of Classical Puppets and compare dress options</a><a class="ref" href="{PREVIOUS_CHECK}" download>Prices for these 21 options on 30 December 2026 (CSV)</a><a class="ref" href="{PRIOR}" download>Earlier prices for 15 options on 29 December 2026 (CSV)</a></div>
   </details>
 </section>'''
     return data, html, '\n\n'.join(md)

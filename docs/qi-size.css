@@ -21,7 +21,8 @@
 }
 #qi-controls{display:flex;align-items:center;gap:18px;flex-wrap:wrap;padding:14px 20px;margin:22px 0;background:var(--soft);border-radius:8px;font-size:16px}
 #qi-controls label{display:flex;align-items:center;gap:12px}
-#qi-controls select{font:inherit;color:inherit;min-width:100px;background:white;border:1px solid var(--muted);border-radius:5px;padding:6px 10px;min-height:44px}
+#qi-controls input{width:100px}
+#qi-controls select,#qi-controls input{font:inherit;color:inherit;min-width:100px;background:white;border:1px solid var(--muted);border-radius:5px;padding:6px 10px;min-height:44px}
 #qi-count{margin-left:auto;color:var(--muted)}
 #qi-size table{width:100%;border-collapse:collapse;text-align:left;font-variant-numeric:tabular-nums}
 #qi-size th,#qi-size td{font-weight:400;padding:14px 10px 14px 0}
@@ -35,8 +36,8 @@
 @media(max-width:850px){
   #qi-controls{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:14px}
   #qi-controls label{display:block;min-width:0}
-  #qi-controls select{display:block;width:100%;margin-top:4px;min-width:0}
-  #qi-controls label:first-child{grid-column:1/-1}
+  #qi-controls select,#qi-controls input{display:block;width:100%;margin-top:4px;min-width:0}
+  #qi-controls label:first-child,#qi-controls label:last-of-type{grid-column:1/-1}
   #qi-count{grid-column:1/-1;margin:0;font-size:15px}
   #qi-size thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
   #qi-size tbody,#qi-size table{display:block}

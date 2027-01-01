@@ -6,12 +6,16 @@
   const brand = panel.querySelector('#qi-brand')
   const units = panel.querySelector('#qi-units')
   const count = panel.querySelector('#qi-count')
+  const max = panel.querySelector('#qi-usd')
+  const table = document.querySelector('#qi-size table')
   const cut = document.getElementById('qi-cut')
   function update() {
+    const valid = max.validity.valid
+    const limit = max.value === '' ? Infinity : max.valueAsNumber
     cut.hidden = size.value !== 'L' || (brand.value !== '' && brand.value !== 'Twelve Flowers')
     let shown = 0
     for (const row of rows) {
-      row.hidden = Boolean((size.value && size.value !== row.dataset.size) ||
+      row.hidden = Boolean(!valid || Number(row.dataset.usd) > limit || (size.value && size.value !== row.dataset.size) ||
                            (brand.value && brand.value !== row.dataset.brand))
       if (!row.hidden) ++shown
       for (const cell of row.querySelectorAll('[data-cm]')) {
@@ -20,8 +24,12 @@
         cell.textContent = label.join('–') + ' ' + units.value
       }
     }
-    count.textContent = shown + (shown === 1 ? ' dress option' : ' dress options')
+    table.hidden = shown === 0
+    count.textContent = !valid ? 'Enter a price of zero or more with up to two decimal places.' :
+      shown ? shown + (shown === 1 ? ' dress option' : ' dress options') :
+      'No matches. Try another size, brand or price limit.'
   }
+  max.addEventListener('input', update)
   panel.addEventListener('change', update)
   window.addEventListener('pageshow', update)
   update()

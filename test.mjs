@@ -153,7 +153,8 @@ test('Qi chart links to dresses with verified sizes and preserves distinct lengt
   const block = html.split('<section id="qi-size"')[1].split('</section>')[0]
   const page = JSON.parse(html.split('<script type="application/ld+json">')[1].split('</script>')[0])['@graph'][1]
   const options = guide.options
-  assert.equal(guide.observed, '2026-12-30')
+  assert.equal(guide.measurements_recorded, '2026-12-30')
+  assert.equal(guide.observed, '2027-01-01')
   assert.equal(guide.current_offer, false)
   assert.equal(guide.shipping_included, false)
   assert.equal(guide.measurements, 'garment')
@@ -173,7 +174,7 @@ test('Qi chart links to dresses with verified sizes and preserves distinct lengt
   }
   const blue = options.filter(o => o.size === 'M' && o.option === 'Blue JSK / M').sort((a,b)=>a.length-b.length)
   assert.deepEqual(blue.map(o=>[o.brand,o.release,o.length,o.bust,o.usd]), [
-    ['Hanguliang','Blue Porcelain Ode',80,[84,102],50], ['Hanguliang','Peach Spring',92,[86,96],98]
+    ['Hanguliang','Blue Porcelain Ode',80,[84,102],49], ['Hanguliang','Peach Spring',92,[86,96],97]
   ])
   const fawn = options.filter(o => o.release === 'Woodland Fawn')
   assert.deepEqual(fawn.filter(o=>o.length_basis==='Length Excluding Straps').map(o=>o.size), ['S','M'])
@@ -754,7 +755,7 @@ test('each dress links to an archive record and an exact, dated size M option',(
   const csv = read(labels.csv.split('/').at(-1))
   const citations = JSON.parse(html.split('<script type="application/ld+json">')[1].split('</script>')[0])['@graph'][1].citation
   assert.equal(labels.current_offer,false)
-  assert.equal(labels.observed,'2026-12-30')
+  assert.equal(labels.observed,'2027-01-01')
   assert.equal(labels.size,'M')
   assert.equal(labels.options.length,21)
   assert.equal(new Set(labels.options.map(v=>v.brand)).size,13)
@@ -802,9 +803,14 @@ test('the two English names share one archive and four Violet Silk Lilies option
   assert.equal(createHash('sha256').update(readFileSync('docs/dress-labels-2026-12-30.csv')).digest('hex'),
     '701ec1fe11469f686ed85e402b029c5bcdba1c5dad7b0c980c573941241cbd40')
   const morning=JSON.parse(readFileSync('labels-2026-12-30.json','utf8'))
-  const first=labels.options.filter(r=>r.brand!==star.brand)
+  const live=labels.options.filter(r=>r.brand!==star.brand)
+  assert.equal(live.length,morning.length)
+  assert.deepEqual(live.map(r=>r.usd),live.map(r=>r.usd).sort((a,b)=>a-b))
+  const first=morning.map(r=>live.find(x=>x.url===r.url))
   assert.deepEqual(first.map((r,i)=>({...r,usd:morning[i].usd})),morning)
-  assert.deepEqual(first.filter((r,i)=>r.usd!==morning[i].usd).map(r=>[r.release,r.usd]),
+  const december = JSON.parse(readFileSync('label-prices-2026-12-30.json','utf8'))
+  const earlier=first.map(r=>({...r,usd:december[r.url.split('variant=')[1]].usd}))
+  assert.deepEqual(earlier.filter((r,i)=>r.usd!==morning[i].usd).map(r=>[r.release,r.usd]),
     [['Ghost Jellyfish',74],['Strawberry Party Wedding',340]])
   assert.deepEqual(labels.options.filter(r=>r.brand===star.brand),star.dresses)
   assert.equal(new Set(star.dresses.map(r=>r.archive.split('#')[0])).size,1)
@@ -844,7 +850,9 @@ test('the original 15 label records keep their links and dated prices',()=>{
     assert.deepEqual({...r,usd:old.usd},old)
     return r.usd-old.usd
   })
-  assert.deepEqual(delta,[0,0,0,-1,-1,0,0,-1,0,-1,0,-1,0,-1,-2])
+  assert.deepEqual(delta,[0,-1,-1,-1,-1,-1,0,-1,0,-1,-1,-1,0,-2,-3])
+  const december = JSON.parse(readFileSync('label-prices-2026-12-30.json','utf8'))
+  assert.deepEqual(prior.map(r=>december[r.url.split('variant=')[1]].usd-r.usd),[0,0,0,-1,-1,0,0,-1,0,-1,0,-1,0,-1,-2])
 })
 
 test('each dress price can be traced to its individual US check',()=>{
@@ -859,7 +867,34 @@ test('each dress price can be traced to its individual US check',()=>{
     const check=labels.checks_by_variant[new URL(r.url).searchParams.get('variant')]
     assert.equal(r.usd,check.usd)
     assert.ok(csv[i+1].includes(r.url) && csv[i+1].endsWith(check.checked_utc))
-    assert.ok(Number.isFinite(Date.parse(check.checked_utc)) && check.checked_utc.startsWith(labels.observed+'T13:'))
+    assert.ok(Number.isFinite(Date.parse(check.checked_utc)) && check.checked_utc.startsWith(labels.observed+'T16:'))
+  }
+})
+
+test('US price checks retain the December records and identify the exact dresses under $50',()=>{
+  const read=n=>readFileSync('docs/'+n,'utf8')
+  const {dress_labels:labels,qi_dress_sizes:qi}=JSON.parse(read('lolitafetch.json'))
+  assert.ok(labels.december_check.endsWith('/dress-labels-2026-12-30-1313.csv'))
+  assert.equal(createHash('sha256').update(readFileSync('docs/dress-labels-2026-12-30-1313.csv')).digest('hex'),
+    'dfbaf2c971e1de0a035e4c3cf96debaef95362eb0720fd701815b1b5d71bd02c')
+  const prior=JSON.parse(readFileSync('qi-fit-2026-12-30.json','utf8'))
+  const oldLabels=JSON.parse(readFileSync('label-prices-2026-12-30.json','utf8'))
+  const lookup = r=>r.url.split('variant=')[1]
+  assert.deepEqual(qi.options.map((r,i)=>({...r,usd:prior.options[i].usd})),prior.options)
+  assert.equal(Object.keys(qi.checks_by_variant).length,20)
+  for(const r of qi.options){
+    const v=qi.checks_by_variant[lookup(r)]
+    assert.equal(v.usd,r.usd)
+    assert.ok(Number.isFinite(Date.parse(v.checked_utc)) && v.checked_utc.startsWith(qi.observed+'T'))
+  }
+  assert.deepEqual(qi.options.map((r,i)=>prior.options[i].usd-r.usd).filter(Boolean),Array(9).fill(1))
+  assert.deepEqual(labels.options.map(r=>oldLabels[lookup(r)].usd-r.usd).filter(Boolean),Array(7).fill(1))
+  assert.deepEqual(qi.options.filter(r=>r.usd<50).map(r=>[r.release,r.size,r.usd]),[
+    ['Blue Porcelain Ode','S',49],['Blue Porcelain Ode','M',49],['Blue Porcelain Ode','L',49],
+    ['Woodland Fawn','S',33],['Woodland Fawn','M',33]])
+  assert.equal(labels.options.find(r=>r.release==='Poodle').usd,75)
+  for(const file of ['index.html','index.md','llms-full.txt']){
+    assert.ok(read(file).includes(qi.budget_question) && read(file).includes(qi.budget_answer))
   }
 })
 
