@@ -26,6 +26,7 @@
 - [Ouji crown or beret? Compare six photos](https://lolitafetch.com/pages/ouji-crowns-and-hats) · See how the Hare Hunter crown attaches and choose a Secret Morning News beret by colour. Tell the Floating Phantom and White Moonlight crowns apart from the hats.
 - [Hats, crowns and other accessories](https://lolitafetch.com/pages/ouji-accessories) · Choose a finishing piece for your head, collar or lapel.
 - [Ouji or Gothic Aristocrat?](https://lolitafetch.com/pages/ouji-fashion-and-gothic-aristocrat) · Compare shorts and a fitted vest with long trousers and a tailored coat.
+- [Immortal Thorn Ouji coats in S to XL](https://lolitafetch.com/pages/immortal-thorn-ouji-coats) · Compare Lost Alice, Immortal Murky Portrait and Sea of Hope. Two black coats have a 92 cm chest but differ in length by 28 cm. Check which one includes detachable capes.
 
 ### Dress sizes and collections
 
@@ -1257,6 +1258,12 @@ Compare a coat you can button over your shirt. In M, Immortal Murky Portrait mea
 US prices before shipping on 29 December 2026. Each link selects one piece. Prices and available sizes can change. Measurements refer to the garments. Princess Chronicles allows 2–4 cm for measurement variation on these charts. Men’s cuts follow the labels in the size charts. Check both pieces before ordering.
 
 [Download the measurements and US prices](https://vibelau.github.io/lolitafetch/ouji/outerwear-2026-12-29.csv)
+
+### Which coat is longer at the same chest measurement?
+
+Immortal Murky Portrait in L and Sea of Hope in M both measure 92 cm at the chest. The swallowtail coat is 126 cm long. Sea of Hope measures 98 cm and comes with detachable side capes. Its shoulders are 1 cm wider, but its sleeves are 3 cm shorter.
+
+[Compare all four sizes and the Lost Alice tailcoat](https://lolitafetch.com/pages/immortal-thorn-ouji-coats)
 
 ### How does Breakwave change from 2XL to 3XL?
 

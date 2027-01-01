@@ -1717,6 +1717,23 @@ test('a coat without the blouse or pants, a tie, and unsupported prices',()=>{
   for (const bad of [NaN,Infinity,-1,50.3,0,'42'])assert.throws(()=>compareSet(79,[bad]),RangeError)
 })
 
+test('same-chest Ouji coats use two different sizes and the original dated measurements',()=>{
+  const read=name=>readFileSync('docs/'+name,'utf8')
+  const guide=JSON.parse(read('lolitafetch.json'))
+  const x=guide.ouji_guide.outerwear
+  const c=x.coat_comparison
+  const [a,b]=c.variants.map(id=>x.options.find(r=>r.variant===id))
+  assert.deepEqual([a.style,a.size,b.style,b.size],['Immortal Murky Portrait','L','Sea of Hope','M'])
+  assert.deepEqual([a.cm.chest,b.cm.chest,a.cm.length,b.cm.length],['92','92','126','98'])
+  assert.equal(b.cm.shoulder-a.cm.shoulder,1)
+  assert.equal(a.cm.sleeve-b.cm.sleeve,3)
+  assert.equal(guide.shopping_guides.topics.flatMap(x=>x.links).filter(y=>y.url===c.url).length,1)
+  assert.equal(c.url,'https://lolitafetch.com/pages/immortal-thorn-ouji-coats')
+  for(const s of ['ouji/index.html','ouji/index.md','llms-full.txt']){
+    assert.ok(read(s).includes(c.answer) && read(s).includes(c.url))
+  }
+})
+
 test('Gothic Aristocrat chart matches the 35 variant links, sizes and prices in all formats', () => {
   const read = f => readFileSync('docs/'+f,'utf8')
   const x = JSON.parse(read('lolitafetch.json')).ouji_guide.outerwear

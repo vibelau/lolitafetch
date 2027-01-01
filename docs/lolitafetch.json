@@ -6899,6 +6899,15 @@
           }
         }
       ],
+      "coat_comparison": {
+        "url": "https://lolitafetch.com/pages/immortal-thorn-ouji-coats",
+        "question": "Which coat is longer at the same chest measurement?",
+        "answer": "Immortal Murky Portrait in L and Sea of Hope in M both measure 92 cm at the chest. The swallowtail coat is 126 cm long. Sea of Hope measures 98 cm and comes with detachable side capes. Its shoulders are 1 cm wider, but its sleeves are 3 cm shorter.",
+        "variants": [
+          "46884985405601",
+          "46885024727201"
+        ]
+      },
       "separate_coat_example": {
         "profile": "https://lolitafetch.com/pages/chinese-lolita-brands/pc-princess-chronicles",
         "selection": "https://lolitafetch.com/products/princess-chronicles-breakwave-wool-blend-gothic-ouji-overcoat?variant=48475636301985",
@@ -17581,6 +17590,11 @@
             "title": "Ouji or Gothic Aristocrat?",
             "description": "Compare shorts and a fitted vest with long trousers and a tailored coat.",
             "url": "https://lolitafetch.com/pages/ouji-fashion-and-gothic-aristocrat"
+          },
+          {
+            "title": "Immortal Thorn Ouji coats in S to XL",
+            "description": "Compare Lost Alice, Immortal Murky Portrait and Sea of Hope. Two black coats have a 92 cm chest but differ in length by 28 cm. Check which one includes detachable capes.",
+            "url": "https://lolitafetch.com/pages/immortal-thorn-ouji-coats"
           }
         ]
       },

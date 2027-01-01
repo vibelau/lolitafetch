@@ -284,6 +284,12 @@ US prices before shipping on 29 December 2026. Each link selects one piece. Pric
 
 [Download the measurements and US prices](https://vibelau.github.io/lolitafetch/ouji/outerwear-2026-12-29.csv)
 
+### Which coat is longer at the same chest measurement?
+
+Immortal Murky Portrait in L and Sea of Hope in M both measure 92 cm at the chest. The swallowtail coat is 126 cm long. Sea of Hope measures 98 cm and comes with detachable side capes. Its shoulders are 1 cm wider, but its sleeves are 3 cm shorter.
+
+[Compare all four sizes and the Lost Alice tailcoat](https://lolitafetch.com/pages/immortal-thorn-ouji-coats)
+
 ### How does Breakwave change from 2XL to 3XL?
 
 Princess Chronicles lists both overcoats in its men’s cut. Shoulder width increases from 48.5 to 53 cm and chest circumference from 116 to 122 cm. The 3XL coat measures 104 cm around the waist and 137 cm long. For comparison, take a coat that fits over your usual layers. Button it, lay it flat and double the width just below the armholes to find its chest circumference.

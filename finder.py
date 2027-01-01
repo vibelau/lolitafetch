@@ -70,6 +70,9 @@ TOPICS = [
         ("/pages/ouji-fashion-and-gothic-aristocrat",
          "Ouji or Gothic Aristocrat?",
          "Compare shorts and a fitted vest with long trousers and a tailored coat."),
+        ("/pages/immortal-thorn-ouji-coats",
+         "Immortal Thorn Ouji coats in S to XL",
+         "Compare Lost Alice, Immortal Murky Portrait and Sea of Hope. Two black coats have a 92 cm chest but differ in length by 28 cm. Check which one includes detachable capes."),
     ]),
     ("Dress sizes and collections", [
         ("/pages/lolita-dress-hem-circumference",

@@ -35,6 +35,18 @@ def render(root, folder, base):
             w.writerow([DATE,'US',r['brand'],r['style'],r['garment'],r['size'],r['cut'],r['option'],r['usd'],
                         *[r['cm'].get(k,'') for k in DIMS],r['url']])
     md = [f'## [{HEADING}]({data["url"]})',LEAD,PAIR,FIT,NOTE,f'[Download the measurements and US prices]({data["csv"]})']
+    long,short = [next(r for r in rows if r['style']==name and r['size']==size) for name,size in
+                  [('Immortal Murky Portrait','L'),('Sea of Hope','M')]]
+    assert long['cm']['chest']==short['cm']['chest']=='92'
+    assert int(long['cm']['length'])-int(short['cm']['length'])==28
+    question='Which coat is longer at the same chest measurement?'
+    answer=('Immortal Murky Portrait in L and Sea of Hope in M both measure 92 cm at the chest. '
+            'The swallowtail coat is 126 cm long. Sea of Hope measures 98 cm and comes with detachable side capes. '
+            'Its shoulders are 1 cm wider, but its sleeves are 3 cm shorter.')
+    chart='https://lolitafetch.com/pages/immortal-thorn-ouji-coats'
+    link='Compare all four sizes and the Lost Alice tailcoat'
+    data['coat_comparison']=dict(url=chart,question=question,answer=answer,variants=[long['variant'],short['variant']])
+    md.extend(['### '+question,answer,f'[{link}]({chart})'])
     coat=dict(profile='https://lolitafetch.com/pages/chinese-lolita-brands/pc-princess-chronicles',
               selection='https://lolitafetch.com/products/princess-chronicles-breakwave-wool-blend-gothic-ouji-overcoat?variant=48475636301985',
               basis='Finished coat, men’s cut',size='3XL',chest_cm=122,waist_cm=104,shoulder_cm=53,length_cm=137)
@@ -83,6 +95,8 @@ def render(root, folder, base):
       </div>
       <div class="layer-advice"><div><h3>Does $43 buy both pieces?</h3><p>{PAIR}</p></div>
       <div><h3>How much room is there over a shirt?</h3><p>{FIT}</p></div></div>
+      <div id="same-chest-coats"><h3>{question}</h3><p>{answer}</p>
+      <a class="ref layer-download" href="{chart}">{link} ↗</a></div>
       <p class="layer-note">{NOTE}</p>
       <details id="coat-charts"><summary>All 35 options with measurements in cm</summary>
         <div class="layer-list">{"".join(charts)}</div></details>
