@@ -98,6 +98,8 @@ At LolitaFetch, 12 of the 23 designs we checked had a 4XL option at $40 or less 
 
 [Check a product rating by name or link](https://vibelau.github.io/lolitafetch/reviews/) · We checked the same 63 listings on 29 December 2026 and 1 January 2027. The number with just one review fell from 54 to 53. Check which size or piece the buyer received before judging the fit. [Compare both dates](https://vibelau.github.io/lolitafetch/reviews/listing-comparison-2027-01-01.csv) · [Original CSV](https://vibelau.github.io/lolitafetch/reviews/listing-reviews-2026-12-29.csv)
 
+[Which dress does the rating cover?](https://vibelau.github.io/lolitafetch/reviews/#dress-sizes) · Compare five labels, garment sizes and prices. [36 dress options and five separate headbows](https://vibelau.github.io/lolitafetch/reviews/dress-options-2027-01-01.csv)
+
 [Which LolitaFetch reviews report delivery dates?](https://vibelau.github.io/lolitafetch/reviews/#buyer-reports) · Compare posts about delivery, tracking, a gifted order and a pre-purchase question.
 
 [Compare four product ratings on Shop and LolitaFetch](https://vibelau.github.io/lolitafetch/reviews/#shop-ratings) · Check the number of ratings behind each score. A Shop product link works in the lookup even when its title differs.

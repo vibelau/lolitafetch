@@ -14,7 +14,9 @@ function lookup(value) {
       }
       const product = url.pathname.match(/^\/(?:[a-z]{2}(?:-[a-z]{2,4})?\/)?(?:collections\/[^/]+\/)?products\/([a-z0-9-]+)\/?$/i)
       if (['lolitafetch.com', 'www.lolitafetch.com'].includes(url.hostname) && product) {
-        return { handle: product[1].toLowerCase() }
+        const handle = product[1].toLowerCase()
+        const ids = url.searchParams.getAll('variant')
+        return ids.length === 1 && /^[1-9]\d{0,19}$/.test(ids[0]) ? {handle,variant:ids[0]} : {handle}
       }
     } catch { /* The user may still be typing. */ }
     return { invalid: true }
@@ -37,12 +39,67 @@ function matchesReview(row, query, count, score, variants) {
 if (typeof module !== 'undefined') module.exports = {lookup, matchesReview}
 if (typeof document !== 'undefined') {
   const get = id => document.getElementById(id)
+  const extraTerms = new Map([...document.querySelectorAll('.dress-group[data-listing]')].map(el => [el.dataset.listing,el.dataset.search]))
   const rows = Array.from(get('scores').tBodies[0].rows, tr => {
     const [th, avg, reviews, variants] = tr.cells
-    return {tr, product:tr.dataset.product, title:th.querySelector('a').textContent, handle:tr.id.slice(5),
+    return {tr, product:tr.dataset.product, title:th.querySelector('a').textContent+' '+(extraTerms.get(tr.dataset.product)||''), handle:tr.id.slice(5),
       avg, reviews, original:[avg.textContent,reviews.textContent],latest:[tr.dataset.score,tr.dataset.count],
       variants:Number(variants.textContent)}
   })
+  const groups = [...document.querySelectorAll('#dress-sizes .dress-group')]
+  const label = get('dress-label'), size = get('dress-size'), units = get('dress-unit')
+  const dressJump = get('dress-jump')
+  function showSizes() {
+    let shown = 0
+    const unit = units.value === 'inch' ? 'in' : 'cm'
+    for (const group of groups) {
+      const brandMatch = !label.value || label.value === group.dataset.brand
+      let count = 0
+      for (const row of group.querySelectorAll('.dress-line')) {
+        row.hidden = !brandMatch || (size.value !== '' && size.value !== row.dataset.size)
+        if (!row.hidden) count += row.querySelectorAll('a').length
+      }
+      group.hidden = count === 0
+      shown += count
+    }
+    for (const e of get('dress-sizes').querySelectorAll('[data-cm]')) e.textContent = e.dataset[units.value]
+    for (const e of get('dress-sizes').querySelectorAll('[data-unit]')) e.textContent = unit
+    get('dress-total').textContent = shown
+      ? shown + ' dress or set option' + (shown === 1 ? '' : 's') + ' · Garment measurements in ' + unit
+      : 'No matching size in these six listings. Choose another size or show all.'
+  }
+  function revealSizes(brand = '', choice = '') {
+    get('dress-sizes').querySelectorAll('[aria-current]').forEach(a => a.removeAttribute('aria-current'))
+    label.value = brand
+    size.value = choice
+    showSizes()
+  }
+  get('dress-fields').addEventListener('change', showSizes)
+  get('dress-reset').addEventListener('click', () => revealSizes())
+  showSizes()
+  get('dress-fields').hidden = false
+  window.addEventListener('pageshow', showSizes)
+  function offerSizes(row, query) {
+    const group = row && groups.find(el => el.dataset.listing === row.product)
+    dressJump.hidden = !group
+    dressJump.onclick = null
+    dressJump.setAttribute('href','#dress-sizes')
+    if (!group) return
+    const name = group.querySelector('h3').textContent
+    dressJump.setAttribute('href','#'+group.id)
+    const link = query.variant && [...group.querySelectorAll('a')].find(a => new URL(a.href).searchParams.get('variant') === query.variant)
+    const line = link && link.closest('.dress-line')
+    const headbow = link && link.closest('details')
+    const choice = line ? line.dataset.size : ''
+    const info = headbow ? 'This link selects a headbow. ' : ''
+    dressJump.textContent = info + 'Compare ' + name + (choice ? ' in ' + choice : ' sizes') + ' ↑'
+    dressJump.onclick = () => {
+      revealSizes(group.dataset.brand,choice)
+      if (headbow) headbow.open = true
+
+      if (link) link.setAttribute('aria-current','true')
+    }
+  }
   function refresh() {
     const query = lookup(get('query').value)
     const match = rows.find(row => (query.product && query.product === row.product) ||
@@ -68,6 +125,17 @@ if (typeof document !== 'undefined') {
       !match && (query.product || query.handle) ? 'This product is outside the December 29 sample. It may have reviews elsewhere.' :
       !n ? 'No matches in this dated sample. Check the name or clear the filters.' :
       n + ' of ' + rows.length + ' listings · ' + get('observed').selectedOptions[0].textContent
+    const shownRows = rows.filter(row => !row.tr.hidden)
+    const single = n === 1 ? shownRows[0] : null
+    offerSizes(single, query)
+    if (n>1 && n<=groups.length) {
+      const hits = groups.filter(el => shownRows.some(row => row.product === el.dataset.listing))
+      if (hits.length===n && hits.every(el => el.dataset.brand===hits[0].dataset.brand)) {
+        dressJump.hidden=false
+        dressJump.textContent='Compare '+hits[0].dataset.brand+' dresses ↑'
+        dressJump.onclick=()=>revealSizes(hits[0].dataset.brand)
+      }
+    }
     const jump = get('comparison')
     jump.hidden = !example
     if (example) {

@@ -34,6 +34,104 @@ For a US event, send the shop your product link, size, colour and try-on date. A
 
 [Ask about a specific order](https://lolitafetch.com/pages/contact) · [Check the shipping policy](https://lolitafetch.com/policies/shipping-policy) · [What a USPS scan means](https://lolitafetch.com/pages/usps-awaiting-item)
 
+## [Which dress does the rating cover?](https://vibelau.github.io/lolitafetch/reviews/#dress-sizes)
+
+At LolitaFetch, Infanta’s Poodle dress costs $75 and its headbow costs $13. The two reviews cover all ten options. Check which piece the buyer describes.
+
+We matched six of our 63 rated listings to our Chinese label and Qi dress guides. LolitaFetch is the retailer. The names below identify the labels behind the designs. A listing score cannot tell you how a specific size fits.
+
+US prices on January 1, 2027, before shipping and discounts. Compare the garment measurements with a dress you own. A dash means the chart gives no waist measurement. Confirm the option, price and availability in the shop.
+
+### Infanta · Macaron Dolly House
+
+[婴梵塔 · 马卡龙](https://lolitafetch.com/pages/chinese-lolita-brands/infanta#series-23654) · 5/5 · 1 review across 15 options
+
+The one-piece dress (OP) and headbows share this page. Choose Individual Item and an OP colour for the dress. The length includes lace.
+
+**OP · S · $53** · bust 85 cm, waist 67 cm, length 90 cm. [Yellow OP](https://lolitafetch.com/products/sweet-lolita-op-printed-dress-side-zipper?variant=48166011961505) · [Mint Green OP](https://lolitafetch.com/products/sweet-lolita-op-printed-dress-side-zipper?variant=48166012092577) · [Pink OP](https://lolitafetch.com/products/sweet-lolita-op-printed-dress-side-zipper?variant=48166012223649)
+
+**OP · M · $53** · bust 90 cm, waist 72 cm, length 91 cm. [Yellow OP](https://lolitafetch.com/products/sweet-lolita-op-printed-dress-side-zipper?variant=48166011994273) · [Mint Green OP](https://lolitafetch.com/products/sweet-lolita-op-printed-dress-side-zipper?variant=48166012125345) · [Pink OP](https://lolitafetch.com/products/sweet-lolita-op-printed-dress-side-zipper?variant=48166012256417)
+
+**OP · L · $53** · bust 95 cm, waist 77 cm, length 92 cm. [Yellow OP](https://lolitafetch.com/products/sweet-lolita-op-printed-dress-side-zipper?variant=48166012027041) · [Mint Green OP](https://lolitafetch.com/products/sweet-lolita-op-printed-dress-side-zipper?variant=48166012158113) · [Pink OP](https://lolitafetch.com/products/sweet-lolita-op-printed-dress-side-zipper?variant=48166012289185)
+
+**OP · XL · $53** · bust 100 cm, waist 82 cm, length 93 cm. [Yellow OP](https://lolitafetch.com/products/sweet-lolita-op-printed-dress-side-zipper?variant=48166012059809) · [Mint Green OP](https://lolitafetch.com/products/sweet-lolita-op-printed-dress-side-zipper?variant=48166012190881) · [Pink OP](https://lolitafetch.com/products/sweet-lolita-op-printed-dress-side-zipper?variant=48166012321953)
+
+Headbows sold separately · [Pink headbow · $11](https://lolitafetch.com/products/sweet-lolita-op-printed-dress-side-zipper?variant=48166012354721) · [Yellow headbow · $11](https://lolitafetch.com/products/sweet-lolita-op-printed-dress-side-zipper?variant=48166012387489) · [Mint Green headbow · $11](https://lolitafetch.com/products/sweet-lolita-op-printed-dress-side-zipper?variant=48166012420257)
+
+### Infanta · Poodle
+
+[婴梵塔 · 贵宾犬](https://lolitafetch.com/pages/chinese-lolita-brands/infanta#series-12686) · 4.5/5 · 2 reviews across 10 options
+
+Choose an OP colour for the dress. The size M Poodle measures 2 cm less at the bust, waist and length than the size M Macaron Dolly House.
+
+**OP · S · $75** · bust 84 cm, waist 66 cm, length 88 cm. [Pink OP](https://lolitafetch.com/products/polka-dot-old-school-lolita-dress-poodle-embroidery?variant=48166008848545) · [Black and white OP](https://lolitafetch.com/products/polka-dot-old-school-lolita-dress-poodle-embroidery?variant=48166008979617)
+
+**OP · M · $75** · bust 88 cm, waist 70 cm, length 89 cm. [Pink OP](https://lolitafetch.com/products/polka-dot-old-school-lolita-dress-poodle-embroidery?variant=48166008881313) · [Black and white OP](https://lolitafetch.com/products/polka-dot-old-school-lolita-dress-poodle-embroidery?variant=48166009012385)
+
+**OP · L · $75** · bust 92 cm, waist 74 cm, length 90 cm. [Pink OP](https://lolitafetch.com/products/polka-dot-old-school-lolita-dress-poodle-embroidery?variant=48166008914081) · [Black and white OP](https://lolitafetch.com/products/polka-dot-old-school-lolita-dress-poodle-embroidery?variant=48166009045153)
+
+**OP · XL · $75** · bust 96 cm, waist 78 cm, length 91 cm. [Pink OP](https://lolitafetch.com/products/polka-dot-old-school-lolita-dress-poodle-embroidery?variant=48166008946849) · [Black and white OP](https://lolitafetch.com/products/polka-dot-old-school-lolita-dress-poodle-embroidery?variant=48166009077921)
+
+Headbows sold separately · [Pink headbow · $13](https://lolitafetch.com/products/polka-dot-old-school-lolita-dress-poodle-embroidery?variant=46761204547745) · [Black and white headbow · $13](https://lolitafetch.com/products/polka-dot-old-school-lolita-dress-poodle-embroidery?variant=46761204711585)
+
+### Qianmu · Caramel Cocoa
+
+[千木原创设计 · 焦糖可可](https://lolitafetch.com/pages/chinese-lolita-brands/qian-mu-yuan-chuang-she-ji#series-19164) · 5/5 · 1 review across 3 options
+
+The back of this jumper skirt (JSK) stretches. Both bust and waist have a range.
+
+**Plaid JSK · S · $21** · bust 81–90 cm, waist 68–77 cm, length 76 cm. [Plaid JSK](https://lolitafetch.com/products/qianmu-caramel-cocoa-sweet-lolita-jsk-plaid-design-autumn-and-winter-dress?variant=46884979605665)
+
+**Plaid JSK · M · $21** · bust 85–94 cm, waist 72–81 cm, length 77 cm. [Plaid JSK](https://lolitafetch.com/products/qianmu-caramel-cocoa-sweet-lolita-jsk-plaid-design-autumn-and-winter-dress?variant=46884979638433)
+
+**Plaid JSK · L · $21** · bust 89–98 cm, waist 76–85 cm, length 78 cm. [Plaid JSK](https://lolitafetch.com/products/qianmu-caramel-cocoa-sweet-lolita-jsk-plaid-design-autumn-and-winter-dress?variant=46884979671201)
+
+### NyaNya · Madoka Magica
+
+[NyaNya 原创 Lolita 洋装 · 鹿目圆](https://lolitafetch.com/pages/chinese-lolita-brands/nyanya#series-2471) · 5/5 · 4 reviews across 10 options
+
+The price is for the Madoka Kaname set. Use the dress chart for this set. Homura Akemi has separate charts for the blouse, jacket and skirt.
+
+**Madoka Kaname set · S · $222** · bust 86 cm, waist 70 cm, length 98 cm. Recommended body maximum 83 cm bust and 67 cm waist. [Madoka Kaname set](https://lolitafetch.com/products/collaboration-lolita-dress-homura-akemi-madoka-kaname?variant=45167733014689)
+
+**Madoka Kaname set · M · $222** · bust 90 cm, waist 74 cm, length 100 cm. Recommended body maximum 87 cm bust and 71 cm waist. [Madoka Kaname set](https://lolitafetch.com/products/collaboration-lolita-dress-homura-akemi-madoka-kaname?variant=45167732883617)
+
+**Madoka Kaname set · L · $222** · bust 94 cm, waist 78 cm, length 102 cm. Recommended body maximum 91 cm bust and 75 cm waist. [Madoka Kaname set](https://lolitafetch.com/products/collaboration-lolita-dress-homura-akemi-madoka-kaname?variant=45167732949153)
+
+**Madoka Kaname set · XL · $222** · bust 98 cm, waist 82 cm, length 104 cm. Recommended body maximum 95 cm bust and 79 cm waist. [Madoka Kaname set](https://lolitafetch.com/products/collaboration-lolita-dress-homura-akemi-madoka-kaname?variant=45167732752545)
+
+**Madoka Kaname set · 2XL · $222** · bust 102 cm, waist 86 cm, length 106 cm. Recommended body maximum 99 cm bust and 83 cm waist. [Madoka Kaname set](https://lolitafetch.com/products/collaboration-lolita-dress-homura-akemi-madoka-kaname?variant=45167732818081)
+
+### Hanguliang · Flower Rain
+
+[Hanguliang · 韩菇凉](https://lolitafetch.com/pages/chinese-lolita-brands/han-gu-liang) · 5/5 · 2 reviews across 24 options
+
+Choose Pink JSK for the dress alone. The neck accessory, cuffs and gift box are optional. The rating covers those combinations too.
+
+**Pink JSK · S · $97** · bust 84–94 cm, waist unlisted, length 90 cm. [Pink JSK](https://lolitafetch.com/products/lady-han-flower-rain-chinese-jsk-dress?variant=45843553616033)
+
+**Pink JSK · M · $97** · bust 86–96 cm, waist unlisted, length 91 cm. [Pink JSK](https://lolitafetch.com/products/lady-han-flower-rain-chinese-jsk-dress?variant=45843553648801)
+
+**Pink JSK · L · $97** · bust 88–98 cm, waist unlisted, length 92 cm. [Pink JSK](https://lolitafetch.com/products/lady-han-flower-rain-chinese-jsk-dress?variant=45843553681569)
+
+### Twelve Flowers · Woodland Fawn
+
+[Compare both Qi cuts](https://vibelau.github.io/lolitafetch/#qi-size) · 5/5 · 1 review across 19 options
+
+One rating covers two dresses, separates and accessories. The high-bust chart lists L, but we could select only S and M for that cut.
+
+**High-bust dress · S · $33** · bust 85–95 cm, waist unlisted, without straps 107 cm. [High-bust dress](https://lolitafetch.com/products/woodland-fawn-floral-hanfu-lolita-dress-and-separates?variant=49106461655201)
+
+**High-bust dress · M · $33** · bust 89–99 cm, waist unlisted, without straps 109 cm. [High-bust dress](https://lolitafetch.com/products/woodland-fawn-floral-hanfu-lolita-dress-and-separates?variant=49106461687969)
+
+**Tiered dress · S · $60** · bust 74–88 cm, waist 70 cm, front centre 105 cm. [Tiered dress](https://lolitafetch.com/products/woodland-fawn-floral-hanfu-lolita-dress-and-separates?variant=49106461982881)
+
+**Tiered dress · M · $60** · bust 79–93 cm, waist 77 cm, front centre 107 cm. [Tiered dress](https://lolitafetch.com/products/woodland-fawn-floral-hanfu-lolita-dress-and-separates?variant=49106462015649)
+
+**Tiered dress · L · $60** · bust 84–98 cm, waist 84 cm, front centre 109 cm. [Tiered dress](https://lolitafetch.com/products/woodland-fawn-floral-hanfu-lolita-dress-and-separates?variant=49106462048417)
+
+[41 options in CSV](https://vibelau.github.io/lolitafetch/reviews/dress-options-2027-01-01.csv) · Each listing’s rating is repeated for its options. Count each listing only once.
+
 ## Why can Shop show a different rating?
 
 Checked December 30, 2026. For Nocturne Song, our 4.25 rounds to the 4.3 shown on Shop. Both list four ratings. For the Chocolate Treats ring, we counted two ratings and Shop showed five. Shop can include reviews from partner apps, so adding the counts could count the same review twice.

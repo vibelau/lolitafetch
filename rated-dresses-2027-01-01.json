@@ -1,0 +1,789 @@
+{
+  "cocoa": {
+    "brand": "Qianmu",
+    "product": "8686595276961",
+    "listing": "https://lolitafetch.com/products/qianmu-caramel-cocoa-sweet-lolita-jsk-plaid-design-autumn-and-winter-dress",
+    "review": {
+      "score": 5.0,
+      "count": 1,
+      "variants": 3
+    },
+    "dresses": [
+      {
+        "variant": "46884979605665",
+        "option": "Caramel Cocoa JSK only / S",
+        "size": "S",
+        "usd": 21,
+        "url": "https://lolitafetch.com/products/qianmu-caramel-cocoa-sweet-lolita-jsk-plaid-design-autumn-and-winter-dress?variant=46884979605665",
+        "chart": {
+          "bust_cm": [
+            81,
+            90
+          ],
+          "waist_cm": [
+            68,
+            77
+          ],
+          "length_basis": "Dress length",
+          "length_cm": 76
+        },
+        "checked_at": "2027-01-01T17:20:27.288541+00:00"
+      },
+      {
+        "variant": "46884979638433",
+        "option": "Caramel Cocoa JSK only / M",
+        "size": "M",
+        "usd": 21,
+        "url": "https://lolitafetch.com/products/qianmu-caramel-cocoa-sweet-lolita-jsk-plaid-design-autumn-and-winter-dress?variant=46884979638433",
+        "chart": {
+          "bust_cm": [
+            85,
+            94
+          ],
+          "waist_cm": [
+            72,
+            81
+          ],
+          "length_basis": "Dress length",
+          "length_cm": 77
+        },
+        "checked_at": "2027-01-01T16:26:02.504657+00:00"
+      },
+      {
+        "variant": "46884979671201",
+        "option": "Caramel Cocoa JSK only / L",
+        "size": "L",
+        "usd": 21,
+        "url": "https://lolitafetch.com/products/qianmu-caramel-cocoa-sweet-lolita-jsk-plaid-design-autumn-and-winter-dress?variant=46884979671201",
+        "chart": {
+          "bust_cm": [
+            89,
+            98
+          ],
+          "waist_cm": [
+            76,
+            85
+          ],
+          "length_basis": "Dress length",
+          "length_cm": 78
+        },
+        "checked_at": "2027-01-01T17:20:31.144628+00:00"
+      }
+    ],
+    "headbows": []
+  },
+  "macaron": {
+    "brand": "Infanta",
+    "product": "8624599040161",
+    "listing": "https://lolitafetch.com/products/sweet-lolita-op-printed-dress-side-zipper",
+    "review": {
+      "score": 5.0,
+      "count": 1,
+      "variants": 15
+    },
+    "dresses": [
+      {
+        "variant": "48166011961505",
+        "option": "Individual Item / OP - Yellow / S",
+        "size": "S",
+        "usd": 53,
+        "url": "https://lolitafetch.com/products/sweet-lolita-op-printed-dress-side-zipper?variant=48166011961505",
+        "chart": {
+          "bust_cm": [
+            85
+          ],
+          "waist_cm": [
+            67
+          ],
+          "length_basis": "Length",
+          "length_cm": 90
+        },
+        "checked_at": "2027-01-01T17:20:35.018218+00:00"
+      },
+      {
+        "variant": "48166011994273",
+        "option": "Individual Item / OP - Yellow / M",
+        "size": "M",
+        "usd": 53,
+        "url": "https://lolitafetch.com/products/sweet-lolita-op-printed-dress-side-zipper?variant=48166011994273",
+        "chart": {
+          "bust_cm": [
+            90
+          ],
+          "waist_cm": [
+            72
+          ],
+          "length_basis": "Length",
+          "length_cm": 91
+        },
+        "checked_at": "2027-01-01T16:24:34.606528+00:00"
+      },
+      {
+        "variant": "48166012027041",
+        "option": "Individual Item / OP - Yellow / L",
+        "size": "L",
+        "usd": 53,
+        "url": "https://lolitafetch.com/products/sweet-lolita-op-printed-dress-side-zipper?variant=48166012027041",
+        "chart": {
+          "bust_cm": [
+            95
+          ],
+          "waist_cm": [
+            77
+          ],
+          "length_basis": "Length",
+          "length_cm": 92
+        },
+        "checked_at": "2027-01-01T17:20:39.683420+00:00"
+      },
+      {
+        "variant": "48166012059809",
+        "option": "Individual Item / OP - Yellow / XL",
+        "size": "XL",
+        "usd": 53,
+        "url": "https://lolitafetch.com/products/sweet-lolita-op-printed-dress-side-zipper?variant=48166012059809",
+        "chart": {
+          "bust_cm": [
+            100
+          ],
+          "waist_cm": [
+            82
+          ],
+          "length_basis": "Length",
+          "length_cm": 93
+        },
+        "checked_at": "2027-01-01T17:20:43.919988+00:00"
+      },
+      {
+        "variant": "48166012092577",
+        "option": "Individual Item / OP - Mint Green / S",
+        "size": "S",
+        "usd": 53,
+        "url": "https://lolitafetch.com/products/sweet-lolita-op-printed-dress-side-zipper?variant=48166012092577",
+        "chart": {
+          "bust_cm": [
+            85
+          ],
+          "waist_cm": [
+            67
+          ],
+          "length_basis": "Length",
+          "length_cm": 90
+        },
+        "checked_at": "2027-01-01T17:20:48.440195+00:00"
+      },
+      {
+        "variant": "48166012125345",
+        "option": "Individual Item / OP - Mint Green / M",
+        "size": "M",
+        "usd": 53,
+        "url": "https://lolitafetch.com/products/sweet-lolita-op-printed-dress-side-zipper?variant=48166012125345",
+        "chart": {
+          "bust_cm": [
+            90
+          ],
+          "waist_cm": [
+            72
+          ],
+          "length_basis": "Length",
+          "length_cm": 91
+        },
+        "checked_at": "2027-01-01T17:20:53.405904+00:00"
+      },
+      {
+        "variant": "48166012158113",
+        "option": "Individual Item / OP - Mint Green / L",
+        "size": "L",
+        "usd": 53,
+        "url": "https://lolitafetch.com/products/sweet-lolita-op-printed-dress-side-zipper?variant=48166012158113",
+        "chart": {
+          "bust_cm": [
+            95
+          ],
+          "waist_cm": [
+            77
+          ],
+          "length_basis": "Length",
+          "length_cm": 92
+        },
+        "checked_at": "2027-01-01T17:20:57.408844+00:00"
+      },
+      {
+        "variant": "48166012190881",
+        "option": "Individual Item / OP - Mint Green / XL",
+        "size": "XL",
+        "usd": 53,
+        "url": "https://lolitafetch.com/products/sweet-lolita-op-printed-dress-side-zipper?variant=48166012190881",
+        "chart": {
+          "bust_cm": [
+            100
+          ],
+          "waist_cm": [
+            82
+          ],
+          "length_basis": "Length",
+          "length_cm": 93
+        },
+        "checked_at": "2027-01-01T17:21:02.295887+00:00"
+      },
+      {
+        "variant": "48166012223649",
+        "option": "Individual Item / OP - Pink / S",
+        "size": "S",
+        "usd": 53,
+        "url": "https://lolitafetch.com/products/sweet-lolita-op-printed-dress-side-zipper?variant=48166012223649",
+        "chart": {
+          "bust_cm": [
+            85
+          ],
+          "waist_cm": [
+            67
+          ],
+          "length_basis": "Length",
+          "length_cm": 90
+        },
+        "checked_at": "2027-01-01T17:21:07.326061+00:00"
+      },
+      {
+        "variant": "48166012256417",
+        "option": "Individual Item / OP - Pink / M",
+        "size": "M",
+        "usd": 53,
+        "url": "https://lolitafetch.com/products/sweet-lolita-op-printed-dress-side-zipper?variant=48166012256417",
+        "chart": {
+          "bust_cm": [
+            90
+          ],
+          "waist_cm": [
+            72
+          ],
+          "length_basis": "Length",
+          "length_cm": 91
+        },
+        "checked_at": "2027-01-01T17:21:12.043850+00:00"
+      },
+      {
+        "variant": "48166012289185",
+        "option": "Individual Item / OP - Pink / L",
+        "size": "L",
+        "usd": 53,
+        "url": "https://lolitafetch.com/products/sweet-lolita-op-printed-dress-side-zipper?variant=48166012289185",
+        "chart": {
+          "bust_cm": [
+            95
+          ],
+          "waist_cm": [
+            77
+          ],
+          "length_basis": "Length",
+          "length_cm": 92
+        },
+        "checked_at": "2027-01-01T17:21:15.980656+00:00"
+      },
+      {
+        "variant": "48166012321953",
+        "option": "Individual Item / OP - Pink / XL",
+        "size": "XL",
+        "usd": 53,
+        "url": "https://lolitafetch.com/products/sweet-lolita-op-printed-dress-side-zipper?variant=48166012321953",
+        "chart": {
+          "bust_cm": [
+            100
+          ],
+          "waist_cm": [
+            82
+          ],
+          "length_basis": "Length",
+          "length_cm": 93
+        },
+        "checked_at": "2027-01-01T17:21:20.050900+00:00"
+      }
+    ],
+    "headbows": [
+      {
+        "variant": "48166012354721",
+        "option": "Individual Item / Headbow - Pink / One Size",
+        "size": "One Size",
+        "usd": 11,
+        "url": "https://lolitafetch.com/products/sweet-lolita-op-printed-dress-side-zipper?variant=48166012354721",
+        "chart": null,
+        "checked_at": "2027-01-01T17:21:25.236417+00:00"
+      },
+      {
+        "variant": "48166012387489",
+        "option": "Individual Item / Headbow - Yellow / One Size",
+        "size": "One Size",
+        "usd": 11,
+        "url": "https://lolitafetch.com/products/sweet-lolita-op-printed-dress-side-zipper?variant=48166012387489",
+        "chart": null,
+        "checked_at": "2027-01-01T17:21:29.373445+00:00"
+      },
+      {
+        "variant": "48166012420257",
+        "option": "Individual Item / Headbow - Mint Green / One Size",
+        "size": "One Size",
+        "usd": 11,
+        "url": "https://lolitafetch.com/products/sweet-lolita-op-printed-dress-side-zipper?variant=48166012420257",
+        "chart": null,
+        "checked_at": "2027-01-01T17:21:33.967225+00:00"
+      }
+    ]
+  },
+  "poodle": {
+    "brand": "Infanta",
+    "product": "8624595108001",
+    "listing": "https://lolitafetch.com/products/polka-dot-old-school-lolita-dress-poodle-embroidery",
+    "review": {
+      "score": 4.5,
+      "count": 2,
+      "variants": 10
+    },
+    "dresses": [
+      {
+        "variant": "48166008848545",
+        "option": "Individual Item / OP - Pink / S",
+        "size": "S",
+        "usd": 75,
+        "url": "https://lolitafetch.com/products/polka-dot-old-school-lolita-dress-poodle-embroidery?variant=48166008848545",
+        "chart": {
+          "bust_cm": [
+            84
+          ],
+          "waist_cm": [
+            66
+          ],
+          "length_basis": "Length",
+          "length_cm": 88
+        },
+        "checked_at": "2027-01-01T17:21:37.959903+00:00"
+      },
+      {
+        "variant": "48166008881313",
+        "option": "Individual Item / OP - Pink / M",
+        "size": "M",
+        "usd": 75,
+        "url": "https://lolitafetch.com/products/polka-dot-old-school-lolita-dress-poodle-embroidery?variant=48166008881313",
+        "chart": {
+          "bust_cm": [
+            88
+          ],
+          "waist_cm": [
+            70
+          ],
+          "length_basis": "Length",
+          "length_cm": 89
+        },
+        "checked_at": "2027-01-01T16:24:59.922812+00:00"
+      },
+      {
+        "variant": "48166008914081",
+        "option": "Individual Item / OP - Pink / L",
+        "size": "L",
+        "usd": 75,
+        "url": "https://lolitafetch.com/products/polka-dot-old-school-lolita-dress-poodle-embroidery?variant=48166008914081",
+        "chart": {
+          "bust_cm": [
+            92
+          ],
+          "waist_cm": [
+            74
+          ],
+          "length_basis": "Length",
+          "length_cm": 90
+        },
+        "checked_at": "2027-01-01T17:21:43.736884+00:00"
+      },
+      {
+        "variant": "48166008946849",
+        "option": "Individual Item / OP - Pink / XL",
+        "size": "XL",
+        "usd": 75,
+        "url": "https://lolitafetch.com/products/polka-dot-old-school-lolita-dress-poodle-embroidery?variant=48166008946849",
+        "chart": {
+          "bust_cm": [
+            96
+          ],
+          "waist_cm": [
+            78
+          ],
+          "length_basis": "Length",
+          "length_cm": 91
+        },
+        "checked_at": "2027-01-01T17:21:48.583486+00:00"
+      },
+      {
+        "variant": "48166008979617",
+        "option": "Individual Item / OP - Black - White / S",
+        "size": "S",
+        "usd": 75,
+        "url": "https://lolitafetch.com/products/polka-dot-old-school-lolita-dress-poodle-embroidery?variant=48166008979617",
+        "chart": {
+          "bust_cm": [
+            84
+          ],
+          "waist_cm": [
+            66
+          ],
+          "length_basis": "Length",
+          "length_cm": 88
+        },
+        "checked_at": "2027-01-01T17:21:54.179832+00:00"
+      },
+      {
+        "variant": "48166009012385",
+        "option": "Individual Item / OP - Black - White / M",
+        "size": "M",
+        "usd": 75,
+        "url": "https://lolitafetch.com/products/polka-dot-old-school-lolita-dress-poodle-embroidery?variant=48166009012385",
+        "chart": {
+          "bust_cm": [
+            88
+          ],
+          "waist_cm": [
+            70
+          ],
+          "length_basis": "Length",
+          "length_cm": 89
+        },
+        "checked_at": "2027-01-01T17:21:57.764729+00:00"
+      },
+      {
+        "variant": "48166009045153",
+        "option": "Individual Item / OP - Black - White / L",
+        "size": "L",
+        "usd": 75,
+        "url": "https://lolitafetch.com/products/polka-dot-old-school-lolita-dress-poodle-embroidery?variant=48166009045153",
+        "chart": {
+          "bust_cm": [
+            92
+          ],
+          "waist_cm": [
+            74
+          ],
+          "length_basis": "Length",
+          "length_cm": 90
+        },
+        "checked_at": "2027-01-01T17:22:02.543679+00:00"
+      },
+      {
+        "variant": "48166009077921",
+        "option": "Individual Item / OP - Black - White / XL",
+        "size": "XL",
+        "usd": 75,
+        "url": "https://lolitafetch.com/products/polka-dot-old-school-lolita-dress-poodle-embroidery?variant=48166009077921",
+        "chart": {
+          "bust_cm": [
+            96
+          ],
+          "waist_cm": [
+            78
+          ],
+          "length_basis": "Length",
+          "length_cm": 91
+        },
+        "checked_at": "2027-01-01T17:22:06.851930+00:00"
+      }
+    ],
+    "headbows": [
+      {
+        "variant": "46761204547745",
+        "option": "Individual Item / Headbow with Embroidered Piece - Pink / One Size",
+        "size": "One Size",
+        "usd": 13,
+        "url": "https://lolitafetch.com/products/polka-dot-old-school-lolita-dress-poodle-embroidery?variant=46761204547745",
+        "chart": null,
+        "checked_at": "2027-01-01T17:22:13.222434+00:00"
+      },
+      {
+        "variant": "46761204711585",
+        "option": "Individual Item / Headbow with Embroidered Piece - Black - White / One Size",
+        "size": "One Size",
+        "usd": 13,
+        "url": "https://lolitafetch.com/products/polka-dot-old-school-lolita-dress-poodle-embroidery?variant=46761204711585",
+        "chart": null,
+        "checked_at": "2027-01-01T17:22:19.574662+00:00"
+      }
+    ]
+  },
+  "madoka": {
+    "brand": "NyaNya",
+    "product": "8306122424481",
+    "listing": "https://lolitafetch.com/products/collaboration-lolita-dress-homura-akemi-madoka-kaname",
+    "review": {
+      "score": 5.0,
+      "count": 4,
+      "variants": 10
+    },
+    "dresses": [
+      {
+        "variant": "45167732752545",
+        "option": "XL / Madoka Kaname Set",
+        "size": "XL",
+        "usd": 222,
+        "url": "https://lolitafetch.com/products/collaboration-lolita-dress-homura-akemi-madoka-kaname?variant=45167732752545",
+        "chart": {
+          "bust_cm": [
+            98
+          ],
+          "waist_cm": [
+            82
+          ],
+          "length_basis": "Dress Length",
+          "length_cm": 104,
+          "max_body_bust_cm": 95,
+          "max_body_waist_cm": 79
+        },
+        "checked_at": "2027-01-01T17:22:24.374272+00:00"
+      },
+      {
+        "variant": "45167732818081",
+        "option": "2XL / Madoka Kaname Set",
+        "size": "2XL",
+        "usd": 222,
+        "url": "https://lolitafetch.com/products/collaboration-lolita-dress-homura-akemi-madoka-kaname?variant=45167732818081",
+        "chart": {
+          "bust_cm": [
+            102
+          ],
+          "waist_cm": [
+            86
+          ],
+          "length_basis": "Dress Length",
+          "length_cm": 106,
+          "max_body_bust_cm": 99,
+          "max_body_waist_cm": 83
+        },
+        "checked_at": "2027-01-01T17:22:27.674370+00:00"
+      },
+      {
+        "variant": "45167732883617",
+        "option": "M / Madoka Kaname Set",
+        "size": "M",
+        "usd": 222,
+        "url": "https://lolitafetch.com/products/collaboration-lolita-dress-homura-akemi-madoka-kaname?variant=45167732883617",
+        "chart": {
+          "bust_cm": [
+            90
+          ],
+          "waist_cm": [
+            74
+          ],
+          "length_basis": "Dress Length",
+          "length_cm": 100,
+          "max_body_bust_cm": 87,
+          "max_body_waist_cm": 71
+        },
+        "checked_at": "2027-01-01T16:25:05.221917+00:00"
+      },
+      {
+        "variant": "45167732949153",
+        "option": "L / Madoka Kaname Set",
+        "size": "L",
+        "usd": 222,
+        "url": "https://lolitafetch.com/products/collaboration-lolita-dress-homura-akemi-madoka-kaname?variant=45167732949153",
+        "chart": {
+          "bust_cm": [
+            94
+          ],
+          "waist_cm": [
+            78
+          ],
+          "length_basis": "Dress Length",
+          "length_cm": 102,
+          "max_body_bust_cm": 91,
+          "max_body_waist_cm": 75
+        },
+        "checked_at": "2027-01-01T17:22:31.784505+00:00"
+      },
+      {
+        "variant": "45167733014689",
+        "option": "S / Madoka Kaname Set",
+        "size": "S",
+        "usd": 222,
+        "url": "https://lolitafetch.com/products/collaboration-lolita-dress-homura-akemi-madoka-kaname?variant=45167733014689",
+        "chart": {
+          "bust_cm": [
+            86
+          ],
+          "waist_cm": [
+            70
+          ],
+          "length_basis": "Dress Length",
+          "length_cm": 98,
+          "max_body_bust_cm": 83,
+          "max_body_waist_cm": 67
+        },
+        "checked_at": "2027-01-01T17:22:35.063854+00:00"
+      }
+    ],
+    "headbows": []
+  },
+  "rain": {
+    "brand": "Hanguliang",
+    "product": "8464012574881",
+    "listing": "https://lolitafetch.com/products/lady-han-flower-rain-chinese-jsk-dress",
+    "review": {
+      "score": 5.0,
+      "count": 2,
+      "variants": 24
+    },
+    "dresses": [
+      {
+        "variant": "45843553616033",
+        "option": "Pink JSK / S",
+        "size": "S",
+        "usd": 97,
+        "url": "https://lolitafetch.com/products/lady-han-flower-rain-chinese-jsk-dress?variant=45843553616033",
+        "chart": {
+          "bust_cm": [
+            84,
+            94
+          ],
+          "waist_cm": null,
+          "length_basis": "Dress Length",
+          "length_cm": 90
+        },
+        "checked_at": "2027-01-01T16:25:47.992178+00:00"
+      },
+      {
+        "variant": "45843553648801",
+        "option": "Pink JSK / M",
+        "size": "M",
+        "usd": 97,
+        "url": "https://lolitafetch.com/products/lady-han-flower-rain-chinese-jsk-dress?variant=45843553648801",
+        "chart": {
+          "bust_cm": [
+            86,
+            96
+          ],
+          "waist_cm": null,
+          "length_basis": "Dress Length",
+          "length_cm": 91
+        },
+        "checked_at": "2027-01-01T16:25:51.947336+00:00"
+      },
+      {
+        "variant": "45843553681569",
+        "option": "Pink JSK / L",
+        "size": "L",
+        "usd": 97,
+        "url": "https://lolitafetch.com/products/lady-han-flower-rain-chinese-jsk-dress?variant=45843553681569",
+        "chart": {
+          "bust_cm": [
+            88,
+            98
+          ],
+          "waist_cm": null,
+          "length_basis": "Dress Length",
+          "length_cm": 92
+        },
+        "checked_at": "2027-01-01T16:25:57.865983+00:00"
+      }
+    ],
+    "headbows": []
+  },
+  "woodland": {
+    "brand": "Twelve Flowers",
+    "product": "8907209179297",
+    "listing": "https://lolitafetch.com/products/woodland-fawn-floral-hanfu-lolita-dress-and-separates",
+    "review": {
+      "score": 5.0,
+      "count": 1,
+      "variants": 19
+    },
+    "dresses": [
+      {
+        "variant": "49106461655201",
+        "option": "Hanfu-Inspired High-Bust Dress - Ready Stock / S",
+        "size": "S",
+        "usd": 33,
+        "url": "https://lolitafetch.com/products/woodland-fawn-floral-hanfu-lolita-dress-and-separates?variant=49106461655201",
+        "chart": {
+          "bust_cm": [
+            85,
+            95
+          ],
+          "waist_cm": null,
+          "length_basis": "Length Excluding Straps",
+          "length_cm": 107
+        },
+        "checked_at": "2027-01-01T16:27:24.821315+00:00"
+      },
+      {
+        "variant": "49106461687969",
+        "option": "Hanfu-Inspired High-Bust Dress - Ready Stock / M",
+        "size": "M",
+        "usd": 33,
+        "url": "https://lolitafetch.com/products/woodland-fawn-floral-hanfu-lolita-dress-and-separates?variant=49106461687969",
+        "chart": {
+          "bust_cm": [
+            89,
+            99
+          ],
+          "waist_cm": null,
+          "length_basis": "Length Excluding Straps",
+          "length_cm": 109
+        },
+        "checked_at": "2027-01-01T16:27:28.909366+00:00"
+      },
+      {
+        "variant": "49106461982881",
+        "option": "Fawn Tiered Dress - Ready Stock / S",
+        "size": "S",
+        "usd": 60,
+        "url": "https://lolitafetch.com/products/woodland-fawn-floral-hanfu-lolita-dress-and-separates?variant=49106461982881",
+        "chart": {
+          "bust_cm": [
+            74,
+            88
+          ],
+          "waist_cm": [
+            70
+          ],
+          "length_basis": "Front Centre Length",
+          "length_cm": 105
+        },
+        "checked_at": "2027-01-01T16:27:33.204109+00:00"
+      },
+      {
+        "variant": "49106462015649",
+        "option": "Fawn Tiered Dress - Ready Stock / M",
+        "size": "M",
+        "usd": 60,
+        "url": "https://lolitafetch.com/products/woodland-fawn-floral-hanfu-lolita-dress-and-separates?variant=49106462015649",
+        "chart": {
+          "bust_cm": [
+            79,
+            93
+          ],
+          "waist_cm": [
+            77
+          ],
+          "length_basis": "Front Centre Length",
+          "length_cm": 107
+        },
+        "checked_at": "2027-01-01T16:27:37.040459+00:00"
+      },
+      {
+        "variant": "49106462048417",
+        "option": "Fawn Tiered Dress - Ready Stock / L",
+        "size": "L",
+        "usd": 60,
+        "url": "https://lolitafetch.com/products/woodland-fawn-floral-hanfu-lolita-dress-and-separates?variant=49106462048417",
+        "chart": {
+          "bust_cm": [
+            84,
+            98
+          ],
+          "waist_cm": [
+            84
+          ],
+          "length_basis": "Front Centre Length",
+          "length_cm": 109
+        },
+        "checked_at": "2027-01-01T16:27:40.594768+00:00"
+      }
+    ],
+    "headbows": []
+  }
+}

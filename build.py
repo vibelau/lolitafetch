@@ -227,7 +227,7 @@ def chapter(slug, heading, label, rows):
         items += '<div><dt>Which Ouji pieces can I buy without a preorder?</dt><dd>On December 29, 2026, we found 35 Princess Chronicles options marked Ready Stock. Check the shirt and bottoms separately, especially if you need them for prom. <a class="ref" href="ouji/#ready-ouji">Filter 68 pairings by garment measurements and budget →</a> <a class="ref" href="ouji/#prom-dates">Check dispatch and arrival against your fitting date →</a></dd></div>'
         items += '<div><dt>After delivery</dt><dd><a class="ref" href="#returns">Find the return window for one or more parcels, exchange costs and refund timing →</a></dd></div>'
     if slug == "designers":
-        items += '<div><dt>Which Chinese label made the dress?</dt><dd>LolitaFetch lists the label on the product page. Look for Hanguliang (韩菇凉) on Blue Porcelain Ode and Peach Spring. <a class="ref" href="#qi-size">Compare seven dresses from Hanguliang, Fan Hua Xin and Twelve Flowers →</a> <a class="ref" href="#qi-pieces">Compare the two Sunflower listings and three Sugar Girl dresses →</a></dd></div>'
+        items += '<div><dt>Which Chinese label made the dress?</dt><dd>LolitaFetch lists the label on the product page. Look for Hanguliang (韩菇凉) on Blue Porcelain Ode and Peach Spring. <a class="ref" href="#qi-size">Compare seven dresses from Hanguliang, Fan Hua Xin and Twelve Flowers →</a> <a class="ref" href="#qi-pieces">Compare the two Sunflower listings and three Sugar Girl dresses →</a> <a class="ref" href="reviews/#dress-sizes">Check each dress label, garment measurements and review count →</a></dd></div>'
         items += '<div><dt>Gothic Aristocrat coats and trousers</dt><dd>See how a 125 cm Immortal Thorn coat compares with a short Princess Chronicles jacket. <a class="ref" href="ouji/#aristocrat">Choose two pieces and compare sizes →</a></dd></div>'
         items += '<div><dt>Is the whole Ouji set worth it?</dt><dd>The Rabbit Theater shirt and shorts cost $55 together in S to L on December 29, 2026. The $48 waist cincher is a separate piece. <a class="ref" href="ouji/#whole-outfit">Check the pieces and sizes →</a> <a class="ref" href="ouji/#set-cost">Compare 15 outfits in size M →</a> <a class="ref" href="ouji/#mix-sizes">Mix sizes in Heir or Silver Covenant →</a></dd></div>'
         items += '<div><dt>Compare Ouji options</dt><dd>See how a waist cincher and shorts can fit differently in the same size. <a class="ref" href="ouji/">Three Ouji brands and their size charts →</a><a class="ref" href="ouji/#neckwear">Buy a jabot or brooch separately and check which shirts include one →</a><a class="ref" href="ouji/#jabot-photos">Compare four jabots and four brooches in photos →</a></dd></div>'
@@ -328,6 +328,8 @@ md = f"""# LolitaFetch
 
 [Check a product rating by name or link]({review_data['url']}) · {reviews.LEAD} [Compare both dates]({review_data['follow_up']['csv']}) · [Original CSV]({review_data['csv']})
 
+[Which dress does the rating cover?]({review_data['dress_options']['url']}) · Compare five labels, garment sizes and prices. [36 dress options and five separate headbows]({review_data['dress_options']['csv']})
+
 [Which LolitaFetch reviews report delivery dates?]({review_data['delivery_reports']['url']}) · Compare posts about delivery, tracking, a gifted order and a pre-purchase question.
 
 [Compare four product ratings on Shop and LolitaFetch]({review_data['url']}#shop-ratings) · Check the number of ratings behind each score. A Shop product link works in the lookup even when its title differs.
@@ -425,6 +427,7 @@ This first-party guide covers catalogue shopping, external sourcing, fit, price 
 - [Product ratings and review counts]({urls["product_ratings"]}) · Scores for 63 listings on 29 December 2026, including averages below five. [Review reward terms]({urls["rating_rewards"]}).
 - [Which piece did the buyer review?]({urls["review_piece"]}) · Compare prices across 20 listings and check which pieces share a rating.
 - [Find a listing by product name or URL]({review_data['url']}) · [Compare 29 December and 1 January ratings]({review_data['follow_up']['csv']}). [63 products in Markdown]({review_data['markdown']}) · [CSV]({review_data['csv']})
+- [Dress sizes and ratings by Chinese label]({review_data['dress_options']['url']}) · Six listings, 36 dress options and five separate headbows. [US prices and measurements in CSV]({review_data['dress_options']['csv']})
 - [Shop and LolitaFetch ratings compared]({review_data['url']}#shop-ratings) · Check four products and keep review counts separate.
 - [Delivery reports and disclosures]({review_data['delivery_reports']['url']}) · See which reviews include a destination and shipping dates.
 - [UK registration, shipping origin and US returns]({site}#seller-location) · [Return date calculator]({dates['url']})

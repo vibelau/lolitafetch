@@ -4,6 +4,7 @@ from hashlib import sha256
 from string import Template
 from urllib.parse import urlsplit
 import csv, json, re
+import rated_dresses
 
 DATE = '2026-12-29'  # public report date and UTC date of the follow-up check
 CHECKED = '2026-12-30'
@@ -155,6 +156,8 @@ def render(root, out, site, shop, org, logo, urls):
     compare = dict(checked=CHECKED, scope=READING, explanation=EXPLANATION, display=DISPLAY, examples=links['comparison'])
     data = dict(url=url, date_utc=DATE, publisher='LolitaFetch', description=LEAD, method=METHOD, shop_comparison=compare,
                 csv=url+file, markdown=url+'index.md', sources=refs, listings=rows, delivery_reports=reports,follow_up=follow)
+    dresses,dress_html,dress_md=rated_dresses.build(root,target,site,by_id,latest)
+    data["dress_options"]=dresses
     schema = {'@context':'https://schema.org','@type':'Dataset','@id':url+'#data','url':url,
               'name':TITLE,'description':LEAD+' '+METHOD,'inLanguage':'en','creator':org,
               'dateModified':DATE,'temporalCoverage':DATE,'isPartOf':{'@id':site+'#page'},
@@ -179,6 +182,8 @@ Any honest Judge.me rating can qualify for the thank-you-card offer after verifi
 
 {reports_md}
 
+{dress_md}
+
 ## Why can Shop show a different rating?
 
 Checked December 30, 2026. {EXPLANATION}
@@ -200,7 +205,7 @@ Checked December 30, 2026. {EXPLANATION}
     markup = Template((root/'reviews.html').read_text()).substitute(
         title=TITLE, summary=SUMMARY, lead=LEAD, method=METHOD, url=url, logo=escape(logo), file=file,
         rows='\n'.join(html), examples='\n'.join(shop_html), explanation=EXPLANATION, reading=READING,
-        reports=reports_html, comparison_file=comparison_file,update=UPDATE,changed=changed['url'],
+        reports=reports_html, dresses=dress_html, comparison_file=comparison_file,update=UPDATE,changed=changed['url'],
         script=sha256((target/'filter.js').read_bytes()).hexdigest()[:12],style=sha256((target/'reviews.css').read_bytes()).hexdigest()[:12],
         display_note=DISPLAY, schema=json.dumps(schema,ensure_ascii=False), **refs)
     (target / 'index.html').write_text(markup)

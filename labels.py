@@ -125,6 +125,7 @@ def render(root, out, site):
   <p class="kicker">Dress finder</p>
   <h2 id="labels-title">{TITLE}</h2>
   <p>{SUMMARY}</p>
+  <div class="price-links"><a class="ref" href="reviews/#dress-sizes">Compare dress measurements and listing reviews across five labels →</a></div>
   <p><a class="ref" href="#record-krad">Krad Lanrete · check the print credit and compare dresses with separate pieces</a></p>
   {star_html}
   <details id="label-petal"><summary>{QUESTION}</summary>

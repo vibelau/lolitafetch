@@ -214,6 +214,58 @@ import matchesShorts from './docs/ouji/shorts.js'
 import matchesReady from './docs/ouji/ready.js'
 import compareLayers from './docs/ouji/layers/layers.js'
 import reviewSearch from './docs/reviews/filter.js'
+test('the dress guide separates shared scores, exact options and chart-only sizes',()=>{
+  const read=k=>readFileSync('docs/'+k,'utf8')
+  const all=JSON.parse(read('lolitafetch.json')).review_sample
+  const d=all.dress_options
+  const p=d.listings
+  const listings=Object.values(p)
+  const dresses=listings.flatMap(x=>x.dresses),bows=listings.flatMap(x=>x.headbows)
+  assert.deepEqual([d.date_utc,d.market,d.currency,d.current_offer],['2027-01-01','US','USD',false])
+  assert.equal(new Set(listings.map(x=>x.brand)).size,5)
+  assert.equal(listings.length,6)
+  assert.equal(listings.reduce((n,x)=>n+x.review.count,0),11)
+  assert.equal(listings.reduce((n,x)=>n+x.review.variants,0),81)
+  assert.equal(dresses.length,36)
+  assert.equal(bows.length,5)
+  assert.deepEqual(dresses.filter(r=>r.size==='M').length,10)
+  assert.equal(new Set([...dresses,...bows].map(x=>x.variant)).size,41)
+  assert.deepEqual(new Set(p.poodle.dresses.map(x=>x.usd)),new Set([75]))
+  assert.deepEqual(new Set(p.poodle.headbows.map(x=>x.usd)),new Set([13]))
+  assert.deepEqual(new Set(p.macaron.dresses.map(x=>x.usd)),new Set([53]))
+  assert.deepEqual(new Set(p.macaron.headbows.map(x=>x.usd)),new Set([11]))
+  const M=k=>p[k].dresses.find(v=>v.size==='M').chart
+  for (const key of ['bust_cm','waist_cm','length_cm'])assert.equal(Number(M('macaron')[key])-Number(M('poodle')[key]),2)
+  assert.ok(p.madoka.dresses.every(v=>v.size!=='XS'&&v.option.endsWith('Madoka Kaname Set')))
+  assert.deepEqual([M('madoka').bust_cm,M('madoka').waist_cm,M('madoka').max_body_bust_cm,M('madoka').max_body_waist_cm],[[90],[74],87,71])
+  assert.deepEqual(p.woodland.dresses.filter(x=>x.option.includes('High-Bust')).map(x=>x.size),['S','M'])
+  assert.equal(M('rain').waist_cm,null)
+  const html=read('reviews/index.html').split('id="dress-sizes"')[1].split('</section>')[0]
+  const csv=read('reviews/'+d.csv.split('/').pop()).trim().split('\n')
+  const md=read('reviews/index.md')
+  assert.equal(csv.length,42)
+  assert.ok(read('index.html').includes('href="reviews/#dress-sizes"'))
+  for(const f of ['llms-full.txt','llms.txt','index.md','reviews/index.md'])assert.ok(read(f).includes(d.url)&&read(f).includes(d.csv))
+  for(const v of listings) {
+    assert.deepEqual(v.review,all.follow_up.listings[v.product])
+    assert.equal(v.listing,all.listings.find(x=>x.product===v.product).url)
+    assert.ok(md.includes(v.scope)&&html.includes(v.scope)&&md.includes(v.credit_url))
+    for(const r of [...v.dresses,...v.headbows]) {
+      assert.equal(r.url,v.listing+'?variant='+r.variant)
+      assert.equal(r.size==='One Size',r.chart===null)
+      assert.ok(r.checked_at.startsWith(d.date_utc))
+      assert.ok(html.includes('href="'+r.url+'"') && md.includes(']('+r.url+')'))
+      assert.equal(csv.filter(x=>x.endsWith(','+r.url+','+v.listing)).length,1)
+    }
+  }
+})
+test('a rating URL can point to a specific dress, a headbow or no reliable selection',()=>{
+  const base='https://lolitafetch.com/products/polka-dot-old-school-lolita-dress-poodle-embroidery'
+  const parse=s=>reviewSearch.lookup(base+s).variant
+  assert.equal(parse('?variant=48166008881313&utm_source=shop'),'48166008881313')
+  for (const s of ['','?variant=0','?variant=-5','?variant=5&variant=6','?variant=bad','?variant=5&variant='])assert.equal(parse(s),undefined)
+})
+
 test('rating follow-up covers the same 63 products, with a separate dated comparison',()=>{
   const read=k=>readFileSync('docs/'+k,'utf8')
   const {listings,follow_up:later}=JSON.parse(read('lolitafetch.json')).review_sample
