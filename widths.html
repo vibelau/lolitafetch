@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>$title | LolitaFetch</title>
+<meta name="description" content="$description">
+<link rel="canonical" href="$base">
+<link rel="icon" href="$logo">
+<link rel="stylesheet" href="../../guide.css">
+<link rel="stylesheet" href="widths.css?v=$version">
+<link rel="alternate" type="text/markdown" href="${base}index.md" title="Read the measurements in Markdown">
+<link rel="alternate" type="text/csv" href="${base}$file" title="Download cm and inches">
+<script type="application/ld+json">$schema</script>
+<script defer src="widths.js?v=$version"></script>
+</head>
+<body class="widths">
+<a href="#compare" class="skip">Skip to shirt comparison</a>
+<header class="bar wrap">
+  <a class="logo" href="../../" aria-label="LolitaFetch guide"><span class="shopname">LolitaFetch</span><svg viewBox="70 142 300 217" data-logo="$logo" aria-hidden="true" hidden><image width="500" height="500"/></svg></a>
+  <a href="../#shirts">Ouji size guide</a><a class="ref" href="$file" download>Get CSV ↓</a>
+</header>
+<main>
+  <div class="intro-band"><div class="wrap overview">
+    <div>
+      <p class="kicker">Ouji shirts · XS to 4XL</p>
+      <h1>Compare shirts by <em>flat measurements</em></h1>
+      <p>$intro</p>
+      <div class="links"><a class="ref" href="#compare">Find shirts by width ↓</a><a class="ref" href="#wide">Compare XL and 4XL ↓</a></div>
+    </div>
+    <figure>
+      <svg viewBox="0 0 420 299" role="img" aria-labelledby="flat-title flat-desc">
+        <title id="flat-title">How to measure a buttoned shirt</title>
+        <desc id="flat-desc">A is the straight distance between the shoulder seams. B runs across the shirt just below the armholes.</desc>
+        <g stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" fill="#fffdf8">
+          <path d="M177 49 Q209 35 243 49 L292 67 Q310 73 328 109 L389 237 L340 258 L284 143 L295 261 Q255 279 210 271 Q165 279 125 261 L136 143 L80 258 L31 237 L92 109 Q110 73 128 67Z"/>
+          <path d="M127 67 Q145 105 136 143 M293 67 Q275 105 284 143 M132 248 Q180 265 210 259 Q240 265 288 248 M124 123 L136 143 M295 123 L284 143" fill="none"/>
+          <path d="M37 239 L26 257 L67 275 L78 256Z M383 239 L394 257 L353 275 L342 256Z M174 49 Q210 76 246 49 L244 74 L210 96 L176 74Z"/>
+          <path d="M205 86 H215 V271 H205Z M173 49 L156 89 L185 111 L210 77 Q184 68 173 49Z M247 49 L264 89 L235 111 L210 77 Q236 68 247 49Z"/>
+          <circle cx="210" cy="117" r="2.4"/><circle cx="210" cy="180" r="2.4"/><circle cx="210" cy="213" r="2.4"/><circle cx="210" cy="245" r="2.4"/>
+        </g>
+        <g fill="none" stroke="var(--rose)" stroke-width="2">
+          <path stroke-dasharray="4 4" d="M127 67V19 M293 67V19"/>
+          <path d="M128 22H192 M228 22H292 M137 16L128 22L137 28 M283 16L292 22L283 28 M136 153H192 M228 153H284 M145 147L136 153L145 159 M275 147L284 153L275 159"/>
+        </g>
+        <g fill="var(--rose)"><circle cx="210" cy="22" r="15"/><circle cx="210" cy="153" r="15"/></g>
+        <g fill="#fff" font-size="17" text-anchor="middle"><text x="210" y="28">A</text><text x="210" y="159">B</text></g>
+      </svg>
+      <figcaption>A · Shoulder seams &nbsp; B · Underarm width</figcaption>
+    </figure>
+  </div></div>
+  <section id="compare" class="wrap" aria-labelledby="compare-title">
+    <h2 id="compare-title">Measure a shirt you own</h2>
+    <p id="how">$how</p>
+    <div id="controls" hidden>
+      <div class="fields">
+        <label>Units<select id="unit"><option value="cm">Centimetres</option><option value="in">Inches</option></select></label>
+        <label>A · Shoulders<input id="shoulder" autocomplete="off" inputmode="decimal" maxlength="9" aria-describedby="how feedback" placeholder="e.g. 38"></label>
+        <label>B · Flat chest<input id="flat" autocomplete="off" inputmode="decimal" maxlength="9" aria-describedby="how feedback" placeholder="e.g. 47"></label>
+        <label>Either width may differ by<select id="gap"><option value="0">Exact before rounding</option><option value="0.5">Up to 0.5 cm</option><option value="1" selected>Up to 1 cm</option><option value="2">Up to 2 cm</option><option value="all">Any difference</option></select></label>
+        <button id="clear" type="button">Clear</button>
+      </div>
+      <div class="presets"><span>Try a shirt</span>
+        <button data-a="38" data-b="45" type="button">38 × 45 cm</button>
+        <button data-a="38" data-b="47" type="button">38 × 47 cm</button>
+        <button data-a="48" data-b="60" type="button">48 × 60 cm</button>
+      </div>
+      <details><summary>How the comparison works</summary>
+        <p>Use one or both widths. We show the closest first by the larger of the two differences. A plus means wider than your shirt. A minus means narrower. Examples use matching chart widths. The limit applies to each width you enter.</p>
+        <p>We compare before rounding. Switching units keeps your original measurement. Displayed inches are rounded to two decimals. A near match cannot guarantee fit. Your measurements stay in this browser.</p>
+      </details>
+    </div>
+    <p class="note">$notes</p>
+    <div class="tools"><p role="status" aria-atomic="true" id="feedback">171 rows · 246 options · cm</p>
+      <div hidden id="extra">
+        <label>Find a name<input type="search" autocomplete="off" id="search" placeholder="Try Yan Ye"></label>
+        <label>Sleeve<select id="sleeve"><option value="">All</option><option value="short">Under 35 cm</option><option value="long">35 cm or longer</option><option value="missing">Unlisted</option></select></label>
+      </div>
+    </div>
+    <table id="matches" aria-describedby="feedback">
+      <caption>Garment measurements in <span id="units">cm</span> · 1 January 2027</caption>
+      <thead><tr><th scope="col">Listing and chart size</th><th scope="col">Shoulder</th><th scope="col">Flat chest</th><th scope="col">Full chest</th><th scope="col">Sleeve</th><th scope="col">Full waist</th><th scope="col">Shop the shirt</th></tr></thead>
+      <tbody>
+$rows
+      </tbody>
+    </table>
+    <p><a class="ref" href="#compare">Change measurements ↑</a></p>
+  </section>
+  <section id="examples" class="wrap" aria-labelledby="examples-heading">
+    <h2 id="examples-heading">What the widths leave out</h2>
+    <div class="examples">$examples</div>
+    <p>$limits</p>
+    <div class="links"><a href="$file" download class="ref">All options in cm and inches ↓</a>
+    <a class="ref" href="https://lolitafetch.com/pages/ouji-shirt-sleeve-length">Eight sleeve lengths in M ↗</a>
+    <a href="../#shirt-cuts" class="ref">Compare two cuts</a>
+    <a class="ref" href="../layers/">Check the jacket</a></div>
+  </section>
+</main>
+<footer class="wrap"><span>Published by LolitaFetch, the retailer</span><a class="ref" href="https://lolitafetch.com/collections/ouji-shirts-blouses">Shop Ouji shirts ↗</a></footer>
+</body>
+</html>

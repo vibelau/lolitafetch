@@ -382,6 +382,73 @@ test('delivery evidence separates buyer reports, a pre-purchase question and cre
   assert.doesNotMatch(section,/itemprop="ratingValue"|AggregateRating|[A-Z]{6,}\d{2}|[\w.]+@/)
   assert.equal((section.match(/rel="sponsored"/g)||[]).length,2)
 })
+import flatSize from './docs/ouji/shirt-widths/widths.js'
+
+test('shirt measurements compare flat widths in the original unit before rounding',()=>{
+  const {measurement,deltas,difference,show,visible}=flatSize
+  assert.equal(measurement('','cm'),null)
+  for(const s of ['-3','15inch','0','9.8.2','15,2.5','Infinity','<1','1e3','201'])assert.ok(Number.isNaN(measurement(s,'cm')))
+  const ref=[measurement('15','in'),measurement('18,5','in')]
+  assert.deepEqual(ref.map(x=>show(x,'cm')),['38.1','46.99'])
+  const gap=deltas([38,47],ref)
+  assert.deepEqual([gap.max,gap.sum],[0.1,0.11])
+  assert.deepEqual(gap.offsets.map(x=>difference(x,'in')),['−0.04','<0.01 wider'])
+  assert.equal(show(null,'cm'),'—')
+  assert.equal(deltas([38,48],[38,null]).max,0)
+  assert.equal(deltas([38,48],[null,47]).max,1)
+  const rule={ref,gap:0.5,terms:['shirt'],sleeve:'short'}
+  const row={values:[38.5,47],search:'shirt',sleeve:'short'}
+  assert.equal(visible(row,rule).max,0.4)
+  assert.equal(visible(row,{...rule,gap:0}),null)
+  assert.equal(visible({...row,sleeve:'missing'},rule),null)
+  assert.equal(visible(row,{...rule,terms:['absent']}),null)
+})
+
+test('all 246 flat-width links belong to a measured size on the same listing',()=>{
+  const read=n=>readFileSync('docs/'+n,'utf8')
+  const {shirt_widths:data,ouji_guide:ouji}=JSON.parse(read('lolitafetch.json'))
+  const {items,url,csv,rows}=data
+  const path='ouji/shirt-widths/'
+  const html=read(path+'index.html'), md=read(path+'index.md')
+  const table=html.split('<tbody>')[1].split('</tbody>')[0]
+  const schema=JSON.parse(html.split('application/ld+json">')[1].split('</script>')[0])
+  assert.equal(schema.url,url)
+  assert.equal(schema.distribution.contentUrl,csv)
+  assert.equal(schema.temporalCoverage,'2027-01-01')
+  assert.equal(schema['@type'],'Dataset')
+  assert.equal(new Set(items.map(i=>i.product)).size,40)
+  assert.equal(new Set(items.map(i=>i.product+' '+i.size)).size,171)
+  assert.equal((table.match(/<tr>/g)||[]).length,rows)
+  const csvRows=read(path+csv.split('/').pop()).trimEnd().split('\n').slice(1)
+  assert.equal(csvRows.length,246)
+  const byUrl=new Map(items.map(i=>[i.url,i]))
+  assert.equal(byUrl.size,246)
+  assert.equal(items.filter(i=>i.cm.sleeve==null).length,7)
+  assert.equal(items.filter(i=>i.cm.waist==null).length,120)
+  assert.deepEqual(items.filter(i=>i.cm.shoulder===48 && i.cm.chest===120).map(i=>i.variant),['48475396931745','47949541965985'])
+  for(const item of items){
+    const {cm,url,variant}=item
+    assert.equal(new URL(url).search,'?variant='+variant)
+    assert.ok(table.includes('href="'+url+'"') && md.includes(']('+url+')'))
+    const row=csvRows.find(r=>r.endsWith(','+url))
+    const fields=row.split(',').slice(-11,-1)
+    for(const [i,n]of [cm.shoulder,cm.chest/2,cm.chest,cm.sleeve,cm.waist].entries()){
+      if(n==null) assert.deepEqual(fields.slice(2*i,2*i+2),['',''])
+      else {
+        assert.equal(Number(fields[2*i]),n)
+        assert.ok(Math.abs(Number(fields[2*i+1])-n/2.54)<0.00501)
+      }
+    }
+  }
+  for(const r of ouji.shirts.options){
+    const {cm,size}=byUrl.get(r.url)
+    assert.deepEqual([size,cm.shoulder,cm.chest,cm.waist,cm.sleeve],[r.size,r.cm.shoulder,r.cm.bust,r.cm.waist,r.cm.sleeve])
+  }
+  assert.ok(read('index.html').includes('href="ouji/shirt-widths/"'))
+  assert.ok(read('ouji/index.html').includes('href="shirt-widths/"'))
+  for(const f of ['index.md','ouji/index.md','sitemap.xml','llms.txt','llms-full.txt'])assert.ok(read(f).includes(url))
+})
+
 import sonataTotal from './docs/ouji/sonata.js'
 
 test('The two Sonata listings expose different options and different evidence for shirt fit',()=>{
@@ -1669,7 +1736,7 @@ test('every guide topic and reference resolves in static HTML and Markdown', () 
   const ids = Array.from(html.matchAll(/\bid="([^"]+)"/g), m => m[1])
   assert.equal(ids.length, new Set(ids).size)
   const md = read('index.md')
-  assert.equal(read('llms-full.txt'),[md,read('ouji/index.md'),read('ouji/layers/index.md'),read('4xl/index.md'),read('reviews/index.md')].join('\n---\n\n'))
+  assert.equal(read('llms-full.txt'),[md,read('ouji/index.md'),read('ouji/layers/index.md'),read('ouji/shirt-widths/index.md'),read('4xl/index.md'),read('reviews/index.md')].join('\n---\n\n'))
   for (const [,id] of html.matchAll(/href="#([^"]+)"/g)) assert.ok(ids.includes(id),id)
   for (const chapter of facts.reference) {
     assert.ok(ids.includes(chapter.url.split('#')[1]))

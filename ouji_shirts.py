@@ -107,6 +107,7 @@ def render(root, folder, base, guide):
                 chest_120=group,sleeve_guide=dict(source=SLEEVE_SOURCE,answer=SLEEVE_NOTE),neckwear=NECK,options=rows)
     body = []
     md = [f'## [{TITLE}]({data["url"]})', '', INTRO, '', HOW, '', LIMITS, '', NECK, '',
+          f'[Compare your own shirt with 246 options by shoulder and flat chest width]({base}shirt-widths/)', '',
           SLEEVE_NOTE+' '+f'[Compare eight size M shirts by sleeve length]({SLEEVE_SOURCE})', '',
           f'### [{WIDE_TITLE}]({group["url"]})','',WIDE_NOTE,'',
           f'[Compare the XL and L sizes]({WIDE_SOURCE})','',

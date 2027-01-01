@@ -79,6 +79,8 @@ LolitaFetch is an English-language retailer for Chinese Ouji fashion. Compare Pr
 
 [Ouji shirt size finder](https://vibelau.github.io/lolitafetch/ouji/#shirts) · Compare 62 options from four brands by shoulder, chest, waist and sleeve. [Find shirts with a 120 cm chest](https://vibelau.github.io/lolitafetch/ouji/#shirt-120). [Compare any two shirts](https://vibelau.github.io/lolitafetch/ouji/#shirt-cuts). [Compare two white shirts with 38 cm shoulders](https://vibelau.github.io/lolitafetch/ouji/#immortal-38). [Download measurements in both units](https://vibelau.github.io/lolitafetch/ouji/shirt-cuts-2026-12-30.csv)
 
+[Find Ouji shirts by flat measurements](https://vibelau.github.io/lolitafetch/ouji/shirt-widths/) · At LolitaFetch, a shirt measuring 48 cm across the shoulders and 60 cm under the arms matches two charts. Look for Dream Void Mirror in men’s XL or the Scarlet Night red top in 4XL. [246 options in CSV](https://vibelau.github.io/lolitafetch/ouji/shirt-widths/shirt-widths-2027-01-01.csv)
+
 [Shirts with jackets, coats and vests](https://vibelau.github.io/lolitafetch/ouji/layers/) · Compare 49 Ouji shirt options with 56 jackets, coats and vests at LolitaFetch. Check chest, shoulder and waist measurements in centimetres or inches. [Download the garment charts](https://vibelau.github.io/lolitafetch/ouji/layers/ouji-layers-2026-12-29.csv)
 
 ## [4XL Lolita dress comparison](https://vibelau.github.io/lolitafetch/4xl/)

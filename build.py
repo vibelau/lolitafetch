@@ -9,6 +9,7 @@ import sys
 sys.dont_write_bytecode = True
 import ouji
 import ouji_layers
+import shirt_widths
 import dresses
 import qi
 import qi_pieces
@@ -124,6 +125,7 @@ org = {"@type": "Organization", "@id": shop + "/#organization", "name": "LolitaF
        "sameAs": ["https://www.instagram.com/lolitafetch", "https://www.pinterest.com/lolitafetch_official/", "https://www.tiktok.com/@lolitafetch"]}
 facts["ouji_guide"], ouji_md = ouji.render(root, out, site, urls, links, org, ouji_reviewed)
 facts["ouji_layers"], layers_md = ouji_layers.render(root, out, site, org, logo)
+facts["shirt_widths"], widths_md = shirt_widths.render(root, out, site, org, logo)
 facts["dress_comparison"], facts["blouse_comparison"], facts["extended_sizes"], facts["dress_ranges"], dresses_md = dresses.render(root, out, site, shop, org, urls["roli"])
 qi_data, qi_html, qi_md = qi.render(shop, site)
 facts["pricing"]["qi_examples"] = qi_data
@@ -238,7 +240,7 @@ def chapter(slug, heading, label, rows):
         items += '<div><dt>Does a 4XL blouse have the same bust as the dress?</dt><dd>In Yueele’s Lavender Tea Garden, the blouse measures 124 cm at the bust. The jumper skirt ranges from 118 to 132 cm. <a class="ref" href="4xl/#blouse-sets">Check both pieces in eight 3XL and 4XL sets →</a></dd></div>'
         items += '<div><dt>Will the jacket fit over my shirt?</dt><dd>In M, the Lost Alice coat has the same shoulder width as the Yan Ye shirt, but its chest measures 4 cm less. <a class="ref" href="ouji/layers/">Compare the measurements of two layers →</a></dd></div>'
         items += '<div><dt>Blouses under a jumper skirt</dt><dd>Two size L blouses differ by 24 cm in length. Check where the hem will sit under your dress. <a class="ref" href="4xl/#blouses">Compare seven blouse options and a gifted review →</a></dd></div>'
-        items += '<div><dt>Ouji shirt sizes</dt><dd>In our shirt finder, eight M and L options measure 38 cm across the shoulders and 90 to 114 cm around the chest. <a class="ref" href="https://lolitafetch.com/pages/ouji-shirt-sleeve-length">See how sleeves differ in size M →</a> <a class="ref" href="ouji/#immortal-38">Compare Retro Ouji M and Voyage L →</a> <a class="ref" href="ouji/#shirts">Filter 62 shirt options →</a> <a class="ref" href="ouji/#shirt-120">Find 120 cm shirts by shoulder width →</a> <a class="ref" href="ouji/#shirt-cuts">Compare two shirts side by side →</a></dd></div>'
+        items += '<div><dt>Ouji shirt sizes</dt><dd><a class="ref" href="ouji/shirt-widths/">Compare 246 options using your own shirt’s shoulder and underarm widths →</a> In the 62-option chart, eight M and L options measure 38 cm across the shoulders and 90 to 114 cm around the chest. <a class="ref" href="https://lolitafetch.com/pages/ouji-shirt-sleeve-length">See how sleeves differ in size M →</a> <a class="ref" href="ouji/#immortal-38">Compare Retro Ouji M and Voyage L →</a> <a class="ref" href="ouji/#shirts">Filter 62 shirt options →</a> <a class="ref" href="ouji/#shirt-120">Find 120 cm shirts by shoulder width →</a> <a class="ref" href="ouji/#shirt-cuts">Compare two shirts side by side →</a></dd></div>'
         items += '<div><dt>Which 4XL dresses cost $40 or less?</dt><dd>Our US price check found 12 designs with at least one option within that budget. Compare the finished garment with a dress you wear comfortably. <a class="ref" href="4xl/">Filter 23 designs by brand, measurements and price →</a></dd></div>'
         items += '<div><dt>Ouji headwear</dt><dd>Measure over your wig where the band sits. Compare a 56–58 cm beret with a crown that fastens with clips. <a class="ref" href="ouji/#headwear">Check a beret size and compare seven hats →</a><a class="ref" href="ouji/#ouji-crowns">Compare four crowns sold separately →</a> <a class="ref" href="ouji/#bow-berets">Compare 25 beret options by colour and head size →</a></dd></div>'
         items += '<div><dt>What if I need a larger size?</dt><dd>Two 5XL dresses with a 110 cm waist differ by 10 cm at the bust. <a class="ref" href="4xl/#extended">Compare 4XL and 5XL charts →</a><a class="ref" href="4xl/#six-xl">Check four 6XL options and what to ask before ordering →</a></dd></div>'
@@ -271,6 +273,7 @@ html = Template((root / "guide.html").read_text()).substitute(
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>{site}</loc><lastmod>{reviewed}</lastmod></url>
   <url><loc>{site}ouji/</loc><lastmod>{facts["ouji_guide"]["reviewed"]}</lastmod></url>
+  <url><loc>{site}ouji/shirt-widths/</loc><lastmod>{shirt_widths.DATE}</lastmod></url>
   <url><loc>{site}ouji/layers/</loc><lastmod>{ouji_layers.DATE}</lastmod></url>
   <url><loc>{site}4xl/</loc><lastmod>{facts['dress_ranges']['checked']}</lastmod></url>
   <url><loc>{review_data['url']}</loc><lastmod>{reviews.RECHECK}</lastmod></url>
@@ -309,6 +312,8 @@ md = f"""# LolitaFetch
 [Mix Ouji sizes]({site}ouji/#mix-sizes) · Choose the jacket, shirt and shorts separately for Silver Covenant or Heir. See which set includes a detachable collar.
 
 [Ouji shirt size finder]({site}ouji/#shirts) · Compare 62 options from four brands by shoulder, chest, waist and sleeve. [Find shirts with a 120 cm chest]({site}ouji/#shirt-120). [Compare any two shirts]({site}ouji/#shirt-cuts). [Compare two white shirts with 38 cm shoulders]({site}ouji/#immortal-38). [Download measurements in both units]({facts['ouji_guide']['shirts']['csv']})
+
+[Find Ouji shirts by flat measurements]({site}ouji/shirt-widths/) · {shirt_widths.INTRO} [246 options in CSV]({facts['shirt_widths']['csv']})
 
 [Shirts with jackets, coats and vests]({site}ouji/layers/) · {ouji_layers.SUMMARY} [Download the garment charts]({facts['ouji_layers']['csv']})
 
@@ -376,7 +381,7 @@ Historical examples before shipping. These prices are not current offers. [Sourc
 Reviewed {reviewed} UTC. Published by LolitaFetch, operated by Lolita Ltd. Contact support@lolitafetch.com.
 """
 (out / "index.md").write_text(md)
-(out / "llms-full.txt").write_text("\n---\n\n".join([md,ouji_md,layers_md,dresses_md,review_md]))
+(out / "llms-full.txt").write_text("\n---\n\n".join([md,ouji_md,layers_md,widths_md,dresses_md,review_md]))
 short = f"""# LolitaFetch
 
 > {summary}
@@ -409,6 +414,7 @@ This first-party guide covers catalogue shopping, external sourcing, fit, price 
 - [Ouji outfits and separates]({site}ouji/#whole-outfit) · Rabbit Theater pieces, Alice in Time and Knight’s Code sets, and a standalone white jabot.
 - [Ouji set calculator]({site}ouji/#set-cost) · [15 outfit comparisons]({facts['ouji_guide']['set_prices']['csv']}) and [58 exact set and piece options]({facts['ouji_guide']['set_prices']['selections_csv']}) with size M prices in US dollars.
 - [Mix Ouji sizes]({site}ouji/#mix-sizes) · Choose the jacket, shirt and shorts separately for Silver Covenant or Heir. See which set includes a detachable collar.
+- [Compare shoulder and underarm widths]({site}ouji/shirt-widths/) · 171 rows across 40 listings. [Measurements in Markdown]({site}ouji/shirt-widths/index.md) · [246 options in cm and inches]({facts['shirt_widths']['csv']}).
 - [Ouji shirt and jacket comparison]({site}ouji/layers/) · {ouji_layers.SUMMARY} [Read the charts]({site}ouji/layers/index.md) · [Download CSV]({facts['ouji_layers']['csv']}).
 - [Ouji shirt size finder]({site}ouji/#shirts) · Compare [62 options across 13 designs]({site}ouji/#shirt-cuts), including [four XL choices with a 120 cm chest]({site}ouji/#shirt-120). [Compare two white shirts with 38 cm shoulders]({site}ouji/#immortal-38). [Download cm and inches]({facts['ouji_guide']['shirts']['csv']}).
 - [4XL dress examples]({site}#4xl): Two Chinese labels with release-specific measurements.
