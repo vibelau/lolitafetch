@@ -2,6 +2,7 @@
 import csv
 from hashlib import sha256
 import extended
+import dress_waists
 import princess
 import yueele_sets
 import json
@@ -184,6 +185,8 @@ def render(root,out,site,shop,org,review):
         'Strawberry Witch · 草莓巫女':'https://lolitafetch.com/pages/chinese-lolita-brands/cao-mei-wu-nu-yang-zhuang-yuan-chuang-she-ji',
     }
     notes=[]
+    waists,waist_html,waist_md=dress_waists.render(root,folder,url)
+    md.extend(['',*waist_md])
     sleeve_data,sleeve_html,sleeve_md=shoulder_guide(rows,url,shop)
     md.extend(sleeve_md)
     md.extend(['','## Which brand should I check first?',''])
@@ -221,10 +224,10 @@ def render(root,out,site,shop,org,review):
         schema=json.dumps(graph,ensure_ascii=False,indent=2),plot=''.join(plot),storeguide=guide,rows='\n'.join(rendered),
         brands=''.join(f'<option>{b}</option>' for b in NOTES),count='23 designs · 27 options',notes=''.join(notes),
         method=''.join(f'<p>{p}</p>' for p in METHOD),blouses=blouse_html,extended=extended_html,ranges=range_html,
-        blouse_sets=set_html,pair_js=versions[0],pair_css=versions[1])
+        waists=waist_html,blouse_sets=set_html,pair_js=versions[0],pair_css=versions[1])
     (folder/'index.html').write_text(page)
     (folder/'index.md').write_text(text)
     return dict(url=url,checked=DATE,csv=url+csvfile,market='US',currency='USD',size='4XL',designs=23,
-                options=27,scope=METHOD[0],measurement=METHOD[1],pricing=METHOD[2],blouse_sets=sets,sleeve_guide=sleeve_data,
+                options=27,scope=METHOD[0],measurement=METHOD[1],pricing=METHOD[2],blouse_sets=sets,sleeve_guide=sleeve_data,bust_122=waists,
                 separate_body_chart=dict(brand='Strawberry Witch',design='Midsummer Star',size='4XL',bust_cm=[110,115],
                                          waist_cm=[90,95],measurement_basis='recommended body range',links=fit_links)),blouses,sizes,ranges,text

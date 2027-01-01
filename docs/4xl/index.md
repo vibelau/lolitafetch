@@ -50,6 +50,29 @@ All measurements in cm. A dash means the chart gives no figure.
 | NiuNiu | [Little Gardener · Ivory & Pink – Little Gardener](https://lolitafetch.com/products/niuniu-little-gardener-pastel-plus-size-lolita-op-dress-8724253671585?variant=47178305241249) | OP | 126 | 112 | — | — | $54 |
 | Strawberry Witch | [Nelly 2.0 · Black - Long Sleeve](https://lolitafetch.com/products/strawberry-witch-nelly-2-0-cotton-lolita-dress?variant=48355935453345) | OP | 120 | 105 | 42 | — | $80 |
 
+## [Which 4XL dress with a 122 cm bust has the most room at the waist?](https://vibelau.github.io/lolitafetch/4xl/#bust-122)
+
+Yueele’s Flower and Bird Spring has the largest listed waist at 116 cm. Sage Lavender measures 112 cm and Strawberry Chantilly measures 102 cm. That’s a 14 cm difference between the largest and smallest waists, even though all three dresses have a 122 cm bust.
+
+Navy Rose Winter also has a 122 cm bust. The 102 cm on its chart is the skirt length. If you need a particular waist size, ask for the finished waist circumference in 4XL before ordering.
+
+Compare the measurements with a dress you can fasten comfortably. If you’re choosing between Flower and Bird Spring and Sage Lavender, check the shoulder seams too. Flower and Bird Spring gives you 4 cm more at the waist and 2 cm less across the shoulders.
+
+LolitaFetch checked these seven US options on 1 January 2027 UTC. Prices exclude shipping. The measurements describe the garments. A dash means the chart leaves that measurement out. This comparison is separate from the 23-design filter.
+
+| 4XL dress and option | Bust (cm) | Waist (cm) | Shoulder (cm) | Sleeve (cm) | USD |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| [Strawberry Chantilly · Short-sleeve dress](https://lolitafetch.com/products/strawberry-chantilly-plus-size-sweet-lolita-op-dress?variant=47949527023777) | 122 | 102 | 44–45 | — | $50 |
+| [Strawberry Chantilly · Cloche hat + short-sleeve dress](https://lolitafetch.com/products/strawberry-chantilly-plus-size-sweet-lolita-op-dress?variant=47949527285921) | 122 | 102 | 44–45 | — | $56 |
+| [Yueele · Sage Lavender · Grey Purple with Belt](https://lolitafetch.com/products/yueele-sage-lavender-plus-size-sweet-lolita-op-dress-8725302870177?variant=47232726728865) | 122 | 112 | 42 | 61 | $43 |
+| [Yueele · Sage Lavender · Light Green with Belt](https://lolitafetch.com/products/yueele-sage-lavender-plus-size-sweet-lolita-op-dress-8725302870177?variant=47232726892705) | 122 | 112 | 42 | 61 | $43 |
+| [Yueele · Flower and Bird Spring · Blue Apricot Floral with Headscarf](https://lolitafetch.com/products/yueele-flower-and-bird-spring-plus-size-sweet-lolita-op-dress-8725301002401?variant=47232592937121) | 122 | 116 | 40 | 68 | $39 |
+| [Yueele · Navy Rose Winter · Navy](https://lolitafetch.com/products/yueele-navy-rose-winter-plus-size-sweet-lolita-op-dress-8725303034017?variant=47232736198817) | 122 | — | 42 | 55 | $35 |
+| [Yueele · Navy Rose Winter · Pink](https://lolitafetch.com/products/yueele-navy-rose-winter-plus-size-sweet-lolita-op-dress-8725303034017?variant=47232736362657) | 122 | — | 42 | 55 | $35 |
+
+[Download the seven 4XL options](https://vibelau.github.io/lolitafetch/4xl/bust-122-2027-01-01.csv)
+
+
 ## [Which of these three black 4XL dresses has the widest shoulders?](https://vibelau.github.io/lolitafetch/4xl/#sleeves)
 
 Yueele’s Gothic one-piece dress Crimson Nocturne measures 47 cm across the shoulders. All three dresses have a 124 cm bust, but Black Ribbon has the longest confirmed sleeves at 63 cm.

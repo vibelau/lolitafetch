@@ -170,7 +170,7 @@ if (typeof document !== 'undefined') {
     showUnits()
     el('range-fields').hidden=false
   }
-  for (const [id,prefix,label] of [['blouses','blouse','blouse'],['extended','extended','dress']]) {
+  for (const [id,prefix,label] of [['blouses','blouse','blouse'],['extended','extended','dress'],['bust-122','waist','4XL']]) {
     const switcher=el(prefix+'-switch')
     if (!switcher) continue
     let unit='cm'

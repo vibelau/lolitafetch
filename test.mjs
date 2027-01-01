@@ -2138,6 +2138,41 @@ test('headwear stays available in static and linked formats', () => {
 })
 
 import filter from './docs/4xl/filter.js'
+
+test('The 122 cm bust comparison preserves chart gaps and seven dated 4XL prices',()=>{
+  const read=name=>readFileSync('docs/'+name,'utf8')
+  const original=JSON.parse(read('lolitafetch.json')).dress_comparison
+  const data=original.bust_122
+  assert.equal(data.url,original.url+'#bust-122')
+  assert.equal(original.designs,23)
+  assert.equal(original.options,27)
+  assert.deepEqual(data.designs.map(x=>x.chart_cm.waist),['102','112','116',undefined])
+  assert.equal(data.designs.at(-1).chart_cm.skirt_length,'102')
+  assert.equal(data.designs[0].brand,null)
+  assert.equal(data.designs[0].chart_cm.shoulder_width,'44–45')
+  const csv=read('4xl/'+data.csv.split('/').at(-1)).trim().split('\n').slice(1).map(t=>t.split(','))
+  assert.equal(csv.length,7)
+  const section=read('4xl/index.html').split('id="bust-122"')[1].split('</section>')[0]
+  for (const page of [section,read('4xl/index.md'),read('llms-full.txt')]) {
+    for(const text of [data.answer,data.waist_check,data.shoulder_check,data.scope]) assert.ok(page.includes(text))
+    for(const r of data.designs) {
+      assert.equal(r.chart_cm.bust,'122')
+      for(const v of r.options) {
+        assert.ok(page.includes(v.url))
+        const lines=csv.filter(line=>line.at(-1)===v.url)
+        assert.deepEqual(lines,[[v.checked_utc,r.name,r.brand||'','4XL',v.option,'122',r.chart_cm.waist||'',
+            r.chart_cm.shoulder||r.chart_cm.shoulder_width,r.chart_cm.sleeve_length||'',r.chart_cm.skirt_length||'',String(v.usd),v.url]])
+      }
+    }
+  }
+  for (const file of ['index.md','4xl/index.md','llms.txt','llms-full.txt']) {
+    assert.ok(read(file).includes(data.url)&&read(file).includes(data.csv))
+  }
+  assert.ok(read('index.html').includes('href="4xl/#bust-122"'))
+  assert.ok(read('4xl/index.html').includes('href="#bust-122"'))
+  assert.equal((section.match(/\?variant=/g)||[]).length,7)
+  assert.equal((section.match(/data-cm="—"/g)||[]).length,2)
+})
 test('4XL shoulder and sleeve filters keep incomplete charts separate',()=>{
   const read=name=>readFileSync('docs/'+name,'utf8')
   const evidence=JSON.parse(read('lolitafetch.json')).dress_comparison.sleeve_guide

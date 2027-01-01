@@ -33,6 +33,25 @@
 #unmeasured li{margin:10px 0;overflow-wrap:anywhere}
 #unmeasured a{display:inline}
 #sleeves p{max-width:76ch;margin:14px 0}
+#bust-122 p{max-width:78ch;margin:14px 0}
+#bust-122 table{width:100%;border-collapse:collapse;text-align:center;font-size:17px;font-variant-numeric:tabular-nums}
+#bust-122 caption{text-align:left;padding:10px 0;font-weight:500}
+#bust-122 :is(td,th){padding:8px 10px;font-weight:400}
+#bust-122 thead{background:var(--soft);font-size:16px}
+#bust-122 tr{border-bottom:1px solid var(--line)}
+#bust-122 :is(th:first-child,th:last-child,.waist-options){text-align:left}
+#bust-122 tbody th{font:22px/1.3 Georgia,serif;max-width:15em}
+#bust-122 small{display:block;color:var(--muted);font:15px/1.6 Jost,Arial,sans-serif}
+#bust-122 .waist-options a{display:flex;width:fit-content;min-height:44px;align-items:center}
+#bust-122 [data-cm]{white-space:nowrap}
+@media(max-width:900px){
+ #bust-122 thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+ #bust-122 :is(table,tbody,caption){display:block}
+ #bust-122 tbody tr{display:grid;grid-template-columns:1fr 1fr 1.55fr 1fr;padding:16px 0;gap:10px 0;text-align:left}
+ #bust-122 :is(th,td){padding:0}
+ #bust-122 :is(tbody th,.waist-options){grid-column:1/-1}
+ #bust-122 [data-cm]::before{display:block;content:attr(data-label);font-size:14px;color:var(--muted)}
+}
 .filters label{min-width:0;color:var(--muted);font-size:15px;font-weight:500}
 .filters input,.filters select{font:400 16px/1.4 Jost,Arial,sans-serif;display:block;width:100%;height:48px;min-width:0;padding:6px 9px;margin-top:6px;background:#fff;color:var(--ink);border:1px solid var(--muted);border-radius:5px}
 .filters [aria-invalid="true"]{border:2px solid var(--rose);background:var(--soft)}

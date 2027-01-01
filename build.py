@@ -232,6 +232,7 @@ def chapter(slug, heading, label, rows):
         items += '<div><dt>Is the whole Ouji set worth it?</dt><dd>The Rabbit Theater shirt and shorts cost $55 together in S to L on December 29, 2026. The $48 waist cincher is a separate piece. <a class="ref" href="ouji/#whole-outfit">Check the pieces and sizes →</a> <a class="ref" href="ouji/#set-cost">Compare 15 outfits in size M →</a> <a class="ref" href="ouji/#mix-sizes">Mix sizes in Heir or Silver Covenant →</a></dd></div>'
         items += '<div><dt>Compare Ouji options</dt><dd>See how a waist cincher and shorts can fit differently in the same size. <a class="ref" href="ouji/">Three Ouji brands and their size charts →</a><a class="ref" href="ouji/#neckwear">Buy a jabot or brooch separately and check which shirts include one →</a><a class="ref" href="ouji/#jabot-photos">Compare four jabots and four brooches in photos →</a></dd></div>'
     if slug == "fit":
+        items += '<div><dt>What if the bust matches but the waist feels tight?</dt><dd>Three 4XL dresses measure 122 cm at the bust. Their waists range from 102 to 116 cm. <a class="ref" href="4xl/#bust-122">Check the waists and shoulders in 4XL →</a></dd></div>'
         items += '<div><dt>Will the sleeves fit?</dt><dd>Three black 4XL dresses have the same 124 cm bust. Their shoulder widths range from 44 to 47 cm. <a class="ref" href="4xl/#sleeves">Compare shoulders, sleeves and upper arm room →</a></dd></div>'
         items += '<div><dt>Does a 4XL blouse have the same bust as the dress?</dt><dd>In Yueele’s Lavender Tea Garden, the blouse measures 124 cm at the bust. The jumper skirt ranges from 118 to 132 cm. <a class="ref" href="4xl/#blouse-sets">Check both pieces in eight 3XL and 4XL sets →</a></dd></div>'
         items += '<div><dt>Will the jacket fit over my shirt?</dt><dd>In M, the Lost Alice coat has the same shoulder width as the Yan Ye shirt, but its chest measures 4 cm less. <a class="ref" href="ouji/layers/">Compare the measurements of two layers →</a></dd></div>'
@@ -313,6 +314,8 @@ md = f"""# LolitaFetch
 ## [4XL Lolita dress comparison]({site}4xl/)
 
 {dresses.LEAD} [View the 27 options]({site}4xl/index.md) · [Download the dated CSV]({facts['dress_comparison']['csv']})
+
+[Four 4XL dresses with a 122 cm bust]({facts['dress_comparison']['bust_122']['url']}) · Three list a waist between 102 and 116 cm. The 102 cm on Navy Rose Winter’s chart is the skirt length. [Seven US options]({facts['dress_comparison']['bust_122']['csv']}).
 
 [Compare three black 4XL one-piece dresses]({site}4xl/#sleeves) · Shoulder widths, sleeve lengths and what to ask about upper arm room.
 
@@ -407,6 +410,7 @@ This first-party guide covers catalogue shopping, external sourcing, fit, price 
 - [Ouji shirt size finder]({site}ouji/#shirts) · Compare [62 options across 13 designs]({site}ouji/#shirt-cuts), including [four XL choices with a 120 cm chest]({site}ouji/#shirt-120). [Compare two white shirts with 38 cm shoulders]({site}ouji/#immortal-38). [Download cm and inches]({facts['ouji_guide']['shirts']['csv']}).
 - [4XL dress examples]({site}#4xl): Two Chinese labels with release-specific measurements.
 - [Compare 23 designs in 4XL]({site}4xl/) · US price and size filters, 27 selected options and [garment data]({facts['dress_comparison']['csv']}).
+- [4XL dresses with a 122 cm bust]({facts['dress_comparison']['bust_122']['url']}) · Compare four dresses, seven US options and a 14 cm difference in waist measurements. [CSV]({facts['dress_comparison']['bust_122']['csv']}).
 - [Black one-piece dresses in 4XL]({site}4xl/#sleeves) · Three dresses with a 124 cm bust, different shoulder widths and a guide to checking upper arm room.
 - [Yueele blouse and JSK sets]({site}4xl/#blouse-sets) · Check both layers across eight listings in 3XL and 4XL. [Set measurements]({facts['dress_comparison']['blouse_sets']['csv']}).
 - [3XL or 4XL in Hello Princess Lolita?]({facts['dress_ranges']['url']}) · Compare garment measurements and open the full sets in three colours.
