@@ -21,9 +21,14 @@ CUT = ("“Men” identifies the cut in the maker’s chart. Silver Edge allows 
 CHECK = ("Choose the Shorts row for your size. On Rabbit Theater the first measurement above the selector describes "
          "a blouse. White Cat Dark lists the waist bag separately. Red Shadow excludes the waist chain. "
          "We left out pre-orders and sizes missing any of the three measurements.")
-LANTERN = ("Looking for Immortal Thorn’s white Immortal Bunny’s Invitation lantern shorts? "
-           "The S and XL options use different listings. Both cost $52 on December 30, 2026. "
-           "Ask for the waist, hips and length before ordering. We couldn’t verify all three on those pages.")
+LANTERN = ("Immortal Thorn’s white Immortal Bunny’s Invitation shorts appear on two listings. "
+           "The links below open S and XL. Both were US$52 before shipping on 1 January 2027.")
+SHAPE = "https://lolitafetch.com/pages/ouji-lantern-vs-straight-shorts"
+OTHER_CHART = "https://42lolita.com/products/high-waist-ouji-lolita-lantern-shorts-detachable-straps"
+SHAPE_TEXT = ("In M, Princess Chronicles Black Cat and Immortal Bunny’s Invitation both list a 72 cm waist "
+              "and a 46 cm length. The straight Black Cat shorts measure 96 cm at the hips. "
+              "42Lolita lists 110 cm for the lantern shorts, a difference of 14 cm (5.5 in). "
+              "That chart is an outside reference. Ask us to confirm the waist with the back lacing loose and tight.")
 SAMPLE = ("For a 72 cm waistband, at least 96 cm at the hips, up to 46 cm long and a $25 limit, "
           "compare Silver Edge L ($19), Rabbit Theater L ($20) and Black Cat M ($24).")
 FIELDS = ("waist_min", "waist_max", "hips", "length")
@@ -68,6 +73,11 @@ def render(root, folder, base):
                 lantern_note=LANTERN, shipping_included=False, current_offer=False, market="US",
                 comparison=compare(rows,base))
     pair = data["comparison"]
+    cat = next(r for r in rows if r["style"]=="Black Cat" and r["size"]=="M")
+    assert cat["cm"]==dict(waist_min=72,waist_max=72,hips=96,length=46)
+    data["lantern_comparison"]=dict(url=base+"#lantern-shorts", guide=SHAPE, summary=SHAPE_TEXT,
+        straight_leg=cat["url"], outside_chart=OTHER_CHART, checked_utc="2027-01-01",
+        measured_by_lolitafetch=False, current_offer=False)
     md = [f'## [{TITLE}]({data["url"]})', "", LEAD, "", SAMPLE, "", HOW, "", CUT, "", CHECK, "",
           f"US item prices checked {DATE}. [Download the size chart and US prices]({base+file})", "",
           "Rabbit Theater shorts in S, M and L went from $21 on December 29 to $20 on December 30. "
@@ -99,7 +109,9 @@ def render(root, folder, base):
             table.append(f'<tr data-size="{escape(size)}" data-usd="{usd}"><th scope="row"><a href="{url}">'
                          f'<span>{escape(label)} ↗</span></a></th>'+''.join(cells)+
                          f'<td><span aria-hidden="true">USD</span><b>${usd}</b></td></tr>')
-    md.extend(["",LANTERN,""," · ".join(f'[White {r["size"]}]({r["url"]})' for r in lights),"",
+    md.extend(["",f"### [How much room is there at the hips?]({base}#lantern-shorts)","",SHAPE_TEXT,"",
+               f"[Black Cat M]({cat['url']}) · [42Lolita size chart]({OTHER_CHART}) · [Compare both cuts in S–XL]({SHAPE})",
+               "",LANTERN,""," · ".join(f'[White {r["size"]}]({r["url"]})' for r in lights),"",
                f"[Shorts collection]({COLLECTION}) · [Compare shorts and trousers]({GUIDE})"])
     md.extend(["",f'## [{PAIR_TITLE}]({pair["url"]})',"",PAIR_TEXT,"",
                f'[Red Shadow L ($25)]({pair["picks"][0]}) · [Black and Blue L ($24)]({pair["picks"][1]})',
@@ -107,6 +119,7 @@ def render(root, folder, base):
                f"[Compare the two lengths in S through XL]({SIZE_GUIDE}) · "
                f"[Three cuts with 96 cm hips]({SIZE_GUIDE}#hip-96) · [Two XL cuts]({SIZE_GUIDE}#more-room)"])
     view = Template((root/"shorts.html").read_text()).substitute(
+        shape_text=SHAPE_TEXT, shape=SHAPE, cat=cat['url'], supplier_chart=OTHER_CHART,
         pair_title=PAIR_TITLE, pair_text=PAIR_TEXT, guide=SIZE_GUIDE, first=pair["picks"][0], second=pair["picks"][1],
         title=TITLE, lead=LEAD, how=HOW, cut=CUT, selection=CHECK, sample=SAMPLE, lantern=LANTERN, file=file,
         small=lights[0]["url"], xl=lights[1]["url"], chart="\n".join(table), collection=COLLECTION, source=GUIDE)

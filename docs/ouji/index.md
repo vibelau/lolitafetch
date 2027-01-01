@@ -430,7 +430,13 @@ Rabbit Theater shorts in S, M and L went from $21 on December 29 to $20 on Decem
 | [ShenYao · M](https://lolitafetch.com/products/princess-chronicles-shenyao-bow-detail-ouji-shorts?variant=46761140519073) | 66–76 / 26.0–29.9 | 96 / 37.8 | 42 / 16.5 | $28 |
 | [ShenYao · XL (Men)](https://lolitafetch.com/products/princess-chronicles-shenyao-bow-detail-ouji-shorts?variant=46761140584609) | 78–88 / 30.7–34.6 | 104 / 40.9 | 48 / 18.9 | $28 |
 
-Looking for Immortal Thorn’s white Immortal Bunny’s Invitation lantern shorts? The S and XL options use different listings. Both cost $52 on December 30, 2026. Ask for the waist, hips and length before ordering. We couldn’t verify all three on those pages.
+### [How much room is there at the hips?](https://vibelau.github.io/lolitafetch/ouji/#lantern-shorts)
+
+In M, Princess Chronicles Black Cat and Immortal Bunny’s Invitation both list a 72 cm waist and a 46 cm length. The straight Black Cat shorts measure 96 cm at the hips. 42Lolita lists 110 cm for the lantern shorts, a difference of 14 cm (5.5 in). That chart is an outside reference. Ask us to confirm the waist with the back lacing loose and tight.
+
+[Black Cat M](https://lolitafetch.com/products/princess-chronicles-black-cat-embroidered-straight-leg-ouji-shorts?variant=46761283813537) · [42Lolita size chart](https://42lolita.com/products/high-waist-ouji-lolita-lantern-shorts-detachable-straps) · [Compare both cuts in S–XL](https://lolitafetch.com/pages/ouji-lantern-vs-straight-shorts)
+
+Immortal Thorn’s white Immortal Bunny’s Invitation shorts appear on two listings. The links below open S and XL. Both were US$52 before shipping on 1 January 2027.
 
 [White S](https://lolitafetch.com/products/immortal-high-waist-ouji-lolita-lantern-shorts-detachable-st?variant=46961315807393) · [White XL](https://lolitafetch.com/products/immortal-thorn-immortal-bunnys-invitation-high-waist-ouji-lolita-lantern-shorts-detachable-straps?variant=46884966727841)
 

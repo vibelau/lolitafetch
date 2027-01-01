@@ -145,6 +145,7 @@ def render(root, out, site, urls, links, org, reviewed):
     data["questions"].extend(neck_questions)
     sources = [o["url"] for e in entries for o in e["options"]]
     sources.extend([shorts["source"], shorts["collection"], shorts["comparison"]["chart"]])
+    sources.extend(shorts["lantern_comparison"][key] for key in ("guide","outside_chart"))
     sources.extend(o["url"] for o in shorts["options"] + shorts["lantern"])
     sources.append(sets["source"])
     sources.append(sets["cape_guide"]["source"])

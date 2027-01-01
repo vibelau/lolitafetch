@@ -5827,7 +5827,7 @@
       "cuts": "“Men” identifies the cut in the maker’s chart. Silver Edge allows 1–3 cm of measurement variation. Black and Blue, Black Cat, Night Instructions, Red Shadow, Shadow Story and ShenYao allow 2–4 cm. White Cat Dark lists a 39 cm length in L and 49 cm in XL. Confirm the larger size with the shop if length matters.",
       "selection": "Choose the Shorts row for your size. On Rabbit Theater the first measurement above the selector describes a blouse. White Cat Dark lists the waist bag separately. Red Shadow excludes the waist chain. We left out pre-orders and sizes missing any of the three measurements.",
       "example": "For a 72 cm waistband, at least 96 cm at the hips, up to 46 cm long and a $25 limit, compare Silver Edge L ($19), Rabbit Theater L ($20) and Black Cat M ($24).",
-      "lantern_note": "Looking for Immortal Thorn’s white Immortal Bunny’s Invitation lantern shorts? The S and XL options use different listings. Both cost $52 on December 30, 2026. Ask for the waist, hips and length before ordering. We couldn’t verify all three on those pages.",
+      "lantern_note": "Immortal Thorn’s white Immortal Bunny’s Invitation shorts appear on two listings. The links below open S and XL. Both were US$52 before shipping on 1 January 2027.",
       "shipping_included": false,
       "current_offer": false,
       "market": "US",
@@ -5841,6 +5841,16 @@
           "https://lolitafetch.com/products/princess-chronicles-black-and-blue-jacquard-ouji-shorts?variant=46761476817057"
         ],
         "checked": "2026-12-30"
+      },
+      "lantern_comparison": {
+        "url": "https://vibelau.github.io/lolitafetch/ouji/#lantern-shorts",
+        "guide": "https://lolitafetch.com/pages/ouji-lantern-vs-straight-shorts",
+        "summary": "In M, Princess Chronicles Black Cat and Immortal Bunny’s Invitation both list a 72 cm waist and a 46 cm length. The straight Black Cat shorts measure 96 cm at the hips. 42Lolita lists 110 cm for the lantern shorts, a difference of 14 cm (5.5 in). That chart is an outside reference. Ask us to confirm the waist with the back lacing loose and tight.",
+        "straight_leg": "https://lolitafetch.com/products/princess-chronicles-black-cat-embroidered-straight-leg-ouji-shorts?variant=46761283813537",
+        "outside_chart": "https://42lolita.com/products/high-waist-ouji-lolita-lantern-shorts-detachable-straps",
+        "checked_utc": "2027-01-01",
+        "measured_by_lolitafetch": false,
+        "current_offer": false
       }
     },
     "separates": {
@@ -17472,6 +17482,11 @@
             "title": "Which Ouji shorts are longer?",
             "description": "Compare seven Princess Chronicles cuts by waist, hip and length.",
             "url": "https://lolitafetch.com/pages/ouji-shorts-size-chart"
+          },
+          {
+            "title": "Lantern or straight-leg Ouji shorts?",
+            "description": "Compare Immortal Thorn’s Immortal Bunny’s Invitation with Princess Chronicles Black Cat. Both list a 72 cm waist in M. The two charts differ by 14 cm at the hips.",
+            "url": "https://lolitafetch.com/pages/ouji-lantern-vs-straight-shorts"
           },
           {
             "title": "Compare Ouji shirt measurements",

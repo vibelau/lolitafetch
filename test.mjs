@@ -1028,6 +1028,27 @@ test('shorts data and size-specific links agree across the static table, CSV, JS
   }
 })
 
+test('Lantern measurements stay attributed outside the 36-option Princess Chronicles chart',()=>{
+  const read=name=>readFileSync('docs/'+name,'utf8')
+  const data=JSON.parse(read('lolitafetch.json'))
+  const shorts=data.ouji_guide.shorts
+  const pair=shorts.lantern_comparison
+  assert.equal(pair.guide,'https://lolitafetch.com/pages/ouji-lantern-vs-straight-shorts')
+  assert.equal(new URL(pair.outside_chart).hostname,'42lolita.com')
+  assert.equal(pair.measured_by_lolitafetch,false)
+  assert.equal(pair.current_offer,false)
+  assert.match(pair.summary,/72 cm.*46 cm.*96 cm.*42Lolita.*110 cm.*14 cm.*outside reference/)
+  assert.ok(data.shopping_guides.topics.flatMap(t=>t.links).some(r=>r.url===pair.guide))
+  const m=shorts.options.find(r=>r.url===pair.straight_leg)
+  assert.equal(m.style,'Black Cat')
+  assert.deepEqual(m.cm,{waist_min:72,waist_max:72,hips:96,length:46})
+  const section=read('ouji/index.html').split('id="lantern-shorts"')[1].split('</section>')[0]
+  for(const content of [section,read('ouji/index.md'),read('llms-full.txt')]){
+    for(const fact of [pair.guide,pair.outside_chart,pair.summary,pair.straight_leg,shorts.lantern_note])assert.ok(content.includes(fact))
+  }
+  assert.ok(!read('ouji/shorts-2026-12-30.csv').includes('42lolita.com'))
+})
+
 test('four jabots and four brooches map to eight US options and seven photos',()=>{
   const read=name=>readFileSync('docs/'+name,'utf8')
   const g=JSON.parse(read('lolitafetch.json')).ouji_guide
