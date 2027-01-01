@@ -4452,7 +4452,7 @@
     },
     "ready_stock": {
       "brand": "Princess Chronicles",
-      "observed": "2026-12-29",
+      "observed": "2027-01-01",
       "market": "US",
       "current_offer": false,
       "options": [
@@ -4654,7 +4654,7 @@
             "length": "88",
             "hips": "118"
           },
-          "usd": 36,
+          "usd": 35,
           "url": "https://lolitafetch.com/products/princess-chronicles-night-instructions-printed-wide-leg-trousers?variant=46761344696481"
         },
         {
@@ -4667,7 +4667,7 @@
             "length": "90",
             "hips": "122"
           },
-          "usd": 36,
+          "usd": 35,
           "url": "https://lolitafetch.com/products/princess-chronicles-night-instructions-printed-wide-leg-trousers?variant=46761344729249"
         },
         {
@@ -4680,7 +4680,7 @@
             "length": "92",
             "hips": "126"
           },
-          "usd": 36,
+          "usd": 35,
           "url": "https://lolitafetch.com/products/princess-chronicles-night-instructions-printed-wide-leg-trousers?variant=46761344762017"
         },
         {
@@ -4693,7 +4693,7 @@
             "length": "97",
             "hips": "128"
           },
-          "usd": 36,
+          "usd": 35,
           "url": "https://lolitafetch.com/products/princess-chronicles-night-instructions-printed-wide-leg-trousers?variant=46761344794785"
         },
         {
@@ -4930,16 +4930,247 @@
           },
           "usd": 25,
           "url": "https://lolitafetch.com/products/princess-chronicles-shadow-story-irregular-hem-black-ouji-shorts?variant=46761389031585"
+        },
+        {
+          "series": "As I Sink West",
+          "item": "shirt",
+          "cut": "XS",
+          "option": "XS / Shirt - Ready Stock",
+          "cm": {
+            "shoulder": "36",
+            "bust": "92",
+            "length": "61",
+            "sleeve": "57"
+          },
+          "usd": 24,
+          "url": "https://lolitafetch.com/products/princess-chronicles-as-i-sink-west-long-sleeve-black-ouji-shirt?variant=46761346138273"
+        },
+        {
+          "series": "As I Sink West",
+          "item": "shirt",
+          "cut": "S",
+          "option": "S / Shirt - Ready Stock",
+          "cm": {
+            "shoulder": "37",
+            "bust": "96",
+            "length": "62",
+            "sleeve": "58"
+          },
+          "usd": 24,
+          "url": "https://lolitafetch.com/products/princess-chronicles-as-i-sink-west-long-sleeve-black-ouji-shirt?variant=46761346171041"
+        },
+        {
+          "series": "As I Sink West",
+          "item": "shirt",
+          "cut": "M",
+          "option": "M / Shirt - Ready Stock",
+          "cm": {
+            "shoulder": "38",
+            "bust": "100",
+            "length": "63",
+            "sleeve": "59"
+          },
+          "usd": 24,
+          "url": "https://lolitafetch.com/products/princess-chronicles-as-i-sink-west-long-sleeve-black-ouji-shirt?variant=46761346203809"
+        },
+        {
+          "series": "As I Sink West",
+          "item": "shirt",
+          "cut": "L",
+          "option": "L / Shirt - Ready Stock",
+          "cm": {
+            "shoulder": "39",
+            "bust": "104",
+            "length": "65",
+            "sleeve": "60"
+          },
+          "usd": 24,
+          "url": "https://lolitafetch.com/products/princess-chronicles-as-i-sink-west-long-sleeve-black-ouji-shirt?variant=46761346236577"
+        },
+        {
+          "series": "As I Sink West",
+          "item": "shirt",
+          "cut": "XL (Men)",
+          "option": "XL / Shirt - Ready Stock",
+          "cm": {
+            "shoulder": "43.5",
+            "bust": "108",
+            "length": "70",
+            "sleeve": "61"
+          },
+          "usd": 24,
+          "url": "https://lolitafetch.com/products/princess-chronicles-as-i-sink-west-long-sleeve-black-ouji-shirt?variant=46761346269345"
+        },
+        {
+          "series": "Red and Black 2",
+          "item": "trousers",
+          "cut": "S",
+          "option": "S / Trousers - Ready Stock",
+          "cm": {
+            "waist": "64",
+            "length": "97",
+            "hips": "88"
+          },
+          "usd": 29,
+          "url": "https://lolitafetch.com/products/princess-chronicles-red-and-black-2-straight-leg-gothic-ouji-trousers?variant=46761385885857"
+        },
+        {
+          "series": "Red and Black 2",
+          "item": "trousers",
+          "cut": "M",
+          "option": "M / Trousers - Ready Stock",
+          "cm": {
+            "waist": "68",
+            "length": "98",
+            "hips": "92"
+          },
+          "usd": 29,
+          "url": "https://lolitafetch.com/products/princess-chronicles-red-and-black-2-straight-leg-gothic-ouji-trousers?variant=46761385918625"
+        },
+        {
+          "series": "Red and Black 2",
+          "item": "trousers",
+          "cut": "L",
+          "option": "L / Trousers - Ready Stock",
+          "cm": {
+            "waist": "72",
+            "length": "99",
+            "hips": "96"
+          },
+          "usd": 29,
+          "url": "https://lolitafetch.com/products/princess-chronicles-red-and-black-2-straight-leg-gothic-ouji-trousers?variant=46761385951393"
+        },
+        {
+          "series": "Red and Black 2",
+          "item": "trousers",
+          "cut": "XL (Men)",
+          "option": "XL / Trousers - Ready Stock",
+          "cm": {
+            "waist": "74",
+            "length": "104",
+            "hips": "99"
+          },
+          "usd": 29,
+          "url": "https://lolitafetch.com/products/princess-chronicles-red-and-black-2-straight-leg-gothic-ouji-trousers?variant=46761385984161"
+        },
+        {
+          "series": "Dream Void Mirror",
+          "item": "shirt",
+          "cut": "S",
+          "option": "Shirt - Bow Tie Included Ready Stock / S",
+          "cm": {
+            "shoulder": "42",
+            "bust": "100",
+            "length": "62",
+            "sleeve": "22"
+          },
+          "usd": 29,
+          "url": "https://lolitafetch.com/products/princess-chronicles-dream-void-mirror-printed-ouji-shirt-and-shorts?variant=48475396833441"
+        },
+        {
+          "series": "Dream Void Mirror",
+          "item": "shirt",
+          "cut": "M",
+          "option": "Shirt - Bow Tie Included Ready Stock / M",
+          "cm": {
+            "shoulder": "43",
+            "bust": "104",
+            "length": "63.5",
+            "sleeve": "23"
+          },
+          "usd": 29,
+          "url": "https://lolitafetch.com/products/princess-chronicles-dream-void-mirror-printed-ouji-shirt-and-shorts?variant=48475396866209"
+        },
+        {
+          "series": "Dream Void Mirror",
+          "item": "shirt",
+          "cut": "L",
+          "option": "Shirt - Bow Tie Included Ready Stock / L",
+          "cm": {
+            "shoulder": "44",
+            "bust": "108",
+            "length": "65",
+            "sleeve": "24"
+          },
+          "usd": 29,
+          "url": "https://lolitafetch.com/products/princess-chronicles-dream-void-mirror-printed-ouji-shirt-and-shorts?variant=48475396898977"
+        },
+        {
+          "series": "Dream Void Mirror",
+          "item": "shirt",
+          "cut": "XL (Men)",
+          "option": "Shirt - Bow Tie Included Ready Stock / XL",
+          "cm": {
+            "shoulder": "48",
+            "bust": "120",
+            "length": "71",
+            "sleeve": "26"
+          },
+          "usd": 29,
+          "url": "https://lolitafetch.com/products/princess-chronicles-dream-void-mirror-printed-ouji-shirt-and-shorts?variant=48475396931745"
+        },
+        {
+          "series": "Dream Void Mirror",
+          "item": "shorts",
+          "cut": "S",
+          "option": "Shorts - Ready Stock / S",
+          "cm": {
+            "waist": "64-76",
+            "length": "49",
+            "hips": "92"
+          },
+          "usd": 24,
+          "url": "https://lolitafetch.com/products/princess-chronicles-dream-void-mirror-printed-ouji-shirt-and-shorts?variant=48475396964513"
+        },
+        {
+          "series": "Dream Void Mirror",
+          "item": "shorts",
+          "cut": "M",
+          "option": "Shorts - Ready Stock / M",
+          "cm": {
+            "waist": "68-80",
+            "length": "50",
+            "hips": "96"
+          },
+          "usd": 24,
+          "url": "https://lolitafetch.com/products/princess-chronicles-dream-void-mirror-printed-ouji-shirt-and-shorts?variant=48475396997281"
+        },
+        {
+          "series": "Dream Void Mirror",
+          "item": "shorts",
+          "cut": "L",
+          "option": "Shorts - Ready Stock / L",
+          "cm": {
+            "waist": "72-84",
+            "length": "51",
+            "hips": "100"
+          },
+          "usd": 24,
+          "url": "https://lolitafetch.com/products/princess-chronicles-dream-void-mirror-printed-ouji-shirt-and-shorts?variant=48475397030049"
+        },
+        {
+          "series": "Dream Void Mirror",
+          "item": "shorts",
+          "cut": "XL (Men)",
+          "option": "Shorts - Ready Stock / XL",
+          "cm": {
+            "waist": "76-88",
+            "length": "56",
+            "hips": "106"
+          },
+          "usd": 24,
+          "url": "https://lolitafetch.com/products/princess-chronicles-dream-void-mirror-printed-ouji-shirt-and-shorts?variant=48475397062817"
         }
       ],
+      "date_label": "January 1, 2027",
       "url": "https://vibelau.github.io/lolitafetch/ouji/#ready-ouji",
-      "csv": "https://vibelau.github.io/lolitafetch/ouji/ready-ouji-pairs-2026-12-29.csv",
+      "csv": "https://vibelau.github.io/lolitafetch/ouji/ready-ouji-pairs-2027-01-01.csv",
       "source": "https://lolitafetch.com/pages/ready-stock-ouji",
       "shipping": "https://lolitafetch.com/policies/shipping-policy",
       "faq": "https://lolitafetch.com/pages/faq",
       "question": "How can I buy an Ouji outfit without a preorder?",
       "summary": "At LolitaFetch, the Princess Chronicles Night Instructions shirt in S and shorts in M cost $49 together. Both said Ready Stock. The shirt measures 99 cm around the chest. The shorts measure 72–76 cm at the waist and 94 cm at the hips.",
-      "scope": "US prices on December 29, 2026, before shipping and discounts. Recheck both pieces before ordering.",
+      "scope": "US prices on January 1, 2027 (UTC), before shipping and discounts. Recheck the price and Ready Stock label on both sizes before you order.",
       "dispatch": "Ready Stock can mean the brand holds the item. Allow about 3 UK business days for sourcing and dispatch. For standard international shipping after dispatch, the policy estimates about 10 business days. The FAQ gives a range of 8–15 business days. A preorder can delay the whole parcel. Confirm timing before prom and allow extra time for customs. Arrival dates are estimates.",
       "prom_planner": {
         "url": "https://vibelau.github.io/lolitafetch/ouji/#prom-dates",
@@ -5030,7 +5261,26 @@
         "separates": "https://lolitafetch.com/collections/ready-stock-ouji-separates",
         "dress_code": "Need long pants for prom? Night Instructions trousers in L measure 92 cm long. The embroidered shorts in L measure 52 cm. Choose your shirt separately and check the stock label on both pieces."
       },
-      "pairs": 68
+      "prom_choices": [
+        {
+          "title": "Long sleeves and trousers · $53",
+          "text": "Pair an As I Sink West shirt with Red and Black 2 trousers. The M shirt has 59 cm sleeves. The M trousers have a 68 cm waist and measure 98 cm from waist to hem. Choose each size separately.",
+          "links": {
+            "Black shirt M · $24": "https://lolitafetch.com/products/princess-chronicles-as-i-sink-west-long-sleeve-black-ouji-shirt?variant=46761346203809",
+            "Straight-leg trousers M · $29": "https://lolitafetch.com/products/princess-chronicles-red-and-black-2-straight-leg-gothic-ouji-trousers?variant=46761385918625"
+          }
+        },
+        {
+          "title": "Shorts and a bow tie · $53",
+          "text": "If your dress code allows shorts, the Dream Void Mirror shirt comes with a bow tie. The matching shorts are sold separately. The size M chart lists a 68–80 cm waist.",
+          "links": {
+            "Shirt with bow tie M · $29": "https://lolitafetch.com/products/princess-chronicles-dream-void-mirror-printed-ouji-shirt-and-shorts?variant=48475396866209",
+            "Shorts M · $24": "https://lolitafetch.com/products/princess-chronicles-dream-void-mirror-printed-ouji-shirt-and-shorts?variant=48475396997281"
+          }
+        }
+      ],
+      "pairs": 104,
+      "mixed_series_pairs": 20
     },
     "shorts": {
       "observed": "2026-12-30",

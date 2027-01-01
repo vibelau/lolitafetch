@@ -5,6 +5,7 @@
 <div><p>$answer</p><p class="note">$dates</p><div class="rs-links"><a href="$shirt">Shirt S · $$28 ↗</a><a href="$shorts">Shorts M · $$21 ↗</a></div></div>
 <div><p>$timing</p><div class="rs-links"><a href="$shipping">Shipping policy ↗</a><a href="$faq">Delivery FAQ ↗</a><a href="$event">Prom guide ↗</a></div></div>
 </div>
+<div class="rs-intro rs-choices">$choices</div>
 <div class="rs-links rs-steps"><a href="#prom-dates">Check your prom date ↓</a><a href="#rs-sizes">Skip to size filters ↓</a></div>
 <div id="prom-dates" role="region" aria-labelledby="prom-title">
 <p class="kicker">US prom planner · Standard tracked shipping</p>
@@ -50,18 +51,19 @@
 <div class="rs-tool" id="rs-sizes">
 <h3>Compare sizes for each pairing</h3>
 <p>Use measurements from clothes you own. The waist filter checks whether a fixed waist or adjustable range includes your number. Allow 2–4 cm for measurement variation.</p>
-<div id="rs-controls" hidden>
+<div id="rs-controls" data-total="$total" hidden>
 <div class="rs-fields">
 <label>Min. shirt chest<select id="rs-bust"><option value="">Any chest</option>$chest</select></label>
+<label>Min. sleeve length<select id="rs-sleeve"><option value="">Any length</option>$sleeve</select></label>
 <label>Bottoms waist<select id="rs-waist"><option value="">Any waist</option>$waist</select></label>
 <label>Min. hips<select id="rs-hips"><option value="">Any hips</option>$hips</select></label>
 <label>Bottoms<select id="rs-piece"><option value="">Either style</option><option value="shorts">Shorts</option><option value="trousers">Trousers</option></select></label>
 <label>Two-piece budget<select id="rs-limit"><option value="">Any price</option><option value="45">Up to $$45</option><option value="50">Up to $$50</option><option value="55">Up to $$55</option><option value="60">Up to $$60</option></select></label>
 </div>
-<div class="rs-status"><strong role="status" id="rs-result"></strong><button type="button" id="rs-example">Try a 72 cm waist · $$50 max</button><button type="button" id="rs-clear">Clear filters</button></div>
+<div class="rs-status"><strong role="status" id="rs-result"></strong><button type="button" id="rs-example">Try a 72 cm waist · $$50 max</button><button type="button" id="rs-long">Try long sleeves and trousers</button><button type="button" id="rs-clear">Clear filters</button></div>
 </div>
 </div>
 <p class="note">All charts in cm. Men and Women refer to the maker’s cuts. Open a size to check the selected piece at LolitaFetch.</p>
 $groups
-<div class="rs-links"><a href="$stock">See the shop’s ready-stock size guide ↗</a><a href="$csv" download>Download all 68 pairings (CSV) ↓</a></div>
+<div class="rs-links"><a href="$stock">See the shop’s ready-stock size guide ↗</a><a href="$csv" download>Download all $total pairings (CSV) ↓</a></div>
 </section>

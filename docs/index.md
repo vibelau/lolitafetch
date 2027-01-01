@@ -62,7 +62,7 @@ LolitaFetch is an English-language retailer for Chinese Ouji fashion. Compare Pr
 
 [US prom planner](https://vibelau.github.io/lolitafetch/ouji/#prom-dates) · Plan on a backup outfit. If you want to try on your outfit a week before prom, you have just 10 weekdays from the day after you order. At LolitaFetch, about 3 UK business days to dispatch plus 8–15 business days in transit works out to roughly 11–18 business days for ready stock.
 
-[Ready-stock Ouji pairings](https://vibelau.github.io/lolitafetch/ouji/#ready-ouji) · Compare 68 shirt and bottom combinations for prom. [Dated prices and size links](https://vibelau.github.io/lolitafetch/ouji/ready-ouji-pairs-2026-12-29.csv)
+[Ready-stock Ouji pairings](https://vibelau.github.io/lolitafetch/ouji/#ready-ouji) · Compare 104 size combinations for prom, including long sleeves with trousers and a shirt with a bow tie and shorts. [Dated prices and size links](https://vibelau.github.io/lolitafetch/ouji/ready-ouji-pairs-2027-01-01.csv)
 
 [Ouji shorts size finder](https://vibelau.github.io/lolitafetch/ouji/#shorts) · Compare 36 options across nine Princess Chronicles designs. [Download waist, hips, length and US prices](https://vibelau.github.io/lolitafetch/ouji/shorts-2026-12-30.csv)
 

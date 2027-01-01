@@ -150,7 +150,7 @@ def render(root, out, site, urls, links, org, reviewed):
     sources.append(sets["cape_guide"]["source"])
     sources.extend([ready['source'],ready['shipping'],ready['faq'],ready['prom_planner']['guide'],ready['prom_planner']['contact'],ready['prom_planner']['separates']])
     sources.append(ready['prom_planner']['calendar']['calendar'])
-    data["reviewed"]=max(data["reviewed"],ready['prom_planner']['checked'])
+    data["reviewed"]=max(data["reviewed"],ready['prom_planner']['checked'],ready['observed'])
     sources.extend(o['url'] for o in ready['options'])
     sources.extend(o["url"] for d in mix["designs"] for o in d["options"])
     sources.extend(o["url"] for o in sets["outfits"])
@@ -212,11 +212,11 @@ def render(root, out, site, urls, links, org, reviewed):
            "variableMeasured":["Pieces included","Full set price in USD","Separate item prices in USD","Difference in USD"],
            "distribution":[{"@type":"DataDownload","contentUrl":sets[field],"encodingFormat":"text/csv"} for field in ("csv","selections_csv")]},
           {"@type":"Dataset","@id":ready["url"],"url":ready["url"],"name":"Ready-stock Princess Chronicles shirt and bottom pairings at LolitaFetch",
-           "description":"68 pairings of 35 same-series separates labelled Ready Stock on December 29, 2026. Each row has garment dimensions, two US item prices and links to the selected pieces. Shipping and discounts are excluded.",
+           "description":f"{ready['pairs']} size combinations of {len(ready['options'])} separate options labelled Ready Stock on {ready['date_label']}. {ready['mixed_series_pairs']} combine two series. Each row gives garment dimensions, US item prices and links to both sizes. Shipping and discounts are excluded.",
            "creator":{"@id":org["@id"]},"publisher":{"@id":org["@id"]},"inLanguage":"en",
-           "datePublished":ready["observed"],"temporalCoverage":ready["observed"],
+           "datePublished":"2026-12-29","dateModified":ready["observed"],"temporalCoverage":ready["observed"],
            "isBasedOn":[ready["source"]]+list(dict.fromkeys(r["url"].split("?")[0] for r in ready["options"])),
-           "variableMeasured":["Shirt shoulder width and chest circumference in cm","Bottoms waist, hips and length in cm","Combined item price in USD"],
+           "variableMeasured":["Shirt shoulder width, chest circumference, sleeve length and shirt length in cm","Bottoms waist, hips and length in cm","Combined item price in USD"],
            "distribution":{"@type":"DataDownload","contentUrl":ready["csv"],"encodingFormat":"text/csv"}},
           {"@type":"BreadcrumbList","itemListElement":[
             {"@type":"ListItem","position":1,"name":"LolitaFetch guide","item":site},

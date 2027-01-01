@@ -996,7 +996,7 @@ test('two-pair comparison keeps every selector tied to its individual USD offer 
   assert.equal(pair.url,guide.url+'#compare-shorts')
   assert.ok(example.includes(pair.example) && read('ouji/index.md').includes(pair.example))
   assert.ok(read('llms.txt').includes(pair.url) && read('index.html').includes('ouji/#compare-shorts'))
-  assert.equal(guide.reviewed,[shorts.observed,guide.shirts.observed,guide.separates.observed,guide.bow_berets.checked_utc,guide.ready_stock.prom_planner.checked].sort().at(-1))
+  assert.equal(guide.reviewed,[shorts.observed,guide.shirts.observed,guide.separates.observed,guide.bow_berets.checked_utc,guide.ready_stock.prom_planner.checked,guide.ready_stock.observed].sort().at(-1))
   assert.ok(read('sitemap.xml').includes('<loc>'+guide.url+'</loc><lastmod>'+guide.reviewed+'</lastmod>'))
   for (const suffix of ['','#more-room','#hip-96'])assert.ok(example.includes('href="'+pair.chart+suffix+'"'))
   const picks = pair.picks.map(url=>rows.find(r=>r.url===url))
@@ -2191,7 +2191,7 @@ test('ready-stock waist intervals include both ends and preserve hip and chest m
   assert.ok(!matchesReady({waist:'72',hips:'92'},{waist:'72',hips:'94'}))
   assert.ok(matchesReady({waist:'72-76',hips:'94'},{waist:'72',hips:'94'}))
 })
-test('68 ready-stock combinations link two pieces from one series with their exact size charts and prices',()=>{
+test('104 ready-stock pairs show exact cuts, both series, sleeve lengths, prices and selection links',()=>{
   const read=name=>readFileSync('docs/'+name,'utf8')
   const data=JSON.parse(read('lolitafetch.json')).ouji_guide.ready_stock
   const page=read('ouji/index.html')
@@ -2208,27 +2208,51 @@ test('68 ready-stock combinations link two pieces from one series with their exa
     assert.ok(html.includes(x) && md.includes(x))
   }
   const options=new Map(data.options.map(o=>[o.url,o]))
-  assert.equal(options.size,35)
+  assert.equal(options.size,52)
   for (const [url,record] of options) {
     assert.ok(record.option.includes('Ready Stock') && !/pre.?order/i.test(record.option))
     assert.ok(html.includes('href="'+url+'"') && md.includes(']('+url+')'))
     assert.ok(graph[1].citation.includes(url))
   }
   const csv=read('ouji/'+data.csv.split('/').pop()).trim().split('\n').slice(1)
-  const pairs=new Set(), scenarios=[]
+  const pairs=new Set(), scenarios=[], mixed=[], matching=[], bow=[]
   for (const line of csv) {
     const cols=line.split(',')
     const a=options.get(cols[8]),b=options.get(cols[15])
-    assert.equal(a.series,b.series)
+    if (a.series!==b.series) {
+      assert.deepEqual([a.series,b.series,b.item,a.usd+b.usd],['As I Sink West','Red and Black 2','trousers',53])
+      mixed.push([a,b])
+    }
+    if (matchesReady(a.cm,{sleeve:57}) && b.item==='trousers') matching.push([a,b])
+    if (a.option.includes('Bow Tie Included')) {
+      assert.deepEqual([a.series,b.series,b.item,a.usd+b.usd],['Dream Void Mirror','Dream Void Mirror','shorts',53])
+      bow.push([a,b])
+    }
     assert.equal(a.item,'shirt')
     assert.ok(['trousers','shorts'].includes(b.item))
     assert.deepEqual(cols,[data.observed,data.brand,a.series,a.cut,a.cm.shoulder,a.cm.bust,a.cm.length,
-      String(a.usd),a.url,b.item,b.cut,b.cm.waist.replace('-',' to '),b.cm.hips,b.cm.length,String(b.usd),b.url,String(a.usd+b.usd)])
+      String(a.usd),a.url,b.item,b.cut,b.cm.waist.replace('-',' to '),b.cm.hips,b.cm.length,String(b.usd),b.url,String(a.usd+b.usd),a.cm.sleeve,b.series])
     pairs.add(a.url+' '+b.url)
     if (a.usd+b.usd<=50 && matchesReady(b.cm,{waist:72})) scenarios.push([a,b])
   }
-  assert.equal(csv.length,68)
-  assert.equal(pairs.size,68)
+  assert.equal(csv.length,104)
+  assert.equal(pairs.size,104)
+  assert.equal(data.pairs,104)
+  assert.equal(mixed.length,20)
+  assert.equal(data.mixed_series_pairs,20)
+  assert.equal(bow.length,16)
+  assert.deepEqual(mixed,matching)
+  assert.equal(read('ouji/ready-ouji-pairs-2026-12-29.csv').trim().split('\n').length,69)
+  assert.equal(dataset.dateModified,data.observed)
+  assert.equal(data.prom_choices.length,2)
+  for(const pick of data.prom_choices) {
+    assert.ok([html,md].every(s=>s.includes(pick.title)&&s.includes(pick.text)))
+    const items=Object.values(pick.links).map(u=>options.get(u))
+    assert.deepEqual(items.map(o=>o.cut),['M','M'])
+    assert.equal(items[0].usd+items[1].usd,53)
+  }
+  assert.equal(mixed.filter(([a,b])=>matchesReady(a.cm,{bust:100,sleeve:59})&&matchesReady(b.cm,{waist:68,hips:92})).length,3)
+  assert.equal(mixed.filter(([a,b])=>matchesReady(a.cm,{sleeve:61})&&matchesReady(b.cm,{waist:68})).length,1)
   assert.equal(scenarios.length,8)
   assert.deepEqual(scenarios.filter(([a,b])=>a.cm.bust==='99'&&+b.cm.hips>=94).map(([a,b])=>[a.series,a.cut,b.cut,a.usd+b.usd]),[['Night Instructions','S','M',49]])
 })

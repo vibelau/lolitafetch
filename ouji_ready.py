@@ -1,21 +1,23 @@
 """A size-by-size pairing index. The two pieces always have separate purchase links."""
 import csv
+from datetime import date
 from html import escape
 from itertools import product
 import json
 from string import Template
 
 groups = [
-    ('Shadow Story','shorts','Short sleeves and an irregular hem'),
-    ('Night Instructions','shorts','Short sleeves and embroidered shorts'),
-    ('Black Cat','shorts','Long sleeves and straight-leg shorts'),
-    ('Black and Blue','shorts','Two blue shirt cuts and jacquard shorts'),
-    ('Night Instructions','trousers','Short sleeves and wide-leg trousers'),
+    ('Shadow Story','Shadow Story','shorts','Short sleeves and an irregular hem. Choose the Ready Stock option for the shorts.'),
+    ('Night Instructions','Night Instructions','shorts','Short sleeves and embroidered shorts.'),
+    ('Black Cat','Black Cat','shorts','Long sleeves and straight-leg shorts.'),
+    ('As I Sink West','Red and Black 2','trousers','Long black sleeves and straight-leg trousers. These pieces come from different series.'),
+    ('Dream Void Mirror','Dream Void Mirror','shorts','The printed short-sleeve shirt includes a bow tie. Buy the shorts separately.'),
+    ('Black and Blue','Black and Blue','shorts','Two blue shirt cuts with long sleeves and jacquard shorts.'),
+    ('Night Instructions','Night Instructions','trousers','Short sleeves and wide-leg trousers.'),
 ]
 title='How can I buy an Ouji outfit without a preorder?'
 answer=('At LolitaFetch, the Princess Chronicles Night Instructions shirt in S and shorts in M cost $49 together. '
         'Both said Ready Stock. The shirt measures 99 cm around the chest. The shorts measure 72–76 cm at the waist and 94 cm at the hips.')
-dates='US prices on December 29, 2026, before shipping and discounts. Recheck both pieces before ordering.'
 timing=('Ready Stock can mean the brand holds the item. Allow about 3 UK business days for sourcing and dispatch. '
         'For standard international shipping after dispatch, the policy estimates about 10 business days. '
         'The FAQ gives a range of 8–15 business days. A preorder can delay the whole parcel. '
@@ -53,16 +55,16 @@ def prom_plan(base, urls, calendar):
         guide=urls['ouji_prom'], dispatch_uk_business_days=3, transit_business_days=[8,15],
         typical_transit_business_days=10, guaranteed=False)
 
-def table(items):
+def table(items,show_series=False):
     first=items[0]
     shirt=first['item']=='shirt'
     piece=first['item'].capitalize()
     series=first['series']
-    cols=['shoulder','bust','length'] if shirt else ['waist','hips','length']
-    headers=['Shoulder','Chest','Length'] if shirt else ['Waist','Hips','Length']
+    cols=['shoulder','bust','sleeve','length'] if shirt else ['waist','hips','length']
+    headers=['Shoulder','Chest','Sleeve','Length'] if shirt else ['Waist','Hips','Length']
     assert all(i['usd']==first['usd'] for i in items)
-    caption=f'{piece} · ${first["usd"]}'
-    md=[f'**{caption}**', '', '| Size | '+' | '.join(headers)+' |', '|---|---:|---:|---:|']
+    caption=(series+' · ' if show_series else '')+f'{piece} · ${first["usd"]}'
+    md=[f'**{caption}**', '', '| Size | '+' | '.join(headers)+' |', '|---|'+'---:|'*len(cols)]
     trs=[]
     for row in items:
         label=escape(row['cut'])
@@ -78,9 +80,11 @@ def table(items):
           f'<tbody>{"".join(trs)}</tbody></table>')
     return html,'\n'.join(md)
 def render(root,folder,base,urls):
-    d=json.loads((root/'ready-2026-12-29.json').read_text())
+    d=json.loads((root/'ready-2027-01-01.json').read_text())
+    d['date_label']=date.fromisoformat(d['observed']).strftime('%B %d, %Y').replace(' 0',' ')
+    dates=f"US prices on {d['date_label']} (UTC), before shipping and discounts. Recheck the price and Ready Stock label on both sizes before you order."
     rows=d['options']
-    assert len({r['url'] for r in rows})==len(rows)==35
+    assert len({r['url'] for r in rows})==len(rows)==52
     assert all('Ready Stock' in r['option'] and 'preorder' not in r['option'].lower() for r in rows)
     sample,=[r for r in rows if r['series']=='Night Instructions' and r['item']=='shirt' and r['cut']=='S']
     shorts,=[r for r in rows if r['series']=='Night Instructions' and r['item']=='shorts' and r['cut']=='M']
@@ -95,12 +99,27 @@ def render(root,folder,base,urls):
     assert 'Shorts - Ready Stock' in shadow['option']
     plan['example_shorts']=shadow['url']
     plan['separates']=urls['ouji_prom_pieces']
+    def medium(series,piece):
+        row,=[r for r in rows if (r['series'],r['item'],r['cut'])==(series,piece,'M')]
+        return row
+    shirt=medium('As I Sink West','shirt')
+    pants=medium('Red and Black 2','trousers')
+    printed=medium('Dream Void Mirror','shirt')
+    shorts_m=medium('Dream Void Mirror','shorts')
+    assert (shirt['usd'],pants['usd'],printed['usd'],shorts_m['usd'])==(24,29,29,24)
+    assert (shirt['cm']['sleeve'],pants['cm']['waist'],pants['cm']['length'],shorts_m['cm']['waist'])==('59','68','98','68-80')
+    assert 'Bow Tie Included' in printed['option']
+    d['prom_choices']=[
+        dict(title='Long sleeves and trousers · $53', text='Pair an As I Sink West shirt with Red and Black 2 trousers. The M shirt has 59 cm sleeves. The M trousers have a 68 cm waist and measure 98 cm from waist to hem. Choose each size separately.',
+             links={'Black shirt M · $24':shirt['url'],'Straight-leg trousers M · $29':pants['url']}),
+        dict(title='Shorts and a bow tie · $53', text='If your dress code allows shorts, the Dream Void Mirror shirt comes with a bow tie. The matching shorts are sold separately. The size M chart lists a 68–80 cm waist.',
+             links={'Shirt with bow tie M · $29':printed['url'],'Shorts M · $24':shorts_m['url']})]
     plan['dress_code']=('Need long pants for prom? Night Instructions trousers in L measure 92 cm long. '
                         'The embroidered shorts in L measure 52 cm. Choose your shirt separately and check the stock label on both pieces.')
     blocks=[]
     md=[f'## [{title}]({d["url"]})',answer,dates,
         f'[Shirt S · $28]({sample["url"]}) · [Shorts M · $21]({shorts["url"]})',timing,
-        f'[US size links]({d["source"]}) · [Dispatch policy]({d["shipping"]}) · [Delivery FAQ]({d["faq"]}) · [Prom guide]({urls["ouji_prom"]}) · [All 68 pairings]({d["csv"]})',
+        f'[US size links]({d["source"]}) · [Dispatch policy]({d["shipping"]}) · [Delivery FAQ]({d["faq"]}) · [Prom guide]({urls["ouji_prom"]}) · [All 104 pairings]({d["csv"]})',
         f'### [{plan["question"]}]({plan["url"]})',plan['example'],plan['method'],
         '#### When should I order for an April 19 fitting?',
         plan['order_target'],plan['holiday_example'],plan['holiday_method'],
@@ -110,26 +129,37 @@ def render(root,folder,base,urls):
         f'[Shadow Story shorts in M]({shadow["url"]}) · [Check prom dates]({plan["url"]}) · [Ask about dispatch]({plan["contact"]})',
         '### Compare sizes for each pairing',
         'Finished garment measurements in centimetres. Allow 2–4 cm for measurement variation. Men and Women indicate the maker’s cuts.']
+    choices=[]
+    choice_md=[]
+    for pick in d['prom_choices']:
+        links=''.join(f'<a href="{u}">{label} ↗</a>' for label,u in pick['links'].items())
+        choices.append(f'<div><h3>{pick["title"]}</h3><p>{pick["text"]}</p><div class="rs-links">{links}</div></div>')
+        choice_md.extend(['### '+pick['title'],pick['text'],' · '.join(f'[{k}]({v})' for k,v in pick['links'].items())])
+    md[6:6]=choice_md
     pairs=[]
-    for series,bottom,note in groups:
-        def pieces(item):
-            return [r for r in rows if r['series']==series and r['item']==item]
-        tops,legs=pieces('shirt'),pieces(bottom)
-        a,am=table(tops)
-        b,bm=table(legs)
+    for series,lower,bottom,note in groups:
+        def pieces(name,item):
+            return [r for r in rows if r['series']==name and r['item']==item]
+        tops,legs=pieces(series,'shirt'),pieces(lower,bottom)
+        mixed=series!=lower
+        label=series+' + '+lower if mixed else series
+        a,am=table(tops,mixed)
+        b,bm=table(legs,mixed)
         total=tops[0]['usd']+legs[0]['usd']
         for t,p in product(tops,legs):
             pairs.append([d['observed'],d['brand'],series,t['cut'],t['cm']['shoulder'],t['cm']['bust'],t['cm']['length'],
-                  t['usd'],t['url'],bottom,p['cut'],p['cm']['waist'].replace('-',' to '),p['cm']['hips'],p['cm']['length'],p['usd'],p['url'],total])
+                  t['usd'],t['url'],bottom,p['cut'],p['cm']['waist'].replace('-',' to '),p['cm']['hips'],p['cm']['length'],p['usd'],p['url'],total,t['cm']['sleeve'],lower])
         blocks.append(f'<div class="rs-group" data-price="{total}" data-piece="{bottom}">'
-                      f'<div><h3>{series}</h3><strong>${total} for both</strong><p>{note}</p></div>{a}{b}</div>')
-        md.extend([f'### {series} · shirt and {bottom} · ${total}',note,am,bm])
-    assert len({(r[8],r[15]) for r in pairs})==len(pairs)==68
-    assert [x[0]for x in dict.fromkeys((r[-1],r[2])for r in pairs)]==[45,49,52,53,64]
+                      f'<div><h3>{label}</h3><strong>${total} for both</strong><p>{note}</p></div>{a}{b}</div>')
+        md.extend([f'### {label} · shirt and {bottom} · ${total}',note,am,bm])
+    assert len({(r[8],r[15]) for r in pairs})==len(pairs)==104
+    assert sorted(set(r[16]for r in pairs))==[45,49,52,53,63]
     d['pairs']=len(pairs)
+    d['mixed_series_pairs']=sum(r[2]!=r[18] for r in pairs)
+    assert d['mixed_series_pairs']==20
     with (folder/name).open('w',encoding='utf-8',newline='') as f:
         writer=csv.writer(f,lineterminator='\n')
-        writer.writerow('Checked_UTC Brand Series Shirt_cut Shoulder_cm Chest_cm Shirt_length_cm Shirt_USD Shirt_URL Bottom Bottom_cut Waist_cm Hips_cm Bottom_length_cm Bottom_USD Bottom_URL Items_USD'.split())
+        writer.writerow('Checked_UTC Brand Shirt_series Shirt_cut Shoulder_cm Chest_cm Shirt_length_cm Shirt_USD Shirt_URL Bottom Bottom_cut Waist_cm Hips_cm Bottom_length_cm Bottom_USD Bottom_URL Items_USD Sleeve_cm Bottom_series'.split())
         writer.writerows(pairs)
     def values(key):
         return {float(r['cm'][key]) for r in rows if key in r['cm']}
@@ -142,5 +172,6 @@ def render(root,folder,base,urls):
         calendar=escape(json.dumps([calendar['from'],calendar['through'],calendar['processing_exclusions']],separators=(',',':'))),
         contact=plan['contact'],shadow=plan['example_shorts'],
         separates=plan['separates'],dress_code=plan['dress_code'],
-        chest=sizes(values('bust')),hips=sizes(values('hips')),waist=sizes(range(64,85)))
+        choices=''.join(choices),total=d['pairs'],sleeve=sizes(values('sleeve')),
+        chest=sizes(values('bust')),hips=sizes(values('hips')),waist=sizes(range(64,89)))
     return d,block,'\n\n'.join(md)
