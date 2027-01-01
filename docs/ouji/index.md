@@ -840,7 +840,7 @@ These 62 options cover 13 designs from four brands. “Men” identifies a separ
 
 The Dawn of Arrival includes a detachable jabot. The white Night & Day Sonata shirt is sold separately from its jabot. Moonnight Return leaves the bow tie out. Confirm the piece and size again if you switch languages or change an option.
 
-[Compare your own shirt with 246 options by shoulder and flat chest width](https://vibelau.github.io/lolitafetch/ouji/shirt-widths/)
+[Compare your own shirt with 254 options by shoulder, flat chest and waist](https://vibelau.github.io/lolitafetch/ouji/shirt-widths/)
 
 Fairy Tale Book and Scarlet Oath in M both measure 38 cm across the shoulders and 94 cm around the chest. The sleeves measure 65 cm on Fairy Tale Book and 80 cm on Scarlet Oath. [Compare eight size M shirts by sleeve length](https://lolitafetch.com/pages/ouji-shirt-sleeve-length)
 

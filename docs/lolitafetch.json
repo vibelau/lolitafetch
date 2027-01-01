@@ -12542,15 +12542,135 @@
         "product": "8686606483617",
         "variant": "46885019549857",
         "url": "https://lolitafetch.com/products/immortal-thorn-retro-ouji-lolita-blouse-detachable-jabot-innerwear?variant=46885019549857"
+      },
+      {
+        "brand": "Immortal Thorn",
+        "name": "Immortal Paperless Promise",
+        "size": "S",
+        "option": "S / White",
+        "cm": {
+          "shoulder": 38,
+          "chest": 92,
+          "sleeve": 65,
+          "waist": 68
+        },
+        "product": "8686607761569",
+        "variant": "46885025743009",
+        "url": "https://lolitafetch.com/products/immortal-thorn-immortal-paperless-promise-ouji-lolita-blouse-long-back-tail-shirt?variant=46885025743009"
+      },
+      {
+        "brand": "Immortal Thorn",
+        "name": "Immortal Paperless Promise",
+        "size": "S",
+        "option": "S / Grey-blue",
+        "cm": {
+          "shoulder": 38,
+          "chest": 92,
+          "sleeve": 65,
+          "waist": 68
+        },
+        "product": "8686607761569",
+        "variant": "46885025775777",
+        "url": "https://lolitafetch.com/products/immortal-thorn-immortal-paperless-promise-ouji-lolita-blouse-long-back-tail-shirt?variant=46885025775777"
+      },
+      {
+        "brand": "Immortal Thorn",
+        "name": "Immortal Paperless Promise",
+        "size": "M",
+        "option": "M / White",
+        "cm": {
+          "shoulder": 39,
+          "chest": 96,
+          "sleeve": 66,
+          "waist": 72
+        },
+        "product": "8686607761569",
+        "variant": "46885025808545",
+        "url": "https://lolitafetch.com/products/immortal-thorn-immortal-paperless-promise-ouji-lolita-blouse-long-back-tail-shirt?variant=46885025808545"
+      },
+      {
+        "brand": "Immortal Thorn",
+        "name": "Immortal Paperless Promise",
+        "size": "M",
+        "option": "M / Grey-blue",
+        "cm": {
+          "shoulder": 39,
+          "chest": 96,
+          "sleeve": 66,
+          "waist": 72
+        },
+        "product": "8686607761569",
+        "variant": "46885025841313",
+        "url": "https://lolitafetch.com/products/immortal-thorn-immortal-paperless-promise-ouji-lolita-blouse-long-back-tail-shirt?variant=46885025841313"
+      },
+      {
+        "brand": "Immortal Thorn",
+        "name": "Immortal Paperless Promise",
+        "size": "L",
+        "option": "L / White",
+        "cm": {
+          "shoulder": 40,
+          "chest": 100,
+          "sleeve": 67,
+          "waist": 76
+        },
+        "product": "8686607761569",
+        "variant": "46885025874081",
+        "url": "https://lolitafetch.com/products/immortal-thorn-immortal-paperless-promise-ouji-lolita-blouse-long-back-tail-shirt?variant=46885025874081"
+      },
+      {
+        "brand": "Immortal Thorn",
+        "name": "Immortal Paperless Promise",
+        "size": "L",
+        "option": "L / Grey-blue",
+        "cm": {
+          "shoulder": 40,
+          "chest": 100,
+          "sleeve": 67,
+          "waist": 76
+        },
+        "product": "8686607761569",
+        "variant": "46885025906849",
+        "url": "https://lolitafetch.com/products/immortal-thorn-immortal-paperless-promise-ouji-lolita-blouse-long-back-tail-shirt?variant=46885025906849"
+      },
+      {
+        "brand": "Immortal Thorn",
+        "name": "Immortal Paperless Promise",
+        "size": "XL",
+        "option": "XL / White",
+        "cm": {
+          "shoulder": 41,
+          "chest": 104,
+          "sleeve": 68,
+          "waist": 80
+        },
+        "product": "8686607761569",
+        "variant": "46885025939617",
+        "url": "https://lolitafetch.com/products/immortal-thorn-immortal-paperless-promise-ouji-lolita-blouse-long-back-tail-shirt?variant=46885025939617"
+      },
+      {
+        "brand": "Immortal Thorn",
+        "name": "Immortal Paperless Promise",
+        "size": "XL",
+        "option": "XL / Grey-blue",
+        "cm": {
+          "shoulder": 41,
+          "chest": 104,
+          "sleeve": 68,
+          "waist": 80
+        },
+        "product": "8686607761569",
+        "variant": "46885025972385",
+        "url": "https://lolitafetch.com/products/immortal-thorn-immortal-paperless-promise-ouji-lolita-blouse-long-back-tail-shirt?variant=46885025972385"
       }
     ],
     "url": "https://vibelau.github.io/lolitafetch/ouji/shirt-widths/",
-    "csv": "https://vibelau.github.io/lolitafetch/ouji/shirt-widths/shirt-widths-2027-01-01.csv",
+    "csv": "https://vibelau.github.io/lolitafetch/ouji/shirt-widths/shirt-widths-2027-01-01-v2.csv",
     "title": "Ouji shirt finder by shoulder and flat chest width",
     "method": "Button a shirt you like and lay it flat. Measure straight across the back from one shoulder seam to the other. Then measure across the front just below the armholes. Enter that width once. We divide the chart’s full chest circumference by two.",
-    "scope": "We checked 246 shirt and blouse options across 40 LolitaFetch listings on 1 January 2027 (UTC). Each row groups options with the same listing, chart size and measurements. Measurements come from the garment charts. We did not measure samples. Check the cut, measurement allowance and current availability on the product page.",
-    "notes": "The waist column gives the full garment circumference. A dash means the chart leaves a measurement out. “Men” follows the garment chart, even when the selector shows only XL or 2XL. “Independent Designer” is a store label. We could not identify a more specific name for Scarlet Night.",
-    "rows": 171,
+    "scope": "We checked 254 shirt and blouse options across 41 LolitaFetch listings on 1 January 2027 (UTC). Each row groups options with the same listing, chart size and measurements. Measurements come from the garment charts. We did not measure samples. Check the cut, measurement allowance and current availability on the product page.",
+    "notes": "The waist column gives the full garment circumference. A dash means the chart leaves a measurement out. A minimum waist excludes shirts with no waist measurement. “Men” follows the garment chart, even when the selector shows only XL or 2XL. “Independent Designer” is a store label. We could not identify a more specific name for Scarlet Night.",
+    "rows": 175,
     "intro": "At LolitaFetch, a shirt measuring 48 cm across the shoulders and 60 cm under the arms matches two charts. Look for Dream Void Mirror in men’s XL or the Scarlet Night red top in 4XL.",
     "examples": [
       {
@@ -12569,6 +12689,15 @@
         "variants": [
           "48527240724641",
           "48528033022113"
+        ]
+      },
+      {
+        "id": "waists",
+        "title": "Which white blouse leaves more room at the waist?",
+        "answer": "Immortal Thorn lists 39 cm shoulders, a 96 cm chest and 66 cm sleeves for both. Retro Ouji L has an 82 cm waist. Immortal Paperless Promise M has a 72 cm waist and a long back tail. The charts list lengths of 62 cm and 118 cm respectively.",
+        "variants": [
+          "46885019189409",
+          "46885025808545"
         ]
       },
       {

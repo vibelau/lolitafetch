@@ -26,7 +26,7 @@
       <p class="kicker">Ouji shirts · XS to 4XL</p>
       <h1>Compare shirts by <em>flat measurements</em></h1>
       <p>$intro</p>
-      <div class="links"><a class="ref" href="#compare">Find shirts by width ↓</a><a class="ref" href="#wide">Compare XL and 4XL ↓</a></div>
+      <div class="links"><a class="ref" href="#compare">Find shirts by width ↓</a><a class="ref" href="#waists">Compare waist room ↓</a><a class="ref" href="#wide">Compare XL and 4XL ↓</a></div>
     </div>
     <figure>
       <svg viewBox="0 0 420 299" role="img" aria-labelledby="flat-title flat-desc">
@@ -63,16 +63,19 @@
       <div class="presets"><span>Try a shirt</span>
         <button data-a="38" data-b="45" type="button">38 × 45 cm</button>
         <button data-a="38" data-b="47" type="button">38 × 47 cm</button>
+        <button data-a="39" data-b="48" type="button">39 × 48 cm</button>
         <button data-a="48" data-b="60" type="button">48 × 60 cm</button>
       </div>
       <details><summary>How the comparison works</summary>
         <p>Use one or both widths. We show the closest first by the larger of the two differences. A plus means wider than your shirt. A minus means narrower. Examples use matching chart widths. The limit applies to each width you enter.</p>
         <p>We compare before rounding. Switching units keeps your original measurement. Displayed inches are rounded to two decimals. A near match cannot guarantee fit. Your measurements stay in this browser.</p>
+        <p>Copying a waist from a chart? Use its original centimetres. For example, 82 cm is about 32.28 in. A product page may round that to 32.3 in, which would set the minimum slightly too high.</p>
       </details>
     </div>
-    <p class="note">$notes</p>
-    <div class="tools"><p role="status" aria-atomic="true" id="feedback">171 rows · 246 options · cm</p>
+    <p class="note" id="waist-note">$notes</p>
+    <div class="tools"><p role="status" aria-atomic="true" id="feedback">$count rows · $options options · cm</p>
       <div hidden id="extra">
+        <label><span>Min. shirt waist (<span id="waist-unit">cm</span>)</span><input id="waist" autocomplete="off" inputmode="decimal" maxlength="9" aria-describedby="waist-note feedback" placeholder="Any"></label>
         <label>Find a name<input type="search" autocomplete="off" id="search" placeholder="Try Yan Ye"></label>
         <label>Sleeve<select id="sleeve"><option value="">All</option><option value="short">Under 35 cm</option><option value="long">35 cm or longer</option><option value="missing">Unlisted</option></select></label>
       </div>

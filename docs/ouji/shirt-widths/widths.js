@@ -24,6 +24,7 @@ function difference(n,unit){
   return (n>0?'+':'−')+magnitude
 }
 function visible(row,rule) {
+  if (rule.waist!=null && (row.values[4]==null || row.values[4]+1e-8<rule.waist)) return null
   const result=deltas(row.values,rule.ref)
   if (result.max>rule.gap || (rule.sleeve && row.sleeve!==rule.sleeve)) return null
   if (!rule.terms.every(word=>row.search.includes(word)))return null
@@ -51,6 +52,7 @@ if(typeof document!=='undefined'){
   })
   const unit=()=>el('unit').value
   let ref=[null,null]
+  let waist=null
   const gap=()=>el('gap').value==='all'?Infinity:Number(el('gap').value)
   function convert(){
     const u=unit()
@@ -68,6 +70,8 @@ if(typeof document!=='undefined'){
     el('sleeve').options[1].textContent=u==='in'?'Under 13.78 in':'Under 35 cm'
     el('sleeve').options[2].textContent=u==='in'?'13.78 in or longer':'35 cm or longer'
     el('units').textContent=u==='in'?'inches':'cm'
+    el('waist-unit').textContent=u
+    if(!Number.isNaN(waist)) el('waist').value=waist==null?'':show(waist,u)
     for(const row of rows)row.cells.forEach((cell,i)=>{
       cell.querySelector('b').textContent=show(row.values[i],u)
     })
@@ -75,13 +79,14 @@ if(typeof document!=='undefined'){
   }
   function refresh(){
     inputs.forEach((f,i)=>f.setAttribute('aria-invalid',String(Number.isNaN(ref[i]))))
-    if(ref.some(Number.isNaN)){
-      el('feedback').textContent='Enter a positive width in '+unit()+' using digits and a decimal point or comma.'
+    el('waist').setAttribute('aria-invalid',String(Number.isNaN(waist)))
+    if(ref.some(Number.isNaN) || Number.isNaN(waist)){
+      el('feedback').textContent='Enter a positive measurement in '+unit()+' using digits and a decimal point or comma.'
       table.hidden=true
       return
     }
     const terms=normalize(el('search').value).trim().split(/\s+/)
-    const rule={ref,gap:gap(),terms,sleeve:el('sleeve').value}
+    const rule={ref,gap:gap(),terms,sleeve:el('sleeve').value,waist}
     const hits=[]
     for(const row of rows){
       const result=visible(row,rule)
@@ -104,6 +109,7 @@ if(typeof document!=='undefined'){
   }
   function preset(a=null,b=null){
     ref=[a,b]
+    waist=null
     el('gap').value=a==null?'1':'0'
     el('search').value=''
     el('sleeve').value=''
@@ -116,11 +122,16 @@ if(typeof document!=='undefined'){
   el('unit').addEventListener('change',convert)
   for(const key of ['gap','sleeve'])el(key).addEventListener('change',refresh)
   el('search').addEventListener('input',refresh)
+  el('waist').addEventListener('input',()=>{
+    waist=measurement(el('waist').value,unit())
+    refresh()
+  })
   el('clear').addEventListener('click',()=>{preset();inputs[0].focus()})
   for(const btn of document.querySelectorAll('[data-a]')){
     btn.addEventListener('click',()=>preset(Number(btn.dataset.a),Number(btn.dataset.b)))
   }
   el('controls').hidden=el('extra').hidden=false
   ref=inputs.map(f=>measurement(f.value,unit()))
+  waist=measurement(el('waist').value,unit())
   convert()
 }

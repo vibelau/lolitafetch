@@ -493,7 +493,26 @@ test('shirt measurements compare flat widths in the original unit before roundin
   assert.equal(visible(row,{...rule,terms:['absent']}),null)
 })
 
-test('all 246 flat-width links belong to a measured size on the same listing',()=>{
+test('a waist minimum applies to known full circumferences, even for identical shoulders and chests',()=>{
+  const items=JSON.parse(readFileSync('docs/lolitafetch.json','utf8')).shirt_widths.items
+  const options=items.filter(i=>i.brand==='Immortal Thorn' && i.option.split(' / ').includes('White'))
+  for (const [shoulder,flat,waist,smaller,larger] of [[38,46,68,'S','M'],[39,48,72,'M','L'],[40,50,76,'L','XL']]){
+    const fits=minimum=>options.filter(({cm})=>flatSize.visible({
+      values:[cm.shoulder,cm.chest/2,cm.chest,cm.sleeve,cm.waist],search:''
+    },{ref:[shoulder,flat],gap:0,terms:[],waist:minimum}))
+    assert.deepEqual(fits(waist).map(i=>i.size).sort(),[smaller,larger].sort())
+    assert.deepEqual(fits(waist+10).map(i=>i.size),[larger])
+    assert.equal(fits(waist+10.01).length,0)
+  }
+  const rule={ref:[null,null],gap:Infinity,terms:[]}
+  for (const {cm} of items){
+    const row={values:[cm.shoulder,cm.chest/2,cm.chest,cm.sleeve,cm.waist],search:''}
+    assert.ok(flatSize.visible(row,rule))
+    for(const waist of [1,70,72,78,82,86,100,150])assert.equal(Boolean(flatSize.visible(row,{...rule,waist})),cm.waist!=null&&cm.waist>=waist)
+  }
+})
+
+test('all 254 flat-width links belong to a measured size on the same listing',()=>{
   const read=n=>readFileSync('docs/'+n,'utf8')
   const {shirt_widths:data,ouji_guide:ouji}=JSON.parse(read('lolitafetch.json'))
   const {items,url,csv,rows}=data
@@ -505,13 +524,17 @@ test('all 246 flat-width links belong to a measured size on the same listing',()
   assert.equal(schema.distribution.contentUrl,csv)
   assert.equal(schema.temporalCoverage,'2027-01-01')
   assert.equal(schema['@type'],'Dataset')
-  assert.equal(new Set(items.map(i=>i.product)).size,40)
-  assert.equal(new Set(items.map(i=>i.product+' '+i.size)).size,171)
+  assert.equal(new Set(items.map(i=>i.product)).size,41)
+  assert.equal(new Set(items.map(i=>i.product+' '+i.size)).size,175)
   assert.equal((table.match(/<tr>/g)||[]).length,rows)
   const csvRows=read(path+csv.split('/').pop()).trimEnd().split('\n').slice(1)
-  assert.equal(csvRows.length,246)
+  assert.equal(csvRows.length,254)
+  const first=read(path+'shirt-widths-2027-01-01.csv').trimEnd().split('\n').slice(1)
+  assert.equal(first.length,246)
+  assert.ok(first.every(line=>csvRows.includes(line)))
+  assert.ok(csv.endsWith('-v2.csv'))
   const byUrl=new Map(items.map(i=>[i.url,i]))
-  assert.equal(byUrl.size,246)
+  assert.equal(byUrl.size,254)
   assert.equal(items.filter(i=>i.cm.sleeve==null).length,7)
   assert.equal(items.filter(i=>i.cm.waist==null).length,120)
   assert.deepEqual(items.filter(i=>i.cm.shoulder===48 && i.cm.chest===120).map(i=>i.variant),['48475396931745','47949541965985'])

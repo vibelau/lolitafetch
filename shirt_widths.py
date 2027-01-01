@@ -14,10 +14,11 @@ INTRO=('At LolitaFetch, a shirt measuring 48 cm across the shoulders and 60 cm u
        'Look for Dream Void Mirror in men’s XL or the Scarlet Night red top in 4XL.')
 HOW=('Button a shirt you like and lay it flat. Measure straight across the back from one shoulder seam to the other. '
      'Then measure across the front just below the armholes. Enter that width once. We divide the chart’s full chest circumference by two.')
-LIMITS=('We checked 246 shirt and blouse options across 40 LolitaFetch listings on 1 January 2027 (UTC). '
+LIMITS=('We checked 254 shirt and blouse options across 41 LolitaFetch listings on 1 January 2027 (UTC). '
         'Each row groups options with the same listing, chart size and measurements. Measurements come from the garment charts. '
         'We did not measure samples. Check the cut, measurement allowance and current availability on the product page.')
 NOTES=('The waist column gives the full garment circumference. A dash means the chart leaves a measurement out. '
+       'A minimum waist excludes shirts with no waist measurement. '
        '“Men” follows the garment chart, even when the selector shows only XL or 2XL. '
        '“Independent Designer” is a store label. We could not identify a more specific name for Scarlet Night.')
 PAIRS=[
@@ -29,6 +30,11 @@ PAIRS=[
      'Fairy Tale Book and Scarlet Oath in M both measure 38 cm across the shoulders and 47 cm under the arms. '
      'The sleeves measure 65 cm and 80 cm respectively. Both charts list a 22 cm cuff.',
      ['48527240724641','48528033022113']),
+    ('waists','Which white blouse leaves more room at the waist?',
+     'Immortal Thorn lists 39 cm shoulders, a 96 cm chest and 66 cm sleeves for both. '
+     'Retro Ouji L has an 82 cm waist. Immortal Paperless Promise M has a 72 cm waist and a long back tail. '
+     'The charts list lengths of 62 cm and 118 cm respectively.',
+     ['46885019189409','46885025808545']),
     ('wide','Can an XL and a 4XL have the same widths?',
      'Both shirts have a 120 cm chest and 48 cm shoulders. Dream Void Mirror has a 26 cm sleeve. '
      'Scarlet Night gives no sleeve length. Choose Red Top for the blouse alone. The 97 cm waist in the 4XL row belongs to the trousers.',
@@ -48,15 +54,18 @@ def render(root, out, site, org, logo):
     target.mkdir(exist_ok=True,parents=True)
     url=site+'ouji/shirt-widths/'
     data=json.loads((root/f'widths-{DATE}.json').read_text())
+    extra=json.loads((root/f'widths-immortal-{DATE}.json').read_text())
+    assert extra['checked_utc']==DATE and extra['market']==data['market'] and len(extra['items'])==8
+    data['items'].extend(extra['items'])
     order=['XS','S','M','L','XL','2XL','3XL','4XL','M (Men)','L (Men)','XL (Men)','2XL (Men)']
     items=sorted(data['items'],key=lambda x:(x['name'].lower(),x['product'],order.index(x['size']),x['option']))
     lookup={r['variant']:r for r in items}
-    assert len(lookup)==len(items)==246 and data['checked_utc']==DATE and data['market']=='US'
+    assert len(lookup)==len(items)==254 and data['checked_utc']==DATE and data['market']=='US'
     links={r['url']for r in items}
-    assert len(links)==246 and len({u.split('?')[0]for u in links})==len({r['product']for r in items})==40
+    assert len(links)==254 and len({u.split('?')[0]for u in links})==len({r['product']for r in items})==41
     groups=defaultdict(list)
     rows=[]
-    csvfile=f'shirt-widths-{DATE}.csv'
+    csvfile=f'shirt-widths-{DATE}-v2.csv'
     with (target/csvfile).open('w',encoding='utf-8',newline='') as f:
         w=csv.writer(f,lineterminator='\n')
         w.writerow(['date_utc','listing_label','design','chart_size','option',*[k+'_'+u for k in ('shoulder','flat_chest','full_chest','sleeve','full_waist')for u in ('cm','in')],'option_url'])
@@ -71,7 +80,7 @@ def render(root, out, site, org, logo):
             cols=[s for v in values for s in (('','') if v is None else (f'{v:g}',inch(v)))]
             w.writerow([DATE,*fields,*cols,x['url']])
             groups[x['product'],x['size']].append(x)
-    assert len(groups)==171
+    assert len(groups)==175
     paired=[]
     example_md=[]
     for anchor,question,answer,keys in PAIRS:
@@ -81,9 +90,10 @@ def render(root, out, site, org, logo):
         paired.append(f'<article id="{anchor}"><h3>{question}</h3><p>{answer}</p>'+''.join(
             f'<a class="ref" href="{dest}">{esc(name)} ↗</a>'for name,dest in references.items())+'</article>')
         example_md.extend([f'### {question}',answer,' · '.join(f'[{name}]({dest})'for name,dest in references.items())])
-    assert [measures(lookup[k])[:4]for _,_,_,keys in PAIRS for k in keys]==[[38,45,90,22],[38,48,96,22],[38,47,94,65],[38,47,94,80],[48,60,120,26],[48,60,120,None]]
+    assert [measures(lookup[k])[:4]for _,_,_,keys in PAIRS for k in keys]==[[38,45,90,22],[38,48,96,22],[38,47,94,65],[38,47,94,80],[39,48,96,66],[39,48,96,66],[48,60,120,26],[48,60,120,None]]
+    assert [lookup[k]['cm']['waist'] for k in PAIRS[2][3]]==[82,72]
     md=[f'# [{TITLE}]({url})',INTRO,HOW,LIMITS,NOTES,*example_md,
-        f'[Download all 246 options in cm and inches]({url+csvfile})','## Garment charts in centimetres',
+        f'[Download all {len(items)} options in cm and inches]({url+csvfile})','## Garment charts in centimetres',
         '| Label and design | Size | Shoulder | Flat chest | Full chest | Sleeve | Full waist | Buy separately |\n|---|---|---:|---:|---:|---:|---:|---|']
     table=[]
     labels=['Shoulder','Flat chest','Full chest','Sleeve','Full waist']
@@ -112,6 +122,6 @@ def render(root, out, site, org, logo):
     version=sha256((target/'widths.js').read_bytes()+(target/'widths.css').read_bytes()).hexdigest()[:12]
     html=Template((root/'widths.html').read_text()).substitute(base=url,title=TITLE,description=DESCRIPTION,
         intro=INTRO,logo=esc(logo),how=HOW,notes=NOTES,limits=LIMITS,examples=''.join(paired),rows='\n'.join(rows),
-        file=csvfile,version=version,schema=json.dumps(schema,ensure_ascii=False))
+        file=csvfile,version=version,schema=json.dumps(schema,ensure_ascii=False),options=len(items),count=len(groups))
     (target/'index.html').write_text(html)
     return data,txt

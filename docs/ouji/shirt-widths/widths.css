@@ -45,7 +45,7 @@ figcaption,caption,#controls details{color:var(--muted);font-size:16px}
 #matches tbody tr:is(:hover,:focus-within){background:#fffdfa}
 .shop a,.links a,.examples a{display:inline-flex;align-items:center;min-height:44px;padding-block:8px;line-height:1.45;overflow-wrap:anywhere}
 .shop a{margin-right:15px}
-.examples{display:grid;grid-template-columns:repeat(3,1fr);gap:4%;margin-block:28px 36px}
+.examples{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 5%;margin-block:28px 36px}
 .examples h3{margin:0;text-wrap:balance;font-size:28px}
 .examples article{border-top:1px solid var(--line);padding-top:24px;scroll-margin-top:24px}
 .examples a{display:flex}
@@ -70,7 +70,7 @@ figcaption,caption,#controls details{color:var(--muted);font-size:16px}
  #matches tbody th:first-child{font-size:19px}
  #matches :is(th,td){padding:0;border:none}
  #matches td span{display:block;font-size:14px;color:var(--muted);line-height:1.25;min-height:2.5em}
- #extra{display:grid;grid-template-columns:1fr 1fr;width:100%}
+ #extra{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));width:100%;align-items:end}
  #extra input{max-width:none}
 }
 @media(max-width:590px){

@@ -4,9 +4,9 @@ At LolitaFetch, a shirt measuring 48 cm across the shoulders and 60 cm under the
 
 Button a shirt you like and lay it flat. Measure straight across the back from one shoulder seam to the other. Then measure across the front just below the armholes. Enter that width once. We divide the chart’s full chest circumference by two.
 
-We checked 246 shirt and blouse options across 40 LolitaFetch listings on 1 January 2027 (UTC). Each row groups options with the same listing, chart size and measurements. Measurements come from the garment charts. We did not measure samples. Check the cut, measurement allowance and current availability on the product page.
+We checked 254 shirt and blouse options across 41 LolitaFetch listings on 1 January 2027 (UTC). Each row groups options with the same listing, chart size and measurements. Measurements come from the garment charts. We did not measure samples. Check the cut, measurement allowance and current availability on the product page.
 
-The waist column gives the full garment circumference. A dash means the chart leaves a measurement out. “Men” follows the garment chart, even when the selector shows only XL or 2XL. “Independent Designer” is a store label. We could not identify a more specific name for Scarlet Night.
+The waist column gives the full garment circumference. A dash means the chart leaves a measurement out. A minimum waist excludes shirts with no waist measurement. “Men” follows the garment chart, even when the selector shows only XL or 2XL. “Independent Designer” is a store label. We could not identify a more specific name for Scarlet Night.
 
 ### Which short sleeves measure 22 cm?
 
@@ -20,13 +20,19 @@ Fairy Tale Book and Scarlet Oath in M both measure 38 cm across the shoulders an
 
 [Fairy Tale Book · M](https://lolitafetch.com/products/letters-from-unknown-star-fairy-tale-book-chinese-inspired-ouji-shirt-and-shorts-set?variant=48527240724641) · [Scarlet Oath · M](https://lolitafetch.com/products/letters-from-unknown-star-scarlet-oath-gothic-ouji-shirt-trousers-and-shawl-set?variant=48528033022113)
 
+### Which white blouse leaves more room at the waist?
+
+Immortal Thorn lists 39 cm shoulders, a 96 cm chest and 66 cm sleeves for both. Retro Ouji L has an 82 cm waist. Immortal Paperless Promise M has a 72 cm waist and a long back tail. The charts list lengths of 62 cm and 118 cm respectively.
+
+[Retro Ouji Lolita Blouse · L](https://lolitafetch.com/products/immortal-thorn-retro-ouji-lolita-blouse-detachable-jabot-innerwear?variant=46885019189409) · [Immortal Paperless Promise · M](https://lolitafetch.com/products/immortal-thorn-immortal-paperless-promise-ouji-lolita-blouse-long-back-tail-shirt?variant=46885025808545)
+
 ### Can an XL and a 4XL have the same widths?
 
 Both shirts have a 120 cm chest and 48 cm shoulders. Dream Void Mirror has a 26 cm sleeve. Scarlet Night gives no sleeve length. Choose Red Top for the blouse alone. The 97 cm waist in the 4XL row belongs to the trousers.
 
 [Dream Void Mirror · XL (Men)](https://lolitafetch.com/products/princess-chronicles-dream-void-mirror-printed-ouji-shirt-and-shorts?variant=48475396931745) · [Scarlet Night · 4XL](https://lolitafetch.com/products/scarlet-night-plus-size-gothic-ouji-set?variant=47949541965985)
 
-[Download all 246 options in cm and inches](https://vibelau.github.io/lolitafetch/ouji/shirt-widths/shirt-widths-2027-01-01.csv)
+[Download all 254 options in cm and inches](https://vibelau.github.io/lolitafetch/ouji/shirt-widths/shirt-widths-2027-01-01-v2.csv)
 
 ## Garment charts in centimetres
 
@@ -112,6 +118,10 @@ Both shirts have a 120 cm chest and 48 cm shoulders. Dream Void Mirror has a 26 
 | Princess Chronicles · Hunting Rabbit 2.0 | L | 37.5 | 48 | 96 | 84 | 81 | [Purple Shirt](https://lolitafetch.com/products/princess-chronicles-hunting-rabbit-2-0-purple-ouji-shirt-vest-and-shorts?variant=46761383559329) |
 | Princess Chronicles · Hunting Rabbit 2.0 | XL (Men) | 41 | 50 | 100 | 85 | 89 | [Purple Shirt](https://lolitafetch.com/products/princess-chronicles-hunting-rabbit-2-0-purple-ouji-shirt-vest-and-shorts?variant=46761383657633) |
 | Princess Chronicles · Hunting Rabbit 2.0 | 2XL (Men) | 43 | 53 | 106 | 86 | 95 | [Purple Shirt](https://lolitafetch.com/products/princess-chronicles-hunting-rabbit-2-0-purple-ouji-shirt-vest-and-shorts?variant=46761383755937) |
+| Immortal Thorn · Immortal Paperless Promise | S | 38 | 46 | 92 | 65 | 68 | [Grey-blue](https://lolitafetch.com/products/immortal-thorn-immortal-paperless-promise-ouji-lolita-blouse-long-back-tail-shirt?variant=46885025775777) · [White](https://lolitafetch.com/products/immortal-thorn-immortal-paperless-promise-ouji-lolita-blouse-long-back-tail-shirt?variant=46885025743009) |
+| Immortal Thorn · Immortal Paperless Promise | M | 39 | 48 | 96 | 66 | 72 | [Grey-blue](https://lolitafetch.com/products/immortal-thorn-immortal-paperless-promise-ouji-lolita-blouse-long-back-tail-shirt?variant=46885025841313) · [White](https://lolitafetch.com/products/immortal-thorn-immortal-paperless-promise-ouji-lolita-blouse-long-back-tail-shirt?variant=46885025808545) |
+| Immortal Thorn · Immortal Paperless Promise | L | 40 | 50 | 100 | 67 | 76 | [Grey-blue](https://lolitafetch.com/products/immortal-thorn-immortal-paperless-promise-ouji-lolita-blouse-long-back-tail-shirt?variant=46885025906849) · [White](https://lolitafetch.com/products/immortal-thorn-immortal-paperless-promise-ouji-lolita-blouse-long-back-tail-shirt?variant=46885025874081) |
+| Immortal Thorn · Immortal Paperless Promise | XL | 41 | 52 | 104 | 68 | 80 | [Grey-blue](https://lolitafetch.com/products/immortal-thorn-immortal-paperless-promise-ouji-lolita-blouse-long-back-tail-shirt?variant=46885025972385) · [White](https://lolitafetch.com/products/immortal-thorn-immortal-paperless-promise-ouji-lolita-blouse-long-back-tail-shirt?variant=46885025939617) |
 | Princess Chronicles · Limited Flowering Time | S | 40 | 51 | 102 | 21 | — | [Green](https://lolitafetch.com/products/princess-chronicles-limited-flowering-time-ouji-lolita-green-flower-embroidery-short-sleeve-shirt?variant=46761389686945) · [Light green](https://lolitafetch.com/products/princess-chronicles-limited-flowering-time-ouji-lolita-green-flower-embroidery-short-sleeve-shirt?variant=46761389719713) |
 | Princess Chronicles · Limited Flowering Time | M | 41 | 53 | 106 | 22 | — | [Green](https://lolitafetch.com/products/princess-chronicles-limited-flowering-time-ouji-lolita-green-flower-embroidery-short-sleeve-shirt?variant=46761389752481) · [Light green](https://lolitafetch.com/products/princess-chronicles-limited-flowering-time-ouji-lolita-green-flower-embroidery-short-sleeve-shirt?variant=46761389785249) |
 | Princess Chronicles · Limited Flowering Time | L | 42 | 55 | 110 | 23 | — | [Green](https://lolitafetch.com/products/princess-chronicles-limited-flowering-time-ouji-lolita-green-flower-embroidery-short-sleeve-shirt?variant=46761389818017) · [Light green](https://lolitafetch.com/products/princess-chronicles-limited-flowering-time-ouji-lolita-green-flower-embroidery-short-sleeve-shirt?variant=46761389850785) |
