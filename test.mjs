@@ -205,6 +205,20 @@ test('Smoothy links the original title and both garment options to one Caliburn 
   for(const name of ['JSK Dress + Waist Cincher','Blouse Set','Ice Blue']) assert.ok(links[0].description.includes(name))
 })
 
+test('the Chinese name finder matches one brand to one credited product',()=>{
+  const data=JSON.parse(readFileSync('docs/lolitafetch.json','utf8'))
+  const rows=data.shopping_guides.topics.flatMap(t=>t.links).filter(r=>r.labels)
+  assert.equal(rows.length,1)
+  assert.equal(rows[0].url,'https://lolitafetch.com/pages/chinese-lolita-brand-names')
+  const {labels}=rows[0]
+  for(const key of ['label','chinese','piece']) assert.equal(new Set(labels.map(v=>v[key])).size,14)
+  assert.deepEqual(labels.find(x=>x.chinese==='未知星辰的来信'),{
+    label:'Letters from Unknown Star',chinese:'未知星辰的来信',piece:'Violet Silk Lilies',aliases:['Uncharted Stars']
+  })
+  assert.equal(labels.find(x=>x.chinese==='豹了个猫').piece,'Contract Cross')
+  assert.equal(labels.find(x=>x.chinese==='包子猪lolita洋装店').label,'Baozi Pig')
+})
+
 test('Cornfield links shoppers to the brand collection with all four design names',()=>{
   const data=JSON.parse(readFileSync('docs/lolitafetch.json','utf8'))
   const links=data.shopping_guides.topics.flatMap(t=>t.links).filter(r=>r.url==='https://lolitafetch.com/collections/cornfield-lolita')

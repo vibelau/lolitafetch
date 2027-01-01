@@ -39,6 +39,7 @@
 
 ### Dress names, labels and prices
 
+- [14 Chinese Lolita brands and their English names](https://lolitafetch.com/pages/chinese-lolita-brand-names) · Open a brand archive, browse the collection or check the label on a named piece.
 - [Where does LolitaFetch source its dresses?](https://lolitafetch.com/pages/lolitafetch-sourcing-and-brand-labels) · Read our policy on replicas. Check a Chinese brand name and report a missing tag or a different item.
 - [Read a Chinese dress listing](https://lolitafetch.com/pages/chinese-lolita-dress-names) · Identify the waistline, skirt tiers and fabric in the original description.
 - [Who designed the dress?](https://lolitafetch.com/pages/chinese-lolita-dress-labels) · Identify NyaNya, Infanta and With PUJI as labels on LolitaFetch listings.

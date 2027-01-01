@@ -1,5 +1,25 @@
 """One directory for the visible guide, Markdown, plain text and structured data."""
 from html import escape
+import json
+
+NAME_GUIDE = "/pages/chinese-lolita-brand-names"
+# English shop label, original profile name, example design, optional listing alias.
+NAME_PAIRS = [
+    ("Baozi Pig", "包子猪lolita洋装店", "Strawberry Jam"),
+    ("Caged Bird Hotel", "囚鸟旅店LOLITA", "Water Gloss Four Layer"),
+    ("Candy Souffle", "糖果芙蕾原创设计", "Angel Type II Sacred Light"),
+    ("Dalao Home", "大佬家丨我不做大哥好多年", "Moon Night"),
+    ("DMFS Lolita", "谛梦焚世", "Sunflower"),
+    ("Every Page of The Poem", "诗的每一页原创设计", "Night & Day Sonata"),
+    ("Hanguliang", "韩菇凉", "Love Feathered Bond"),
+    ("Letters from Unknown Star", "未知星辰的来信", "Violet Silk Lilies", "Uncharted Stars"),
+    ("Miss Point", "圆点点小姐洋服社", "Vintage Petal Rabbit"),
+    ("Ocelot", "豹了个猫", "Contract Cross"),
+    ("Pear Island Tea", "梨岛甜茶", "Cross Spider Knot"),
+    ("Pumpkin Planet", "南瓜星球原创Lolita", "Love Period Diary"),
+    ("Treasure Box Lolita", "珍宝匣子Lolita原创设计", "Spring Sakura"),
+    ("Zhijinyuan", "织锦园", "Shimmering Gift Box"),
+]
 
 TOPICS = [
     ("Ouji shirts, shorts and sets", [
@@ -75,6 +95,9 @@ TOPICS = [
          "Compare the two series and see which pieces are sold separately."),
     ]),
     ("Dress names, labels and prices", [
+        (NAME_GUIDE,
+         "14 Chinese Lolita brands and their English names",
+         "Open a brand archive, browse the collection or check the label on a named piece."),
         ("/pages/lolitafetch-sourcing-and-brand-labels",
          "Where does LolitaFetch source its dresses?",
          "Read our policy on replicas. Check a Chinese brand name and report a missing tag or a different item."),
@@ -132,8 +155,14 @@ def render(site, shop):
         for path, title, note in entries:
             url = shop + path
             sources.append(url)
-            topic["links"].append(dict(title=title, description=note, url=url))
-            html.append(f'<li><a href="{escape(url)}"><span>{escape(title)}</span>'
+            entry = dict(title=title, description=note, url=url)
+            extra = ""
+            if path == NAME_GUIDE:
+                entry["labels"] = [dict(label=en, chinese=cn, piece=piece, aliases=aliases)
+                                   for en, cn, piece, *aliases in NAME_PAIRS]
+                extra = ' data-labels="' + escape(json.dumps(entry["labels"], ensure_ascii=False)) + '"'
+            topic["links"].append(entry)
+            html.append(f'<li{extra}><a href="{escape(url)}"><span>{escape(title)}</span>'
                         f'<small>{escape(note)}</small></a></li>')
             md.append(f"- [{title}]({url}) · {note}")
         html.append('</ul></details>')
