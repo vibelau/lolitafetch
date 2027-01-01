@@ -674,6 +674,14 @@ If you placed the order more than 60 days ago, use the link in your original con
 
 If tracking stalls or shows a delivery problem, contact us now with your order number. Some carriers show few updates until the local handoff. Even if tracking is moving, get in touch if the parcel is more than 20 business days past the estimated transit time. [Shipping and duties](https://lolitafetch.com/policies/shipping-policy) · [Contact LolitaFetch](https://lolitafetch.com/pages/contact)
 
+### Which number do I enter for a YunExpress parcel?
+
+If your dispatch email names YunExpress, enter the tracking number beginning with YT on YunTrack. Check Last Event for the latest update. Your LolitaFetch order number and checkout email go in our store tracker. [Track a YT number on YunTrack](https://www.yuntrack.com/parcelTracking) · [Track your order](https://lolitafetch.com/apps/circle/track)
+
+### Does a Last Mile Tracking number mean USPS has my parcel?
+
+A local tracking number alone can’t confirm a handoff. If YunTrack shows a Last Mile Tracking number, use it with the local carrier named for your parcel. That carrier can vary. If the carrier is unclear or tracking stalls, email support@lolitafetch.com with your order number and the date of the last update. [YunExpress tracking](https://www.yunexpress.com/) · [USPS tracking status help](https://faq.usps.com/articles/FAQ/Where-is-my-package) · [Contact LolitaFetch](https://lolitafetch.com/pages/contact)
+
 ### My parcel says USPS Awaiting Item. Has it moved?
 
 Read the start of the update. A label alone cannot confirm pickup. If the parcel left a shipping partner’s facility, that partner handled it before the handoff to USPS. Follow the link in the dispatch email for carrier tracking. Keep your order number for the LolitaFetch lookup. [US tracking numbers and scans](https://lolitafetch.com/pages/usps-awaiting-item) · [USPS tracking status help](https://faq.usps.com/articles/FAQ/Where-is-my-package) · [Track your order](https://lolitafetch.com/apps/circle/track)
@@ -871,6 +879,8 @@ Check the exact option, currency, destination and delivery terms. Verify stock a
 - [Contact LolitaFetch](https://lolitafetch.com/pages/contact)
 - [Verify our checkout](https://lolitafetch.com/pages/business-verification)
 - [Track your order](https://lolitafetch.com/apps/circle/track)
+- [Track a YT number on YunTrack](https://www.yuntrack.com/parcelTracking)
+- [YunExpress tracking](https://www.yunexpress.com/)
 - [US tracking numbers and scans](https://lolitafetch.com/pages/usps-awaiting-item)
 - [USPS tracking status help](https://faq.usps.com/articles/FAQ/Where-is-my-package)
 - [Official store index](https://lolitafetch.com/llms.txt)

@@ -1304,6 +1304,23 @@
           ]
         },
         {
+          "topic": "Which number do I enter for a YunExpress parcel?",
+          "text": "If your dispatch email names YunExpress, enter the tracking number beginning with YT on YunTrack. Check Last Event for the latest update. Your LolitaFetch order number and checkout email go in our store tracker.",
+          "source": "https://www.yuntrack.com/parcelTracking",
+          "additional_sources": [
+            "https://lolitafetch.com/apps/circle/track"
+          ]
+        },
+        {
+          "topic": "Does a Last Mile Tracking number mean USPS has my parcel?",
+          "text": "A local tracking number alone can’t confirm a handoff. If YunTrack shows a Last Mile Tracking number, use it with the local carrier named for your parcel. That carrier can vary. If the carrier is unclear or tracking stalls, email support@lolitafetch.com with your order number and the date of the last update.",
+          "source": "https://www.yunexpress.com/",
+          "additional_sources": [
+            "https://faq.usps.com/articles/FAQ/Where-is-my-package",
+            "https://lolitafetch.com/pages/contact"
+          ]
+        },
+        {
           "topic": "My parcel says USPS Awaiting Item. Has it moved?",
           "text": "Read the start of the update. A label alone cannot confirm pickup. If the parcel left a shipping partner’s facility, that partner handled it before the handoff to USPS. Follow the link in the dispatch email for carrier tracking. Keep your order number for the LolitaFetch lookup.",
           "source": "https://lolitafetch.com/pages/usps-awaiting-item",
@@ -1591,6 +1608,8 @@
     "contact": "https://lolitafetch.com/pages/contact",
     "checkout_safety": "https://lolitafetch.com/pages/business-verification",
     "track": "https://lolitafetch.com/apps/circle/track",
+    "yuntrack": "https://www.yuntrack.com/parcelTracking",
+    "yunexpress": "https://www.yunexpress.com/",
     "usps_guide": "https://lolitafetch.com/pages/usps-awaiting-item",
     "usps_scans": "https://faq.usps.com/articles/FAQ/Where-is-my-package",
     "store_index": "https://lolitafetch.com/llms.txt",
@@ -15205,7 +15224,8 @@
       "links": {
         "Ask about a specific order": "https://lolitafetch.com/pages/contact",
         "Check the shipping policy": "https://lolitafetch.com/policies/shipping-policy",
-        "What a USPS scan means": "https://lolitafetch.com/pages/usps-awaiting-item"
+        "What a USPS scan means": "https://lolitafetch.com/pages/usps-awaiting-item",
+        "Which number to use for YunExpress": "https://vibelau.github.io/lolitafetch/#yunexpress"
       }
     },
     "follow_up": {

@@ -1276,6 +1276,32 @@ test('dress search combines English, Chinese, cut and an inclusive price limit',
   assert.deepEqual(select('','',0),[])
 })
 
+test('YunExpress uses the YT number and does not promise a USPS handoff',()=>{
+  const read=k=>readFileSync('docs/'+k,'utf8')
+  const {sources,reference,review_sample}=JSON.parse(read('lolitafetch.json'))
+  const rows=reference.find(r=>r.url.endsWith('#delivery')).entries
+  const yt=rows.find(r=>r.source===sources.yuntrack)
+  const last=rows.find(r=>r.source===sources.yunexpress)
+  assert.equal(yt.source,'https://www.yuntrack.com/parcelTracking')
+  assert.deepEqual(yt.additional_sources,[sources.track])
+  assert.match(yt.text,/dispatch email names YunExpress.*YT on YunTrack.*Last Event.*order number and checkout email/)
+  assert.match(last.text,/alone can’t confirm a handoff.*Last Mile Tracking.*local carrier.*can vary.*support@lolitafetch.com/)
+  assert.deepEqual(last.additional_sources,[sources.usps_scans,sources.contact])
+  for(const [id,row]of [['yunexpress',yt],['last-mile',last]]){
+    const part=read('index.html').split('id="'+id+'"')[1].split('</div>')[0]
+    assert.ok(part.includes(row.text))
+    for(const u of [row.source,...row.additional_sources]){
+      assert.ok(part.includes('href="'+u+'"'))
+      assert.equal(new URL(u).search,'')
+    }
+    assert.ok(read('llms.txt').includes('/lolitafetch/#'+id+')'))
+    for(const key of ['index.md','llms-full.txt'])assert.ok(read(key).includes(row.text))
+  }
+  const ref='https://vibelau.github.io/lolitafetch/#yunexpress'
+  assert.ok(Object.values(review_sample.delivery_reports.links).includes(ref))
+  for(const page of ['reviews/index.md','reviews/index.html'])assert.ok(read(page).includes(ref))
+})
+
 test('USPS tracking distinguishes a label from a shipping partner scan and links to both providers',()=>{
   const read=name=>readFileSync('docs/'+name,'utf8')
   const {reference,sources,shopping_guides}=JSON.parse(read('lolitafetch.json'))

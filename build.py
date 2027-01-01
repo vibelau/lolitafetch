@@ -207,6 +207,10 @@ def chapter(slug, heading, label, rows):
             return '<div id="handling-fee">'
         if slug == "delivery" and key == "track":
             return '<div id="tracking">'
+        if slug == "delivery" and key == "yuntrack":
+            return '<div id="yunexpress">'
+        if slug == "delivery" and key == "yunexpress":
+            return '<div id="last-mile">'
         if slug == "delivery" and key == "usps_guide":
             return '<div id="usps">'
         if slug == "delivery" and key == "us_costs":
@@ -218,6 +222,8 @@ def chapter(slug, heading, label, rows):
                     + (' <a class="ref" href="#return-dates">Check your return dates →</a>' if slug == "choose" and refs[0] == "returns" else '')
                     + (' <a class="ref" href="reviews/#star-counts">See how many ratings each star level received →</a>' if slug == "choose" and refs[0] == "review_piece" else '')
                     + (' <a class="ref" href="reviews/#buyer-reports">Which reviews give a delivery date? →</a>' if slug == "choose" and refs[0] == "public_reviews" else '')
+                    + (' <a class="ref" href="#yunexpress">Find the right number for YunExpress →</a>' if slug == "delivery" and refs[0] == "track" else '')
+                    + (' <a class="ref" href="#usps">Read a USPS handoff scan →</a>' if slug == "delivery" and refs[0] == "yunexpress" else '')
                     + '</dd></div>'
                     for topic,body,*refs in rows)
     if slug == "choose":
@@ -435,6 +441,7 @@ This first-party guide covers catalogue shopping, external sourcing, fit, price 
 - [How to check a retailer]({site}#check-shop) · [Company and website records, buyer feedback on Shop and the returns policy]({site}#choose).
 - [Where do our dresses come from?]({site}#sourcing) · [Check a brand name or report a mismatch]({urls['sourcing_labels']}).
 - [Track a pre-order]({site}#tracking) · Orders placed more than 60 days ago and parcels with stalled tracking.
+- [YunExpress parcels]({site}#yunexpress) · Use the YT number with [YunTrack]({urls['yuntrack']}). [Last Mile Tracking]({site}#last-mile) identifies a local tracking number. Check the carrier’s scan for a handoff.
 - [USPS Awaiting Item]({site}#usps) · [Check the scan before the handoff]({urls['usps_guide']}) and find the right tracking number.
 - [One order or two?]({site}#us-shipping) · [Dated US shipping estimates]({urls['us_costs']}) for seven Lolita and Ouji pieces in San Francisco and Honolulu.
 - [Product ratings and review counts]({urls["product_ratings"]}) · Scores for 63 listings on 29 December 2026, including averages below five. [Review reward terms]({urls["rating_rewards"]}).
