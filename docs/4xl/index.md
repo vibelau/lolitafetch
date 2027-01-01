@@ -108,6 +108,14 @@ Midsummer Star uses body measurements. Both navy 4XL cuts with silver foil list 
 
 [Midsummer Star OP · 4XL](https://lolitafetch.com/products/strawberry-witch-midsummer-star-silver-foil-lolita-op-dress?variant=46885304303777) · [Midsummer Star JSK · 4XL](https://lolitafetch.com/products/strawberry-witch-midsummer-star-silver-foil-lolita-jsk-dress?variant=46885235327137) · [Strawberry Witch · 草莓巫女](https://lolitafetch.com/pages/chinese-lolita-brands/cao-mei-wu-nu-yang-zhuang-yuan-chuang-she-ji)
 
+### Which row is 4XL on these EESSILY dresses?
+
+On 1 January 2027, the size selectors for Name of the Wild and Old Book Pages offered XL, 3XL and 4XL. The last three rows in each chart all said XL. We could not verify a 4XL measurement for either dress, so both are outside the 23-design comparison.
+
+Send the shop the dress name, colour and size before ordering. For example, “For Name of the Wild in navy, size 4XL, what are the finished bust and waist circumferences in centimetres?”
+
+[Name of the Wild · OP chart](https://lolitafetch.com/products/eessily-name-of-the-wild-classic-long-sleeve-op-dress) · [Old Book Pages · JSK chart](https://lolitafetch.com/products/eessily-old-book-pages-adjustable-high-waist-resort-jsk-dress) · [Ask LolitaFetch about a size](https://lolitafetch.com/pages/contact)
+
 ## [Will both pieces of a 4XL set fit?](https://vibelau.github.io/lolitafetch/4xl/#blouse-sets)
 
 Compare a blouse and a jumper skirt (JSK) you already wear together. Enter the full circumference of each garment. One size selection covers both pieces in these Yueele sets.

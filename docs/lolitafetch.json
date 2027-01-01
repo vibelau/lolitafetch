@@ -13296,6 +13296,30 @@
         }
       ]
     },
+    "unresolved_charts": {
+      "url": "https://vibelau.github.io/lolitafetch/4xl/#eessily",
+      "checked": "2027-01-01",
+      "brand": "EESSILY",
+      "question": "Which row is 4XL on these EESSILY dresses?",
+      "observation": "On 1 January 2027, the size selectors for Name of the Wild and Old Book Pages offered XL, 3XL and 4XL. The last three rows in each chart all said XL. We could not verify a 4XL measurement for either dress, so both are outside the 23-design comparison.",
+      "advice": "Send the shop the dress name, colour and size before ordering. For example, “For Name of the Wild in navy, size 4XL, what are the finished bust and waist circumferences in centimetres?”",
+      "links": {
+        "Name of the Wild · OP chart": "https://lolitafetch.com/products/eessily-name-of-the-wild-classic-long-sleeve-op-dress",
+        "Old Book Pages · JSK chart": "https://lolitafetch.com/products/eessily-old-book-pages-adjustable-high-waist-resort-jsk-dress",
+        "Ask LolitaFetch about a size": "https://lolitafetch.com/pages/contact"
+      },
+      "chart_labels": [
+        "XL",
+        "XL",
+        "XL"
+      ],
+      "selector_labels": [
+        "XL",
+        "3XL",
+        "4XL"
+      ],
+      "included_in_measurements": false
+    },
     "separate_body_chart": {
       "brand": "Strawberry Witch",
       "design": "Midsummer Star",

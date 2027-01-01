@@ -94,6 +94,8 @@ At LolitaFetch, 12 of the 23 designs we checked had a 4XL option at $40 or less 
 
 [Four 4XL dresses with a 122 cm bust](https://vibelau.github.io/lolitafetch/4xl/#bust-122) · Three list a waist between 102 and 116 cm. The 102 cm on Navy Rose Winter’s chart is the skirt length. [Seven US options](https://vibelau.github.io/lolitafetch/4xl/bust-122-2027-01-01.csv).
 
+[Choosing a 4XL brand](https://vibelau.github.io/lolitafetch/4xl/#brands) · Compare Yueele, NiuNiu and Strawberry Witch. [Two EESSILY charts](https://vibelau.github.io/lolitafetch/4xl/#eessily) need clarification before you choose a size.
+
 [Compare three black 4XL one-piece dresses](https://vibelau.github.io/lolitafetch/4xl/#sleeves) · Shoulder widths, sleeve lengths and what to ask about upper arm room.
 
 [Compare Yueele 3XL and 4XL sets](https://vibelau.github.io/lolitafetch/4xl/#blouse-sets) · Filter the blouse and jumper skirt separately. [Download the set measurements](https://vibelau.github.io/lolitafetch/4xl/yueele-sets-2026-12-30.csv).

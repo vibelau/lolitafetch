@@ -2854,6 +2854,28 @@ test('4XL filters handle the displayed precision and use the low end of a range'
   assert.ok(!filter.passes({...item,bust:108},{...query,unit:'cm',bust:108.01}))
 })
 
+test('ambiguous size charts stay outside the measured 4XL comparison',()=>{
+  const read=name=>readFileSync('docs/'+name,'utf8')
+  const dress=JSON.parse(read('lolitafetch.json')).dress_comparison
+  const note=dress.unresolved_charts
+  assert.equal(note.url,dress.url+'#eessily')
+  assert.deepEqual(note.chart_labels,['XL','XL','XL'])
+  assert.deepEqual(note.selector_labels,['XL','3XL','4XL'])
+  assert.equal(note.included_in_measurements,false)
+  assert.equal(dress.designs,23)
+  assert.equal(dress.options,27)
+  const html=read('4xl/index.html')
+  const block=html.split('id="eessily"')[1].split('</dd>')[0]
+  assert.ok(html.includes('href="#brands"') && read('index.html').includes('href="4xl/#brands"'))
+  for (const s of [note.observation,note.advice,note.question,...Object.values(note.links)]){
+    assert.ok(block.includes(s) && read('4xl/index.md').includes(s) && read('llms-full.txt').includes(s))
+  }
+  assert.ok(read('llms.txt').includes(note.url))
+  assert.equal(Object.values(note.links).length,3)
+  assert.ok(!html.split('id="brand"')[1].split('</select>')[0].includes('EESSILY'))
+  assert.ok(!read('4xl/4xl-dresses-2026-12-29.csv').includes('EESSILY'))
+})
+
 test('brand links preserve the distinction between body ranges and garment measurements',()=>{
   const read=name=>readFileSync('docs/'+name,'utf8')
   const guide=JSON.parse(read('lolitafetch.json'))

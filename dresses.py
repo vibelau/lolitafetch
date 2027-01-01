@@ -37,6 +37,28 @@ METHOD = [
     'These figures come from published garment charts. We did not measure physical samples. Bust and waist are circumferences. Shoulder is the width across the back. The CSV keeps the maker’s length label because skirt length and dress length can start at different points. Blank fields mean the chart gave no figure. Check the listing for measurement variation and leave room for movement.',
     'Prices are dated US item prices before shipping. At our first check, Cross Ribbon and the short Strawberry Letter were each $44. Both were $43 at the later check. We use the later values and include both observations in the CSV. Prices, availability and dispatch estimates can change.',
 ]
+def uncertain_sizes(shop, url):
+    """Keep unresolved product labels separate from the filter and all measurement exports."""
+    question = 'Which row is 4XL on these EESSILY dresses?'
+    observation = ('On 1 January 2027, the size selectors for Name of the Wild and Old Book Pages offered XL, 3XL and 4XL. '
+                   'The last three rows in each chart all said XL. We could not verify a 4XL measurement for either dress, '
+                   'so both are outside the 23-design comparison.')
+    advice = ('Send the shop the dress name, colour and size before ordering. '
+              'For example, “For Name of the Wild in navy, size 4XL, what are the finished bust and waist circumferences in centimetres?”')
+    links = {
+        'Name of the Wild · OP chart': shop + '/products/eessily-name-of-the-wild-classic-long-sleeve-op-dress',
+        'Old Book Pages · JSK chart': shop + '/products/eessily-old-book-pages-adjustable-high-waist-resort-jsk-dress',
+        'Ask LolitaFetch about a size': shop + '/pages/contact',
+    }
+    data = dict(url=url+'#eessily', checked='2027-01-01', brand='EESSILY', question=question, observation=observation,
+                advice=advice, links=links, chart_labels=['XL','XL','XL'], selector_labels=['XL','3XL','4XL'],
+                included_in_measurements=False)
+    anchors = ''.join(f'<a class="ref" href="{dest}">{label} ↗</a>' for label,dest in links.items())
+    html = (f'<div id="eessily"><dt>EESSILY<small>Confirm the size</small></dt>'
+            f'<dd><strong>{question}</strong><p>{observation}</p><p>{advice}</p>{anchors}</dd></div>')
+    md = ['### '+question,'',observation,'',advice,'',' · '.join(f'[{label}]({dest})' for label,dest in links.items()),'']
+    return data,html,md
+
 def dist(pair):
     a,b = pair if isinstance(pair,list) else (pair,pair)
     return '—' if a is None else str(a) if a==b else f'{a}–{b}'
@@ -206,6 +228,9 @@ def render(root,out,site,shop,org,review):
         md.extend([f'### {brand} · {summary}', '',f'{text} [{link}]({focus["url"]})',''])
         if extra:
             md.extend([fit_note.replace('The filter above','The table'),'', ' · '.join(f'[{label}]({dest})' for label,dest in fit_links.items()),''])
+    uncertain,warning,warning_md=uncertain_sizes(shop,url)
+    notes.append(warning)
+    md.extend(warning_md)
     ranges,range_html,range_md=princess.render(root,url)
     sets,set_html,set_md,chart,versions=yueele_sets.render(root,folder,url,org)
     graph['@graph'].append(chart)
@@ -236,5 +261,6 @@ def render(root,out,site,shop,org,review):
     (folder/'index.md').write_text(text)
     return dict(url=url,checked=DATE,csv=url+csvfile,market='US',currency='USD',size='4XL',designs=23,
                 options=27,scope=METHOD[0],measurement=METHOD[1],pricing=METHOD[2],blouse_sets=sets,sleeve_guide=sleeve_data,bust_122=waists,
+                unresolved_charts=uncertain,
                 separate_body_chart=dict(brand='Strawberry Witch',design='Midsummer Star',size='4XL',bust_cm=[110,115],
                                          waist_cm=[90,95],measurement_basis='recommended body range',links=fit_links)),blouses,sizes,ranges,text
