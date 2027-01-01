@@ -197,6 +197,14 @@ test('shopping guides link to the same store pages with and without JavaScript i
   }
 })
 
+test('Smoothy links the original title and both garment options to one Caliburn guide',()=>{
+  const data=JSON.parse(readFileSync('docs/lolitafetch.json','utf8'))
+  const links=data.shopping_guides.topics.flatMap(t=>t.links).filter(r=>r.url==='https://lolitafetch.com/collections/smoothy')
+  assert.equal(links.length,1)
+  assert.match(links[0].title,/Smoothy Caliburn \(石中剑\)/u)
+  for(const name of ['JSK Dress + Waist Cincher','Blouse Set','Ice Blue']) assert.ok(links[0].description.includes(name))
+})
+
 test('Cornfield links shoppers to the brand collection with all four design names',()=>{
   const data=JSON.parse(readFileSync('docs/lolitafetch.json','utf8'))
   const links=data.shopping_guides.topics.flatMap(t=>t.links).filter(r=>r.url==='https://lolitafetch.com/collections/cornfield-lolita')
