@@ -41,5 +41,11 @@ if (typeof window !== 'undefined') {
     }
   }
   window.addEventListener('hashchange', showAnswer)
+  // The fragment stays the same when a reader closes an answer and revisits its link.
+  document.addEventListener('click', event => {
+    if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.altKey || event.shiftKey) return
+    const link = event.target.closest?.('a[href^="#"]')
+    if (link && location.hash && link.hash === location.hash) showAnswer()
+  })
   showAnswer()
 }

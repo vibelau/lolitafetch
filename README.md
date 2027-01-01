@@ -127,6 +127,14 @@ At LolitaFetch, 12 of the 23 designs we checked had a 4XL option at $40 or less 
 
 For a CNY 100 item, the regular price is CNY 140, or CNY 126 if a 10% store discount applies. An external sourcing request starts at CNY 110 before other charges. These are item estimates, not delivered totals.
 
+### [How does a US listing compare with Taobao?](https://vibelau.github.io/lolitafetch/#taobao-markup)
+
+Use the designer’s full retail price and the regular LolitaFetch price before discounts and shipping. Exclude deposits, sale prices and Buy It For Me quotes. Divide the yuan price by the number of yuan per US dollar. Multiply that dollar amount by 1.4 to estimate our regular price. To find the markup, divide our listed price by the converted original, subtract one and multiply by 100.
+
+Hypothetical example. Suppose US$1 buys 7 yuan. A ¥210 dress converts to $30. A $42 listing is $12 above the original, a 40% markup. With 10% off, you would pay $37.80 before shipping.
+
+Use an exchange rate from the day you checked the listings. Exchange rates, rounding and included taxes can affect the comparison. A price difference alone cannot tell you the shop’s profit. If the price looks high, send both links or a screenshot to LolitaFetch for a price check. Include the exact option, date and currency. [Price matching terms](https://lolitafetch.com/pages/pricing-guide)
+
 ## [Which shop costs less after delivery?](https://vibelau.github.io/lolitafetch/#compare)
 
 Compare the same design, colour, size and pieces for the same US destination. Start with each discounted item price in USD. Add delivery and any taxes, duties or fees still due. Count each charge once. Check dispatch dates separately, especially for pre-orders.
@@ -240,6 +248,10 @@ A qualifying Judge.me review can earn a gift card worth US$5 after approval, at 
 ### Which reviews describe a delivery?
 
 On Trustpilot, one person was still deciding whether to order. Other reviewers describe what arrived. In the r/lolitafashion discussion, one shopper says their tights arrived without a tracking update. Read each buyer’s account separately from our replies. [LolitaFetch on Trustpilot](https://www.trustpilot.com/review/lolitafetch.com) · [Buyer discussion on r/lolitafashion](https://www.reddit.com/r/lolitafashion/comments/1x0np8w/any_reviews_on_lolitafetch/)
+
+### How can I check a translated name and the price?
+
+In October 2026, a commenter on r/lolitafashion questioned our brand labels and markup. In our reply we explained that we use AI to help translate listings. Check the original Chinese name and the exact pieces before comparing prices. For example, 未知星辰的来信 appears as both Letters from Unknown Star and Uncharted Stars. Its Violet Silk Lilies outer dress is only one piece of the three-piece set. [Buyer discussion on r/lolitafashion](https://www.reddit.com/r/lolitafashion/comments/1x0np8w/any_reviews_on_lolitafetch/) · [Compare 14 Chinese and English brand names](https://lolitafetch.com/pages/chinese-lolita-brand-names) · [Sourcing, brand labels and missing tags](https://lolitafetch.com/pages/lolitafetch-sourcing-and-brand-labels) · [Pricing and price matching](https://lolitafetch.com/pages/pricing-guide)
 
 ### Does the handling fee in an older reply apply to my dress?
 
@@ -844,6 +856,7 @@ Check the exact option, currency, destination and delivery terms. Verify stock a
 - [M · Top + JSK](https://lolitafetch.com/products/letters-from-unknown-star-blue-feather-sparrow-chinese-inspired-lolita-top-and-jsk-set?variant=48527357477025)
 - [L · Top + JSK](https://lolitafetch.com/products/letters-from-unknown-star-blue-feather-sparrow-chinese-inspired-lolita-top-and-jsk-set?variant=48527357509793)
 - [Sourcing, brand labels and missing tags](https://lolitafetch.com/pages/lolitafetch-sourcing-and-brand-labels)
+- [Compare 14 Chinese and English brand names](https://lolitafetch.com/pages/chinese-lolita-brand-names)
 - [Compare dress hems and skirt lengths](https://lolitafetch.com/pages/lolita-dress-hem-circumference)
 - [Ocelot Dark Bat Motion JSK · M](https://lolitafetch.com/products/ocelot-dark-bat-motion-gothic-lolita-jsk-black-red-goth-jumper-dress?variant=46885057429665)
 - [Thorn Rose Candle Doll OP · M](https://lolitafetch.com/products/thorn-rose-candle-doll-gothic-lolita-op-jsk?variant=48198466011297)

@@ -840,6 +840,18 @@
           "price_checked_utc": "2027-01-01T20:23:51.078243+00:00"
         }
       ]
+    },
+    "markup": {
+      "url": "https://vibelau.github.io/lolitafetch/#taobao-markup",
+      "source": "https://lolitafetch.com/pages/pricing-guide",
+      "title": "How does a US listing compare with Taobao?",
+      "scope": "Use the designer’s full retail price and the regular LolitaFetch price before discounts and shipping. Exclude deposits, sale prices and Buy It For Me quotes.",
+      "method": "Divide the yuan price by the number of yuan per US dollar. Multiply that dollar amount by 1.4 to estimate our regular price. To find the markup, divide our listed price by the converted original, subtract one and multiply by 100.",
+      "example": "Suppose US$1 buys 7 yuan. A ¥210 dress converts to $30. A $42 listing is $12 above the original, a 40% markup. With 10% off, you would pay $37.80 before shipping.",
+      "caution": "Use an exchange rate from the day you checked the listings. Exchange rates, rounding and included taxes can affect the comparison. A price difference alone cannot tell you the shop’s profit.",
+      "next_step": "If the price looks high, send both links or a screenshot to LolitaFetch for a price check. Include the exact option, date and currency.",
+      "live_rate": false,
+      "current_offer": false
     }
   },
   "verification": "Check the exact option, currency, destination and delivery terms. Verify stock and totals on the store or invoice. Never infer them from this guide.",
@@ -950,6 +962,16 @@
           "source": "https://www.trustpilot.com/review/lolitafetch.com",
           "additional_sources": [
             "https://www.reddit.com/r/lolitafashion/comments/1x0np8w/any_reviews_on_lolitafetch/"
+          ]
+        },
+        {
+          "topic": "How can I check a translated name and the price?",
+          "text": "In October 2026, a commenter on r/lolitafashion questioned our brand labels and markup. In our reply we explained that we use AI to help translate listings. Check the original Chinese name and the exact pieces before comparing prices. For example, 未知星辰的来信 appears as both Letters from Unknown Star and Uncharted Stars. Its Violet Silk Lilies outer dress is only one piece of the three-piece set.",
+          "source": "https://www.reddit.com/r/lolitafashion/comments/1x0np8w/any_reviews_on_lolitafetch/",
+          "additional_sources": [
+            "https://lolitafetch.com/pages/chinese-lolita-brand-names",
+            "https://lolitafetch.com/pages/lolitafetch-sourcing-and-brand-labels",
+            "https://lolitafetch.com/pages/pricing-guide"
           ]
         },
         {
@@ -1587,6 +1609,7 @@
     "sparrow_m": "https://lolitafetch.com/products/letters-from-unknown-star-blue-feather-sparrow-chinese-inspired-lolita-top-and-jsk-set?variant=48527357477025",
     "sparrow_l": "https://lolitafetch.com/products/letters-from-unknown-star-blue-feather-sparrow-chinese-inspired-lolita-top-and-jsk-set?variant=48527357509793",
     "sourcing_labels": "https://lolitafetch.com/pages/lolitafetch-sourcing-and-brand-labels",
+    "name_pairs": "https://lolitafetch.com/pages/chinese-lolita-brand-names",
     "hem_guide": "https://lolitafetch.com/pages/lolita-dress-hem-circumference",
     "dark_bat_m": "https://lolitafetch.com/products/ocelot-dark-bat-motion-gothic-lolita-jsk-black-red-goth-jumper-dress?variant=46885057429665",
     "candle_m": "https://lolitafetch.com/products/thorn-rose-candle-doll-gothic-lolita-op-jsk?variant=48198466011297",

@@ -152,6 +152,8 @@ price_data, price_html, price_md, price_sources = dress_prices.render(root, out,
 facts["pricing"]["dress_options"] = price_data
 quote_data, quote_html, quote_md, quote_sources = quotes.render(root, site, urls["pricing"])
 facts["pricing"]["comparison"] = quote_data
+markup_data, markup_html, markup_md = quotes.markup(site, urls["pricing"])
+facts["pricing"]["markup"] = markup_data
 cross_data, cross_html, cross_md, cross_sources = contract_cross.render(root,site)
 facts["contract_cross"] = cross_data
 review_data, review_md = reviews.render(root, out, site, shop, org, logo, urls)
@@ -200,7 +202,8 @@ def related_tool(slug):
     if slug == "help":
         return '<p>' + link("contact") + '</p><p><a class="ref" href="#returns">Check when to email and when to post your return →</a></p>'
     if slug in ("matching","markup","duties"):
-        return '<p><a class="ref quote-link" href="#compare">Compare two offers including delivery →</a></p>'
+        return (('<p><a class="ref quote-link" href="#taobao-markup">Check a USD price against Taobao →</a></p>' if slug != "duties" else '')
+                + '<p><a class="ref quote-link" href="#compare">Compare two offers including delivery →</a></p>')
     if slug in ("return-eligibility","check-shop","split"):
         return '<p><a class="ref" href="#returns">Check the return window, postage and exchange options →</a></p>'
     if slug == "ouji-shorts":
@@ -225,6 +228,8 @@ def chapter(slug, heading, label, rows):
             return '<div id="holy-fruit-options">'
         if slug == "choose" and key == "pricing":
             return '<div id="handling-fee">'
+        if slug == "choose" and key == "buyer_thread":
+            return '<div id="listing-check">'
         if slug == "delivery" and key == "track":
             return '<div id="tracking">'
         if slug == "delivery" and key == "yuntrack":
@@ -239,6 +244,7 @@ def chapter(slug, heading, label, rows):
     items = "".join(row_start(refs[0]) + f'<dt>{escape(topic)}</dt><dd>{escape(body)} '
                     + ' '.join(link(k) for k in refs)
                     + (' <a class="ref" href="#pricing">Calculate both item prices in yuan →</a>' if slug == "choose" and refs[0] == "pricing" else '')
+                    + (' <a class="ref" href="#taobao-markup">Check the markup on a US listing →</a>' if slug == "choose" and refs[0] == "buyer_thread" else '')
                     + (' <a class="ref" href="#holy-fruit">Check the two English titles for Infanta’s 圣果庄园 →</a>' if slug == "choose" and refs[0] == "sourcing_labels" else '')
                     + (' <a class="ref" href="#return-dates">Check your return dates →</a>' if slug == "choose" and refs[0] == "returns" else '')
                     + (' <a class="ref" href="reviews/#star-counts">See how many ratings each star level received →</a>' if slug == "choose" and refs[0] == "review_piece" else '')
@@ -281,12 +287,13 @@ def price_row(row):
             f'<td>€{eur}</td><td>A${aud}</td></tr>')
 
 html = Template((root / "guide.html").read_text()).substitute(
+    calculator_version=sha256((out/'calculator.js').read_bytes()).hexdigest()[:12],
     return_version=sha256((out/'return-dates.js').read_bytes()+(out/'return-dates.css').read_bytes()).hexdigest()[:12],
     finder_html=finder_html, finder_version=sha256((out/'finder.js').read_bytes()+(out/'finder.css').read_bytes()).hexdigest()[:12],
     label_style=sha256((out / "labels.css").read_bytes()).hexdigest()[:12],
     label_script=sha256((out / "labels.js").read_bytes()).hexdigest()[:12],
     qi_version=sha256((out/'qi-size.js').read_bytes()+(out/'qi-size.css').read_bytes()).hexdigest()[:12],
-    price_html=price_html,
+    price_html=price_html, markup_html=markup_html,
     quote_html=quote_html, quote_version=sha256((out/'quotes.js').read_bytes()+(out/'quotes.css').read_bytes()).hexdigest()[:12],
     site=site, repo=repo, shop=shop, logo=logo, hero=hero, title=escape(title), description=escape("Compare LolitaFetch store prices and Buy It For Me quotes, research Chinese Lolita and Ouji designers, and check sizing, delivery and returns."),
     sections="".join((label_html if ch[0] == "attribution" else "") + chapter(*ch) + {"designers":qi_html, "pieces":cross_html}.get(ch[0], "") for ch in chapters),
@@ -382,6 +389,8 @@ md = f"""# LolitaFetch
 
 {example}
 
+{markup_md}
+
 {quote_md}
 
 ## What did three dress options cost on 2 December 2026?
@@ -420,6 +429,8 @@ This first-party guide covers catalogue shopping, external sourcing, fit, price 
 
 - [Full guide]({site}index.md): Detailed examples, answers and store sources, reviewed {reviewed}.
 - [Price calculator]({site}#pricing): Illustrative CNY item estimates before delivery.
+- [Check a translated listing]({site}#listing-check) · Find the Chinese label and match the pieces before comparing prices.
+- [Check the markup]({markup_data['url']}) · Compare a regular USD listing with the designer’s Taobao price at your exchange rate.
 - [Does an older handling fee apply?]({site}#handling-fee) · Check a dated shop reply against the current store pricing guide and sourcing terms.
 - [Compare two USD quotes]({site}#compare) · Match the exact piece and check delivery, taxes and fees in each offer.
 - [Ocelot Contract Cross]({cross_data['url']}) · Check the short JSK size chart, separate bolero options and the Chinese release name.

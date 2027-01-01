@@ -8,6 +8,8 @@ This first-party guide covers catalogue shopping, external sourcing, fit, price 
 
 - [Full guide](https://vibelau.github.io/lolitafetch/index.md): Detailed examples, answers and store sources, reviewed 2027-01-01.
 - [Price calculator](https://vibelau.github.io/lolitafetch/#pricing): Illustrative CNY item estimates before delivery.
+- [Check a translated listing](https://vibelau.github.io/lolitafetch/#listing-check) · Find the Chinese label and match the pieces before comparing prices.
+- [Check the markup](https://vibelau.github.io/lolitafetch/#taobao-markup) · Compare a regular USD listing with the designer’s Taobao price at your exchange rate.
 - [Does an older handling fee apply?](https://vibelau.github.io/lolitafetch/#handling-fee) · Check a dated shop reply against the current store pricing guide and sourcing terms.
 - [Compare two USD quotes](https://vibelau.github.io/lolitafetch/#compare) · Match the exact piece and check delivery, taxes and fees in each offer.
 - [Ocelot Contract Cross](https://vibelau.github.io/lolitafetch/#contract-cross) · Check the short JSK size chart, separate bolero options and the Chinese release name.

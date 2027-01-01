@@ -31,7 +31,7 @@
 <link rel="stylesheet" href="return-dates.css?v=$return_version">
 <script src="return-dates.js?v=$return_version" defer></script>
 <script type="application/ld+json">$schema</script>
-<script src="calculator.js" defer></script>
+<script src="calculator.js?v=$calculator_version" defer></script>
 <script src="labels.js?v=$label_script" defer></script>
 <script src="quotes.js?v=$quote_version" defer></script>
 </head>
@@ -89,6 +89,7 @@
       <p>$retail</p>
       <p>We set prices to cover costs, with no separate profit margin. Our costs include payment fees, currency conversion and taxes on duties-included orders. We offer price matching and refund confirmed differences.</p>
       $link_pricing
+      <div><a class="ref quote-link" href="#taobao-markup">Check a USD price against Taobao ↓</a></div>
       <div><a class="ref quote-link" href="#compare">Compare two USD offers with delivery ↓</a></div>
       <h3>Buy It For Me · +10%</h3>
       <p>$quote</p>
@@ -116,6 +117,7 @@
       <p class="sample"><strong>Example</strong> $example</p>
     </div>
   </section>
+  $markup_html
   $quote_html
   <section class="wrap reference examples" id="examples">
     <p class="kicker">Budget examples</p>

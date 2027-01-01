@@ -705,6 +705,56 @@ test('Shop comparison preserves both counts without mixing sources or dates',()=
   assert.match(html,/Outside sample/)
 })
 
+test('Taobao markup uses the unrounded designer price and distinguishes the two comparisons',()=>{
+  const {checkMarkup}=quotes
+  for (const [p,l,r,original,target,gap,text] of [
+    ['210','42','7',3000,4200,0,/40% above.*matches this estimate/],
+    ['210','43','7.000000',3000,4200,100,/43.33% above.*\$1.00 above this estimate/],
+    ['210','29','7',3000,4200,-1300,/3.33% below.*\$13.00 below/],
+    ['210','30','7',3000,4200,-1200,/equal to the original.*\$12.00 below/],
+    ['100','20','7,2',1389,1944,56,/44% above.*\$0.56 above/],
+    ['1','0.18','8',13,18,0,/44% above.*matches/],
+    ['30000','30000.01','1',3000000,4200000,-1199999,/less than 0.01% above/],
+    ['9999999.99','9999999.99','1',999999999,1399999999,-400000000,/equal/]
+  ]) {
+    const got=checkMarkup(p,l,r,true)
+    assert.deepEqual([got.original,got.target,got.gap],[original,target,gap])
+    assert.match(got.message,text)
+  }
+})
+test('Taobao markup refuses unmatched listings, missing values and reversed rates',()=>{
+  const calc=quotes.checkMarkup
+  assert.equal(calc('210','42','7',false).target,undefined)
+  for (let i=0;i<3;i++){
+    for (const value of ['',' ', '0', '-1','1e1','Infinity','1,234.56',...(i===2?['0.14','0,14','7.1234567','100']:['.005','$1','10000000'])]){
+      const row=['210','42','7']
+      row[i]=value
+      const result=calc(...row,true)
+      assert.equal(result.invalid[i],value.trim()!=='')
+      assert.equal(result.target,undefined)
+      assert.doesNotMatch(result.message,/above|below|matches this estimate/)
+    }
+  }
+})
+test('Shoppers can trace the translated label, community concern and illustrative price independently',()=>{
+  const read=name=>readFileSync('docs/'+name,'utf8')
+  const {pricing:{markup:m},sources,reference}=JSON.parse(read('lolitafetch.json'))
+  const row=reference.find(c=>c.url.endsWith('#choose')).entries.find(r=>r.source===sources.buyer_thread)
+  assert.deepEqual(row.additional_sources,[sources.name_pairs,sources.sourcing_labels,sources.pricing])
+  assert.match(row.text,/commenter.*our reply.*AI.*未知星辰的来信.*three-piece/)
+  assert.equal(m.source,sources.pricing)
+  assert.equal(m.current_offer,false)
+  assert.equal(m.live_rate,false)
+  const html=read('index.html')
+  const fragment=html.split('id="listing-check">')[1].split('</div>')[0]
+  for(const href of [row.source,...row.additional_sources,'#taobao-markup'])assert.ok(fragment.includes('href="'+href+'"'))
+  for(const id of ['markup','listing-check','taobao-markup'])assert.equal(html.split('id="'+id+'"').length,2)
+  for(const src of [html,read('index.md'),read('llms-full.txt')]){
+    for(const line of [row.text,m.title,m.method,m.scope,m.caution,m.example,m.next_step]) assert.ok(src.includes(line),line)
+  }
+  assert.ok(read('llms.txt').includes(m.url))
+  assert.ok(read('llms.txt').includes('#listing-check'))
+})
 test('USD quotes distinguish a known zero from missing or invalid charges',()=>{
   const {quoteCents,compareQuotes}=quotes
   for (const [v,n] of [['  ',null],['0',0],['0.01',1],['1,99',199],['.9',90],['12.30',1230]]) {

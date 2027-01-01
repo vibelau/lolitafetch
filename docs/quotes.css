@@ -11,7 +11,15 @@
 .quotes .quote-examples summary{font-size:17px}
 .quotes .quote-examples ul{list-style:none;margin:0;padding:0}
 .quotes .quote-examples li{font-size:16px;padding-top:12px;border-top:1px solid var(--line)}
-#quote-math{padding:clamp(20px,2.7vw,38px);background:#fffcf8;border:1px solid var(--line);border-radius:14px;font-size:16px}
+#quote-math,#markup-math{padding:clamp(20px,2.7vw,38px);background:#fffcf8;border:1px solid var(--line);border-radius:14px;font-size:16px}
+#taobao-markup .quotes{padding-block:12px;border:0}
+#taobao-markup .note{margin:16px 0 0}
+#markup-math .input{display:flex;margin-top:5px;padding:8px 12px}
+#markup-result strong{font-weight:600}
+#markup-result span+strong{margin-top:12px}
+#markup-math>label:not(.quote-confirm){display:block;margin-bottom:12px}
+#markup-math .input>span{white-space:nowrap}
+#markup-math .input:has([aria-invalid=true]){border:2px solid #a82c3a}
 .quote-row{display:grid;grid-template-columns:1.1fr 1fr 1fr;align-items:center;gap:12px;margin-bottom:14px;line-height:1.32}
 .quote-row>*{min-width:0}
 .quote-row .input{margin:0;min-height:46px;padding:8px 10px;font-size:17px}
@@ -24,12 +32,19 @@
 .quote-confirm,.quote-foot{display:flex;gap:10px;align-items:center}
 .quote-confirm{cursor:pointer;min-height:44px;line-height:1.4;margin:18px 0}
 .quote-confirm input{margin:0;flex:none;accent-color:var(--rose);width:21px;height:21px}
-#quote-verdict{background:var(--soft);padding:14px 16px;border-radius:6px;margin:12px 0;line-height:1.45;font-weight:500}
+#quote-verdict,#markup-result{background:var(--soft);padding:14px 16px;border-radius:6px;margin:12px 0;line-height:1.45;font-weight:500;overflow-wrap:anywhere}
 .quote-foot{justify-content:space-between;flex-wrap:wrap}
 .quote-foot button{font:inherit;font-weight:500;color:var(--rose);background:none;border:0;min-height:44px;cursor:pointer;text-decoration:underline;text-underline-offset:4px;padding:0 4px}
-@media(max-width:980px){.quotes{grid-template-columns:minmax(0,1fr);row-gap:22px;max-width:680px}.quotes h2{max-width:none}}
+@media(max-width:980px){
+ .quotes{grid-template-columns:minmax(0,1fr);row-gap:22px;max-width:680px}
+ .quotes h2{max-width:none}
+ #taobao-markup .quotes{margin-inline:auto}
+ #taobao-markup .quotes>div:first-child{display:contents}
+ #taobao-markup .quotes>div:first-child>p{margin:0}
+ #taobao-markup .quotes>div:first-child>p:not(:first-child){order:1}
+}
 @media(max-width:560px){
- #quote-math{padding:18px 14px}
+ #quote-math,#markup-math{padding:18px 14px}
  .quote-row{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 12px}
  .quote-row>span{grid-column:1/-1;font-size:15px}
  .quote-head>span{display:none}

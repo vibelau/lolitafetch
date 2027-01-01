@@ -25,7 +25,39 @@ function compareQuotes(left, right, same) {
   if (totals.includes(null)) return result(line+' Add the remaining charges to compare delivered totals.')
   return result(line+' '+diff(totals[0]-totals[1],'totals'))
 }
-if (typeof module!=='undefined') module.exports = {quoteCents,compareQuotes}
+// Prices in fen and cents. Keep the rate in millionths of one yuan per USD.
+function checkMarkup(retail, listing, rate, matched) {
+  const [fen,cents] = [retail,listing].map(quoteCents)
+  const fx = String(rate).trim()
+  const invalid = [fen,cents].map(p=>p!==null && !(p>0))
+  invalid.push(fx!=='' && !/^[1-9]\d?(?:[.,]\d{1,6})?$/.test(fx))
+  if (invalid[2]) return {invalid, message:'Check the exchange rate direction. Enter yuan per US$1 from 1 to 99.999999.'}
+  if (invalid.some(Boolean)) return {invalid, message:'Enter prices from 0.01 to 9999999.99 with up to two decimals and no thousands separators.'}
+  if (!fx || fen===null || cents===null) return {invalid, message:'Enter both prices and the yuan per US dollar.'}
+  if (!matched) return {invalid, message:'Check that both listings cover the same purchase before comparing.'}
+  const [whole,fraction=''] = fx.split(/[.,]/)
+  const divisor = BigInt(whole+fraction.padEnd(6,'0'))
+  const base = BigInt(fen)*1000000n
+  // The formula and the markup each use the unrounded original.
+  const round = (n,d)=>Number((n*2n+d)/(2n*d))
+  const original = round(base,divisor)
+  const target = round(base*14n,divisor*10n)
+  const gap = cents-target
+  const delta = BigInt(cents)*divisor-base
+  const bp = round((delta<0n ? -delta : delta)*10000n,base)
+  const money = n=>(n/100).toLocaleString('en-US',{style:'currency',currency:'USD'})
+  const pct = bp===0 ? 'less than 0.01%' : (bp/100).toLocaleString('en-US',{maximumFractionDigits:2})+'%'
+  const change = delta===0n ? 'equal to' : pct+(delta<0n ? ' below' : ' above')
+  const offset = gap===0 ? 'matches this estimate to the cent' : 'is '+money(Math.abs(gap))+(gap<0?' below':' above')+' this estimate'
+  const lines = [
+    'Taobao at your rate · '+(original===0?'under $0.01':money(original)),
+    'Your listing is '+change+' the original.',
+    'Estimate at 1.4× · '+(target===0?'under $0.01':money(target)),
+    'Your listing '+offset+'.'
+  ]
+  return {invalid, original, target, gap, message:lines.join(' '),lines}
+}
+if (typeof module!=='undefined') module.exports = {quoteCents,compareQuotes,checkMarkup}
 if (typeof document!=='undefined') {
   const el = id=>document.getElementById(id)
   const panel = el('quote-math')
@@ -66,4 +98,29 @@ if (typeof document!=='undefined') {
   panel.hidden=false
   el('pick-quote').hidden=false
   start()
+  const prices=['retail-cny','list-usd','cny-rate'].map(el)
+  const confirmed=el('markup-same')
+  function showMarkup(){
+    const {invalid,message,lines}=checkMarkup(...values(prices),confirmed.checked)
+    prices.forEach((input,i)=>input.setAttribute('aria-invalid',String(invalid[i])))
+    const status=el('markup-result')
+    if (lines) status.replaceChildren(...lines.map((line,i)=>{
+      const row=document.createElement(i%2===0?'strong':'span')
+      row.textContent=line
+      return row
+    }))
+    else status.textContent=message
+  }
+  el('markup-math').addEventListener('input',event=>{
+    if (prices.includes(event.target)) confirmed.checked=false
+    showMarkup()
+  })
+  el('clear-markup').addEventListener('click',()=>{
+    prices.forEach(input=>{input.value=''})
+    confirmed.checked=false
+    showMarkup()
+    prices[0].focus()
+  })
+  showMarkup()
+  el('markup-math').hidden=false
 }

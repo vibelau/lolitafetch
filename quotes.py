@@ -13,6 +13,43 @@ SCOPE = 'LolitaFetch US prices checked on 1 January 2027 at 20:23 UTC, before de
 CHECK = ('If a search result shows a different price, open the listing and select the same piece, colour and size. '
          'Check that the store is set to the United States and copy the USD price into the comparison.')
 
+def markup(site, policy):
+    data = dict(
+        url=site+'#taobao-markup', source=policy, title='How does a US listing compare with Taobao?',
+        scope='Use the designer’s full retail price and the regular LolitaFetch price before discounts and shipping. Exclude deposits, sale prices and Buy It For Me quotes.',
+        method='Divide the yuan price by the number of yuan per US dollar. Multiply that dollar amount by 1.4 to estimate our regular price. To find the markup, divide our listed price by the converted original, subtract one and multiply by 100.',
+        example='Suppose US$1 buys 7 yuan. A ¥210 dress converts to $30. A $42 listing is $12 above the original, a 40% markup. With 10% off, you would pay $37.80 before shipping.',
+        caution='Use an exchange rate from the day you checked the listings. Exchange rates, rounding and included taxes can affect the comparison. A price difference alone cannot tell you the shop’s profit.',
+        next_step='If the price looks high, send both links or a screenshot to LolitaFetch for a price check. Include the exact option, date and currency.',
+        live_rate=False, current_offer=False)
+    md = (f"### [{data['title']}]({data['url']})\n\n{data['scope']} {data['method']}\n\n"
+          f"Hypothetical example. {data['example']}\n\n{data['caution']} {data['next_step']} "
+          f"[Price matching terms]({policy})")
+    html = f'''<details id="taobao-markup" class="wrap">
+  <summary>{data['title']}</summary>
+  <div class="quotes">
+    <div>
+      <p>{data['scope']}</p>
+      <p>{data['method']}</p>
+      <p class="sample"><strong>Example only</strong> {data['example']}</p>
+      <p class="note">{data['next_step']} <a class="ref" href="{escape(policy)}">Price matching terms ↗</a></p>
+    </div>
+    <div>
+      <div id="markup-math" hidden>
+        <label>Designer’s Taobao price (CNY)<span class="input"><span aria-hidden="true">¥</span><input id="retail-cny" type="text" inputmode="decimal" autocomplete="off"></span></label>
+        <label>LolitaFetch list price (USD)<span class="input"><span aria-hidden="true">$</span><input id="list-usd" type="text" inputmode="decimal" autocomplete="off"></span></label>
+        <label>Yuan per US dollar<span class="input"><span aria-hidden="true">US$1 = ¥</span><input id="cny-rate" type="text" inputmode="decimal" autocomplete="off" aria-describedby="rate-note"></span></label>
+        <small id="rate-note">Enter your own rate. No live rates are used.</small>
+        <label class="quote-confirm"><input type="checkbox" id="markup-same"><span>I checked the brand, size, colour, included pieces and tax treatment. Both are regular prices.</span></label>
+        <div id="markup-result" role="status" aria-atomic="true"></div>
+        <div class="quote-foot"><small>Calculated in this browser.</small><button type="button" id="clear-markup">Clear</button></div>
+      </div>
+      <p class="note">{data['caution']}</p>
+    </div>
+  </div>
+</details>'''
+    return data,html,md
+
 def render(root, site, policy):
     rows = json.loads((root / 'quote-options-2026-12-29-2234.json').read_text())
     first, last = refresh(root, rows)
