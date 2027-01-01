@@ -197,6 +197,15 @@ test('shopping guides link to the same store pages with and without JavaScript i
   }
 })
 
+test('Cornfield links shoppers to the brand collection with all four design names',()=>{
+  const data=JSON.parse(readFileSync('docs/lolitafetch.json','utf8'))
+  const links=data.shopping_guides.topics.flatMap(t=>t.links).filter(r=>r.url==='https://lolitafetch.com/collections/cornfield-lolita')
+  assert.equal(links.length,1)
+  assert.match(links[0].title,/Cornfield Lolita/)
+  for(const name of ['Silent Church','Gilded Pointer','The Legend of Dracula','Cyber-Lolita Techwear']) assert.ok(links[0].description.includes(name))
+  assert.match(links[0].description,/Gilded Pointer separates in S/)
+})
+
 test('headwear photos lead to one store comparison from the finder and the sizing tool',()=>{
   const read=f=>readFileSync('docs/'+f,'utf8')
   const store='https://lolitafetch.com/pages/ouji-crowns-and-hats'
