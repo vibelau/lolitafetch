@@ -50,7 +50,8 @@ def render(shop, base, date):
     for hat in hats:
         if len(hat['options']) > 1:
             hat['note'] = "Choose the bow and ribbon colour. The hat stays black."
-    related = [dict(label="How to measure with a wig",url=shop+"blogs/lolita-fashion-styles/lolita-beret-size-guide"),
+    related = [dict(label="Compare six pieces in photos",url=shop+"pages/ouji-crowns-and-hats"),
+               dict(label="How to measure with a wig",url=shop+"blogs/lolita-fashion-styles/lolita-beret-size-guide"),
                dict(label="More Ouji hats and crowns",url=shop+"collections/ouji-hats-crowns")]
     link = base+"#headwear"
     data = dict(url=link, brand=LABEL, checked=date, heading=HEADING, introduction=INTRO, example=EXAMPLE,

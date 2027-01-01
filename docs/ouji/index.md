@@ -606,7 +606,7 @@ All seven hats list a head circumference of 57.5 cm. This is a single measuremen
 | Doll · Black PU · [Black · M](https://lolitafetch.com/products/princess-chronicles-doll-handmade-black-pu-ouji-hat?variant=46761312387233) | 5.5 | 12 |
 | Floating Phantom 2.0 · [Black](https://lolitafetch.com/products/princess-chronicles-floating-phantom-2-0-handmade-gothic-flat-hat?variant=46761436283041) | 7.5 | 5 |
 
-[How to measure with a wig](https://lolitafetch.com/blogs/lolita-fashion-styles/lolita-beret-size-guide) · [More Ouji hats and crowns](https://lolitafetch.com/collections/ouji-hats-crowns)
+[Compare six pieces in photos](https://lolitafetch.com/pages/ouji-crowns-and-hats) · [How to measure with a wig](https://lolitafetch.com/blogs/lolita-fashion-styles/lolita-beret-size-guide) · [More Ouji hats and crowns](https://lolitafetch.com/collections/ouji-hats-crowns)
 
 ## [Which Ouji crown can I buy separately?](https://vibelau.github.io/lolitafetch/ouji/#ouji-crowns)
 

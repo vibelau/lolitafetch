@@ -146,6 +146,26 @@ test('shopping guides link to the same store pages with and without JavaScript i
   }
 })
 
+test('headwear photos lead to one store comparison from the finder and the sizing tool',()=>{
+  const read=f=>readFileSync('docs/'+f,'utf8')
+  const store='https://lolitafetch.com/pages/ouji-crowns-and-hats'
+  const d=JSON.parse(read('lolitafetch.json'))
+  const links=d.shopping_guides.topics.flatMap(t=>t.links).filter(t=>t.url===store)
+  assert.equal(links.length,1)
+  for (const name of ['Hare Hunter','Secret Morning News','Floating Phantom','White Moonlight']) assert.ok(links[0].description.includes(name))
+  const h=d.ouji_guide.headwear
+  assert.equal(h.crown.circumference_cm,null)
+  assert.deepEqual(h.beret.circumference_cm,[56,58])
+  assert.equal(h.related.filter(o=>o.url===store).length,1)
+  for (const file of ['index.html','ouji/index.html','index.md','ouji/index.md','llms.txt','llms-full.txt']){
+    const t=read(file)
+    if(file.endsWith('.html')){
+      assert.equal(t.split('href="'+store+'"').length,2)
+      assert.ok(JSON.parse(t.split('<script type="application/ld+json">')[1].split('</script>')[0])['@graph'].some(x=>x.citation?.includes(store)))
+    } else assert.ok(t.includes(']('+store+')'))
+  }
+})
+
 test('cape set guide links from the finder and the separate size M price comparison',()=>{
   const read=n=>readFileSync('docs/'+n,'utf8')
   const d=JSON.parse(read('lolitafetch.json'))
