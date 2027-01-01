@@ -77,12 +77,12 @@ test('Sunflower and Sugar Girl choices keep the label, size and linked pieces to
   const html = read('index.html')
   const table = html.split('id="qi-pieces"')[1].split('</section>')[0]
   const refs = JSON.parse(html.split('<script type="application/ld+json">')[1].split('</script>')[0])['@graph'][1].citation
-  assert.deepEqual([q.date,q.market,q.size,q.shipping_included,q.current_offer],['2026-12-30','US','M',false,false])
+  assert.deepEqual([q.date,q.market,q.size,q.shipping_included,q.current_offer],['2027-01-01','US','M',false,false])
   assert.deepEqual(q.listings.map(o=>o.brand),['Meow Studio',"Designer's Gift",'Sugar Girl','Sugar Girl','Sugar Girl'])
   const rows = q.listings.flatMap(r=>r.options)
   assert.equal(new Set(rows.map(x=>x.url)).size,12)
-  assert.deepEqual(rows.map(r=>r.usd),[30,45,65,24,34,52,47,57,52,61,29,30])
-  assert.deepEqual(rows.filter(r=>r.option.includes('pendant')).map(r=>r.usd),[45,65])
+  assert.deepEqual(rows.map(r=>r.usd),[30,44,64,24,34,52,47,57,52,61,29,30])
+  assert.deepEqual(rows.filter(r=>r.option.includes('pendant')).map(r=>r.usd),[44,64])
   assert.equal(rows[3].usd + rows[4].usd - rows[5].usd,6)
   assert.ok(rows[8].option.includes('pair of side clips') && rows[9].option.endsWith('Side Clip / M'))
   assert.ok(rows[11].option.endsWith('packing box'))
@@ -97,6 +97,33 @@ test('Sunflower and Sugar Girl choices keep the label, size and linked pieces to
     assert.ok(table.includes('href="'+url+'"') && refs.includes(url))
     for (const f of ['llms-full.txt','index.md']) assert.ok(read(f).includes(url))
   }
+})
+
+test('Sunflower keeps brand-specific measurements, selectable garment sizes and set prices separate', () => {
+  const read = file => readFileSync('docs/'+file, 'utf8')
+  const q = JSON.parse(read('lolitafetch.json')).pricing.qi_pieces.separate_sizes
+  const section = read('index.html').split('id="sunflower-sizes"')[1].split('id="sugar-girl-options"')[0]
+  assert.ok(read('llms.txt').includes(q.url))
+  assert.equal(q.brand, "Designer's Gift")
+  assert.deepEqual(q.sizes.map(r=>r.bust_cm),[91,95,99,103])
+  assert.deepEqual(q.sizes.map(r=>r.waist_cm),[[63,72],[67,76],[71,80],[75,84]])
+  const urls = new Set()
+  for(const row of q.sizes) {
+    const size = row.size
+    assert.equal(row.top.usd + row.skirt.usd - row.set.usd, 6)
+    assert.equal(row.top.option, 'Beige Top / '+size)
+    assert.equal(row.skirt.option, 'Skirt / '+size)
+    assert.equal(row.set.option, '2-Piece Set (Beige Top + Skirt) / '+size)
+    for(const key of ['top','skirt','set']) {
+      const url = row[key].url
+      assert.equal(new URL(url).pathname,'/products/designers-gift-sunflower-chinese-inspired-lolita-beige-top-and-skirt')
+      assert.ok(row[key].checked_at.startsWith('2027-01-01'))
+      assert.ok(section.includes('href="'+url+'"'))
+      for (const file of ['llms-full.txt','index.md']) assert.ok(read(file).includes(url))
+      urls.add(url)
+    }
+  }
+  assert.equal(urls.size,12)
 })
 
 test('shopping guides link to the same store pages with and without JavaScript in every guide format', () => {

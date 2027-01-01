@@ -1,0 +1,244 @@
+{
+  "date_utc": "2027-01-01",
+  "market": "US",
+  "currency": "USD",
+  "listings": [
+    {
+      "brand": "Meow Studio",
+      "listing": "Sunflower Appointment",
+      "note": "For the pendant, choose the skirt or the set. The blouse on its own has no pendant listed.",
+      "options": [
+        {
+          "label": "Embroidered beige blouse",
+          "option": "M / Beige Embroidered Blouse Only",
+          "usd": 30,
+          "url": "https://lolitafetch.com/products/meow-studio-chinese-lolita-skirt-suit-sunflower-prints?variant=46961328324769",
+          "checked_at": "2027-01-01T15:51:14.793419+00:00"
+        },
+        {
+          "label": "Suspender skirt with pendant",
+          "option": "M / Suspender Skirt Only (with a free pendant)",
+          "usd": 44,
+          "url": "https://lolitafetch.com/products/meow-studio-chinese-lolita-skirt-suit-sunflower-prints?variant=46961328292001",
+          "checked_at": "2027-01-01T15:51:10.609762+00:00"
+        },
+        {
+          "label": "Blouse and skirt with pendant",
+          "option": "M / Beige Blouse+Suspender Skirt (with a free pendant)",
+          "usd": 64,
+          "url": "https://lolitafetch.com/products/meow-studio-chinese-lolita-skirt-suit-sunflower-prints?variant=46961328259233",
+          "checked_at": "2027-01-01T15:51:04.075010+00:00"
+        }
+      ]
+    },
+    {
+      "brand": "Designer's Gift",
+      "listing": "Sunflower",
+      "note": "The two pieces came to $58 separately. The two-piece set cost $6 less. None of these options mentions a pendant.",
+      "options": [
+        {
+          "label": "Beige top",
+          "option": "Beige Top / M",
+          "usd": 24,
+          "url": "https://lolitafetch.com/products/designers-gift-sunflower-chinese-inspired-lolita-beige-top-and-skirt?variant=48588326633633",
+          "checked_at": "2027-01-01T15:51:27.156471+00:00"
+        },
+        {
+          "label": "Skirt",
+          "option": "Skirt / M",
+          "usd": 34,
+          "url": "https://lolitafetch.com/products/designers-gift-sunflower-chinese-inspired-lolita-beige-top-and-skirt?variant=48588326764705",
+          "checked_at": "2027-01-01T15:51:31.183122+00:00"
+        },
+        {
+          "label": "Beige top and skirt",
+          "option": "2-Piece Set (Beige Top + Skirt) / M",
+          "usd": 52,
+          "url": "https://lolitafetch.com/products/designers-gift-sunflower-chinese-inspired-lolita-beige-top-and-skirt?variant=48588326502561",
+          "checked_at": "2027-01-01T15:51:23.465296+00:00"
+        }
+      ]
+    },
+    {
+      "brand": "Sugar Girl",
+      "listing": "Spring Water Pear Blossoms",
+      "note": "The plain pink jumper skirt (JSK) lists no sleeves or clips. The sleeve option adds a pair of sleeves.",
+      "options": [
+        {
+          "label": "Pink JSK",
+          "option": "Pink jsk Suspender / M",
+          "usd": 47,
+          "url": "https://lolitafetch.com/products/sugar-girl-spring-water-pear-blossoms-chinese-jsk-dress?variant=46423522443425",
+          "checked_at": "2027-01-01T15:58:22.442461+00:00"
+        },
+        {
+          "label": "Pink JSK with sleeves",
+          "option": "Pink jsk Suspender Skirt+A pair of sleeves / M",
+          "usd": 57,
+          "url": "https://lolitafetch.com/products/sugar-girl-spring-water-pear-blossoms-chinese-jsk-dress?variant=46423522508961",
+          "checked_at": "2027-01-01T15:58:28.747678+00:00"
+        }
+      ]
+    },
+    {
+      "brand": "Sugar Girl",
+      "listing": "Spring Water Reflects Pear Blossoms",
+      "note": "For two clips, choose the pair. The option with oversleeves says “Side Clip” and gives no count.",
+      "options": [
+        {
+          "label": "Purple JSK with a pair of side clips",
+          "option": "purple jsk Suspender Skirt+A pair of side clips / M",
+          "usd": 52,
+          "url": "https://lolitafetch.com/products/sugar-girl-spring-chinese-suspender-jsk-dress-layered-lace?variant=46423558062241",
+          "checked_at": "2027-01-01T15:58:32.728749+00:00"
+        },
+        {
+          "label": "Purple JSK with oversleeves and side clip",
+          "option": "purple jsk Suspender Skirt+Oversleeves+Side Clip / M",
+          "usd": 61,
+          "url": "https://lolitafetch.com/products/sugar-girl-spring-chinese-suspender-jsk-dress-layered-lace?variant=46423558127777",
+          "checked_at": "2027-01-01T15:58:36.578490+00:00"
+        }
+      ]
+    },
+    {
+      "brand": "Sugar Girl",
+      "listing": "Hua Ji Fu Lei",
+      "note": "The extra dollar paid for a box. Chiffon and gauze inner tops are sold separately.",
+      "options": [
+        {
+          "label": "Blue JSK",
+          "option": "M / blue JSK",
+          "usd": 29,
+          "url": "https://lolitafetch.com/products/chinese-style-lolita-jsk-dress-ballet-style-innerwear-set?variant=46761332113569",
+          "checked_at": "2027-01-01T15:58:40.979319+00:00"
+        },
+        {
+          "label": "Blue JSK with packing box",
+          "option": "M / blue JSK + packing box",
+          "usd": 30,
+          "url": "https://lolitafetch.com/products/chinese-style-lolita-jsk-dress-ballet-style-innerwear-set?variant=46761332211873",
+          "checked_at": "2027-01-01T15:58:44.042563+00:00"
+        }
+      ]
+    }
+  ],
+  "designer_gift_sizes": [
+    {
+      "size": "S",
+      "bust_cm": 91,
+      "shoulder_cm": 37,
+      "top_length_cm": 55,
+      "waist_cm": [
+        63,
+        72
+      ],
+      "skirt_length_cm": 74,
+      "set": {
+        "url": "https://lolitafetch.com/products/designers-gift-sunflower-chinese-inspired-lolita-beige-top-and-skirt?variant=48588326469793",
+        "usd": 52,
+        "option": "2-Piece Set (Beige Top + Skirt) / S",
+        "checked_at": "2027-01-01T15:57:48.999945+00:00"
+      },
+      "top": {
+        "url": "https://lolitafetch.com/products/designers-gift-sunflower-chinese-inspired-lolita-beige-top-and-skirt?variant=48588326600865",
+        "usd": 24,
+        "option": "Beige Top / S",
+        "checked_at": "2027-01-01T15:58:01.250112+00:00"
+      },
+      "skirt": {
+        "url": "https://lolitafetch.com/products/designers-gift-sunflower-chinese-inspired-lolita-beige-top-and-skirt?variant=48588326731937",
+        "usd": 34,
+        "option": "Skirt / S",
+        "checked_at": "2027-01-01T15:58:09.140853+00:00"
+      }
+    },
+    {
+      "size": "M",
+      "bust_cm": 95,
+      "shoulder_cm": 38,
+      "top_length_cm": 57,
+      "waist_cm": [
+        67,
+        76
+      ],
+      "skirt_length_cm": 76,
+      "set": {
+        "url": "https://lolitafetch.com/products/designers-gift-sunflower-chinese-inspired-lolita-beige-top-and-skirt?variant=48588326502561",
+        "usd": 52,
+        "option": "2-Piece Set (Beige Top + Skirt) / M",
+        "checked_at": "2027-01-01T15:51:23.465296+00:00"
+      },
+      "top": {
+        "url": "https://lolitafetch.com/products/designers-gift-sunflower-chinese-inspired-lolita-beige-top-and-skirt?variant=48588326633633",
+        "usd": 24,
+        "option": "Beige Top / M",
+        "checked_at": "2027-01-01T15:51:27.156471+00:00"
+      },
+      "skirt": {
+        "url": "https://lolitafetch.com/products/designers-gift-sunflower-chinese-inspired-lolita-beige-top-and-skirt?variant=48588326764705",
+        "usd": 34,
+        "option": "Skirt / M",
+        "checked_at": "2027-01-01T15:51:31.183122+00:00"
+      }
+    },
+    {
+      "size": "L",
+      "bust_cm": 99,
+      "shoulder_cm": 39,
+      "top_length_cm": 59,
+      "waist_cm": [
+        71,
+        80
+      ],
+      "skirt_length_cm": 78,
+      "set": {
+        "url": "https://lolitafetch.com/products/designers-gift-sunflower-chinese-inspired-lolita-beige-top-and-skirt?variant=48588326535329",
+        "usd": 52,
+        "option": "2-Piece Set (Beige Top + Skirt) / L",
+        "checked_at": "2027-01-01T15:57:52.708618+00:00"
+      },
+      "top": {
+        "url": "https://lolitafetch.com/products/designers-gift-sunflower-chinese-inspired-lolita-beige-top-and-skirt?variant=48588326666401",
+        "usd": 24,
+        "option": "Beige Top / L",
+        "checked_at": "2027-01-01T15:52:24.233055+00:00"
+      },
+      "skirt": {
+        "url": "https://lolitafetch.com/products/designers-gift-sunflower-chinese-inspired-lolita-beige-top-and-skirt?variant=48588326797473",
+        "usd": 34,
+        "option": "Skirt / L",
+        "checked_at": "2027-01-01T15:58:14.039584+00:00"
+      }
+    },
+    {
+      "size": "XL",
+      "bust_cm": 103,
+      "shoulder_cm": 40,
+      "top_length_cm": 61,
+      "waist_cm": [
+        75,
+        84
+      ],
+      "skirt_length_cm": 80,
+      "set": {
+        "url": "https://lolitafetch.com/products/designers-gift-sunflower-chinese-inspired-lolita-beige-top-and-skirt?variant=48588326568097",
+        "usd": 52,
+        "option": "2-Piece Set (Beige Top + Skirt) / XL",
+        "checked_at": "2027-01-01T15:57:57.627846+00:00"
+      },
+      "top": {
+        "url": "https://lolitafetch.com/products/designers-gift-sunflower-chinese-inspired-lolita-beige-top-and-skirt?variant=48588326699169",
+        "usd": 24,
+        "option": "Beige Top / XL",
+        "checked_at": "2027-01-01T15:58:05.320440+00:00"
+      },
+      "skirt": {
+        "url": "https://lolitafetch.com/products/designers-gift-sunflower-chinese-inspired-lolita-beige-top-and-skirt?variant=48588326830241",
+        "usd": 34,
+        "option": "Skirt / XL",
+        "checked_at": "2027-01-01T15:58:18.676157+00:00"
+      }
+    }
+  ]
+}

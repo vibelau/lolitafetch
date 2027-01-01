@@ -409,15 +409,15 @@ LolitaFetch is the retailer. Each listing names the brand behind the collection 
 
 Look for Sunflower Appointment under Meow Studio at LolitaFetch. Both skirt options list a pendant. The similarly named Sunflower under Designer’s Gift lists a beige top and skirt.
 
-These are the brand names on the listings. LolitaFetch sells the pieces. The listings give no individual design credits. Prices are for size M in the US on 30 December 2026, before shipping. Open an option to check the current price and size.
+These are the brand names on the listings. LolitaFetch sells the pieces. The listings give no individual design credits. US prices were checked on 1 January 2027 (UTC), before shipping. Links open size M unless a different size is shown. Open an option to check the current price and size.
 
 ### Sunflower Appointment · Meow Studio
 
 For the pendant, choose the skirt or the set. The blouse on its own has no pendant listed.
 
 - [Embroidered beige blouse · $30](https://lolitafetch.com/products/meow-studio-chinese-lolita-skirt-suit-sunflower-prints?variant=46961328324769)
-- [Suspender skirt with pendant · $45](https://lolitafetch.com/products/meow-studio-chinese-lolita-skirt-suit-sunflower-prints?variant=46961328292001)
-- [Blouse and skirt with pendant · $65](https://lolitafetch.com/products/meow-studio-chinese-lolita-skirt-suit-sunflower-prints?variant=46961328259233)
+- [Suspender skirt with pendant · $44](https://lolitafetch.com/products/meow-studio-chinese-lolita-skirt-suit-sunflower-prints?variant=46961328292001)
+- [Blouse and skirt with pendant · $64](https://lolitafetch.com/products/meow-studio-chinese-lolita-skirt-suit-sunflower-prints?variant=46961328259233)
 
 ### Sunflower · Designer's Gift
 
@@ -426,6 +426,21 @@ The two pieces came to $58 separately. The two-piece set cost $6 less. None of t
 - [Beige top · $24](https://lolitafetch.com/products/designers-gift-sunflower-chinese-inspired-lolita-beige-top-and-skirt?variant=48588326633633)
 - [Skirt · $34](https://lolitafetch.com/products/designers-gift-sunflower-chinese-inspired-lolita-beige-top-and-skirt?variant=48588326764705)
 - [Beige top and skirt · $52](https://lolitafetch.com/products/designers-gift-sunflower-chinese-inspired-lolita-beige-top-and-skirt?variant=48588326502561)
+
+### [Can I order a larger top with the Sunflower skirt?](https://vibelau.github.io/lolitafetch/#sunflower-sizes)
+
+Yes. For Designer’s Gift, add the L top and M skirt to your bag separately. The two pieces came to $58. A same-size set was $52.
+
+US prices before shipping · 1 January 2027
+
+These are garment measurements for Sunflower by Designer’s Gift. Compare with clothing you own. Allow 2–3 cm for manual measurement. Meow Studio’s Sunflower Appointment has no size chart on its listing.
+
+| Size | Top · bust / shoulder / length | Skirt · waist / length | Matching size |
+|---|---|---|---|
+| S | [S top · $24](https://lolitafetch.com/products/designers-gift-sunflower-chinese-inspired-lolita-beige-top-and-skirt?variant=48588326600865) 91 / 37 / 55 cm | [S skirt · $34](https://lolitafetch.com/products/designers-gift-sunflower-chinese-inspired-lolita-beige-top-and-skirt?variant=48588326731937) 63–72 / 74 cm | [S set · $52](https://lolitafetch.com/products/designers-gift-sunflower-chinese-inspired-lolita-beige-top-and-skirt?variant=48588326469793) |
+| M | [M top · $24](https://lolitafetch.com/products/designers-gift-sunflower-chinese-inspired-lolita-beige-top-and-skirt?variant=48588326633633) 95 / 38 / 57 cm | [M skirt · $34](https://lolitafetch.com/products/designers-gift-sunflower-chinese-inspired-lolita-beige-top-and-skirt?variant=48588326764705) 67–76 / 76 cm | [M set · $52](https://lolitafetch.com/products/designers-gift-sunflower-chinese-inspired-lolita-beige-top-and-skirt?variant=48588326502561) |
+| L | [L top · $24](https://lolitafetch.com/products/designers-gift-sunflower-chinese-inspired-lolita-beige-top-and-skirt?variant=48588326666401) 99 / 39 / 59 cm | [L skirt · $34](https://lolitafetch.com/products/designers-gift-sunflower-chinese-inspired-lolita-beige-top-and-skirt?variant=48588326797473) 71–80 / 78 cm | [L set · $52](https://lolitafetch.com/products/designers-gift-sunflower-chinese-inspired-lolita-beige-top-and-skirt?variant=48588326535329) |
+| XL | [XL top · $24](https://lolitafetch.com/products/designers-gift-sunflower-chinese-inspired-lolita-beige-top-and-skirt?variant=48588326699169) 103 / 40 / 61 cm | [XL skirt · $34](https://lolitafetch.com/products/designers-gift-sunflower-chinese-inspired-lolita-beige-top-and-skirt?variant=48588326830241) 75–84 / 80 cm | [XL set · $52](https://lolitafetch.com/products/designers-gift-sunflower-chinese-inspired-lolita-beige-top-and-skirt?variant=48588326568097) |
 
 ## [What comes with a Sugar Girl JSK?](https://vibelau.github.io/lolitafetch/#sugar-girl-options)
 
