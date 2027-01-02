@@ -8,6 +8,14 @@ We checked 254 shirt and blouse options across 41 LolitaFetch listings on 1 Janu
 
 The waist column gives the full garment circumference. A dash means the chart leaves a measurement out. A minimum waist excludes shirts with no waist measurement. “Men” follows the garment chart, even when the selector shows only XL or 2XL. “Independent Designer” is a store label. We could not identify a more specific name for Scarlet Night.
 
+## [What changes from L to XL?](https://vibelau.github.io/lolitafetch/ouji/shirt-widths/#l-to-xl)
+
+Moving from L to men’s XL adds 4 cm across the shoulders of Red and Black 4.0. The chest stays at 96 cm. On Shadow Story, the chest increases from 99 to 116 cm. That is 8.5 cm more across the front when laid flat.
+
+We checked the same shirt option in both sizes for 36 pairs across 27 listings on 2 January 2027 (UTC). “XL (Men)” in a chart appears as XL in the store. Changes use the original centimetres before rounding.
+
+[See 16 Princess Chronicles shirt charts](https://lolitafetch.com/pages/ouji-shirt-l-to-xl)
+
 ### Which short sleeves measure 22 cm?
 
 In M, The Dawn of Arrival and Voyager’s Daily both have 38 cm shoulders and 22 cm sleeves. The Dawn of Arrival measures 45 cm across the chest when flat. Voyager’s Daily gives you 3 cm more, or 6 cm more around.

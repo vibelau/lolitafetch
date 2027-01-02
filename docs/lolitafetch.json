@@ -12741,6 +12741,156 @@
     "notes": "The waist column gives the full garment circumference. A dash means the chart leaves a measurement out. A minimum waist excludes shirts with no waist measurement. “Men” follows the garment chart, even when the selector shows only XL or 2XL. “Independent Designer” is a store label. We could not identify a more specific name for Scarlet Night.",
     "rows": 175,
     "intro": "At LolitaFetch, a shirt measuring 48 cm across the shoulders and 60 cm under the arms matches two charts. Look for Dream Void Mirror in men’s XL or the Scarlet Night red top in 4XL.",
+    "size_steps": {
+      "url": "https://lolitafetch.com/pages/ouji-shirt-l-to-xl",
+      "checked_utc": "2027-01-02",
+      "pairs": [
+        [
+          "46761346236577",
+          "46761346269345"
+        ],
+        [
+          "46761284075681",
+          "46761284108449"
+        ],
+        [
+          "46884975902881",
+          "46884975935649"
+        ],
+        [
+          "46761369862305",
+          "46761370026145"
+        ],
+        [
+          "46761311961249",
+          "46761311994017"
+        ],
+        [
+          "48475396898977",
+          "48475396931745"
+        ],
+        [
+          "46884965449889",
+          "46884965482657"
+        ],
+        [
+          "46884965318817",
+          "46884965351585"
+        ],
+        [
+          "48527240757409",
+          "48527240790177"
+        ],
+        [
+          "46761345941665",
+          "46761346007201"
+        ],
+        [
+          "46761383559329",
+          "46761383657633"
+        ],
+        [
+          "46885025906849",
+          "46885025972385"
+        ],
+        [
+          "46885025874081",
+          "46885025939617"
+        ],
+        [
+          "46761389818017",
+          "46761389883553"
+        ],
+        [
+          "46761389850785",
+          "46761389916321"
+        ],
+        [
+          "46761082585249",
+          "46761082618017"
+        ],
+        [
+          "46761083044001",
+          "46761083076769"
+        ],
+        [
+          "46761082814625",
+          "46761082847393"
+        ],
+        [
+          "46761083273377",
+          "46761083306145"
+        ],
+        [
+          "46761371205793",
+          "46761371304097"
+        ],
+        [
+          "46761451946145",
+          "46761451978913"
+        ],
+        [
+          "48475399061665",
+          "48475399094433"
+        ],
+        [
+          "46761316876449",
+          "46761316909217"
+        ],
+        [
+          "46761328279713",
+          "46761328410785"
+        ],
+        [
+          "46761297248417",
+          "46761297281185"
+        ],
+        [
+          "46885019353249",
+          "46885019386017"
+        ],
+        [
+          "46885019517089",
+          "46885019549857"
+        ],
+        [
+          "46885019189409",
+          "46885019222177"
+        ],
+        [
+          "47949541834913",
+          "47949541867681"
+        ],
+        [
+          "48528033054881",
+          "48528033087649"
+        ],
+        [
+          "46761435070625",
+          "46761435103393"
+        ],
+        [
+          "46884959256737",
+          "46884959289505"
+        ],
+        [
+          "46761078161569",
+          "46761078194337"
+        ],
+        [
+          "46761077997729",
+          "46761078030497"
+        ],
+        [
+          "48597104361633",
+          "48597104394401"
+        ],
+        [
+          "46761139306657",
+          "46761139372193"
+        ]
+      ]
+    },
     "examples": [
       {
         "id": "narrow",
@@ -17977,6 +18127,11 @@
             "title": "Compare Ouji shirt measurements",
             "description": "Two shirts with the same shoulder width can differ by 24 cm at the chest.",
             "url": "https://lolitafetch.com/pages/ouji-shirt-measurements"
+          },
+          {
+            "title": "Does a men’s XL Ouji shirt give you more chest room than L?",
+            "description": "Compare 16 Princess Chronicles shirts. Red and Black 4.0 keeps a 96 cm chest while the shoulders widen by 4 cm. Shadow Story adds 17 cm around the chest.",
+            "url": "https://lolitafetch.com/pages/ouji-shirt-l-to-xl"
           },
           {
             "title": "Compare Ouji shirt sleeve lengths in M",

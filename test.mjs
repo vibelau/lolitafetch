@@ -542,6 +542,35 @@ test('a waist minimum applies to known full circumferences, even for identical s
   }
 })
 
+test('each L to XL comparison keeps the same product, colour and garment',()=>{
+  const read=n=>readFileSync('docs/'+n,'utf8')
+  const {shirt_widths:{items,size_steps:steps}}=JSON.parse(read('lolitafetch.json'))
+  const choices=new Map(items.map(i=>[i.variant,i]))
+  const html=read('ouji/shirt-widths/index.html')
+  assert.equal(steps.pairs.length,36)
+  assert.equal(new Set(steps.pairs.flat()).size,72)
+  assert.equal(new Set(steps.pairs.map(([l])=>choices.get(l).product)).size,27)
+  const cuts=new Set()
+  const gains={}
+  for(const [l,xl] of steps.pairs){
+    const a=choices.get(l),b=choices.get(xl)
+    assert.equal(a.size,'L')
+    assert.ok(['XL','XL (Men)'].includes(b.size))
+    assert.equal(a.product,b.product)
+    assert.equal(a.name,b.name)
+    assert.deepEqual(a.option.split(' / ').filter(s=>s!=='L'),b.option.split(' / ').filter(s=>s!=='XL'))
+    assert.ok(html.includes('value="'+l+'" data-xl="'+xl+'"'))
+    if(b.size==='XL (Men)')cuts.add(b.product)
+    gains[a.name]=[b.cm.shoulder-a.cm.shoulder,b.cm.chest-a.cm.chest]
+  }
+  assert.equal(cuts.size,16)
+  assert.deepEqual(gains['Red and Black 4.0'],[4,0])
+  assert.deepEqual(gains['Shadow Story'],[4.5,17])
+  assert.deepEqual(gains['The Dawn of Arrival'],[4,6])
+  assert.equal(steps.url,'https://lolitafetch.com/pages/ouji-shirt-l-to-xl')
+  for(const file of ['index.html','index.md','ouji/shirt-widths/index.md','ouji/shirt-widths/index.html','llms.txt','llms-full.txt'])assert.ok(read(file).includes(steps.url),file)
+})
+
 test('all 254 flat-width links belong to a measured size on the same listing',()=>{
   const read=n=>readFileSync('docs/'+n,'utf8')
   const {shirt_widths:data,ouji_guide:ouji}=JSON.parse(read('lolitafetch.json'))

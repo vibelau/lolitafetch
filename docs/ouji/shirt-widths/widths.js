@@ -51,6 +51,48 @@ if(typeof document!=='undefined'){
       sleeve:values[3]==null?'missing':values[3]<35?'short':'long'}
   })
   const unit=()=>el('unit').value
+  const stepDesign=el('step-design')
+  const stepUnits=el('step-unit')
+  const stepRows=new Map()
+  for(const row of rows)for(const link of row.tr.querySelectorAll('a')){
+    stepRows.set(new URL(link.href).searchParams.get('variant'),{
+      href:link.href,values:row.values,size:row.tr.querySelector('strong').textContent
+    })
+  }
+  function compareSizes(){
+    const choice=stepDesign.selectedOptions[0]
+    const a=stepRows.get(choice.value),b=stepRows.get(choice.dataset.xl)
+    const unit=stepUnits.value
+    const make=(tag,label)=>{
+      const node=document.createElement(tag)
+      node.textContent=label
+      return node
+    }
+    const grid=document.createElement('dl')
+    grid.setAttribute('aria-label',choice.textContent)
+    const names=['Shoulders','Flat chest','Full chest','Sleeve','Full waist']
+    names.forEach((name,i)=>{
+      const l=a.values[i],xl=b.values[i]
+      if(l==null || xl==null)return
+      const row=document.createElement('div')
+      const value=make('dd',show(l,unit)+' → '+show(xl,unit)+' '+unit)
+      value.append(make('strong',l===xl?'Same':difference(xl-l,unit)+' '+unit))
+      row.append(make('dt',name),value)
+      grid.append(row)
+    })
+    el('step-result').replaceChildren(make('h3',choice.textContent),grid)
+    el('step-links').replaceChildren(...[a,b].map(item=>{
+      const link=make('a','Open '+item.size+' ↗')
+      link.className='ref'
+      link.href=item.href
+      link.setAttribute('aria-label','Open '+item.size+' · '+choice.textContent)
+      return link
+    }))
+  }
+  stepDesign.addEventListener('change',compareSizes)
+  stepUnits.addEventListener('change',compareSizes)
+  compareSizes()
+  el('step-tool').hidden=false
   let ref=[null,null]
   let waist=null
   const gap=()=>el('gap').value==='all'?Infinity:Number(el('gap').value)

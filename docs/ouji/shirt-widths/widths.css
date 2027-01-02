@@ -6,6 +6,18 @@
 .overview p:not(.kicker){margin:18px 0 6px;max-width:57ch;font-size:19px}
 .shopname{font:25px/1.1 Georgia,serif;letter-spacing:-.04em;color:var(--ink)}
 .overview .links{gap:0 20px}
+#l-to-xl{display:grid;grid-template-columns:1fr 1.25fr;align-items:start;gap:24px 6%;padding-block:clamp(32px,4vw,64px);border-bottom:1px solid var(--line)}
+#l-to-xl h2{font-size:clamp(34px,3.6vw,51px);text-wrap:balance}
+#l-to-xl>div,.step-fields label{min-width:0}
+.step-fields{display:grid;grid-template-columns:minmax(0,1fr) 86px;gap:12px}
+#step-result h3{font-size:22px;margin:20px 0 0;line-height:1.25;overflow-wrap:anywhere}
+#step-result dl{margin:8px 0 4px;font-variant-numeric:tabular-nums}
+#step-result dl div{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:4px 12px;border-bottom:1px solid var(--line);padding:8px 0}
+#step-result dd{margin:0;display:flex;gap:8px 14px;flex-wrap:wrap;justify-content:space-between}
+#step-result strong{min-width:6em;text-align:right;color:var(--rose)}
+#step-tool p{margin:4px 0 0}
+@media(max-width:880px){#l-to-xl{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){#step-result dd{width:100%}#step-result dt{font-size:15px;color:var(--muted)}}
 figure{margin:0;text-align:center}
 figure svg{display:block;max-width:415px;width:100%;height:auto;margin:auto}
 figcaption,caption,#controls details{color:var(--muted);font-size:16px}

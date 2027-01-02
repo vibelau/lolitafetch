@@ -8,6 +8,13 @@ from string import Template
 from urllib.parse import urlsplit
 
 DATE='2027-01-01'
+PAIRS_CHECKED='2027-01-02'
+CHART='https://lolitafetch.com/pages/ouji-shirt-l-to-xl'
+STEP_INTRO=('Moving from L to men’s XL adds 4 cm across the shoulders of Red and Black 4.0. '
+            'The chest stays at 96 cm. On Shadow Story, the chest increases from 99 to 116 cm. '
+            'That is 8.5 cm more across the front when laid flat.')
+STEP_SCOPE=('We checked the same shirt option in both sizes for 36 pairs across 27 listings on 2 January 2027 (UTC). '
+            '“XL (Men)” in a chart appears as XL in the store. Changes use the original centimetres before rounding.')
 TITLE='Ouji shirt finder by shoulder and flat chest width'
 DESCRIPTION='Compare Ouji shirts in cm or inches using a shirt you own. Check shoulder width, flat chest, sleeve and waist, then open the exact option at LolitaFetch.'
 INTRO=('At LolitaFetch, a shirt measuring 48 cm across the shoulders and 60 cm under the arms matches two charts. '
@@ -41,6 +48,28 @@ PAIRS=[
      ['48475396931745','47949541965985'])]
 def inch(cm):
     return str((Decimal(str(cm))/Decimal('2.54')).quantize(Decimal('0.01'),rounding=ROUND_HALF_UP))
+def size_steps(items):
+    matches=defaultdict(dict)
+    for x in items:
+        if x['size'] not in ('L','XL','XL (Men)'):continue
+        option=tuple(v for v in x['option'].split(' / ') if v not in ('L','XL'))
+        entry=matches[x['product'],option]
+        size=x['size'].split()[0]
+        assert size not in entry
+        entry[size]=x
+    options=[]
+    pairs=[]
+    for entry in matches.values():
+        if set(entry)!={'L','XL'}:continue
+        a,b=entry['L'],entry['XL']
+        assert a['product']==b['product'] and a['name']==b['name'] and label(a)==label(b)
+        title=esc(a['name']+' · '+label(a))
+        start=' selected' if a['name']=='Red and Black 4.0' else ''
+        options.append(f'<option value="{a["variant"]}" data-xl="{b["variant"]}"{start}>{title}</option>')
+        pairs.append([a['variant'],b['variant']])
+    assert len(pairs)==36 and sum(' selected>'in opt for opt in options)==1
+    return dict(url=CHART,checked_utc=PAIRS_CHECKED,pairs=pairs),''.join(options)
+
 def measures(x):
     c=x['cm']
     return [c['shoulder'],c['chest']/2,c['chest'],c['sleeve'],c['waist']]
@@ -92,7 +121,10 @@ def render(root, out, site, org, logo):
         example_md.extend([f'### {question}',answer,' · '.join(f'[{name}]({dest})'for name,dest in references.items())])
     assert [measures(lookup[k])[:4]for _,_,_,keys in PAIRS for k in keys]==[[38,45,90,22],[38,48,96,22],[38,47,94,65],[38,47,94,80],[39,48,96,66],[39,48,96,66],[48,60,120,26],[48,60,120,None]]
     assert [lookup[k]['cm']['waist'] for k in PAIRS[2][3]]==[82,72]
-    md=[f'# [{TITLE}]({url})',INTRO,HOW,LIMITS,NOTES,*example_md,
+    steps,options=size_steps(items)
+    md=[f'# [{TITLE}]({url})',INTRO,HOW,LIMITS,NOTES,
+        f'## [What changes from L to XL?]({url}#l-to-xl)',STEP_INTRO,STEP_SCOPE,
+        f'[See 16 Princess Chronicles shirt charts]({CHART})',*example_md,
         f'[Download all {len(items)} options in cm and inches]({url+csvfile})','## Garment charts in centimetres',
         '| Label and design | Size | Shoulder | Flat chest | Full chest | Sleeve | Full waist | Buy separately |\n|---|---|---:|---:|---:|---:|---:|---|']
     table=[]
@@ -112,16 +144,17 @@ def render(root, out, site, org, logo):
         rows.append(f'<tr><th scope="row"><small>{esc(x["brand"])}</small>{esc(x["name"])} <strong>{size}</strong></th>{cells}<td class="shop">{links}</td></tr>')
     txt='\n\n'.join(md[:-len(rows)])+'\n'+'\n'.join(md[-len(rows):])+'\n'
     (target/'index.md').write_text(txt)
-    data.update(url=url,csv=url+csvfile,title=TITLE,method=HOW,scope=LIMITS,notes=NOTES,rows=len(groups),intro=INTRO,
+    data.update(url=url,csv=url+csvfile,title=TITLE,method=HOW,scope=LIMITS,notes=NOTES,rows=len(groups),intro=INTRO,size_steps=steps,
                 examples=[dict(id=k,title=t,answer=a,variants=keys)for k,t,a,keys in PAIRS])
     schema={'@context':'https://schema.org','@type':'Dataset','@id':url+'#data','url':url,
             'name':TITLE,'description':HOW+' '+LIMITS,'inLanguage':'en','creator':org,
-            'dateModified':DATE,'temporalCoverage':DATE,'isPartOf':{'@id':site+'ouji/#guide'},
+            'dateModified':PAIRS_CHECKED,'temporalCoverage':DATE,'isPartOf':{'@id':site+'ouji/#guide'},
             'variableMeasured':['Garment shoulder width','Half chest circumference','Chest circumference','Sleeve length','Waist circumference'],
             'distribution':{'@type':'DataDownload','contentUrl':url+csvfile,'encodingFormat':'text/csv'}}
     version=sha256((target/'widths.js').read_bytes()+(target/'widths.css').read_bytes()).hexdigest()[:12]
     html=Template((root/'widths.html').read_text()).substitute(base=url,title=TITLE,description=DESCRIPTION,
         intro=INTRO,logo=esc(logo),how=HOW,notes=NOTES,limits=LIMITS,examples=''.join(paired),rows='\n'.join(rows),
-        file=csvfile,version=version,schema=json.dumps(schema,ensure_ascii=False),options=len(items),count=len(groups))
+        file=csvfile,version=version,schema=json.dumps(schema,ensure_ascii=False),options=len(items),count=len(groups),
+        step_intro=STEP_INTRO,step_scope=STEP_SCOPE,step_options=options,step_url=CHART)
     (target/'index.html').write_text(html)
     return data,txt

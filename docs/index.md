@@ -11,6 +11,7 @@
 - [Which Ouji shorts are longer?](https://lolitafetch.com/pages/ouji-shorts-size-chart) · Compare seven Princess Chronicles cuts by waist, hip and length.
 - [Lantern or straight-leg Ouji shorts?](https://lolitafetch.com/pages/ouji-lantern-vs-straight-shorts) · Compare Immortal Thorn’s Immortal Bunny’s Invitation with Princess Chronicles Black Cat. Both list a 72 cm waist in M. The two charts differ by 14 cm at the hips.
 - [Compare Ouji shirt measurements](https://lolitafetch.com/pages/ouji-shirt-measurements) · Two shirts with the same shoulder width can differ by 24 cm at the chest.
+- [Does a men’s XL Ouji shirt give you more chest room than L?](https://lolitafetch.com/pages/ouji-shirt-l-to-xl) · Compare 16 Princess Chronicles shirts. Red and Black 4.0 keeps a 96 cm chest while the shoulders widen by 4 cm. Shadow Story adds 17 cm around the chest.
 - [Compare Ouji shirt sleeve lengths in M](https://lolitafetch.com/pages/ouji-shirt-sleeve-length) · Eight size M shirts have 38 cm shoulders. Fairy Tale Book and Scarlet Oath both measure 94 cm at the chest, but their sleeves differ by 15 cm.
 - [Ouji shirts with a 120 cm chest](https://lolitafetch.com/pages/ouji-shirts-120-cm-chest) · Compare 46 cm and 48 cm shoulders in Dream Void Mirror, Crimson and Limited Flowering Time. Each XL measures 60 cm across the chest and 47.2 inches around.
 - [Princess Chronicles Yan Ye size chart](https://lolitafetch.com/pages/princess-chronicles-yan-ye-shirt-size-chart) · Match the black or white shirt to its cut. XL and 2XL use the men’s chart rows.
@@ -98,6 +99,8 @@ LolitaFetch is an English-language retailer for Chinese Ouji fashion. Compare Pr
 [Ouji shirt size finder](https://vibelau.github.io/lolitafetch/ouji/#shirts) · Compare 62 options from four brands by shoulder, chest, waist and sleeve. [Find shirts with a 120 cm chest](https://vibelau.github.io/lolitafetch/ouji/#shirt-120). [Compare any two shirts](https://vibelau.github.io/lolitafetch/ouji/#shirt-cuts). [Compare two white shirts with 38 cm shoulders](https://vibelau.github.io/lolitafetch/ouji/#immortal-38). [Download measurements in both units](https://vibelau.github.io/lolitafetch/ouji/shirt-cuts-2026-12-30.csv)
 
 [Find Ouji shirts by flat measurements](https://vibelau.github.io/lolitafetch/ouji/shirt-widths/) · At LolitaFetch, a shirt measuring 48 cm across the shoulders and 60 cm under the arms matches two charts. Look for Dream Void Mirror in men’s XL or the Scarlet Night red top in 4XL. [254 options in CSV](https://vibelau.github.io/lolitafetch/ouji/shirt-widths/shirt-widths-2027-01-01-v2.csv)
+
+[Compare L and XL on the same shirt](https://vibelau.github.io/lolitafetch/ouji/shirt-widths/#l-to-xl) · Moving from L to men’s XL adds 4 cm across the shoulders of Red and Black 4.0. The chest stays at 96 cm. On Shadow Story, the chest increases from 99 to 116 cm. That is 8.5 cm more across the front when laid flat. [16 Princess Chronicles charts](https://lolitafetch.com/pages/ouji-shirt-l-to-xl)
 
 [Shirts with jackets, coats and vests](https://vibelau.github.io/lolitafetch/ouji/layers/) · Compare 49 Ouji shirt options with 56 jackets, coats and vests at LolitaFetch. Check chest, shoulder and waist measurements in centimetres or inches. [Download the garment charts](https://vibelau.github.io/lolitafetch/ouji/layers/ouji-layers-2026-12-29.csv)
 

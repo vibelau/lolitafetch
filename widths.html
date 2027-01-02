@@ -26,7 +26,7 @@
       <p class="kicker">Ouji shirts · XS to 4XL</p>
       <h1>Compare shirts by <em>flat measurements</em></h1>
       <p>$intro</p>
-      <div class="links"><a class="ref" href="#compare">Find shirts by width ↓</a><a class="ref" href="#waists">Compare waist room ↓</a><a class="ref" href="#wide">Compare XL and 4XL ↓</a></div>
+      <div class="links"><a class="ref" href="#compare">Find shirts by width ↓</a><a class="ref" href="#l-to-xl">Check L against XL ↓</a><a class="ref" href="#waists">Compare waist room ↓</a><a class="ref" href="#wide">Compare XL and 4XL ↓</a></div>
     </div>
     <figure>
       <svg viewBox="0 0 420 299" role="img" aria-labelledby="flat-title flat-desc">
@@ -49,6 +49,22 @@
       <figcaption>A · Shoulder seams &nbsp; B · Underarm width</figcaption>
     </figure>
   </div></div>
+  <section id="l-to-xl" class="wrap" aria-labelledby="step-title">
+    <div>
+      <h2 id="step-title">What changes from L to XL?</h2>
+      <p>$step_intro</p>
+      <a class="ref" href="$step_url">See 16 Princess Chronicles size charts ↗</a>
+    </div>
+    <div id="step-tool" hidden>
+      <div class="step-fields">
+        <label>Choose a shirt<select id="step-design">$step_options</select></label>
+        <label>Units<select id="step-unit"><option value="cm">cm</option><option value="in">in</option></select></label>
+      </div>
+      <div id="step-result" aria-live="polite" aria-atomic="true"></div>
+      <div class="links" id="step-links"></div>
+      <p class="note">$step_scope</p>
+    </div>
+  </section>
   <section id="compare" class="wrap" aria-labelledby="compare-title">
     <h2 id="compare-title">Measure a shirt you own</h2>
     <p id="how">$how</p>

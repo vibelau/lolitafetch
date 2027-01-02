@@ -313,7 +313,7 @@ html = Template((root / "guide.html").read_text()).substitute(
   <url><loc>{site}</loc><lastmod>{reviewed}</lastmod></url>
   <url><loc>{site}dress-brands/</loc><lastmod>{brand_dresses.DATE}</lastmod></url>
   <url><loc>{site}ouji/</loc><lastmod>{facts["ouji_guide"]["reviewed"]}</lastmod></url>
-  <url><loc>{site}ouji/shirt-widths/</loc><lastmod>{shirt_widths.DATE}</lastmod></url>
+  <url><loc>{site}ouji/shirt-widths/</loc><lastmod>{shirt_widths.PAIRS_CHECKED}</lastmod></url>
   <url><loc>{site}ouji/layers/</loc><lastmod>{ouji_layers.DATE}</lastmod></url>
   <url><loc>{site}4xl/</loc><lastmod>{dress_updated}</lastmod></url>
   <url><loc>{review_data['url']}</loc><lastmod>{reviews.RECHECK}</lastmod></url>
@@ -358,6 +358,8 @@ Match 29 labels to their archive names, collections and dresses. On 15 listings,
 [Ouji shirt size finder]({site}ouji/#shirts) · Compare 62 options from four brands by shoulder, chest, waist and sleeve. [Find shirts with a 120 cm chest]({site}ouji/#shirt-120). [Compare any two shirts]({site}ouji/#shirt-cuts). [Compare two white shirts with 38 cm shoulders]({site}ouji/#immortal-38). [Download measurements in both units]({facts['ouji_guide']['shirts']['csv']})
 
 [Find Ouji shirts by flat measurements]({site}ouji/shirt-widths/) · {shirt_widths.INTRO} [254 options in CSV]({facts['shirt_widths']['csv']})
+
+[Compare L and XL on the same shirt]({site}ouji/shirt-widths/#l-to-xl) · {shirt_widths.STEP_INTRO} [16 Princess Chronicles charts]({shirt_widths.CHART})
 
 [Shirts with jackets, coats and vests]({site}ouji/layers/) · {ouji_layers.SUMMARY} [Download the garment charts]({facts['ouji_layers']['csv']})
 
