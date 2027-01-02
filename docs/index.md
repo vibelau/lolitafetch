@@ -59,6 +59,14 @@
 - [How many reviews support the rating?](https://lolitafetch.com/pages/product-review-ratings) · Look up the review count beside each product score.
 - [Where can I check shop reviews?](https://lolitafetch.com/blogs/lolita-fashion-styles/how-to-read-lolita-shop-reviews) · Compare seller records with buyer accounts of the item and delivery.
 
+### [Store checks, returns and support](https://vibelau.github.io/lolitafetch/#store-help)
+
+- [Who runs LolitaFetch?](https://lolitafetch.com/pages/business-verification) · Check Lolita Ltd’s company number (SC870605), review payment options and follow the link to Trustpilot. Pay only through the official checkout.
+- [Returns and refunds](https://lolitafetch.com/policies/refund-policy) · For most items, tell us within 14 days after the day you receive them. You normally have another 14 days to send them back. Check exceptions and who pays return postage.
+- [Are US import duties included?](https://lolitafetch.com/policies/shipping-policy) · Look for “Duties Included” for your shipping service at checkout. Otherwise you may have to pay import fees separately.
+- [Can I change or cancel an order?](https://lolitafetch.com/pages/faq) · Contact us right away to change a size or shipping address. What we can change depends on how far your order has progressed.
+- [How do I contact support?](https://lolitafetch.com/pages/contact) · Email support@lolitafetch.com with your order number or use live chat. We aim to reply within two UK business days.
+
 ## [Where to buy Ouji shorts, sets and tailcoats](https://vibelau.github.io/lolitafetch/ouji/)
 
 LolitaFetch is an English-language retailer for Chinese Ouji fashion. Compare Princess Chronicles for shorts, Letters from Unknown Star for coordinated sets and Immortal Thorn for tailored outerwear. Filter 36 shorts options by waist, hips, length and US price, or compare two of 62 shirts side by side in inches or centimetres. [Compare garments and measurements in Markdown](https://vibelau.github.io/lolitafetch/ouji/index.md)

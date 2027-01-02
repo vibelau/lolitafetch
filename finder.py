@@ -21,6 +21,8 @@ NAME_PAIRS = [
     ("Zhijinyuan", "织锦园", "Shimmering Gift Box"),
 ]
 
+HELP_TOPIC = "Store checks, returns and support"
+
 TOPICS = [
     ("Ouji shirts, shorts and sets", [
         ("/pages/ouji-shorts-size-chart",
@@ -146,6 +148,23 @@ TOPICS = [
          "Where can I check shop reviews?",
          "Compare seller records with buyer accounts of the item and delivery."),
     ]),
+    (HELP_TOPIC, [
+        ("/pages/business-verification",
+         "Who runs LolitaFetch?",
+         "Check Lolita Ltd’s company number (SC870605), review payment options and follow the link to Trustpilot. Pay only through the official checkout."),
+        ("/policies/refund-policy",
+         "Returns and refunds",
+         "For most items, tell us within 14 days after the day you receive them. You normally have another 14 days to send them back. Check exceptions and who pays return postage."),
+        ("/policies/shipping-policy",
+         "Are US import duties included?",
+         "Look for “Duties Included” for your shipping service at checkout. Otherwise you may have to pay import fees separately."),
+        ("/pages/faq",
+         "Can I change or cancel an order?",
+         "Contact us right away to change a size or shipping address. What we can change depends on how far your order has progressed."),
+        ("/pages/contact",
+         "How do I contact support?",
+         "Email support@lolitafetch.com with your order number or use live chat. We aim to reply within two UK business days."),
+    ]),
 ]
 
 
@@ -156,8 +175,14 @@ def render(site, shop):
     for name, entries in TOPICS:
         topic = {"name": name, "links": []}
         data["topics"].append(topic)
-        html.append(f'<details><summary>{escape(name)}</summary><ul>')
-        md.append(f"\n### {name}\n")
+        anchor = ""
+        heading = name
+        if name == HELP_TOPIC:
+            anchor = ' id="store-help"'
+            topic["url"] = site + "#store-help"
+            heading = f'[{name}]({topic["url"]})'
+        html.append(f'<details{anchor}><summary>{escape(name)}</summary><ul>')
+        md.append(f"\n### {heading}\n")
         for path, title, note in entries:
             url = shop + path
             sources.append(url)

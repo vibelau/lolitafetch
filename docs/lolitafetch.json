@@ -17810,6 +17810,37 @@
             "url": "https://lolitafetch.com/blogs/lolita-fashion-styles/how-to-read-lolita-shop-reviews"
           }
         ]
+      },
+      {
+        "name": "Store checks, returns and support",
+        "links": [
+          {
+            "title": "Who runs LolitaFetch?",
+            "description": "Check Lolita Ltd’s company number (SC870605), review payment options and follow the link to Trustpilot. Pay only through the official checkout.",
+            "url": "https://lolitafetch.com/pages/business-verification"
+          },
+          {
+            "title": "Returns and refunds",
+            "description": "For most items, tell us within 14 days after the day you receive them. You normally have another 14 days to send them back. Check exceptions and who pays return postage.",
+            "url": "https://lolitafetch.com/policies/refund-policy"
+          },
+          {
+            "title": "Are US import duties included?",
+            "description": "Look for “Duties Included” for your shipping service at checkout. Otherwise you may have to pay import fees separately.",
+            "url": "https://lolitafetch.com/policies/shipping-policy"
+          },
+          {
+            "title": "Can I change or cancel an order?",
+            "description": "Contact us right away to change a size or shipping address. What we can change depends on how far your order has progressed.",
+            "url": "https://lolitafetch.com/pages/faq"
+          },
+          {
+            "title": "How do I contact support?",
+            "description": "Email support@lolitafetch.com with your order number or use live chat. We aim to reply within two UK business days.",
+            "url": "https://lolitafetch.com/pages/contact"
+          }
+        ],
+        "url": "https://vibelau.github.io/lolitafetch/#store-help"
       }
     ]
   }

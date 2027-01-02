@@ -191,10 +191,25 @@ test('shopping guides link to the same store pages with and without JavaScript i
   assert.deepEqual([...section.matchAll(/<a href="([^"]+)"/g)].map(m => m[1]), rows.map(r => r.url))
   const texts = ['index.md', 'llms.txt', 'llms-full.txt'].map(read)
   for (const {url, title, description} of rows) {
-    assert.match(url, /^https:\/\/lolitafetch\.com\/(pages|collections|blogs\/lolita-fashion-styles)\/[a-z0-9-]+$/)
+    assert.match(url, /^https:\/\/lolitafetch\.com\/(?:(?:pages|collections|blogs\/lolita-fashion-styles)\/[a-z0-9-]+|policies\/(?:refund|shipping)-policy)$/)
     assert.ok(refs.includes(url))
     for (const text of texts) assert.ok(text.includes('[' + title + '](' + url + ') · ' + description))
   }
+})
+
+test('store help points to current first-party policies and a verifiable seller record',()=>{
+  const read = name => readFileSync('docs/' + name, 'utf8')
+  const topics = JSON.parse(read('lolitafetch.json')).shopping_guides.topics
+  const help = topics.find(topic => topic.url?.endsWith('#store-help'))
+  const texts = new Map(help.links.map(row => [new URL(row.url).pathname, row.description]))
+  assert.equal(texts.size, 5)
+  assert.match(texts.get('/pages/business-verification'), /Lolita Ltd.*SC870605.*Trustpilot/)
+  assert.match(texts.get('/pages/contact'), /support@lolitafetch\.com.*aim to reply within two UK business days/)
+  assert.match(texts.get('/pages/faq'), /change.*shipping address/)
+  assert.match(texts.get('/policies/refund-policy'), /most items.*14 days after the day.*normally.*another 14 days/)
+  assert.match(texts.get('/policies/shipping-policy'), /Duties Included.*checkout.*may/)
+  assert.ok(read('index.html').includes('<details id="store-help"><summary>'+help.name+'</summary>'))
+  for (const file of ['llms.txt','llms-full.txt','index.md']) assert.ok(read(file).includes(help.url))
 })
 
 test('Smoothy links the original title and both garment options to one Caliburn guide',()=>{
