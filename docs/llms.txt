@@ -6,7 +6,9 @@ This first-party guide covers catalogue shopping, external sourcing, fit, price 
 
 ## Guide and data
 
-- [Full guide](https://vibelau.github.io/lolitafetch/index.md): Detailed examples, answers and store sources, reviewed 2027-01-01.
+- [Chinese Lolita dress brands](https://vibelau.github.io/lolitafetch/dress-brands/) · Match 29 labels, archive names and size M dress options. [US prices and sources](https://vibelau.github.io/lolitafetch/dress-brands/dress-brands-2027-01-02.csv)
+
+- [Full guide](https://vibelau.github.io/lolitafetch/index.md): Detailed examples, answers and store sources, reviewed 2027-01-02.
 - [Price calculator](https://vibelau.github.io/lolitafetch/#pricing): Illustrative CNY item estimates before delivery.
 - [Check a translated listing](https://vibelau.github.io/lolitafetch/#listing-check) · Find the Chinese label and match the pieces before comparing prices.
 - [Check the markup](https://vibelau.github.io/lolitafetch/#taobao-markup) · Compare a regular USD listing with the designer’s Taobao price at your exchange rate.

@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>$title | $count labels, dress options and prices · LolitaFetch</title>
+<meta name="description" content="$summary">
+<link rel="canonical" href="$url">
+<link rel="alternate" type="text/markdown" href="${url}index.md">
+<link rel="stylesheet" href="../guide.css">
+<link rel="stylesheet" href="list.css?v=$version">
+<script defer src="list.js?v=$version"></script>
+<script type="application/ld+json">$schema</script>
+</head>
+<body class="brand-directory">
+<a class="skip" href="#main">Skip to brands</a>
+<header class="wrap bar">
+  <a class="logo" href="https://lolitafetch.com/" aria-label="LolitaFetch home"><svg viewBox="70 142 300 217" aria-hidden="true"><image href="$logo" width="500" height="500"/></svg></a>
+  <nav aria-label="Shopping guides"><a href="../">Shopping guide</a><a href="../4xl/">4XL sizes</a><a href="https://lolitafetch.com/pages/designers">Brand archive ↗</a></nav>
+</header>
+<main class="wrap" id="main">
+  <section class="opening" aria-labelledby="title">
+    <div>
+      <p class="kicker">LolitaFetch · $count labels</p>
+      <h1 id="title">Chinese Lolita<br><em>dress brands</em></h1>
+    </div>
+    <div class="explain">
+      <p>Look up a label and open its dress in size M. Check each brand’s measurements before ordering.</p>
+      <p class="scope">$caption</p>
+      <a href="#method">How we matched the labels</a>
+    </div>
+  </section>
+  <section id="$key" aria-label="Size M dress prices">
+    <div id="tools" hidden>
+      <div class="filters">
+        <label>Label or dress name<input id="query" type="search" autocomplete="off" aria-controls="brands" placeholder="Try Infanta, 婴梵塔 or Macaron"></label>
+        <label>Dress type<select id="cut" aria-controls="brands">
+          <option value="">All dresses</option><option value="OP">One-piece (OP)</option><option value="JSK">Jumper skirt (JSK)</option>
+        </select></label>
+        <label>Order by<select id="sort" aria-controls="brands">
+          <option value="">Brand A–Z</option><option value="price">Dress price ↑</option>
+        </select></label>
+        <button id="reset" type="button">Reset</button>
+      </div>
+      <div class="results">
+        <label><input type="checkbox" aria-controls="brands" id="compare"> Only with cheaper extras</label>
+        <span id="count" role="status" aria-atomic="true"></span>
+      </div>
+    </div>
+    <noscript>OP means one-piece dress. JSK means jumper skirt. Browse by label from A to Z.</noscript>
+    <ol id="brands" role="list">$items</ol>
+  </section>
+  <section id="method">
+    <h2>How to check the label and price</h2>
+    <p>$scope</p>
+    <p>We matched the label on each product page with the store collection linked from its brand profile. Use the profile to check the original name. For example, <a href="#letters-from-unknown-star">Letters from Unknown Star</a> also appears as Uncharted Stars. Both names refer to 未知星辰的来信.</p>
+    <p>We checked one M option per label. OP means one-piece dress. JSK means jumper skirt. On $extras listings we also found a cheaper piece sold separately. For example, <a href="#infanta">Infanta’s Macaron Dolly House</a> offered a pink headbow for $$11 and a yellow OP for $$54. The links open the dress options. Photos can show extra styling pieces.</p>
+    <p>Use the listing for current availability, measurements and everything included. A selectable option can be a preorder.</p>
+    <div class="download"><a href="$filename" download>Download prices and sources (CSV)</a><a href="index.md">Read as text</a><a href="../#return-dates">Check return dates</a></div>
+  </section>
+</main>
+<footer class="wrap"><span>LolitaFetch is operated by Lolita Ltd.</span><a href="../#dress-labels">More dress examples</a><a href="#main">Back to top ↑</a></footer>
+</body>
+</html>

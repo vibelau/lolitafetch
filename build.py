@@ -20,6 +20,7 @@ import quotes
 import contract_cross
 import reviews
 import finder
+import brand_dresses
 from guide_dataset import csv_dataset
 from reference import sources, chapters, price_examples, extra
 
@@ -28,7 +29,7 @@ out = root / "docs"
 site = "https://vibelau.github.io/lolitafetch/"
 repo = "https://github.com/vibelau/lolitafetch"
 shop = "https://lolitafetch.com"
-reviewed = "2027-01-01"
+reviewed = "2027-01-02"
 ouji_reviewed = "2026-12-29"
 logo = shop + "/cdn/shop/t/120/assets/logo.png?v=35586832300329522411795646616"
 hero = shop + "/cdn/shop/t/120/assets/lf-hero-0821-v2-desktop.jpg?v=182614007670295821501795646616"
@@ -148,6 +149,7 @@ qi_html += fit_html
 qi_md += "\n\n" + fit_md
 label_data, label_html, label_md = labels.render(root, out, site)
 facts["dress_labels"] = label_data
+facts["dress_brands"], brand_md = brand_dresses.render(root, out, site, org, logo)
 price_data, price_html, price_md, price_sources = dress_prices.render(root, out, site, shop)
 facts["pricing"]["dress_options"] = price_data
 quote_data, quote_html, quote_md, quote_sources = quotes.render(root, site, urls["pricing"])
@@ -264,6 +266,7 @@ def chapter(slug, heading, label, rows):
         items += f"""<div><dt>Which Ouji pieces can I buy without a preorder?</dt><dd>On {ready['date_label']}, we found {len(ready['options'])} Princess Chronicles options marked Ready Stock. A long-sleeve shirt and trousers came to $53 before shipping. A shirt with a bow tie plus matching shorts cost the same. Check the stock label on each size. <a class="ref" href="ouji/#ready-ouji">Filter {ready['pairs']} size combinations by sleeve length, waist and budget →</a> <a class="ref" href="ouji/#prom-dates">Check dispatch and arrival against your fitting date →</a></dd></div>"""
         items += '<div><dt>After delivery</dt><dd><a class="ref" href="#returns">Find the return window for one or more parcels, exchange costs and refund timing →</a></dd></div>'
     if slug == "designers":
+        items += '<div><dt>How do I find a dress by its Chinese brand name?</dt><dd>Match the archive name to a labelled dress and open the size M option. For Infanta’s Macaron Dolly House, the pink headbow and yellow dress are sold separately. <a class="ref" href="dress-brands/">Compare 29 brands and dress prices →</a></dd></div>'
         items += '<div><dt>Which Chinese label made the dress?</dt><dd>LolitaFetch lists the label on the product page. Look for Hanguliang (韩菇凉) on Blue Porcelain Ode and Peach Spring. <a class="ref" href="#qi-size">Compare seven dresses from Hanguliang, Fan Hua Xin and Twelve Flowers →</a> <a class="ref" href="#qi-pieces">Compare the two Sunflower listings and three Sugar Girl dresses →</a> <a class="ref" href="reviews/#dress-sizes">Check each dress label, garment measurements and review count →</a></dd></div>'
         items += '<div><dt>Gothic Aristocrat coats and trousers</dt><dd>See how a 125 cm Immortal Thorn coat compares with a short Princess Chronicles jacket. <a class="ref" href="ouji/#aristocrat">Choose two pieces and compare sizes →</a></dd></div>'
         items += '<div><dt>Is the whole Ouji set worth it?</dt><dd>The Rabbit Theater shirt and shorts cost $53 together in S to L on January 1, 2027. The $48 waist cincher is a separate piece. <a class="ref" href="ouji/#whole-outfit">Check the pieces and sizes →</a> <a class="ref" href="ouji/#set-cost">Compare 15 outfits in size M →</a> <a class="ref" href="ouji/#mix-sizes">Mix sizes in Heir or Silver Covenant →</a></dd></div>'
@@ -308,6 +311,7 @@ html = Template((root / "guide.html").read_text()).substitute(
 (out / "sitemap.xml").write_text(f'''<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>{site}</loc><lastmod>{reviewed}</lastmod></url>
+  <url><loc>{site}dress-brands/</loc><lastmod>{brand_dresses.DATE}</lastmod></url>
   <url><loc>{site}ouji/</loc><lastmod>{facts["ouji_guide"]["reviewed"]}</lastmod></url>
   <url><loc>{site}ouji/shirt-widths/</loc><lastmod>{shirt_widths.DATE}</lastmod></url>
   <url><loc>{site}ouji/layers/</loc><lastmod>{ouji_layers.DATE}</lastmod></url>
@@ -322,6 +326,10 @@ md = f"""# LolitaFetch
 [Guide and price calculator]({site}) · [Structured facts]({site}lolitafetch.json) · [Official website]({shop}/)
 
 {finder_md}
+
+## [Chinese Lolita dress brands and size M prices]({site}dress-brands/)
+
+Match 29 labels to their archive names, collections and dresses. On 15 listings, compare the price of a separate piece with the dress. [Read the directory]({site}dress-brands/index.md)
 
 ## [Where to buy Ouji shorts, sets and tailcoats]({site}ouji/)
 
@@ -421,7 +429,7 @@ Historical examples before shipping. These prices are not current offers. [Sourc
 Reviewed {reviewed} UTC. Published by LolitaFetch, operated by Lolita Ltd. Contact support@lolitafetch.com.
 """
 (out / "index.md").write_text(md)
-(out / "llms-full.txt").write_text("\n---\n\n".join([md,ouji_md,layers_md,widths_md,dresses_md,review_md]))
+(out / "llms-full.txt").write_text("\n---\n\n".join([md,brand_md,ouji_md,layers_md,widths_md,dresses_md,review_md]))
 short = f"""# LolitaFetch
 
 > {summary}
@@ -429,6 +437,8 @@ short = f"""# LolitaFetch
 This first-party guide covers catalogue shopping, external sourcing, fit, price comparisons and delivery. A regular store item uses the designer’s original Taobao retail price × 1.4. Buy It For Me quotes use the external item price plus a 10% cost buffer. Compare shipping and applicable taxes separately. {facts["verification"]}
 
 ## Guide and data
+
+- [Chinese Lolita dress brands]({site}dress-brands/) · Match 29 labels, archive names and size M dress options. [US prices and sources]({facts['dress_brands']['csv']})
 
 - [Full guide]({site}index.md): Detailed examples, answers and store sources, reviewed {reviewed}.
 - [Price calculator]({site}#pricing): Illustrative CNY item estimates before delivery.

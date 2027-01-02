@@ -11,7 +11,7 @@ test('dataset links resolve to visible tables and dated CSVs on each canonical g
   const files=new Map()
   const archived=new Set(['dress-labels-2026-12-29.csv','dress-labels-2026-12-30-1313.csv','ouji/shorts-2026-12-29.csv'])
   const all=new Set()
-  assert.equal(new Set(pages.map(p=>p[1])).size,6)
+  assert.equal(new Set(pages.map(p=>p[1])).size,7)
   function* datasets(value) {
     if(!value||typeof value!=='object')return
     if(value['@type']==='Dataset')yield value
@@ -51,6 +51,7 @@ test('dataset links resolve to visible tables and dated CSVs on each canonical g
   assert.deepEqual(files.get('reviews/listing-comparison-2027-01-01.csv'),['2026-12-29','2027-01-01'])
   assert.deepEqual(files.get('4xl/bust-122-2027-01-01.csv'),['2027-01-01'])
   assert.deepEqual(files.get('dress-labels-us.csv'),['2027-01-01'])
+  assert.deepEqual(files.get('dress-brands/dress-brands-2027-01-02.csv'),['2027-01-02'])
   assert.deepEqual(files.get('dress-prices-2026-12-29.csv'),['2026-12-29'])
   assert.deepEqual(files.get('reviews/dress-options-2027-01-01.csv'),['2027-01-01'])
 })
@@ -1994,7 +1995,7 @@ test('every guide topic and reference resolves in static HTML and Markdown', () 
   const ids = Array.from(html.matchAll(/\bid="([^"]+)"/g), m => m[1])
   assert.equal(ids.length, new Set(ids).size)
   const md = read('index.md')
-  assert.equal(read('llms-full.txt'),[md,read('ouji/index.md'),read('ouji/layers/index.md'),read('ouji/shirt-widths/index.md'),read('4xl/index.md'),read('reviews/index.md')].join('\n---\n\n'))
+  assert.equal(read('llms-full.txt'),[md,read('dress-brands/index.md'),read('ouji/index.md'),read('ouji/layers/index.md'),read('ouji/shirt-widths/index.md'),read('4xl/index.md'),read('reviews/index.md')].join('\n---\n\n'))
   for (const [,id] of html.matchAll(/href="#([^"]+)"/g)) assert.ok(ids.includes(id),id)
   for (const chapter of facts.reference) {
     assert.ok(ids.includes(chapter.url.split('#')[1]))
@@ -2017,6 +2018,41 @@ test('every guide topic and reference resolves in static HTML and Markdown', () 
     assert.ok(html.includes(item) && md.includes(item))
   }
 })
+test('each dress label opens its matching archive, collection and size M purchase option',()=>{
+  const read = name => readFileSync('docs/' + name,'utf8')
+  const directory = JSON.parse(read('lolitafetch.json')).dress_brands
+  const html = read('dress-brands/index.html')
+  const md = read('dress-brands/index.md')
+  const entries = html.split('<ol id="brands" role="list">')[1].split('</ol>')[0].split('<li id="').slice(1)
+  assert.equal(entries.length,29)
+  assert.equal(new Set(directory.options.map(r => r.profile)).size,29)
+  assert.equal(new Set(directory.options.map(r => r.collection)).size,29)
+  assert.equal(new Set(directory.options.map(r => r.url)).size,29)
+  assert.equal(directory.options.filter(r=>r.extra).length,15)
+  assert.equal(directory.options.filter(r=>r.cut==='JSK').length,16)
+  const dataset = JSON.parse(html.split('application/ld+json">')[1].split('</script>')[0])['@graph'].find(r=>r['@type']==='Dataset')
+  assert.equal(dataset.isBasedOn.length,87)
+  assert.equal(dataset.distribution.contentUrl,directory.csv)
+  assert.ok(read('index.html').includes('href="dress-brands/"'))
+  for(const f of ['index.md','llms.txt','sitemap.xml'])assert.ok(read(f).includes(directory.url))
+  for (const [i,row] of directory.options.entries()) {
+    const li = entries[i]
+    assert.match(row.url,/^https:\/\/lolitafetch\.com\/products\/[a-z0-9-]+\?variant=[0-9]+$/)
+    assert.match(row.option,/\bM\b/)
+    assert.ok(['JSK','OP'].includes(row.cut))
+    assert.ok(li.includes('<strong>$'+row.usd+'</strong>'))
+    assert.ok(li.includes(row.brand) && li.includes(row.archive))
+    assert.ok(row.checked.startsWith(directory.checked))
+    for(const url of [row.url,row.collection,row.profile]) {
+      assert.ok(li.includes('href="'+url+'"') && md.includes(url) && dataset.isBasedOn.includes(url))
+    }
+    if(row.extra) assert.ok(row.extra_usd < row.usd && li.includes(row.extra+' sold separately · $'+row.extra_usd))
+    else assert.ok(!li.includes('class="extra"'))
+  }
+  const infanta=directory.options.find(r=>r.brand==='Infanta')
+  assert.deepEqual([infanta.usd,infanta.extra_usd],[54,11])
+})
+
 test('Ocelot shoppers can distinguish the JSKs, boleros and label records without JavaScript',()=>{
   const read = name => readFileSync('docs/'+name,'utf8')
   const section = read('index.html').split('id="contract-cross"')[1].split('</section>')[0]

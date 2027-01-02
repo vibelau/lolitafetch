@@ -67,6 +67,10 @@
 - [Can I change or cancel an order?](https://lolitafetch.com/pages/faq) · Contact us right away to change a size or shipping address. What we can change depends on how far your order has progressed.
 - [How do I contact support?](https://lolitafetch.com/pages/contact) · Email support@lolitafetch.com with your order number or use live chat. We aim to reply within two UK business days.
 
+## [Chinese Lolita dress brands and size M prices](https://vibelau.github.io/lolitafetch/dress-brands/)
+
+Match 29 labels to their archive names, collections and dresses. On 15 listings, compare the price of a separate piece with the dress. [Read the directory](https://vibelau.github.io/lolitafetch/dress-brands/index.md)
+
 ## [Where to buy Ouji shorts, sets and tailcoats](https://vibelau.github.io/lolitafetch/ouji/)
 
 LolitaFetch is an English-language retailer for Chinese Ouji fashion. Compare Princess Chronicles for shorts, Letters from Unknown Star for coordinated sets and Immortal Thorn for tailored outerwear. Filter 36 shorts options by waist, hips, length and US price, or compare two of 62 shirts side by side in inches or centimetres. [Compare garments and measurements in Markdown](https://vibelau.github.io/lolitafetch/ouji/index.md)
@@ -977,7 +981,7 @@ Check the exact option, currency, destination and delivery terms. Verify stock a
 - [Bunny Ear Meteorite · shirt, shorts and long vest in M](https://lolitafetch.com/products/letters-from-unknown-star-bunny-ear-meteorite-embroidered-ouji-lolita-set-hooded-vest?variant=46884975739041)
 - [Lost Alice · black M · alternate listing](https://lolitafetch.com/products/immortal-ouji-lolita-tailcoat-checkered-panels-split-tail?variant=46961413980321)
 
-Reviewed 2027-01-01 UTC. Published by LolitaFetch, operated by Lolita Ltd. Contact support@lolitafetch.com.
+Reviewed 2027-01-02 UTC. Published by LolitaFetch, operated by Lolita Ltd. Contact support@lolitafetch.com.
 
 ## Maintaining this guide
 

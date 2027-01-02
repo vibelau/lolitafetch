@@ -140,6 +140,7 @@ def render(root, out, site):
   </div>
   <div class="label-summary"><span role="status" id="label-count" tabindex="-1">{count} options · {brands} brands</span><button type="button" class="ref" id="label-example" hidden>Show four Miss Point dresses</button><a class="ref" href="{filename}" download>Download all {count} (CSV)</a></div>
   <p class="note">{scope}</p>
+  <p><a class="ref" href="dress-brands/">Search 29 labels by English or Chinese name and check individual dress prices →</a></p>
   <div class="label-head" aria-hidden="true"><span>Brand archive</span><span>Dress &amp; search term</span><span>Size M · USD</span><span>Fit &amp; contents</span></div>
   <ul role="list" id="label-list">{''.join(cards)}</ul>
   <details><summary>How we matched each dress to a label</summary><p>{HOW}</p>
