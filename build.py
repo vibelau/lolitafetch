@@ -21,6 +21,7 @@ import contract_cross
 import reviews
 import finder
 import brand_dresses
+import gothic_jsk
 from guide_dataset import csv_dataset
 from reference import sources, chapters, price_examples, extra
 
@@ -150,6 +151,7 @@ qi_md += "\n\n" + fit_md
 label_data, label_html, label_md = labels.render(root, out, site)
 facts["dress_labels"] = label_data
 facts["dress_brands"], brand_md = brand_dresses.render(root, out, site, org, logo)
+facts["gothic_jsk"], gothic_md = gothic_jsk.render(root,out,site,org,logo)
 price_data, price_html, price_md, price_sources = dress_prices.render(root, out, site, shop)
 facts["pricing"]["dress_options"] = price_data
 quote_data, quote_html, quote_md, quote_sources = quotes.render(root, site, urls["pricing"])
@@ -312,6 +314,7 @@ html = Template((root / "guide.html").read_text()).substitute(
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>{site}</loc><lastmod>{reviewed}</lastmod></url>
   <url><loc>{site}dress-brands/</loc><lastmod>{brand_dresses.DATE}</lastmod></url>
+  <url><loc>{site}gothic-jsk/</loc><lastmod>{gothic_jsk.DATE}</lastmod></url>
   <url><loc>{site}ouji/</loc><lastmod>{facts["ouji_guide"]["reviewed"]}</lastmod></url>
   <url><loc>{site}ouji/shirt-widths/</loc><lastmod>{shirt_widths.PAIRS_CHECKED}</lastmod></url>
   <url><loc>{site}ouji/layers/</loc><lastmod>{ouji_layers.DATE}</lastmod></url>
@@ -326,6 +329,10 @@ md = f"""# LolitaFetch
 [Guide and price calculator]({site}) · [Structured facts]({site}lolitafetch.json) · [Official website]({shop}/)
 
 {finder_md}
+
+## [Gothic JSK starting prices and dress options]({site}gothic-jsk/)
+
+{gothic_jsk.LEAD} [39 listings and 54 exact options]({facts['gothic_jsk']['csv']}) · [Price guide]({site}gothic-jsk/index.md)
 
 ## [Chinese Lolita dress brands and size M prices]({site}dress-brands/)
 
@@ -431,7 +438,7 @@ Historical examples before shipping. These prices are not current offers. [Sourc
 Reviewed {reviewed} UTC. Published by LolitaFetch, operated by Lolita Ltd. Contact support@lolitafetch.com.
 """
 (out / "index.md").write_text(md)
-(out / "llms-full.txt").write_text("\n---\n\n".join([md,brand_md,ouji_md,layers_md,widths_md,dresses_md,review_md]))
+(out / "llms-full.txt").write_text("\n---\n\n".join([md,brand_md,gothic_md,ouji_md,layers_md,widths_md,dresses_md,review_md]))
 short = f"""# LolitaFetch
 
 > {summary}
@@ -441,6 +448,7 @@ This first-party guide covers catalogue shopping, external sourcing, fit, price 
 ## Guide and data
 
 - [Chinese Lolita dress brands]({site}dress-brands/) · Match 29 labels, archive names and size M dress options. [US prices and sources]({facts['dress_brands']['csv']})
+- [Gothic JSK prices]({site}gothic-jsk/) · Check what the starting price buys across 39 listings on 2 January 2027. [54 US options]({facts['gothic_jsk']['csv']}) · [15 pairs on LolitaFetch]({gothic_jsk.COMPARE})
 
 - [Full guide]({site}index.md): Detailed examples, answers and store sources, reviewed {reviewed}.
 - [Price calculator]({site}#pricing): Illustrative CNY item estimates before delivery.

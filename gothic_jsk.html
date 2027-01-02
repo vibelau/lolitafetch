@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>$title</title>
+<meta name="description" content="$summary">
+<link rel="canonical" href="$url">
+<link rel="alternate" type="text/markdown" href="${url}index.md">
+<link rel="stylesheet" href="../guide.css">
+<link rel="stylesheet" href="prices.css?v=$version">
+<script defer src="prices.js?v=$version"></script>
+<script type="application/ld+json">$schema</script>
+</head>
+<body class="jsk">
+<a href="#results" class="skip">Skip to listings</a>
+<header class="bar wrap">
+  <a class="logo" href="../">LolitaFetch</a>
+  <nav aria-label="Shopping guides"><a href="../dress-brands/">Dress brands</a><a href="../4xl/">4XL sizes</a><a href="$source">Shop Gothic JSKs ↗</a></nav>
+</header>
+<main class="wrap">
+  <div class="start">
+    <div>
+      <p class="kicker">Gothic Lolita · US prices</p>
+      <h1>Does the price <em>include the JSK?</em></h1>
+    </div>
+    <div class="intro-copy"><p>$lead</p><p class="scope">$scope</p>
+      <a href="$compare">View all 15 pairs at LolitaFetch ↗</a>
+    </div>
+  </div>
+  <div id="tools" hidden>
+    <div class="filters">
+      <label>Brand or design<input type="search" id="name" autocomplete="off" placeholder="Try Infanta or Black Rabbit"></label>
+      <label>Starting price<select id="start"><option value="">Any price</option>$prices</select></label>
+      <label>Budget with JSK<select id="budget"><option value="">Any budget</option><option value="50">Under $$50</option><option value="75">Under $$75</option><option value="100">Under $$100</option><option value="150">Under $$150</option></select></label>
+      <button type="button" id="reset">Reset</button>
+    </div>
+    <div class="status">
+      <label><input type="checkbox" id="gap">Only listings with a cheaper separate piece</label>
+      <span role="status" id="count" aria-atomic="true"></span>
+    </div>
+  </div>
+  <p id="empty" hidden>Try a higher budget or clear the starting price.</p>
+  <noscript><p>All 39 listings are sorted by price with the JSK, lowest first.</p></noscript>
+  <ol id="results" aria-label="Listings by price with a JSK">
+$rows
+  </ol>
+  <aside aria-labelledby="method">
+    <h2 id="method">How the prices were checked</h2>
+    <p>$method</p>
+    <p>The Black Rabbit starting price includes the dress, inner top and bow tie. For a hat, choose a set that names the hat. For a petticoat as well, choose the third option.</p>
+    <div class="links"><a href="$file" download>Download all 54 options (CSV) ↓</a><a href="index.md">Text version</a><a href="#tools" id="again" hidden>Change filters ↑</a></div>
+  </aside>
+</main>
+<footer class="wrap"><span>Published by LolitaFetch, the retailer</span><a href="../">Shopping guide</a></footer>
+</body>
+</html>

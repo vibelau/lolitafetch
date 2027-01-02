@@ -31,6 +31,7 @@
 
 ### Dress sizes and collections
 
+- [Is the Gothic JSK price for the dress or an accessory?](https://lolitafetch.com/pages/gothic-jsk-prices) · Compare 15 pairs. For Infanta Midnight Magic, $4 bought a pair of clips and $47 bought the jumper skirt. Black Rabbit’s $58 set included the dress, inner top and bow tie.
 - [Compare Lolita dress hems for a petticoat](https://lolitafetch.com/pages/lolita-dress-hem-circumference) · Compare two Gothic dresses, Ocelot Dark Bat Motion and Thorn Rose Candle Doll. Check the ruffle on With PUJI Solo Moments.
 - [Which 4XL dresses have more waist room?](https://lolitafetch.com/pages/4xl-lolita-size-guide) · Compare bust and waist measurements across 23 designs, including JSKs.
 - [Infanta Floral Canon size charts](https://lolitafetch.com/blogs/lolita-fashion-styles/infanta-floral-canon-jsk-size-chart) · Distinguish the black jacquard JSK from the older floral print.
@@ -67,6 +68,10 @@
 - [Are US import duties included?](https://lolitafetch.com/policies/shipping-policy) · Look for “Duties Included” for your shipping service at checkout. Otherwise you may have to pay import fees separately.
 - [Can I change or cancel an order?](https://lolitafetch.com/pages/faq) · Contact us right away to change a size or shipping address. What we can change depends on how far your order has progressed.
 - [How do I contact support?](https://lolitafetch.com/pages/contact) · Email support@lolitafetch.com with your order number or use live chat. We aim to reply within two UK business days.
+
+## [Gothic JSK starting prices and dress options](https://vibelau.github.io/lolitafetch/gothic-jsk/)
+
+On 15 of 39 listings, the lowest price bought a separate piece. Infanta’s Midnight Magic hair clips cost $4 and the jumper skirt (JSK) cost $47. For Lilith’s Cage, $4 bought a headdress and $68 bought the navy JSK. [39 listings and 54 exact options](https://vibelau.github.io/lolitafetch/gothic-jsk/gothic-jsk-2027-01-02.csv) · [Price guide](https://vibelau.github.io/lolitafetch/gothic-jsk/index.md)
 
 ## [Chinese Lolita dress brands and size M prices](https://vibelau.github.io/lolitafetch/dress-brands/)
 

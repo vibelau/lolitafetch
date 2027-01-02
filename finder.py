@@ -80,6 +80,9 @@ TOPICS = [
          "Compare Lost Alice, Immortal Murky Portrait and Sea of Hope. Two black coats have a 92 cm chest but differ in length by 28 cm. Check which one includes detachable capes."),
     ]),
     ("Dress sizes and collections", [
+        ("/pages/gothic-jsk-prices",
+         "Is the Gothic JSK price for the dress or an accessory?",
+         "Compare 15 pairs. For Infanta Midnight Magic, $4 bought a pair of clips and $47 bought the jumper skirt. Black Rabbit’s $58 set included the dress, inner top and bow tie."),
         ("/pages/lolita-dress-hem-circumference",
          "Compare Lolita dress hems for a petticoat",
          "Compare two Gothic dresses, Ocelot Dark Bat Motion and Thorn Rose Candle Doll. Check the ruffle on With PUJI Solo Moments."),

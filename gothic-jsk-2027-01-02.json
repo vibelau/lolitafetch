@@ -1,0 +1,716 @@
+[
+  {
+    "index": 0,
+    "brand": "LolitaFetch",
+    "design": "Purple Butterfly",
+    "product": "8651018010785",
+    "photo": "https://lolitafetch.com/cdn/shop/files/O1CN01z8rrTW1lXHLp3cuRB__4197894828.webp?v=1785828674&width=240",
+    "card": 62,
+    "dress": {
+      "variant": "46813081075873",
+      "usd": 62,
+      "item": "Purple JSK, detachable sleeves and headwear",
+      "size": "S",
+      "url": "https://lolitafetch.com/products/creamy-purple-purple-gothic-jsk-dress-butterfly-motifs?variant=46813081075873"
+    },
+    "extra": null
+  },
+  {
+    "index": 1,
+    "brand": "Your Princess",
+    "design": "Star Swan Dream",
+    "product": "8686600061089",
+    "photo": "https://lolitafetch.com/cdn/shop/files/O1CN01qYL4RM1jmH0TkQ9Mu__290794590.webp?v=1786738176&width=240",
+    "card": 69,
+    "dress": {
+      "variant": "46884996087969",
+      "usd": 69,
+      "item": "JSK, headdress, arm ribbons and choker",
+      "size": "S",
+      "url": "https://lolitafetch.com/products/your-princess-star-swan-dream-black-gothic-lolita-jsk-dress-swan-embroidery?variant=46884996087969"
+    },
+    "extra": null
+  },
+  {
+    "index": 2,
+    "brand": "Ocelot",
+    "design": "Dark Bat Motion",
+    "product": "8686615888033",
+    "photo": "https://lolitafetch.com/cdn/shop/files/O1CN01MJpYbr26RsK9dD49E__1673487659_9e8580a6-f8bb-4451-b922-4d69a20bf408.png?v=1786738576&width=240",
+    "card": 78,
+    "dress": {
+      "variant": "46885057396897",
+      "usd": 78,
+      "item": "Black and red JSK only",
+      "size": "S",
+      "url": "https://lolitafetch.com/products/ocelot-dark-bat-motion-gothic-lolita-jsk-black-red-goth-jumper-dress?variant=46885057396897"
+    },
+    "extra": null
+  },
+  {
+    "index": 3,
+    "brand": "Letters from Unknown Star",
+    "design": "Blood Feast",
+    "product": "8686618280097",
+    "photo": "https://lolitafetch.com/cdn/shop/files/letters-from-unknown-star-blood-feast-gothic-lolita-blouse-and-jsk-set-photo-06-38597163647137.webp?v=1793598181&width=240",
+    "card": 75,
+    "dress": {
+      "variant": "46885069357217",
+      "usd": 75,
+      "item": "Top and JSK",
+      "size": "M",
+      "url": "https://lolitafetch.com/products/letters-from-unknown-star-blood-feast-gothic-lolita-jsk-suit-daily-goth-dress?variant=46885069357217"
+    },
+    "extra": null
+  },
+  {
+    "index": 4,
+    "brand": "Ocelot",
+    "design": "Contract Cross · Short",
+    "product": "8686630011041",
+    "photo": "https://lolitafetch.com/cdn/shop/files/c4ca4238a0b923820dcc509a6f75849b_83f83c31-8327-461a-8d70-6712f44e8a82.png?v=1786738946&width=240",
+    "card": 76,
+    "dress": {
+      "variant": "46885118017697",
+      "usd": 76,
+      "item": "Black short JSK",
+      "size": "S",
+      "url": "https://lolitafetch.com/products/ocelot-contract-cross-gothic-sweet-lolita-short-dress?variant=46885118017697"
+    },
+    "extra": null
+  },
+  {
+    "index": 5,
+    "brand": "LolitaFetch",
+    "design": "Black Rabbit",
+    "product": "8688794599585",
+    "photo": "https://lolitafetch.com/cdn/shop/files/O1CN01ibCm0R1lXHLLxPOcg__4197894828.webp?v=1786934074&width=240",
+    "card": 58,
+    "dress": {
+      "variant": "46891317166241",
+      "usd": 58,
+      "item": "JSK, inner top and bow tie",
+      "size": "S",
+      "url": "https://lolitafetch.com/products/creamy-black-black-gothic-lolita-jsk-optional-rabbit-ear-hat?variant=46891317166241"
+    },
+    "extra": null
+  },
+  {
+    "index": 6,
+    "brand": "LolitaFetch",
+    "design": "Red Plaid Gothic",
+    "product": "8688814227617",
+    "photo": "https://lolitafetch.com/cdn/shop/files/O1CN01TccvKf1lXHMOjxiSm__4197894828.webp?v=1786937561&width=240",
+    "card": 42,
+    "dress": {
+      "variant": "46891427070113",
+      "usd": 42,
+      "item": "Plaid JSK and black cardigan",
+      "size": "S",
+      "url": "https://lolitafetch.com/products/creamy-red-plaid-gothic-jsk-dress-cardigan-set-lace-ruffles?variant=46891427070113"
+    },
+    "extra": null
+  },
+  {
+    "index": 7,
+    "brand": "LolitaFetch",
+    "design": "Gothic Rose",
+    "product": "8689037639841",
+    "photo": "https://lolitafetch.com/cdn/shop/files/O1CN01iQUaRe1lXHMO8kv0M__4197894828.webp?v=1786951202&width=240",
+    "card": 49,
+    "dress": {
+      "variant": "46892015222945",
+      "usd": 49,
+      "item": "Red JSK, bow and train",
+      "size": "S",
+      "url": "https://lolitafetch.com/products/creamy-gothic-rose-red-jsk-a-bow-large-train?variant=46892015222945"
+    },
+    "extra": null
+  },
+  {
+    "index": 8,
+    "brand": "LolitaFetch",
+    "design": "Brown Rabbit",
+    "product": "8689110352033",
+    "photo": "https://lolitafetch.com/cdn/shop/files/O1CN01LzQ2Y21lXHLXizfSO__4197894828.webp?v=1786960047&width=240",
+    "card": 56,
+    "dress": {
+      "variant": "46892388057249",
+      "usd": 56,
+      "item": "JSK, inner top, bow tie and hat",
+      "size": "S",
+      "url": "https://lolitafetch.com/products/creamy-brown-gothic-lolita-jsk-set-a-rabbit-ear-hat-bow-tie?variant=46892388057249"
+    },
+    "extra": null
+  },
+  {
+    "index": 9,
+    "brand": "LolitaFetch",
+    "design": "Dark Gothic Stripe",
+    "product": "8694135095457",
+    "photo": "https://lolitafetch.com/cdn/shop/files/O1CN01cvtt2b1lXHLGJqaei_crop_0_482_1440_1920___4197894828.webp?v=1787207212&width=240",
+    "card": 45,
+    "dress": {
+      "variant": "46905211977889",
+      "usd": 45,
+      "item": "Pinafore dress and inner top",
+      "size": "S",
+      "url": "https://lolitafetch.com/products/creamy-dark-gothic-stripe-jsk-set-striped-puff-sleeves?variant=46905211977889"
+    },
+    "extra": null
+  },
+  {
+    "index": 10,
+    "brand": "LolitaFetch",
+    "design": "Black & Blue Gothic",
+    "product": "8694219178145",
+    "photo": "https://lolitafetch.com/cdn/shop/files/O1CN01PwdnDd1lXH8Hc1fXd__4197894828.webp?v=1787207492&width=240",
+    "card": 49,
+    "dress": {
+      "variant": "46905302450337",
+      "usd": 49,
+      "item": "Blue rose JSK set without petticoat",
+      "size": "S",
+      "url": "https://lolitafetch.com/products/creamy-black-blue-gothic-jsk-dress-blue-roses-tiered-ruffles?variant=46905302450337"
+    },
+    "extra": null
+  },
+  {
+    "index": 11,
+    "brand": "Hanguliang",
+    "design": "Thornfeather Reliquary",
+    "product": "8776474198177",
+    "photo": "https://lolitafetch.com/cdn/shop/files/hanguliang-thornfeather-reliquary-jsk-dress-05.webp?v=1790970215&width=240",
+    "card": 49,
+    "dress": {
+      "variant": "47991620731041",
+      "usd": 49,
+      "item": "Black JSK",
+      "size": "S",
+      "url": "https://lolitafetch.com/products/hanguliang-thornfeather-reliquary-gothic-lolita-jsk-dress?variant=47991620731041"
+    },
+    "extra": null
+  },
+  {
+    "index": 12,
+    "brand": "188 Moon Boat",
+    "design": "Apple Supreme",
+    "product": "8787124781217",
+    "photo": "https://lolitafetch.com/cdn/shop/files/8787124781217-188-moon-boat-apple-supreme-gothic-lolita-jsk-dress-04.webp?v=1791395887&width=240",
+    "card": 52,
+    "dress": {
+      "variant": "48029936418977",
+      "usd": 52,
+      "item": "Black JSK only",
+      "size": "S",
+      "url": "https://lolitafetch.com/products/188-moon-boat-apple-supreme-gothic-jsk?variant=48029936418977"
+    },
+    "extra": null
+  },
+  {
+    "index": 13,
+    "brand": "1st Anniversary",
+    "design": "Mourning Alice",
+    "product": "8787289178273",
+    "photo": "https://lolitafetch.com/cdn/shop/files/5b3f61d5-be05-4faa-9122-c6f3506a66b8.jpg.a.jpg?v=1791400649&width=240",
+    "card": 26,
+    "dress": {
+      "variant": "48030359290017",
+      "usd": 26,
+      "item": "Smoky blue JSK",
+      "size": "S",
+      "url": "https://lolitafetch.com/products/1st-anniversary-mourning-alice-gothic-blue-jsk-dress?variant=48030359290017"
+    },
+    "extra": null
+  },
+  {
+    "index": 14,
+    "brand": "Ocelot",
+    "design": "Contract Cross · Single Dress",
+    "product": "8467788136609",
+    "photo": "https://lolitafetch.com/cdn/shop/files/O1CN01w62lhJ26RsJzw0Qbi__1673487659.webp?v=1774515742&width=240",
+    "card": 150,
+    "dress": {
+      "variant": "45854232412321",
+      "usd": 150,
+      "item": "Black JSK",
+      "size": "S",
+      "url": "https://lolitafetch.com/products/leopard-cat-contract-cross-gothic-sweet-2?variant=45854232412321"
+    },
+    "extra": null
+  },
+  {
+    "index": 15,
+    "brand": "Ocelot",
+    "design": "Hidden Fragrance",
+    "product": "8467789512865",
+    "photo": "https://lolitafetch.com/cdn/shop/files/O1CN01MJpYbr26RsK9dD49E__1673487659_c5d73f13-ddab-41e9-a649-490c477b8c5a.png?v=1774515788&width=240",
+    "card": 154,
+    "dress": {
+      "variant": "45854246109345",
+      "usd": 154,
+      "item": "Black and red JSK",
+      "size": "S",
+      "url": "https://lolitafetch.com/products/leopard-cat-hidden-fragrance-gothic-16?variant=45854246109345"
+    },
+    "extra": null
+  },
+  {
+    "index": 16,
+    "brand": "Baozi Pig",
+    "design": "Witch’s Shop",
+    "product": "8697714344097",
+    "photo": "https://lolitafetch.com/cdn/shop/files/O1CN01pzupNV1X3avBsDlDG__3568682868.webp?v=1787423871&width=240",
+    "card": 68,
+    "dress": {
+      "variant": "46916045209761",
+      "usd": 68,
+      "item": "JSK",
+      "size": "XL",
+      "url": "https://lolitafetch.com/products/baozi-pig-witchs-gothic-op-dress-corset-bodice-striped-skirt?variant=46916045209761"
+    },
+    "extra": null
+  },
+  {
+    "index": 17,
+    "brand": "Cat Fairy",
+    "design": "Moonlit Butterfly Dance",
+    "product": "8689094983841",
+    "photo": "https://lolitafetch.com/cdn/shop/files/O1CN01mBEdOn2Gd0NorWb0p__249389037.webp?v=1786959211&width=240",
+    "card": 172,
+    "dress": {
+      "variant": "46892349391009",
+      "usd": 172,
+      "item": "Black and purple JSK",
+      "size": "S",
+      "url": "https://lolitafetch.com/products/cat-black-purple-gothic-lolita-jumper-skirt-butterfly-motifs?variant=46892349391009"
+    },
+    "extra": null
+  },
+  {
+    "index": 18,
+    "brand": "LolitaFetch",
+    "design": "Black and Red Gothic",
+    "product": "8689054154913",
+    "photo": "https://lolitafetch.com/cdn/shop/files/O1CN01y12YJs1lXH3WTuNK4__4197894828.webp?v=1786953298&width=240",
+    "card": 49,
+    "dress": {
+      "variant": "46892104024225",
+      "usd": 49,
+      "item": "Black and red JSK",
+      "size": "S",
+      "url": "https://lolitafetch.com/products/creamy-black-red-gothic-jsk-rose-details?variant=46892104024225"
+    },
+    "extra": null
+  },
+  {
+    "index": 19,
+    "brand": "LolitaFetch",
+    "design": "Blue-Black Rose",
+    "product": "8651271635105",
+    "photo": "https://lolitafetch.com/cdn/shop/files/O1CN01zIUMi51lXH3lFJMvg__4197894828.jpg_09a5d3ed-ff5d-4f48-b625-fcc064d17b48.webp?v=1785836400&width=240",
+    "card": 51,
+    "dress": {
+      "variant": "46813497786529",
+      "usd": 51,
+      "item": "Blue and black JSK",
+      "size": "S",
+      "url": "https://lolitafetch.com/products/creamy-blue-black-rose-jsk-dress-layered-ruffles?variant=46813497786529"
+    },
+    "extra": null
+  },
+  {
+    "index": 20,
+    "brand": "LolitaFetch",
+    "design": "Black Cape",
+    "product": "8649300705441",
+    "photo": "https://lolitafetch.com/cdn/shop/files/O1CN01sAHoZB1lXHLEJHP37__4197894828.jpg_9b8714de-1e86-4344-9694-64c5688c200f.webp?v=1785779809&width=240",
+    "card": 62,
+    "dress": {
+      "variant": "46809933217953",
+      "usd": 62,
+      "item": "JSK, cloak, train, sleeves, flower bag and headwear",
+      "size": "S",
+      "url": "https://lolitafetch.com/products/creamy-black-cape-black-white-jsk-dress-full-set-cape-train?variant=46809933217953"
+    },
+    "extra": null
+  },
+  {
+    "index": 21,
+    "brand": "1st Anniversary",
+    "design": "Nightingale and Rose",
+    "product": "8787289112737",
+    "photo": "https://lolitafetch.com/cdn/shop/files/8b9d3f3d-ab9d-4f7a-88ba-82973af1dd17.jpg?v=1791400644&width=240",
+    "card": 26,
+    "dress": {
+      "variant": "48030357487777",
+      "usd": 26,
+      "item": "Sleeveless JSK",
+      "size": "M",
+      "url": "https://lolitafetch.com/products/1st-anniversary-nightingale-rose-gothic-jsk-dress?variant=48030357487777"
+    },
+    "extra": null
+  },
+  {
+    "index": 22,
+    "brand": "1st Anniversary",
+    "design": "Light Aria and Night Whisper",
+    "product": "8787289047201",
+    "photo": "https://lolitafetch.com/cdn/shop/files/95877d52-8023-49f6-ae9f-04dada45e251.jpg.a.jpg?v=1791400641&width=240",
+    "card": 26,
+    "dress": {
+      "variant": "48030356930721",
+      "usd": 26,
+      "item": "2033 Black JSK",
+      "size": "S",
+      "url": "https://lolitafetch.com/products/1st-anniversary-light-aria-night-whisper-gothic-print-jsk?variant=48030356930721"
+    },
+    "extra": null
+  },
+  {
+    "index": 23,
+    "brand": "LolitaFetch",
+    "design": "Crimson Ruffle",
+    "product": "8688982098081",
+    "photo": "https://lolitafetch.com/cdn/shop/files/O1CN010gs9aT1lXH9bVC54V__4197894828.webp?v=1786945085&width=240",
+    "card": 49,
+    "dress": {
+      "variant": "46891802591393",
+      "usd": 49,
+      "item": "Black and red JSK with a back bow",
+      "size": "S",
+      "url": "https://lolitafetch.com/products/creamy-crimson-black-red-jsk-layered-ruffles-a-back-bow?variant=46891802591393"
+    },
+    "extra": null
+  },
+  {
+    "index": 24,
+    "brand": "Huajianyue",
+    "design": "Xiaoling Butterfly",
+    "product": "8776626307233",
+    "photo": "https://lolitafetch.com/cdn/shop/files/O1CN01FqEzv924SDfrYofv7__525497389.webp?v=1790971427&width=240",
+    "card": 34,
+    "dress": {
+      "variant": "47993589661857",
+      "usd": 103,
+      "item": "JSK",
+      "size": "M",
+      "url": "https://lolitafetch.com/products/huajiany-dark-purple-gothic-jsk-set-cloud-shoulder-cape-arm?variant=47993589661857"
+    },
+    "extra": {
+      "variant": "47993589924001",
+      "usd": 34,
+      "item": "Arm sleeves",
+      "size": "M",
+      "url": "https://lolitafetch.com/products/huajiany-dark-purple-gothic-jsk-set-cloud-shoulder-cape-arm?variant=47993589924001"
+    }
+  },
+  {
+    "index": 25,
+    "brand": "MaTuTu",
+    "design": "Violin Variations",
+    "product": "8712588165281",
+    "photo": "https://lolitafetch.com/cdn/shop/files/O1CN01VCkYLH21Fu93zKpif__359566956.webp?v=1788348765&width=240",
+    "card": 21,
+    "dress": {
+      "variant": "46961338056865",
+      "usd": 39,
+      "item": "Bust-supporting JSK",
+      "size": "M",
+      "url": "https://lolitafetch.com/products/matutu-bust-supporting-dress-set-golden-violin-embroidery-de?variant=46961338056865"
+    },
+    "extra": {
+      "variant": "46961338319009",
+      "usd": 21,
+      "item": "Bolero",
+      "size": "M",
+      "url": "https://lolitafetch.com/products/matutu-bust-supporting-dress-set-golden-violin-embroidery-de?variant=46961338319009"
+    }
+  },
+  {
+    "index": 26,
+    "brand": "Blue Bird of Happiness",
+    "design": "Mystic Crow",
+    "product": "8712579481761",
+    "photo": "https://lolitafetch.com/cdn/shop/files/c6e1195911e73dd63e77de3c53d2f8f5.jpg?v=1788375143&width=240",
+    "card": 7,
+    "dress": {
+      "variant": "46961166581921",
+      "usd": 32,
+      "item": "JSK with waist tie",
+      "size": "S",
+      "url": "https://lolitafetch.com/products/blue-bird-of-gothic-lolita-jsk-dress-crow-rose-cross-prints?variant=46961166581921"
+    },
+    "extra": {
+      "variant": "46961166483617",
+      "usd": 7,
+      "item": "Pair of hair clips",
+      "size": "One size",
+      "url": "https://lolitafetch.com/products/blue-bird-of-gothic-lolita-jsk-dress-crow-rose-cross-prints?variant=46961166483617"
+    }
+  },
+  {
+    "index": 27,
+    "brand": "Caged Bird Hotel",
+    "design": "Heretic Nun",
+    "product": "8704999030945",
+    "photo": "https://lolitafetch.com/cdn/shop/files/O1CN012C2hnt1aJZflAHErZ__94083309.webp?v=1787822156&width=240",
+    "card": 60,
+    "dress": {
+      "variant": "46933011824801",
+      "usd": 101,
+      "item": "Long JSK · Blood version",
+      "size": "M",
+      "url": "https://lolitafetch.com/products/caged-bird-hotel-heretic-nun-gothic-jsk-set-with-cross-hardware?variant=46933011824801"
+    },
+    "extra": {
+      "variant": "46933011595425",
+      "usd": 60,
+      "item": "Shirt only",
+      "size": "M",
+      "url": "https://lolitafetch.com/products/caged-bird-hotel-heretic-nun-gothic-jsk-set-with-cross-hardware?variant=46933011595425"
+    }
+  },
+  {
+    "index": 28,
+    "brand": "Your Princess",
+    "design": "Dawn Witch",
+    "product": "8686607073441",
+    "photo": "https://lolitafetch.com/cdn/shop/files/O1CN014KnmyD1jmGvYJfWab__290794590.webp?v=1786738354&width=240",
+    "card": 27,
+    "dress": {
+      "variant": "46885024104609",
+      "usd": 59,
+      "item": "JSK",
+      "size": "M",
+      "url": "https://lolitafetch.com/products/your-princess-dawn-witch-black-gothic-lolita-jsk-dress-white-blouse?variant=46885024104609"
+    },
+    "extra": {
+      "variant": "46885024202913",
+      "usd": 27,
+      "item": "Hat",
+      "size": "M",
+      "url": "https://lolitafetch.com/products/your-princess-dawn-witch-black-gothic-lolita-jsk-dress-white-blouse?variant=46885024202913"
+    }
+  },
+  {
+    "index": 29,
+    "brand": "Infanta",
+    "design": "Midnight Magic",
+    "product": "8624627712161",
+    "photo": "https://lolitafetch.com/cdn/shop/files/O1CN01Znw48S1WerH69UDSg__11942814.webp?v=1792554952&width=240",
+    "card": 4,
+    "dress": {
+      "variant": "46761454502049",
+      "usd": 47,
+      "item": "Black and red JSK",
+      "size": "M",
+      "url": "https://lolitafetch.com/products/infanta-midnight-magic-gothic-lolita-jsk-dress?variant=46761454502049"
+    },
+    "extra": {
+      "variant": "48166024085665",
+      "usd": 4,
+      "item": "Two black and red clips",
+      "size": "One size",
+      "url": "https://lolitafetch.com/products/infanta-midnight-magic-gothic-lolita-jsk-dress?variant=48166024085665"
+    }
+  },
+  {
+    "index": 30,
+    "brand": "Infanta",
+    "design": "Heaven's Breath",
+    "product": "8624624435361",
+    "photo": "https://lolitafetch.com/cdn/shop/files/O1CN01EWGghT1WerK1wZiRf__11942814.webp?v=1792554909&width=240",
+    "card": 11,
+    "dress": {
+      "variant": "48166021890209",
+      "usd": 60,
+      "item": "Black JSK",
+      "size": "M",
+      "url": "https://lolitafetch.com/products/infanta-breath-of-heaven-gothic-lace-lolita-jumper-dress?variant=48166021890209"
+    },
+    "extra": {
+      "variant": "46761432481953",
+      "usd": 11,
+      "item": "Green headdress",
+      "size": "One size",
+      "url": "https://lolitafetch.com/products/infanta-breath-of-heaven-gothic-lace-lolita-jumper-dress?variant=46761432481953"
+    }
+  },
+  {
+    "index": 31,
+    "brand": "Sugar Girl",
+    "design": "Rose Princess",
+    "product": "8624600318113",
+    "photo": "https://lolitafetch.com/cdn/shop/files/7ec3f7feb6cd6ab715f35a89f761d627_28676eba-c1e4-4498-a12b-7b844ef073ab.jpg?v=1786237684&width=240",
+    "card": 11,
+    "dress": {
+      "variant": "46761252159649",
+      "usd": 38,
+      "item": "Black and pink JSK",
+      "size": "M",
+      "url": "https://lolitafetch.com/products/halloween-gothic-lolita-jsk-sheer-rose-dress?variant=46761252159649"
+    },
+    "extra": {
+      "variant": "46761252749473",
+      "usd": 11,
+      "item": "Black and pink back bow",
+      "size": "One size",
+      "url": "https://lolitafetch.com/products/halloween-gothic-lolita-jsk-sheer-rose-dress?variant=46761252749473"
+    }
+  },
+  {
+    "index": 32,
+    "brand": "Sugar Girl",
+    "design": "Silent Night Church",
+    "product": "8624598712481",
+    "photo": "https://lolitafetch.com/cdn/shop/files/O1CN018imEAK1f6M4fKYFNX__2661253957_c0fa1bfb-9078-4267-8455-c25dc817df99.webp?v=1786237583&width=240",
+    "card": 13,
+    "dress": {
+      "variant": "46761232302241",
+      "usd": 30,
+      "item": "Black JSK",
+      "size": "M",
+      "url": "https://lolitafetch.com/products/gothic-lolita-jsk-dress-bolero?variant=46761232302241"
+    },
+    "extra": {
+      "variant": "46761232400545",
+      "usd": 13,
+      "item": "Black bolero",
+      "size": "One size",
+      "url": "https://lolitafetch.com/products/gothic-lolita-jsk-dress-bolero?variant=46761232400545"
+    }
+  },
+  {
+    "index": 33,
+    "brand": "Infanta",
+    "design": "Lilith's Cage",
+    "product": "8624598155425",
+    "photo": "https://lolitafetch.com/cdn/shop/files/O1CN012XbQrJ1Wercx9fAew__11942814_d9d4f1a2-54b5-4879-8d6a-8b0499066d29.webp?v=1792555039&width=240",
+    "card": 4,
+    "dress": {
+      "variant": "46761225355425",
+      "usd": 68,
+      "item": "Navy JSK",
+      "size": "M",
+      "url": "https://lolitafetch.com/products/gothic-lolita-jsk-dress-blouse?variant=46761225355425"
+    },
+    "extra": {
+      "variant": "46761225781409",
+      "usd": 4,
+      "item": "Apricot lace headdress",
+      "size": "One size",
+      "url": "https://lolitafetch.com/products/gothic-lolita-jsk-dress-blouse?variant=46761225781409"
+    }
+  },
+  {
+    "index": 34,
+    "brand": "With PUJI",
+    "design": "Dead Leaf Butterfly",
+    "product": "8624594911393",
+    "photo": "https://lolitafetch.com/cdn/shop/files/O1CN01mCFOvw2CZ6WHEx7ej__2528448487_d6bc040c-b6c4-42b1-af74-85b28f35f422.webp?v=1790639865&width=240",
+    "card": 10,
+    "dress": {
+      "variant": "47951615557793",
+      "usd": 54,
+      "item": "Two-section JSK",
+      "size": "M",
+      "url": "https://lolitafetch.com/products/gothic-lolita-jsk-op-dress-set-butterfly-print?variant=47951615557793"
+    },
+    "extra": {
+      "variant": "47951615656097",
+      "usd": 10,
+      "item": "Butterfly necklace",
+      "size": "One size",
+      "url": "https://lolitafetch.com/products/gothic-lolita-jsk-op-dress-set-butterfly-print?variant=47951615656097"
+    }
+  },
+  {
+    "index": 35,
+    "brand": "Infanta",
+    "design": "Floral Canon",
+    "product": "8624585506977",
+    "photo": "https://lolitafetch.com/cdn/shop/files/O1CN01KEKP0p1Werf7eDmj9__11942814.webp?v=1792554994&width=240",
+    "card": 32,
+    "dress": {
+      "variant": "48165970084001",
+      "usd": 56,
+      "item": "Black JSK",
+      "size": "M",
+      "url": "https://lolitafetch.com/products/gothic-lolita-black-jsk-dress-jacquard-pattern?variant=48165970084001"
+    },
+    "extra": {
+      "variant": "46761117647009",
+      "usd": 32,
+      "item": "Black cold-shoulder blouse",
+      "size": "M",
+      "url": "https://lolitafetch.com/products/gothic-lolita-black-jsk-dress-jacquard-pattern?variant=46761117647009"
+    }
+  },
+  {
+    "index": 36,
+    "brand": "Hanguliang",
+    "design": "Cross Medal",
+    "product": "8464011100321",
+    "photo": "https://lolitafetch.com/cdn/shop/files/hanguliang-cross-medal-jsk-dress-03.webp?v=1790970350&width=240",
+    "card": 24,
+    "dress": {
+      "variant": "45843516653729",
+      "usd": 80,
+      "item": "Black JSK",
+      "size": "M",
+      "url": "https://lolitafetch.com/products/lady-han-cross-medal-gothic-gothic-jsk-dress?variant=45843516653729"
+    },
+    "extra": {
+      "variant": "45843516850337",
+      "usd": 24,
+      "item": "45 cm petticoat",
+      "size": "M",
+      "url": "https://lolitafetch.com/products/lady-han-cross-medal-gothic-gothic-jsk-dress?variant=45843516850337"
+    }
+  },
+  {
+    "index": 37,
+    "brand": "Star Trail Palace",
+    "design": "Tale of the Crow Goddess",
+    "product": "8787124060321",
+    "photo": "https://lolitafetch.com/cdn/shop/files/8787124060321-star-trail-palace-tale-of-the-crow-goddess-gothic-op-jsk-01.webp?v=1791395930&width=240",
+    "card": 44,
+    "dress": {
+      "variant": "48029929373857",
+      "usd": 91,
+      "item": "JSK",
+      "size": "M",
+      "url": "https://lolitafetch.com/products/star-trail-palace-crow-goddess-gothic-dress?variant=48029929373857"
+    },
+    "extra": {
+      "variant": "48029929472161",
+      "usd": 44,
+      "item": "Short-sleeve blouse",
+      "size": "M",
+      "url": "https://lolitafetch.com/products/star-trail-palace-crow-goddess-gothic-dress?variant=48029929472161"
+    }
+  },
+  {
+    "index": 38,
+    "brand": "Smoothy",
+    "design": "Caliburn",
+    "product": "8787124551841",
+    "photo": "https://lolitafetch.com/cdn/shop/files/8787124551841-smoothy-caliburn-gothic-lolita-jsk-blouse-full-sets-05.webp?v=1791395902&width=240",
+    "card": 72,
+    "dress": {
+      "variant": "48029933371553",
+      "usd": 141,
+      "item": "White JSK and waist cincher",
+      "size": "M",
+      "url": "https://lolitafetch.com/products/smoothy-caliburn-gothic-lolita-set?variant=48029933371553"
+    },
+    "extra": {
+      "variant": "48029934289057",
+      "usd": 72,
+      "item": "White blouse set",
+      "size": "M",
+      "url": "https://lolitafetch.com/products/smoothy-caliburn-gothic-lolita-set?variant=48029934289057"
+    }
+  }
+]

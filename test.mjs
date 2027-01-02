@@ -11,7 +11,7 @@ test('dataset links resolve to visible tables and dated CSVs on each canonical g
   const files=new Map()
   const archived=new Set(['dress-labels-2026-12-29.csv','dress-labels-2026-12-30-1313.csv','ouji/shorts-2026-12-29.csv'])
   const all=new Set()
-  assert.equal(new Set(pages.map(p=>p[1])).size,7)
+  assert.equal(new Set(pages.map(p=>p[1])).size,8)
   function* datasets(value) {
     if(!value||typeof value!=='object')return
     if(value['@type']==='Dataset')yield value
@@ -52,6 +52,7 @@ test('dataset links resolve to visible tables and dated CSVs on each canonical g
   assert.deepEqual(files.get('4xl/bust-122-2027-01-01.csv'),['2027-01-01'])
   assert.deepEqual(files.get('dress-labels-us.csv'),['2027-01-01'])
   assert.deepEqual(files.get('dress-brands/dress-brands-2027-01-02.csv'),['2027-01-02'])
+  assert.deepEqual(files.get('gothic-jsk/gothic-jsk-2027-01-02.csv'),['2027-01-02'])
   assert.deepEqual(files.get('dress-prices-2026-12-29.csv'),['2026-12-29'])
   assert.deepEqual(files.get('reviews/dress-options-2027-01-01.csv'),['2027-01-01'])
 })
@@ -1209,6 +1210,42 @@ test('shorts filters handle exact waists, ranges, cuts, length and price inclusi
   }
 })
 
+import jskMatch from './docs/gothic-jsk/prices.js'
+test('Gothic JSK shopper budget applies to the dress, starting price applies to the listing',()=>{
+  const read=f=>readFileSync('docs/'+f,'utf8')
+  const data=JSON.parse(read('lolitafetch.json')).gothic_jsk
+  const rows=data.listings.map(r=>({...r,key:jskMatch.normalizeJskName(r.brand+' '+r.design),price:r.dress.usd}))
+  const select=filter=>rows.filter(row=>jskMatch.matchesJsk(row,filter))
+  assert.equal(rows.length,39)
+  assert.equal(new Set(rows.map(r=>r.product)).size,39)
+  assert.equal(select({gap:true}).length,15)
+  assert.equal(select({budget:'50'}).length,15)
+  assert.equal(select({budget:'50',gap:true}).length,5)
+  assert.equal(select({budget:'26'}).length,0)
+  assert.deepEqual(select({start:'4'}).map(r=>r.price),[47,68])
+  assert.deepEqual(select({start:'4',budget:'50'}).map(r=>r.design),['Midnight Magic'])
+  assert.deepEqual(select({name:'LiLiths'}).map(r=>r.price),[68])
+  assert.deepEqual(select({name:'Rabbit Black'}).map(r=>r.price),[58])
+  assert.equal(select({name:'Ｉｎｆａｎｔａ'}).length,4)
+  assert.equal(select({name:'???'}).length,0)
+  assert.equal(data.current_offer,false)
+  const html=read('gothic-jsk/index.html'),md=read('gothic-jsk/index.md')
+  const ids=new Set()
+  for(const r of rows){
+    assert.equal(r.card,(r.extra||r.dress).usd)
+    if(r.extra)assert.ok(r.extra.usd<r.price)
+    assert.ok(html.includes('id="listing-'+r.product+'"'))
+    for(const t of [r.dress,r.extra].filter(Boolean)){
+      assert.equal(new URL(t.url).search,'?variant='+t.variant)
+      assert.ok(html.includes('href="'+t.url+'"') && md.includes(']('+t.url+')'))
+      ids.add(t.variant)
+    }
+  }
+  assert.equal(ids.size,54)
+  assert.ok(read('index.html').includes('href="gothic-jsk/"'))
+  for(const f of ['llms-full.txt','llms.txt','index.md','sitemap.xml'])assert.ok(read(f).includes(data.url),f)
+})
+
 test('starting prices stay separate from dresses in all 13 paired US listings',()=>{
   const read = name=>readFileSync('docs/'+name,'utf8')
   const {pricing:{dress_options: data}}=JSON.parse(read('lolitafetch.json'))
@@ -2024,7 +2061,7 @@ test('every guide topic and reference resolves in static HTML and Markdown', () 
   const ids = Array.from(html.matchAll(/\bid="([^"]+)"/g), m => m[1])
   assert.equal(ids.length, new Set(ids).size)
   const md = read('index.md')
-  assert.equal(read('llms-full.txt'),[md,read('dress-brands/index.md'),read('ouji/index.md'),read('ouji/layers/index.md'),read('ouji/shirt-widths/index.md'),read('4xl/index.md'),read('reviews/index.md')].join('\n---\n\n'))
+  assert.equal(read('llms-full.txt'),[md,read('dress-brands/index.md'),read('gothic-jsk/index.md'),read('ouji/index.md'),read('ouji/layers/index.md'),read('ouji/shirt-widths/index.md'),read('4xl/index.md'),read('reviews/index.md')].join('\n---\n\n'))
   for (const [,id] of html.matchAll(/href="#([^"]+)"/g)) assert.ok(ids.includes(id),id)
   for (const chapter of facts.reference) {
     assert.ok(ids.includes(chapter.url.split('#')[1]))

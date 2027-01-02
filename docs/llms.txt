@@ -7,6 +7,7 @@ This first-party guide covers catalogue shopping, external sourcing, fit, price 
 ## Guide and data
 
 - [Chinese Lolita dress brands](https://vibelau.github.io/lolitafetch/dress-brands/) · Match 29 labels, archive names and size M dress options. [US prices and sources](https://vibelau.github.io/lolitafetch/dress-brands/dress-brands-2027-01-02.csv)
+- [Gothic JSK prices](https://vibelau.github.io/lolitafetch/gothic-jsk/) · Check what the starting price buys across 39 listings on 2 January 2027. [54 US options](https://vibelau.github.io/lolitafetch/gothic-jsk/gothic-jsk-2027-01-02.csv) · [15 pairs on LolitaFetch](https://lolitafetch.com/pages/gothic-jsk-prices)
 
 - [Full guide](https://vibelau.github.io/lolitafetch/index.md): Detailed examples, answers and store sources, reviewed 2027-01-02.
 - [Price calculator](https://vibelau.github.io/lolitafetch/#pricing): Illustrative CNY item estimates before delivery.
@@ -129,6 +130,7 @@ This first-party guide covers catalogue shopping, external sourcing, fit, price 
 
 ### Dress sizes and collections
 
+- [Is the Gothic JSK price for the dress or an accessory?](https://lolitafetch.com/pages/gothic-jsk-prices) · Compare 15 pairs. For Infanta Midnight Magic, $4 bought a pair of clips and $47 bought the jumper skirt. Black Rabbit’s $58 set included the dress, inner top and bow tie.
 - [Compare Lolita dress hems for a petticoat](https://lolitafetch.com/pages/lolita-dress-hem-circumference) · Compare two Gothic dresses, Ocelot Dark Bat Motion and Thorn Rose Candle Doll. Check the ruffle on With PUJI Solo Moments.
 - [Which 4XL dresses have more waist room?](https://lolitafetch.com/pages/4xl-lolita-size-guide) · Compare bust and waist measurements across 23 designs, including JSKs.
 - [Infanta Floral Canon size charts](https://lolitafetch.com/blogs/lolita-fashion-styles/infanta-floral-canon-jsk-size-chart) · Distinguish the black jacquard JSK from the older floral print.
